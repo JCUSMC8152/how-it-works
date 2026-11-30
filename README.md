@@ -2,7 +2,7 @@
 
 **See inside. Understand more.**
 
-Free educational platform by Crawford Group Holdings, LLC. One hundred fifty original SVG teaching models across mechanical systems, energy, computing, the body and everyday systems. Each lesson has guided playback, a mechanism-specific virtual activity, and an extended explanation with terms, misconceptions, sources and limitations.
+Free educational platform by Crawford Group Holdings, LLC. Two hundred original SVG teaching models across mechanical systems, energy, computing, the body and everyday systems. Each lesson has guided playback, a mechanism-specific virtual activity, and an extended explanation with terms, misconceptions, sources and limitations.
 
 Production: https://howitworks.crawfordgroupholdings.com/
 
@@ -47,3 +47,7 @@ The October 23 expansion adds 50 lessons (10 per subject) with four activity sta
 ## Experiences 101–150
 
 Fifty additional experiences, ten per subject. `src/expansion-data.js` supplies explicit virtual states and `src/expansion-diagrams.js` renders mechanism-specific SVG snapshots. New snapshots deliberately use state changes instead of decorative motion. Existing 1–100 lesson records are preserved. See `docs/EXPERIENCES-101-150-PROMPT.md` for the complete execution prompt and `docs/RELEASE-101-150.md` for qualification and release evidence.
+
+## Experiences 151–200
+
+Fifty new four-stage explanations extend the five subjects; see `docs/EXPERIENCES-151-200-PROMPT.md`. New diagrams show a labeled sequence and highlight the selected stage. Their illustrations are conceptual and do not depict physical proportions.

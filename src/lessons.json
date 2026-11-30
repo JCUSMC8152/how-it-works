@@ -8341,5 +8341,2955 @@
         "reviewed": "2026-10-23"
       }
     ]
+  },
+  {
+    "id": 151,
+    "title": "How a Differential Lets Wheels Turn at Different Speeds",
+    "slug": "differential-gears",
+    "category": "Machines and mechanical systems",
+    "objective": "Trace a differential lets wheels turn at different speeds across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Input shaft turns the ring gear",
+        "Carrier turns both axle gears",
+        "Outside wheel turns farther in a bend",
+        "Spider gears allow speed difference"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Input",
+        "text": "Input shaft turns the ring gear."
+      },
+      {
+        "title": "2 · Carrier",
+        "text": "Carrier turns both axle gears."
+      },
+      {
+        "title": "3 · Outside",
+        "text": "Outside wheel turns farther in a bend."
+      },
+      {
+        "title": "4 · Spider",
+        "text": "Spider gears allow speed difference."
+      }
+    ],
+    "activityStates": [
+      "Input shaft turns the ring gear.",
+      "Carrier turns both axle gears.",
+      "Outside wheel turns farther in a bend.",
+      "Spider gears allow speed difference."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "Encyclopaedia Britannica: machine",
+        "url": "https://www.britannica.com/technology/machine",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 152,
+    "title": "How a Torque Converter Transfers Rotation",
+    "slug": "torque-converter",
+    "category": "Machines and mechanical systems",
+    "objective": "Trace a torque converter transfers rotation across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Engine spins the impeller",
+        "Fluid drives the turbine",
+        "Stator redirects returning fluid",
+        "At coupling speed slip decreases"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Engine",
+        "text": "Engine spins the impeller."
+      },
+      {
+        "title": "2 · Fluid",
+        "text": "Fluid drives the turbine."
+      },
+      {
+        "title": "3 · Stator",
+        "text": "Stator redirects returning fluid."
+      },
+      {
+        "title": "4 · At",
+        "text": "At coupling speed slip decreases."
+      }
+    ],
+    "activityStates": [
+      "Engine spins the impeller.",
+      "Fluid drives the turbine.",
+      "Stator redirects returning fluid.",
+      "At coupling speed slip decreases."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "Encyclopaedia Britannica: machine",
+        "url": "https://www.britannica.com/technology/machine",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 153,
+    "title": "How a CVT Changes Drive Ratio",
+    "slug": "continuously-variable-transmission",
+    "category": "Machines and mechanical systems",
+    "objective": "Trace a cvt changes drive ratio across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Input pulley sheaves move closer",
+        "Belt rides higher on input pulley",
+        "Output pulley sheaves adjust oppositely",
+        "Effective pulley diameters change speed rati"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Input",
+        "text": "Input pulley sheaves move closer."
+      },
+      {
+        "title": "2 · Belt",
+        "text": "Belt rides higher on input pulley."
+      },
+      {
+        "title": "3 · Output",
+        "text": "Output pulley sheaves adjust oppositely."
+      },
+      {
+        "title": "4 · Effective",
+        "text": "Effective pulley diameters change speed ratio."
+      }
+    ],
+    "activityStates": [
+      "Input pulley sheaves move closer.",
+      "Belt rides higher on input pulley.",
+      "Output pulley sheaves adjust oppositely.",
+      "Effective pulley diameters change speed ratio."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "Encyclopaedia Britannica: machine",
+        "url": "https://www.britannica.com/technology/machine",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 154,
+    "title": "How a Universal Joint Transfers Rotation",
+    "slug": "universal-joint",
+    "category": "Machines and mechanical systems",
+    "objective": "Trace a universal joint transfers rotation across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Input shaft turns at an angle",
+        "First yoke rotates crosspiece",
+        "Second yoke follows tilted axis",
+        "Single joint output speed varies through rot"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Input",
+        "text": "Input shaft turns at an angle."
+      },
+      {
+        "title": "2 · First",
+        "text": "First yoke rotates crosspiece."
+      },
+      {
+        "title": "3 · Second",
+        "text": "Second yoke follows tilted axis."
+      },
+      {
+        "title": "4 · Single",
+        "text": "Single joint output speed varies through rotation."
+      }
+    ],
+    "activityStates": [
+      "Input shaft turns at an angle.",
+      "First yoke rotates crosspiece.",
+      "Second yoke follows tilted axis.",
+      "Single joint output speed varies through rotation."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "Encyclopaedia Britannica: machine",
+        "url": "https://www.britannica.com/technology/machine",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 155,
+    "title": "How a Lead Screw Converts Rotation to Travel",
+    "slug": "lead-screw",
+    "category": "Machines and mechanical systems",
+    "objective": "Trace a lead screw converts rotation to travel across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Motor turns threaded screw",
+        "Nut engages screw threads",
+        "Nut is restrained from rotating",
+        "Each full turn advances nut by its lead"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Motor",
+        "text": "Motor turns threaded screw."
+      },
+      {
+        "title": "2 · Nut",
+        "text": "Nut engages screw threads."
+      },
+      {
+        "title": "3 · Nut",
+        "text": "Nut is restrained from rotating."
+      },
+      {
+        "title": "4 · Each",
+        "text": "Each full turn advances nut by its lead."
+      }
+    ],
+    "activityStates": [
+      "Motor turns threaded screw.",
+      "Nut engages screw threads.",
+      "Nut is restrained from rotating.",
+      "Each full turn advances nut by its lead."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "Encyclopaedia Britannica: machine",
+        "url": "https://www.britannica.com/technology/machine",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 156,
+    "title": "How a Bicycle Derailleur Changes Gears",
+    "slug": "bicycle-derailleur",
+    "category": "Machines and mechanical systems",
+    "objective": "Trace a bicycle derailleur changes gears across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Chain runs on one sprocket",
+        "Cable moves guide sideways",
+        "Chain climbs neighboring sprocket",
+        "New ratio changes wheel turns per pedal turn"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Chain",
+        "text": "Chain runs on one sprocket."
+      },
+      {
+        "title": "2 · Cable",
+        "text": "Cable moves guide sideways."
+      },
+      {
+        "title": "3 · Chain",
+        "text": "Chain climbs neighboring sprocket."
+      },
+      {
+        "title": "4 · New",
+        "text": "New ratio changes wheel turns per pedal turn."
+      }
+    ],
+    "activityStates": [
+      "Chain runs on one sprocket.",
+      "Cable moves guide sideways.",
+      "Chain climbs neighboring sprocket.",
+      "New ratio changes wheel turns per pedal turn."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "Encyclopaedia Britannica: machine",
+        "url": "https://www.britannica.com/technology/machine",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 157,
+    "title": "How a Relief Valve Limits Pressure",
+    "slug": "pressure-relief-valve",
+    "category": "Machines and mechanical systems",
+    "objective": "Trace how a spring-loaded relief valve opens and closes.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Spring holds valve against seat",
+        "Pressure rises above spring force",
+        "Valve opens a path to return fluid",
+        "Falling pressure lets spring reseat valve"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Spring",
+        "text": "Spring holds valve against seat."
+      },
+      {
+        "title": "2 · Pressure",
+        "text": "Pressure rises above spring force."
+      },
+      {
+        "title": "3 · Valve",
+        "text": "Valve opens a path to return fluid."
+      },
+      {
+        "title": "4 · Falling",
+        "text": "Falling pressure lets spring reseat valve."
+      }
+    ],
+    "activityStates": [
+      "Spring holds valve against seat.",
+      "Pressure rises above spring force.",
+      "Valve opens a path to return fluid.",
+      "Falling pressure lets spring reseat valve."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "Encyclopaedia Britannica: machine",
+        "url": "https://www.britannica.com/technology/machine",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 158,
+    "title": "How a Thermostat Opens a Cooling Valve",
+    "slug": "wax-thermostat",
+    "category": "Machines and mechanical systems",
+    "objective": "Trace a thermostat opens a cooling valve across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Cool wax holds valve closed",
+        "Warm wax expands",
+        "Valve opens radiator path",
+        "Cooling wax contracts and spring closes valv"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Cool",
+        "text": "Cool wax holds valve closed."
+      },
+      {
+        "title": "2 · Warm",
+        "text": "Warm wax expands."
+      },
+      {
+        "title": "3 · Valve",
+        "text": "Valve opens radiator path."
+      },
+      {
+        "title": "4 · Cooling",
+        "text": "Cooling wax contracts and spring closes valve."
+      }
+    ],
+    "activityStates": [
+      "Cool wax holds valve closed.",
+      "Warm wax expands.",
+      "Valve opens radiator path.",
+      "Cooling wax contracts and spring closes valve."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "Encyclopaedia Britannica: machine",
+        "url": "https://www.britannica.com/technology/machine",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 159,
+    "title": "How a Shock Absorber Damps Motion",
+    "slug": "shock-absorber",
+    "category": "Machines and mechanical systems",
+    "objective": "Trace a shock absorber damps motion across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Spring compresses over bump",
+        "Piston pushes oil through valve",
+        "Flow resistance dissipates energy",
+        "Rebound valve limits return speed"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Spring",
+        "text": "Spring compresses over bump."
+      },
+      {
+        "title": "2 · Piston",
+        "text": "Piston pushes oil through valve."
+      },
+      {
+        "title": "3 · Flow",
+        "text": "Flow resistance dissipates energy."
+      },
+      {
+        "title": "4 · Rebound",
+        "text": "Rebound valve limits return speed."
+      }
+    ],
+    "activityStates": [
+      "Spring compresses over bump.",
+      "Piston pushes oil through valve.",
+      "Flow resistance dissipates energy.",
+      "Rebound valve limits return speed."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "Encyclopaedia Britannica: machine",
+        "url": "https://www.britannica.com/technology/machine",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 160,
+    "title": "How a Planetary Gear Set Changes Ratios",
+    "slug": "planetary-gearset",
+    "category": "Machines and mechanical systems",
+    "objective": "Trace a planetary gear set changes ratios across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Sun gear drives planet gears",
+        "Carrier holds planet axes",
+        "Ring gear constrains motion",
+        "Different held member changes output ratio"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Sun",
+        "text": "Sun gear drives planet gears."
+      },
+      {
+        "title": "2 · Carrier",
+        "text": "Carrier holds planet axes."
+      },
+      {
+        "title": "3 · Ring",
+        "text": "Ring gear constrains motion."
+      },
+      {
+        "title": "4 · Different",
+        "text": "Different held member changes output ratio."
+      }
+    ],
+    "activityStates": [
+      "Sun gear drives planet gears.",
+      "Carrier holds planet axes.",
+      "Ring gear constrains motion.",
+      "Different held member changes output ratio."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "Encyclopaedia Britannica: machine",
+        "url": "https://www.britannica.com/technology/machine",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 161,
+    "title": "How a Transformer Changes AC Voltage",
+    "slug": "transformer-voltage",
+    "category": "Electricity and energy",
+    "objective": "Trace a transformer changes ac voltage across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Alternating current magnetizes core",
+        "Changing flux links second winding",
+        "Induced voltage follows turn ratio",
+        "Load draws current with losses"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Alternating",
+        "text": "Alternating current magnetizes core."
+      },
+      {
+        "title": "2 · Changing",
+        "text": "Changing flux links second winding."
+      },
+      {
+        "title": "3 · Induced",
+        "text": "Induced voltage follows turn ratio."
+      },
+      {
+        "title": "4 · Load",
+        "text": "Load draws current with losses."
+      }
+    ],
+    "activityStates": [
+      "Alternating current magnetizes core.",
+      "Changing flux links second winding.",
+      "Induced voltage follows turn ratio.",
+      "Load draws current with losses."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "U.S. Department of Energy: Energy 101",
+        "url": "https://www.energy.gov/eere/energy-101",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 162,
+    "title": "How an Inductor Opposes Current Changes",
+    "slug": "inductor-current",
+    "category": "Electricity and energy",
+    "objective": "Trace an inductor opposes current changes across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Current begins to rise",
+        "Magnetic field stores energy",
+        "Changing field induces opposing voltage",
+        "Field releases energy as current falls"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Current",
+        "text": "Current begins to rise."
+      },
+      {
+        "title": "2 · Magnetic",
+        "text": "Magnetic field stores energy."
+      },
+      {
+        "title": "3 · Changing",
+        "text": "Changing field induces opposing voltage."
+      },
+      {
+        "title": "4 · Field",
+        "text": "Field releases energy as current falls."
+      }
+    ],
+    "activityStates": [
+      "Current begins to rise.",
+      "Magnetic field stores energy.",
+      "Changing field induces opposing voltage.",
+      "Field releases energy as current falls."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "U.S. Department of Energy: Energy 101",
+        "url": "https://www.energy.gov/eere/energy-101",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 163,
+    "title": "How a Capacitor Stores Charge",
+    "slug": "capacitor-charge",
+    "category": "Electricity and energy",
+    "objective": "Trace a capacitor stores charge across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Voltage pushes charge onto plates",
+        "Opposite charges build an electric field",
+        "Stored energy increases with voltage",
+        "Discharge moves energy into a circuit"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Voltage",
+        "text": "Voltage pushes charge onto plates."
+      },
+      {
+        "title": "2 · Opposite",
+        "text": "Opposite charges build an electric field."
+      },
+      {
+        "title": "3 · Stored",
+        "text": "Stored energy increases with voltage."
+      },
+      {
+        "title": "4 · Discharge",
+        "text": "Discharge moves energy into a circuit."
+      }
+    ],
+    "activityStates": [
+      "Voltage pushes charge onto plates.",
+      "Opposite charges build an electric field.",
+      "Stored energy increases with voltage.",
+      "Discharge moves energy into a circuit."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "U.S. Department of Energy: Energy 101",
+        "url": "https://www.energy.gov/eere/energy-101",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 164,
+    "title": "How a Diode Directs Current",
+    "slug": "diode-junction",
+    "category": "Electricity and energy",
+    "objective": "Trace a diode directs current across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Forward bias lowers junction barrier",
+        "Carriers cross the junction",
+        "Reverse bias widens depletion region",
+        "Breakdown is outside normal operation"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Forward",
+        "text": "Forward bias lowers junction barrier."
+      },
+      {
+        "title": "2 · Carriers",
+        "text": "Carriers cross the junction."
+      },
+      {
+        "title": "3 · Reverse",
+        "text": "Reverse bias widens depletion region."
+      },
+      {
+        "title": "4 · Breakdown",
+        "text": "Breakdown is outside normal operation."
+      }
+    ],
+    "activityStates": [
+      "Forward bias lowers junction barrier.",
+      "Carriers cross the junction.",
+      "Reverse bias widens depletion region.",
+      "Breakdown is outside normal operation."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "U.S. Department of Energy: Energy 101",
+        "url": "https://www.energy.gov/eere/energy-101",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "title": "How a MOSFET Switches a Load",
+    "slug": "mosfet-switch",
+    "category": "Electricity and energy",
+    "objective": "Trace a mosfet switches a load across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Gate voltage is low",
+        "Electric field forms a channel",
+        "Drain current flows through load",
+        "Removing gate drive closes channel"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Gate",
+        "text": "Gate voltage is low."
+      },
+      {
+        "title": "2 · Electric",
+        "text": "Electric field forms a channel."
+      },
+      {
+        "title": "3 · Drain",
+        "text": "Drain current flows through load."
+      },
+      {
+        "title": "4 · Removing",
+        "text": "Removing gate drive closes channel."
+      }
+    ],
+    "activityStates": [
+      "Gate voltage is low.",
+      "Electric field forms a channel.",
+      "Drain current flows through load.",
+      "Removing gate drive closes channel."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "U.S. Department of Energy: Energy 101",
+        "url": "https://www.energy.gov/eere/energy-101",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 166,
+    "title": "How a Photovoltaic Cell Produces Current",
+    "slug": "photovoltaic-cell",
+    "category": "Electricity and energy",
+    "objective": "Trace a photovoltaic cell produces current across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Light reaches semiconductor junction",
+        "Absorbed photons create charge carriers",
+        "Junction field separates carriers",
+        "External circuit carries electrical current"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Light",
+        "text": "Light reaches semiconductor junction."
+      },
+      {
+        "title": "2 · Absorbed",
+        "text": "Absorbed photons create charge carriers."
+      },
+      {
+        "title": "3 · Junction",
+        "text": "Junction field separates carriers."
+      },
+      {
+        "title": "4 · External",
+        "text": "External circuit carries electrical current."
+      }
+    ],
+    "activityStates": [
+      "Light reaches semiconductor junction.",
+      "Absorbed photons create charge carriers.",
+      "Junction field separates carriers.",
+      "External circuit carries electrical current."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "U.S. Department of Energy: Energy 101",
+        "url": "https://www.energy.gov/eere/energy-101",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 167,
+    "title": "How a Battery Management System Balances Cells",
+    "slug": "battery-cell-balancing",
+    "category": "Electricity and energy",
+    "objective": "Trace a battery management system balances cells across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Cells reach differing voltages",
+        "Monitor measures each cell",
+        "Balancer removes or shifts small charge",
+        "Protection stops operation beyond limits"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Cells",
+        "text": "Cells reach differing voltages."
+      },
+      {
+        "title": "2 · Monitor",
+        "text": "Monitor measures each cell."
+      },
+      {
+        "title": "3 · Balancer",
+        "text": "Balancer removes or shifts small charge."
+      },
+      {
+        "title": "4 · Protection",
+        "text": "Protection stops operation beyond limits."
+      }
+    ],
+    "activityStates": [
+      "Cells reach differing voltages.",
+      "Monitor measures each cell.",
+      "Balancer removes or shifts small charge.",
+      "Protection stops operation beyond limits."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "U.S. Department of Energy: Energy 101",
+        "url": "https://www.energy.gov/eere/energy-101",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 168,
+    "title": "How a Circuit Breaker Trips",
+    "slug": "circuit-breaker-trip",
+    "category": "Electricity and energy",
+    "objective": "Trace a circuit breaker trips across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Closed contacts carry normal current",
+        "Overcurrent heats or actuates trip mechanism",
+        "Contacts separate and arc is controlled",
+        "Fault must be cleared before reset"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Closed",
+        "text": "Closed contacts carry normal current."
+      },
+      {
+        "title": "2 · Overcurrent",
+        "text": "Overcurrent heats or actuates trip mechanism."
+      },
+      {
+        "title": "3 · Contacts",
+        "text": "Contacts separate and arc is controlled."
+      },
+      {
+        "title": "4 · Fault",
+        "text": "Fault must be cleared before reset."
+      }
+    ],
+    "activityStates": [
+      "Closed contacts carry normal current.",
+      "Overcurrent heats or actuates trip mechanism.",
+      "Contacts separate and arc is controlled.",
+      "Fault must be cleared before reset."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "U.S. Department of Energy: Energy 101",
+        "url": "https://www.energy.gov/eere/energy-101",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 169,
+    "title": "How a Heat Exchanger Transfers Heat",
+    "slug": "heat-exchanger",
+    "category": "Electricity and energy",
+    "objective": "Trace a heat exchanger transfers heat across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Hot fluid enters one passage",
+        "Cool fluid enters a separate passage",
+        "Heat crosses dividing wall",
+        "Both fluids leave at changed temperatures"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Hot",
+        "text": "Hot fluid enters one passage."
+      },
+      {
+        "title": "2 · Cool",
+        "text": "Cool fluid enters a separate passage."
+      },
+      {
+        "title": "3 · Heat",
+        "text": "Heat crosses dividing wall."
+      },
+      {
+        "title": "4 · Both",
+        "text": "Both fluids leave at changed temperatures."
+      }
+    ],
+    "activityStates": [
+      "Hot fluid enters one passage.",
+      "Cool fluid enters a separate passage.",
+      "Heat crosses dividing wall.",
+      "Both fluids leave at changed temperatures."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "U.S. Department of Energy: Energy 101",
+        "url": "https://www.energy.gov/eere/energy-101",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 170,
+    "title": "How a Synchronous Generator Produces AC",
+    "slug": "synchronous-generator",
+    "category": "Electricity and energy",
+    "objective": "Trace a synchronous generator produces ac across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Rotor field turns",
+        "Changing flux crosses stator winding",
+        "Alternating voltage is induced",
+        "Frequency follows rotor speed and pole count"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Rotor",
+        "text": "Rotor field turns."
+      },
+      {
+        "title": "2 · Changing",
+        "text": "Changing flux crosses stator winding."
+      },
+      {
+        "title": "3 · Alternating",
+        "text": "Alternating voltage is induced."
+      },
+      {
+        "title": "4 · Frequency",
+        "text": "Frequency follows rotor speed and pole count."
+      }
+    ],
+    "activityStates": [
+      "Rotor field turns.",
+      "Changing flux crosses stator winding.",
+      "Alternating voltage is induced.",
+      "Frequency follows rotor speed and pole count."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "U.S. Department of Energy: Energy 101",
+        "url": "https://www.energy.gov/eere/energy-101",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 171,
+    "title": "How HTTPS Establishes an Encrypted Session",
+    "slug": "https-handshake",
+    "category": "Computers and communication",
+    "objective": "Trace https establishes an encrypted session across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Client asks for secure connection",
+        "Server presents certificate and key share",
+        "Client validates identity and derives keys",
+        "Encrypted application data follows"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Client",
+        "text": "Client asks for secure connection."
+      },
+      {
+        "title": "2 · Server",
+        "text": "Server presents certificate and key share."
+      },
+      {
+        "title": "3 · Client",
+        "text": "Client validates identity and derives keys."
+      },
+      {
+        "title": "4 · Encrypted",
+        "text": "Encrypted application data follows."
+      }
+    ],
+    "activityStates": [
+      "Client asks for secure connection.",
+      "Server presents certificate and key share.",
+      "Client validates identity and derives keys.",
+      "Encrypted application data follows."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 172,
+    "title": "How a Browser Renders a Web Page",
+    "slug": "browser-rendering",
+    "category": "Computers and communication",
+    "objective": "Trace a browser renders a web page across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "HTML produces a document tree",
+        "CSS rules produce styled boxes",
+        "Layout assigns positions and sizes",
+        "Paint and compositing produce pixels"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · HTML",
+        "text": "HTML produces a document tree."
+      },
+      {
+        "title": "2 · CSS",
+        "text": "CSS rules produce styled boxes."
+      },
+      {
+        "title": "3 · Layout",
+        "text": "Layout assigns positions and sizes."
+      },
+      {
+        "title": "4 · Paint",
+        "text": "Paint and compositing produce pixels."
+      }
+    ],
+    "activityStates": [
+      "HTML produces a document tree.",
+      "CSS rules produce styled boxes.",
+      "Layout assigns positions and sizes.",
+      "Paint and compositing produce pixels."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 173,
+    "title": "How a Cache Speeds Up a Request",
+    "slug": "cache-hit-miss",
+    "category": "Computers and communication",
+    "objective": "Trace a cache speeds up a request across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Client requests a resource",
+        "Fresh cache entry can serve immediately",
+        "Miss fetches from origin",
+        "Stored response expires or is revalidated"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Client",
+        "text": "Client requests a resource."
+      },
+      {
+        "title": "2 · Fresh",
+        "text": "Fresh cache entry can serve immediately."
+      },
+      {
+        "title": "3 · Miss",
+        "text": "Miss fetches from origin."
+      },
+      {
+        "title": "4 · Stored",
+        "text": "Stored response expires or is revalidated."
+      }
+    ],
+    "activityStates": [
+      "Client requests a resource.",
+      "Fresh cache entry can serve immediately.",
+      "Miss fetches from origin.",
+      "Stored response expires or is revalidated."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 174,
+    "title": "How a Load Balancer Routes Requests",
+    "slug": "load-balancer",
+    "category": "Computers and communication",
+    "objective": "Trace a load balancer routes requests across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Request reaches front end",
+        "Health check excludes unavailable backends",
+        "Policy selects a healthy server",
+        "Response returns through configured path"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Request",
+        "text": "Request reaches front end."
+      },
+      {
+        "title": "2 · Health",
+        "text": "Health check excludes unavailable backends."
+      },
+      {
+        "title": "3 · Policy",
+        "text": "Policy selects a healthy server."
+      },
+      {
+        "title": "4 · Response",
+        "text": "Response returns through configured path."
+      }
+    ],
+    "activityStates": [
+      "Request reaches front end.",
+      "Health check excludes unavailable backends.",
+      "Policy selects a healthy server.",
+      "Response returns through configured path."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 175,
+    "title": "How Error-Correcting Codes Recover Bits",
+    "slug": "error-correcting-code",
+    "category": "Computers and communication",
+    "objective": "Trace error-correcting codes recover bits across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Sender adds redundant check bits",
+        "Channel changes one example bit",
+        "Receiver checks parity pattern",
+        "Syndrome locates and corrects supported erro"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Sender",
+        "text": "Sender adds redundant check bits."
+      },
+      {
+        "title": "2 · Channel",
+        "text": "Channel changes one example bit."
+      },
+      {
+        "title": "3 · Receiver",
+        "text": "Receiver checks parity pattern."
+      },
+      {
+        "title": "4 · Syndrome",
+        "text": "Syndrome locates and corrects supported error."
+      }
+    ],
+    "activityStates": [
+      "Sender adds redundant check bits.",
+      "Channel changes one example bit.",
+      "Receiver checks parity pattern.",
+      "Syndrome locates and corrects supported error."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 176,
+    "title": "How a Merkle Tree Checks Data Integrity",
+    "slug": "merkle-tree",
+    "category": "Computers and communication",
+    "objective": "Trace a merkle tree checks data integrity across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Hash each data block separately",
+        "Combine neighboring hashes",
+        "Repeat pairing to obtain root hash",
+        "Changed block produces different root"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Hash",
+        "text": "Hash each data block separately."
+      },
+      {
+        "title": "2 · Combine",
+        "text": "Combine neighboring hashes."
+      },
+      {
+        "title": "3 · Repeat",
+        "text": "Repeat pairing to obtain root hash."
+      },
+      {
+        "title": "4 · Changed",
+        "text": "Changed block produces different root."
+      }
+    ],
+    "activityStates": [
+      "Hash each data block separately.",
+      "Combine neighboring hashes.",
+      "Repeat pairing to obtain root hash.",
+      "Changed block produces different root."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 177,
+    "title": "How a QR Code Survives Damage",
+    "slug": "qr-error-correction",
+    "category": "Computers and communication",
+    "objective": "Trace a qr code survives damage across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Data is placed in symbol modules",
+        "Redundant codewords are added",
+        "Some modules become unreadable",
+        "Decoder reconstructs within correction limit"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Data",
+        "text": "Data is placed in symbol modules."
+      },
+      {
+        "title": "2 · Redundant",
+        "text": "Redundant codewords are added."
+      },
+      {
+        "title": "3 · Some",
+        "text": "Some modules become unreadable."
+      },
+      {
+        "title": "4 · Decoder",
+        "text": "Decoder reconstructs within correction limit."
+      }
+    ],
+    "activityStates": [
+      "Data is placed in symbol modules.",
+      "Redundant codewords are added.",
+      "Some modules become unreadable.",
+      "Decoder reconstructs within correction limit."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 178,
+    "title": "How a Processor Pipeline Handles Instructions",
+    "slug": "cpu-pipeline",
+    "category": "Computers and communication",
+    "objective": "Trace a processor pipeline handles instructions across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Fetch reads next instruction",
+        "Decode identifies operation",
+        "Execute performs computation",
+        "Retire commits result in order"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Fetch",
+        "text": "Fetch reads next instruction."
+      },
+      {
+        "title": "2 · Decode",
+        "text": "Decode identifies operation."
+      },
+      {
+        "title": "3 · Execute",
+        "text": "Execute performs computation."
+      },
+      {
+        "title": "4 · Retire",
+        "text": "Retire commits result in order."
+      }
+    ],
+    "activityStates": [
+      "Fetch reads next instruction.",
+      "Decode identifies operation.",
+      "Execute performs computation.",
+      "Retire commits result in order."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 179,
+    "title": "How a Solid-State Drive Stores Data",
+    "slug": "flash-memory",
+    "category": "Computers and communication",
+    "objective": "Trace a solid-state drive stores data across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Controller selects a flash cell",
+        "Programming changes stored charge",
+        "Read compares threshold voltage",
+        "Erase resets a larger block"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Controller",
+        "text": "Controller selects a flash cell."
+      },
+      {
+        "title": "2 · Programming",
+        "text": "Programming changes stored charge."
+      },
+      {
+        "title": "3 · Read",
+        "text": "Read compares threshold voltage."
+      },
+      {
+        "title": "4 · Erase",
+        "text": "Erase resets a larger block."
+      }
+    ],
+    "activityStates": [
+      "Controller selects a flash cell.",
+      "Programming changes stored charge.",
+      "Read compares threshold voltage.",
+      "Erase resets a larger block."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 180,
+    "title": "How a Recommendation System Ranks Items",
+    "slug": "recommendation-ranking",
+    "category": "Computers and communication",
+    "objective": "Trace a recommendation system ranks items across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Candidate items are retrieved",
+        "Features describe user context and items",
+        "Scoring predicts relevance",
+        "Ranking and filters determine display"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Candidate",
+        "text": "Candidate items are retrieved."
+      },
+      {
+        "title": "2 · Features",
+        "text": "Features describe user context and items."
+      },
+      {
+        "title": "3 · Scoring",
+        "text": "Scoring predicts relevance."
+      },
+      {
+        "title": "4 · Ranking",
+        "text": "Ranking and filters determine display."
+      }
+    ],
+    "activityStates": [
+      "Candidate items are retrieved.",
+      "Features describe user context and items.",
+      "Scoring predicts relevance.",
+      "Ranking and filters determine display."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 181,
+    "title": "How the Small Intestine Absorbs Nutrients",
+    "slug": "intestinal-absorption",
+    "category": "The human body",
+    "objective": "Trace the small intestine absorbs nutrients across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Digested molecules enter small intestine",
+        "Villi increase contact area",
+        "Nutrients cross epithelial cells",
+        "Blood or lymph carries absorbed material"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Digested",
+        "text": "Digested molecules enter small intestine."
+      },
+      {
+        "title": "2 · Villi",
+        "text": "Villi increase contact area."
+      },
+      {
+        "title": "3 · Nutrients",
+        "text": "Nutrients cross epithelial cells."
+      },
+      {
+        "title": "4 · Blood",
+        "text": "Blood or lymph carries absorbed material."
+      }
+    ],
+    "activityStates": [
+      "Digested molecules enter small intestine.",
+      "Villi increase contact area.",
+      "Nutrients cross epithelial cells.",
+      "Blood or lymph carries absorbed material."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIH MedlinePlus",
+        "url": "https://medlineplus.gov/",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 182,
+    "title": "How the Liver Processes Nutrients",
+    "slug": "liver-nutrients",
+    "category": "The human body",
+    "objective": "Trace the liver processes nutrients across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Portal blood brings absorbed nutrients",
+        "Liver cells store or transform molecules",
+        "Glucose can be released as needed",
+        "Blood carries processed products onward"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Portal",
+        "text": "Portal blood brings absorbed nutrients."
+      },
+      {
+        "title": "2 · Liver",
+        "text": "Liver cells store or transform molecules."
+      },
+      {
+        "title": "3 · Glucose",
+        "text": "Glucose can be released as needed."
+      },
+      {
+        "title": "4 · Blood",
+        "text": "Blood carries processed products onward."
+      }
+    ],
+    "activityStates": [
+      "Portal blood brings absorbed nutrients.",
+      "Liver cells store or transform molecules.",
+      "Glucose can be released as needed.",
+      "Blood carries processed products onward."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIH MedlinePlus",
+        "url": "https://medlineplus.gov/",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 183,
+    "title": "How Insulin Helps Cells Use Glucose",
+    "slug": "insulin-glucose",
+    "category": "The human body",
+    "objective": "Trace insulin helps cells use glucose across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Blood glucose rises after eating",
+        "Pancreatic beta cells release insulin",
+        "Responsive tissues increase glucose uptake",
+        "Feedback reduces insulin as glucose falls"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Blood",
+        "text": "Blood glucose rises after eating."
+      },
+      {
+        "title": "2 · Pancreatic",
+        "text": "Pancreatic beta cells release insulin."
+      },
+      {
+        "title": "3 · Responsive",
+        "text": "Responsive tissues increase glucose uptake."
+      },
+      {
+        "title": "4 · Feedback",
+        "text": "Feedback reduces insulin as glucose falls."
+      }
+    ],
+    "activityStates": [
+      "Blood glucose rises after eating.",
+      "Pancreatic beta cells release insulin.",
+      "Responsive tissues increase glucose uptake.",
+      "Feedback reduces insulin as glucose falls."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIH MedlinePlus",
+        "url": "https://medlineplus.gov/",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 184,
+    "title": "How a Muscle Fiber Contracts",
+    "slug": "muscle-contraction",
+    "category": "The human body",
+    "objective": "Trace a muscle fiber contracts across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Nerve signal triggers calcium release",
+        "Calcium exposes actin binding sites",
+        "Myosin pulls actin using ATP",
+        "Calcium removal permits relaxation"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Nerve",
+        "text": "Nerve signal triggers calcium release."
+      },
+      {
+        "title": "2 · Calcium",
+        "text": "Calcium exposes actin binding sites."
+      },
+      {
+        "title": "3 · Myosin",
+        "text": "Myosin pulls actin using ATP."
+      },
+      {
+        "title": "4 · Calcium",
+        "text": "Calcium removal permits relaxation."
+      }
+    ],
+    "activityStates": [
+      "Nerve signal triggers calcium release.",
+      "Calcium exposes actin binding sites.",
+      "Myosin pulls actin using ATP.",
+      "Calcium removal permits relaxation."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIH MedlinePlus",
+        "url": "https://medlineplus.gov/",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 185,
+    "title": "How the Cochlea Separates Sound Frequencies",
+    "slug": "cochlear-frequency",
+    "category": "The human body",
+    "objective": "Trace the cochlea separates sound frequencies across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Sound vibrates middle-ear bones",
+        "Fluid wave moves along cochlea",
+        "Different regions respond to different frequ",
+        "Hair cells convert displacement into signals"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Sound",
+        "text": "Sound vibrates middle-ear bones."
+      },
+      {
+        "title": "2 · Fluid",
+        "text": "Fluid wave moves along cochlea."
+      },
+      {
+        "title": "3 · Different",
+        "text": "Different regions respond to different frequencies."
+      },
+      {
+        "title": "4 · Hair",
+        "text": "Hair cells convert displacement into signals."
+      }
+    ],
+    "activityStates": [
+      "Sound vibrates middle-ear bones.",
+      "Fluid wave moves along cochlea.",
+      "Different regions respond to different frequencies.",
+      "Hair cells convert displacement into signals."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIH MedlinePlus",
+        "url": "https://medlineplus.gov/",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 186,
+    "title": "How Skin Repairs a Small Cut",
+    "slug": "skin-wound-healing",
+    "category": "The human body",
+    "objective": "Trace skin repairs a small cut across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Clot limits bleeding",
+        "Inflammatory cells clear debris",
+        "New tissue and vessels grow",
+        "Remodeling strengthens repaired area"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Clot",
+        "text": "Clot limits bleeding."
+      },
+      {
+        "title": "2 · Inflammatory",
+        "text": "Inflammatory cells clear debris."
+      },
+      {
+        "title": "3 · New",
+        "text": "New tissue and vessels grow."
+      },
+      {
+        "title": "4 · Remodeling",
+        "text": "Remodeling strengthens repaired area."
+      }
+    ],
+    "activityStates": [
+      "Clot limits bleeding.",
+      "Inflammatory cells clear debris.",
+      "New tissue and vessels grow.",
+      "Remodeling strengthens repaired area."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIH MedlinePlus",
+        "url": "https://medlineplus.gov/",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 187,
+    "title": "How the Immune System Remembers an Infection",
+    "slug": "immune-memory",
+    "category": "The human body",
+    "objective": "Trace the immune system remembers an infection across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Antigen activates selected lymphocytes",
+        "Clones expand and respond",
+        "Some cells persist as memory cells",
+        "Later exposure can trigger faster response"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Antigen",
+        "text": "Antigen activates selected lymphocytes."
+      },
+      {
+        "title": "2 · Clones",
+        "text": "Clones expand and respond."
+      },
+      {
+        "title": "3 · Some",
+        "text": "Some cells persist as memory cells."
+      },
+      {
+        "title": "4 · Later",
+        "text": "Later exposure can trigger faster response."
+      }
+    ],
+    "activityStates": [
+      "Antigen activates selected lymphocytes.",
+      "Clones expand and respond.",
+      "Some cells persist as memory cells.",
+      "Later exposure can trigger faster response."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIH MedlinePlus",
+        "url": "https://medlineplus.gov/",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 188,
+    "title": "How the Eye Focuses Near and Far",
+    "slug": "eye-accommodation",
+    "category": "The human body",
+    "objective": "Trace the eye focuses near and far across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Distant object sends nearly parallel rays",
+        "Lens focuses rays on retina",
+        "Near view contracts ciliary muscle",
+        "Lens becomes rounder to increase power"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Distant",
+        "text": "Distant object sends nearly parallel rays."
+      },
+      {
+        "title": "2 · Lens",
+        "text": "Lens focuses rays on retina."
+      },
+      {
+        "title": "3 · Near",
+        "text": "Near view contracts ciliary muscle."
+      },
+      {
+        "title": "4 · Lens",
+        "text": "Lens becomes rounder to increase power."
+      }
+    ],
+    "activityStates": [
+      "Distant object sends nearly parallel rays.",
+      "Lens focuses rays on retina.",
+      "Near view contracts ciliary muscle.",
+      "Lens becomes rounder to increase power."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIH MedlinePlus",
+        "url": "https://medlineplus.gov/",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 189,
+    "title": "How Breathing Exchanges Gases",
+    "slug": "alveolar-gas-exchange",
+    "category": "The human body",
+    "objective": "Trace breathing exchanges gases across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Air reaches alveoli",
+        "Oxygen diffuses toward blood",
+        "Carbon dioxide diffuses toward alveoli",
+        "Exhalation removes carbon dioxide"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Air",
+        "text": "Air reaches alveoli."
+      },
+      {
+        "title": "2 · Oxygen",
+        "text": "Oxygen diffuses toward blood."
+      },
+      {
+        "title": "3 · Carbon",
+        "text": "Carbon dioxide diffuses toward alveoli."
+      },
+      {
+        "title": "4 · Exhalation",
+        "text": "Exhalation removes carbon dioxide."
+      }
+    ],
+    "activityStates": [
+      "Air reaches alveoli.",
+      "Oxygen diffuses toward blood.",
+      "Carbon dioxide diffuses toward alveoli.",
+      "Exhalation removes carbon dioxide."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIH MedlinePlus",
+        "url": "https://medlineplus.gov/",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 190,
+    "title": "How the Diaphragm Changes Lung Volume",
+    "slug": "diaphragm-breathing",
+    "category": "The human body",
+    "objective": "Trace the diaphragm changes lung volume across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Diaphragm contracts and flattens",
+        "Chest cavity volume increases",
+        "Pressure difference draws air inward",
+        "Relaxation allows passive exhalation"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Diaphragm",
+        "text": "Diaphragm contracts and flattens."
+      },
+      {
+        "title": "2 · Chest",
+        "text": "Chest cavity volume increases."
+      },
+      {
+        "title": "3 · Pressure",
+        "text": "Pressure difference draws air inward."
+      },
+      {
+        "title": "4 · Relaxation",
+        "text": "Relaxation allows passive exhalation."
+      }
+    ],
+    "activityStates": [
+      "Diaphragm contracts and flattens.",
+      "Chest cavity volume increases.",
+      "Pressure difference draws air inward.",
+      "Relaxation allows passive exhalation."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "NIH MedlinePlus",
+        "url": "https://medlineplus.gov/",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 191,
+    "title": "How Tides Rise and Fall",
+    "slug": "ocean-tides",
+    "category": "Everyday systems and the natural world",
+    "objective": "Trace tides rise and fall across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Moon and Sun exert differential gravity",
+        "Ocean responds across rotating Earth",
+        "Coastline shapes local timing",
+        "Water level alternates with local tidal cycl"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Moon",
+        "text": "Moon and Sun exert differential gravity."
+      },
+      {
+        "title": "2 · Ocean",
+        "text": "Ocean responds across rotating Earth."
+      },
+      {
+        "title": "3 · Coastline",
+        "text": "Coastline shapes local timing."
+      },
+      {
+        "title": "4 · Water",
+        "text": "Water level alternates with local tidal cycle."
+      }
+    ],
+    "activityStates": [
+      "Moon and Sun exert differential gravity.",
+      "Ocean responds across rotating Earth.",
+      "Coastline shapes local timing.",
+      "Water level alternates with local tidal cycle."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "USGS science topics",
+        "url": "https://www.usgs.gov/science/science-topics",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 192,
+    "title": "How a Volcano Erupts",
+    "slug": "volcanic-eruption",
+    "category": "Everyday systems and the natural world",
+    "objective": "Trace a volcano erupts across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Magma forms and collects underground",
+        "Gas pressure can build during ascent",
+        "Magma reaches a vent",
+        "Lava and fragments cool at surface"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Magma",
+        "text": "Magma forms and collects underground."
+      },
+      {
+        "title": "2 · Gas",
+        "text": "Gas pressure can build during ascent."
+      },
+      {
+        "title": "3 · Magma",
+        "text": "Magma reaches a vent."
+      },
+      {
+        "title": "4 · Lava",
+        "text": "Lava and fragments cool at surface."
+      }
+    ],
+    "activityStates": [
+      "Magma forms and collects underground.",
+      "Gas pressure can build during ascent.",
+      "Magma reaches a vent.",
+      "Lava and fragments cool at surface."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "USGS science topics",
+        "url": "https://www.usgs.gov/science/science-topics",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 193,
+    "title": "How an Earthquake Sends Waves",
+    "slug": "seismic-waves",
+    "category": "Everyday systems and the natural world",
+    "objective": "Trace an earthquake sends waves across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Fault stores elastic strain",
+        "Fault slips and releases energy",
+        "P and S waves propagate differently",
+        "Surface waves and ground conditions affect s"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Fault",
+        "text": "Fault stores elastic strain."
+      },
+      {
+        "title": "2 · Fault",
+        "text": "Fault slips and releases energy."
+      },
+      {
+        "title": "3 · P",
+        "text": "P and S waves propagate differently."
+      },
+      {
+        "title": "4 · Surface",
+        "text": "Surface waves and ground conditions affect shaking."
+      }
+    ],
+    "activityStates": [
+      "Fault stores elastic strain.",
+      "Fault slips and releases energy.",
+      "P and S waves propagate differently.",
+      "Surface waves and ground conditions affect shaking."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "USGS science topics",
+        "url": "https://www.usgs.gov/science/science-topics",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 194,
+    "title": "How Soil Forms in Layers",
+    "slug": "soil-horizons",
+    "category": "Everyday systems and the natural world",
+    "objective": "Trace soil forms in layers across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Rock weathers into mineral particles",
+        "Organic matter accumulates near surface",
+        "Water moves material between layers",
+        "Distinct horizons develop over time"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Rock",
+        "text": "Rock weathers into mineral particles."
+      },
+      {
+        "title": "2 · Organic",
+        "text": "Organic matter accumulates near surface."
+      },
+      {
+        "title": "3 · Water",
+        "text": "Water moves material between layers."
+      },
+      {
+        "title": "4 · Distinct",
+        "text": "Distinct horizons develop over time."
+      }
+    ],
+    "activityStates": [
+      "Rock weathers into mineral particles.",
+      "Organic matter accumulates near surface.",
+      "Water moves material between layers.",
+      "Distinct horizons develop over time."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "USGS science topics",
+        "url": "https://www.usgs.gov/science/science-topics",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 195,
+    "title": "How a Sinkhole Develops",
+    "slug": "sinkhole-formation",
+    "category": "Everyday systems and the natural world",
+    "objective": "Trace a sinkhole develops across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Water enters fractured soluble rock",
+        "Dissolution enlarges underground void",
+        "Overlying ground loses support",
+        "Surface settles or collapses"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Water",
+        "text": "Water enters fractured soluble rock."
+      },
+      {
+        "title": "2 · Dissolution",
+        "text": "Dissolution enlarges underground void."
+      },
+      {
+        "title": "3 · Overlying",
+        "text": "Overlying ground loses support."
+      },
+      {
+        "title": "4 · Surface",
+        "text": "Surface settles or collapses."
+      }
+    ],
+    "activityStates": [
+      "Water enters fractured soluble rock.",
+      "Dissolution enlarges underground void.",
+      "Overlying ground loses support.",
+      "Surface settles or collapses."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "USGS science topics",
+        "url": "https://www.usgs.gov/science/science-topics",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 196,
+    "title": "How a Coral Reef Builds Structure",
+    "slug": "coral-reef-growth",
+    "category": "Everyday systems and the natural world",
+    "objective": "Trace a coral reef builds structure across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Coral polyps settle on hard surface",
+        "Symbiotic algae supply some nutrients",
+        "Polyps deposit calcium carbonate",
+        "Generations build reef framework"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Coral",
+        "text": "Coral polyps settle on hard surface."
+      },
+      {
+        "title": "2 · Symbiotic",
+        "text": "Symbiotic algae supply some nutrients."
+      },
+      {
+        "title": "3 · Polyps",
+        "text": "Polyps deposit calcium carbonate."
+      },
+      {
+        "title": "4 · Generations",
+        "text": "Generations build reef framework."
+      }
+    ],
+    "activityStates": [
+      "Coral polyps settle on hard surface.",
+      "Symbiotic algae supply some nutrients.",
+      "Polyps deposit calcium carbonate.",
+      "Generations build reef framework."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "USGS science topics",
+        "url": "https://www.usgs.gov/science/science-topics",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 197,
+    "title": "How a Seed Germinates",
+    "slug": "seed-germination",
+    "category": "Everyday systems and the natural world",
+    "objective": "Trace a seed germinates across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Seed takes up water",
+        "Stored reserves support metabolism",
+        "Root emerges before shoot",
+        "Leaves later begin photosynthesis"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Seed",
+        "text": "Seed takes up water."
+      },
+      {
+        "title": "2 · Stored",
+        "text": "Stored reserves support metabolism."
+      },
+      {
+        "title": "3 · Root",
+        "text": "Root emerges before shoot."
+      },
+      {
+        "title": "4 · Leaves",
+        "text": "Leaves later begin photosynthesis."
+      }
+    ],
+    "activityStates": [
+      "Seed takes up water.",
+      "Stored reserves support metabolism.",
+      "Root emerges before shoot.",
+      "Leaves later begin photosynthesis."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "USGS science topics",
+        "url": "https://www.usgs.gov/science/science-topics",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 198,
+    "title": "How Mycorrhizal Fungi Help Plants",
+    "slug": "mycorrhizal-network",
+    "category": "Everyday systems and the natural world",
+    "objective": "Trace mycorrhizal fungi help plants across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Fungal hyphae contact plant roots",
+        "Hyphae explore soil beyond roots",
+        "Fungi transfer some nutrients to plant",
+        "Plant supplies sugars to fungi"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Fungal",
+        "text": "Fungal hyphae contact plant roots."
+      },
+      {
+        "title": "2 · Hyphae",
+        "text": "Hyphae explore soil beyond roots."
+      },
+      {
+        "title": "3 · Fungi",
+        "text": "Fungi transfer some nutrients to plant."
+      },
+      {
+        "title": "4 · Plant",
+        "text": "Plant supplies sugars to fungi."
+      }
+    ],
+    "activityStates": [
+      "Fungal hyphae contact plant roots.",
+      "Hyphae explore soil beyond roots.",
+      "Fungi transfer some nutrients to plant.",
+      "Plant supplies sugars to fungi."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "USGS science topics",
+        "url": "https://www.usgs.gov/science/science-topics",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 199,
+    "title": "How a Tornado Can Form",
+    "slug": "tornado-formation",
+    "category": "Everyday systems and the natural world",
+    "objective": "Trace a tornado can form across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Warm moist air rises beneath cooler air",
+        "Wind shear can organize rotation",
+        "Thunderstorm updraft tilts rotation",
+        "Some storms develop a narrow vortex"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Warm",
+        "text": "Warm moist air rises beneath cooler air."
+      },
+      {
+        "title": "2 · Wind",
+        "text": "Wind shear can organize rotation."
+      },
+      {
+        "title": "3 · Thunderstorm",
+        "text": "Thunderstorm updraft tilts rotation."
+      },
+      {
+        "title": "4 · Some",
+        "text": "Some storms develop a narrow vortex."
+      }
+    ],
+    "activityStates": [
+      "Warm moist air rises beneath cooler air.",
+      "Wind shear can organize rotation.",
+      "Thunderstorm updraft tilts rotation.",
+      "Some storms develop a narrow vortex."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "USGS science topics",
+        "url": "https://www.usgs.gov/science/science-topics",
+        "reviewed": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": 200,
+    "title": "How a Carbon Cycle Moves Matter",
+    "slug": "carbon-cycle",
+    "category": "Everyday systems and the natural world",
+    "objective": "Trace a carbon cycle moves matter across four distinct stages.",
+    "control": {
+      "label": "Choose a virtual mechanism stage",
+      "options": [
+        "Plants take up atmospheric carbon dioxide",
+        "Food webs move organic carbon",
+        "Respiration and decay return carbon",
+        "Some carbon enters long-lived ocean and rock"
+      ]
+    },
+    "stages": [
+      {
+        "title": "1 · Plants",
+        "text": "Plants take up atmospheric carbon dioxide."
+      },
+      {
+        "title": "2 · Food",
+        "text": "Food webs move organic carbon."
+      },
+      {
+        "title": "3 · Respiration",
+        "text": "Respiration and decay return carbon."
+      },
+      {
+        "title": "4 · Some",
+        "text": "Some carbon enters long-lived ocean and rock stores."
+      }
+    ],
+    "activityStates": [
+      "Plants take up atmospheric carbon dioxide.",
+      "Food webs move organic carbon.",
+      "Respiration and decay return carbon.",
+      "Some carbon enters long-lived ocean and rock stores."
+    ],
+    "stageStates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "terms": {
+      "Input": "The initiating signal, force or material entering this mechanism.",
+      "Output": "The resulting change or material leaving the mechanism."
+    },
+    "misconception": "A schematic snapshot shows one causal stage; the whole process depends on surrounding conditions and does not occur in four equal time intervals.",
+    "limits": "Qualitative, simplified teaching diagram; no operational settings, forecasts, diagnosis, or safety limits.",
+    "sources": [
+      {
+        "title": "USGS science topics",
+        "url": "https://www.usgs.gov/science/science-topics",
+        "reviewed": "2026-11-30"
+      }
+    ]
   }
 ]
