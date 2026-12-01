@@ -1,0 +1,36 @@
+{
+  "product": "How It Works",
+  "status": "public release verified",
+  "publicUrl": "https://howitworks.crawfordgroupholdings.com/",
+  "sourceExpansionCommit": "c4a235e389838726a9696e68453548f288771870",
+  "qualifiedSourceCommit": "6281aa7d40657fcc16b6408064f9b49252706283",
+  "fixPullRequest": "https://github.com/JCUSMC8152/how-it-works/pull/4",
+  "deploymentId": "30c3aaef-b6bb-4dac-91cf-0f9f7c0de4dd",
+  "previousDeploymentId": "eff73087-77f6-4f19-ac36-aac3310f9dde",
+  "liveFrom": "2026-12-01T14:03:11.388805Z",
+  "verifiedAt": "2026-12-01T14:04:39.572Z",
+  "experiences": 200,
+  "newExperiences": [
+    151,
+    200
+  ],
+  "sitemapPages": 206,
+  "verifiedAssets": 424,
+  "verifiedPublicLessonRoutes": 200,
+  "modelTests": 211,
+  "localBrowserJourneys": 114,
+  "releaseAdditionalChecks": 27,
+  "liveBrowserJourneys": 12,
+  "viewports": [
+    1440,
+    393
+  ],
+  "securityHeadersVerified": true,
+  "assetManifestSha256": "3c5b4f865ba060c9567a6ccc8eb52d8fbda1f07f413c08ba93526ac3f79f0373",
+  "qualificationMachine": "CGHMain via CGH Remote",
+  "limitations": [
+    "Mobile browser viewports are emulated, not physical-phone testing.",
+    "Native screen-reader testing was not performed.",
+    "New diagrams are qualitative conceptual sequences, not engineering simulations."
+  ]
+}
