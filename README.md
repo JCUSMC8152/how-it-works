@@ -51,3 +51,11 @@ Fifty additional experiences, ten per subject. `src/expansion-data.js` supplies 
 ## Experiences 151–200
 
 Fifty new four-stage explanations extend the five subjects; see `docs/EXPERIENCES-151-200-PROMPT.md`. New diagrams show a labeled sequence and highlight the selected stage. Their illustrations are conceptual and do not depict physical proportions.
+
+## Qualifying and deploying the 200-lesson release
+
+A source push does **not** deploy this direct-upload Pages project. A release is complete only after the tested `dist` is uploaded and the custom domain is verified.
+
+The builder reads and writes UTF-8 explicitly on Windows and Linux. Install the existing development dependencies with `npm install`, build with `python build.py`, and run `node --test tests/models.test.mjs`. Run `node tests/qualify-200.cjs` for all 200 local routes, the 206-page sitemap, desktop/mobile journeys covering additions 151–200 and older regression samples, no-JavaScript explanations, and 200% zoom checks. The runner starts and checks its own local server. Set `BROWSER_CHANNEL=msedge` when using installed Edge and `PLAYWRIGHT_MODULE` when the existing Playwright installation is outside the repository.
+
+Upload only after qualification passes. Pass the `_headers` file as deployment configuration, associate the exact source commit, retain the prior production deployment for rollback, and check all public routes and asset hashes using `node tests/live-integrity.cjs`. New evidence uses `*-200.json` filenames so previous release evidence remains intact. These browser viewports emulate mobile devices; they do not establish physical-phone or native screen-reader testing.

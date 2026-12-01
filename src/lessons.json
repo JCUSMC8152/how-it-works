@@ -8347,7 +8347,7 @@
     "title": "How a Differential Lets Wheels Turn at Different Speeds",
     "slug": "differential-gears",
     "category": "Machines and mechanical systems",
-    "objective": "Trace a differential lets wheels turn at different speeds across four distinct stages.",
+    "objective": "Trace how a differential lets wheels turn at different speeds across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -8406,7 +8406,7 @@
     "title": "How a Torque Converter Transfers Rotation",
     "slug": "torque-converter",
     "category": "Machines and mechanical systems",
-    "objective": "Trace a torque converter transfers rotation across four distinct stages.",
+    "objective": "Trace how a torque converter transfers rotation across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -8465,7 +8465,7 @@
     "title": "How a CVT Changes Drive Ratio",
     "slug": "continuously-variable-transmission",
     "category": "Machines and mechanical systems",
-    "objective": "Trace a cvt changes drive ratio across four distinct stages.",
+    "objective": "Trace how a cvt changes drive ratio across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -8524,7 +8524,7 @@
     "title": "How a Universal Joint Transfers Rotation",
     "slug": "universal-joint",
     "category": "Machines and mechanical systems",
-    "objective": "Trace a universal joint transfers rotation across four distinct stages.",
+    "objective": "Trace how a universal joint transfers rotation across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -8583,7 +8583,7 @@
     "title": "How a Lead Screw Converts Rotation to Travel",
     "slug": "lead-screw",
     "category": "Machines and mechanical systems",
-    "objective": "Trace a lead screw converts rotation to travel across four distinct stages.",
+    "objective": "Trace how a lead screw converts rotation to travel across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -8642,7 +8642,7 @@
     "title": "How a Bicycle Derailleur Changes Gears",
     "slug": "bicycle-derailleur",
     "category": "Machines and mechanical systems",
-    "objective": "Trace a bicycle derailleur changes gears across four distinct stages.",
+    "objective": "Trace how a bicycle derailleur changes gears across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -8701,7 +8701,7 @@
     "title": "How a Relief Valve Limits Pressure",
     "slug": "pressure-relief-valve",
     "category": "Machines and mechanical systems",
-    "objective": "Trace how a spring-loaded relief valve opens and closes.",
+    "objective": "Trace how how a spring-loaded relief valve opens and closes.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -8760,7 +8760,7 @@
     "title": "How a Thermostat Opens a Cooling Valve",
     "slug": "wax-thermostat",
     "category": "Machines and mechanical systems",
-    "objective": "Trace a thermostat opens a cooling valve across four distinct stages.",
+    "objective": "Trace how a thermostat opens a cooling valve across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -8819,7 +8819,7 @@
     "title": "How a Shock Absorber Damps Motion",
     "slug": "shock-absorber",
     "category": "Machines and mechanical systems",
-    "objective": "Trace a shock absorber damps motion across four distinct stages.",
+    "objective": "Trace how a shock absorber damps motion across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -8878,7 +8878,7 @@
     "title": "How a Planetary Gear Set Changes Ratios",
     "slug": "planetary-gearset",
     "category": "Machines and mechanical systems",
-    "objective": "Trace a planetary gear set changes ratios across four distinct stages.",
+    "objective": "Trace how a planetary gear set changes ratios across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -8937,7 +8937,7 @@
     "title": "How a Transformer Changes AC Voltage",
     "slug": "transformer-voltage",
     "category": "Electricity and energy",
-    "objective": "Trace a transformer changes ac voltage across four distinct stages.",
+    "objective": "Trace how a transformer changes ac voltage across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -8996,7 +8996,7 @@
     "title": "How an Inductor Opposes Current Changes",
     "slug": "inductor-current",
     "category": "Electricity and energy",
-    "objective": "Trace an inductor opposes current changes across four distinct stages.",
+    "objective": "Trace how an inductor opposes current changes across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -9055,7 +9055,7 @@
     "title": "How a Capacitor Stores Charge",
     "slug": "capacitor-charge",
     "category": "Electricity and energy",
-    "objective": "Trace a capacitor stores charge across four distinct stages.",
+    "objective": "Trace how a capacitor stores charge across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -9114,7 +9114,7 @@
     "title": "How a Diode Directs Current",
     "slug": "diode-junction",
     "category": "Electricity and energy",
-    "objective": "Trace a diode directs current across four distinct stages.",
+    "objective": "Trace how a diode directs current across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -9173,7 +9173,7 @@
     "title": "How a MOSFET Switches a Load",
     "slug": "mosfet-switch",
     "category": "Electricity and energy",
-    "objective": "Trace a mosfet switches a load across four distinct stages.",
+    "objective": "Trace how a mosfet switches a load across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -9232,7 +9232,7 @@
     "title": "How a Photovoltaic Cell Produces Current",
     "slug": "photovoltaic-cell",
     "category": "Electricity and energy",
-    "objective": "Trace a photovoltaic cell produces current across four distinct stages.",
+    "objective": "Trace how a photovoltaic cell produces current across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -9291,7 +9291,7 @@
     "title": "How a Battery Management System Balances Cells",
     "slug": "battery-cell-balancing",
     "category": "Electricity and energy",
-    "objective": "Trace a battery management system balances cells across four distinct stages.",
+    "objective": "Trace how a battery management system balances cells across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -9350,7 +9350,7 @@
     "title": "How a Circuit Breaker Trips",
     "slug": "circuit-breaker-trip",
     "category": "Electricity and energy",
-    "objective": "Trace a circuit breaker trips across four distinct stages.",
+    "objective": "Trace how a circuit breaker trips across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -9409,7 +9409,7 @@
     "title": "How a Heat Exchanger Transfers Heat",
     "slug": "heat-exchanger",
     "category": "Electricity and energy",
-    "objective": "Trace a heat exchanger transfers heat across four distinct stages.",
+    "objective": "Trace how a heat exchanger transfers heat across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -9468,7 +9468,7 @@
     "title": "How a Synchronous Generator Produces AC",
     "slug": "synchronous-generator",
     "category": "Electricity and energy",
-    "objective": "Trace a synchronous generator produces ac across four distinct stages.",
+    "objective": "Trace how a synchronous generator produces ac across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -9527,7 +9527,7 @@
     "title": "How HTTPS Establishes an Encrypted Session",
     "slug": "https-handshake",
     "category": "Computers and communication",
-    "objective": "Trace https establishes an encrypted session across four distinct stages.",
+    "objective": "Trace how https establishes an encrypted session across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -9586,7 +9586,7 @@
     "title": "How a Browser Renders a Web Page",
     "slug": "browser-rendering",
     "category": "Computers and communication",
-    "objective": "Trace a browser renders a web page across four distinct stages.",
+    "objective": "Trace how a browser renders a web page across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -9645,7 +9645,7 @@
     "title": "How a Cache Speeds Up a Request",
     "slug": "cache-hit-miss",
     "category": "Computers and communication",
-    "objective": "Trace a cache speeds up a request across four distinct stages.",
+    "objective": "Trace how a cache speeds up a request across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -9704,7 +9704,7 @@
     "title": "How a Load Balancer Routes Requests",
     "slug": "load-balancer",
     "category": "Computers and communication",
-    "objective": "Trace a load balancer routes requests across four distinct stages.",
+    "objective": "Trace how a load balancer routes requests across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -9763,7 +9763,7 @@
     "title": "How Error-Correcting Codes Recover Bits",
     "slug": "error-correcting-code",
     "category": "Computers and communication",
-    "objective": "Trace error-correcting codes recover bits across four distinct stages.",
+    "objective": "Trace how error-correcting codes recover bits across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -9822,7 +9822,7 @@
     "title": "How a Merkle Tree Checks Data Integrity",
     "slug": "merkle-tree",
     "category": "Computers and communication",
-    "objective": "Trace a merkle tree checks data integrity across four distinct stages.",
+    "objective": "Trace how a merkle tree checks data integrity across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -9881,7 +9881,7 @@
     "title": "How a QR Code Survives Damage",
     "slug": "qr-error-correction",
     "category": "Computers and communication",
-    "objective": "Trace a qr code survives damage across four distinct stages.",
+    "objective": "Trace how a qr code survives damage across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -9940,7 +9940,7 @@
     "title": "How a Processor Pipeline Handles Instructions",
     "slug": "cpu-pipeline",
     "category": "Computers and communication",
-    "objective": "Trace a processor pipeline handles instructions across four distinct stages.",
+    "objective": "Trace how a processor pipeline handles instructions across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -9999,7 +9999,7 @@
     "title": "How a Solid-State Drive Stores Data",
     "slug": "flash-memory",
     "category": "Computers and communication",
-    "objective": "Trace a solid-state drive stores data across four distinct stages.",
+    "objective": "Trace how a solid-state drive stores data across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -10058,7 +10058,7 @@
     "title": "How a Recommendation System Ranks Items",
     "slug": "recommendation-ranking",
     "category": "Computers and communication",
-    "objective": "Trace a recommendation system ranks items across four distinct stages.",
+    "objective": "Trace how a recommendation system ranks items across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -10117,7 +10117,7 @@
     "title": "How the Small Intestine Absorbs Nutrients",
     "slug": "intestinal-absorption",
     "category": "The human body",
-    "objective": "Trace the small intestine absorbs nutrients across four distinct stages.",
+    "objective": "Trace how the small intestine absorbs nutrients across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -10176,7 +10176,7 @@
     "title": "How the Liver Processes Nutrients",
     "slug": "liver-nutrients",
     "category": "The human body",
-    "objective": "Trace the liver processes nutrients across four distinct stages.",
+    "objective": "Trace how the liver processes nutrients across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -10235,7 +10235,7 @@
     "title": "How Insulin Helps Cells Use Glucose",
     "slug": "insulin-glucose",
     "category": "The human body",
-    "objective": "Trace insulin helps cells use glucose across four distinct stages.",
+    "objective": "Trace how insulin helps cells use glucose across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -10294,7 +10294,7 @@
     "title": "How a Muscle Fiber Contracts",
     "slug": "muscle-contraction",
     "category": "The human body",
-    "objective": "Trace a muscle fiber contracts across four distinct stages.",
+    "objective": "Trace how a muscle fiber contracts across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -10353,7 +10353,7 @@
     "title": "How the Cochlea Separates Sound Frequencies",
     "slug": "cochlear-frequency",
     "category": "The human body",
-    "objective": "Trace the cochlea separates sound frequencies across four distinct stages.",
+    "objective": "Trace how the cochlea separates sound frequencies across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -10412,7 +10412,7 @@
     "title": "How Skin Repairs a Small Cut",
     "slug": "skin-wound-healing",
     "category": "The human body",
-    "objective": "Trace skin repairs a small cut across four distinct stages.",
+    "objective": "Trace how skin repairs a small cut across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -10471,7 +10471,7 @@
     "title": "How the Immune System Remembers an Infection",
     "slug": "immune-memory",
     "category": "The human body",
-    "objective": "Trace the immune system remembers an infection across four distinct stages.",
+    "objective": "Trace how the immune system remembers an infection across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -10530,7 +10530,7 @@
     "title": "How the Eye Focuses Near and Far",
     "slug": "eye-accommodation",
     "category": "The human body",
-    "objective": "Trace the eye focuses near and far across four distinct stages.",
+    "objective": "Trace how the eye focuses near and far across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -10589,7 +10589,7 @@
     "title": "How Breathing Exchanges Gases",
     "slug": "alveolar-gas-exchange",
     "category": "The human body",
-    "objective": "Trace breathing exchanges gases across four distinct stages.",
+    "objective": "Trace how breathing exchanges gases across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -10648,7 +10648,7 @@
     "title": "How the Diaphragm Changes Lung Volume",
     "slug": "diaphragm-breathing",
     "category": "The human body",
-    "objective": "Trace the diaphragm changes lung volume across four distinct stages.",
+    "objective": "Trace how the diaphragm changes lung volume across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -10707,7 +10707,7 @@
     "title": "How Tides Rise and Fall",
     "slug": "ocean-tides",
     "category": "Everyday systems and the natural world",
-    "objective": "Trace tides rise and fall across four distinct stages.",
+    "objective": "Trace how tides rise and fall across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -10766,7 +10766,7 @@
     "title": "How a Volcano Erupts",
     "slug": "volcanic-eruption",
     "category": "Everyday systems and the natural world",
-    "objective": "Trace a volcano erupts across four distinct stages.",
+    "objective": "Trace how a volcano erupts across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -10825,7 +10825,7 @@
     "title": "How an Earthquake Sends Waves",
     "slug": "seismic-waves",
     "category": "Everyday systems and the natural world",
-    "objective": "Trace an earthquake sends waves across four distinct stages.",
+    "objective": "Trace how an earthquake sends waves across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -10884,7 +10884,7 @@
     "title": "How Soil Forms in Layers",
     "slug": "soil-horizons",
     "category": "Everyday systems and the natural world",
-    "objective": "Trace soil forms in layers across four distinct stages.",
+    "objective": "Trace how soil forms in layers across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -10943,7 +10943,7 @@
     "title": "How a Sinkhole Develops",
     "slug": "sinkhole-formation",
     "category": "Everyday systems and the natural world",
-    "objective": "Trace a sinkhole develops across four distinct stages.",
+    "objective": "Trace how a sinkhole develops across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -11002,7 +11002,7 @@
     "title": "How a Coral Reef Builds Structure",
     "slug": "coral-reef-growth",
     "category": "Everyday systems and the natural world",
-    "objective": "Trace a coral reef builds structure across four distinct stages.",
+    "objective": "Trace how a coral reef builds structure across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -11061,7 +11061,7 @@
     "title": "How a Seed Germinates",
     "slug": "seed-germination",
     "category": "Everyday systems and the natural world",
-    "objective": "Trace a seed germinates across four distinct stages.",
+    "objective": "Trace how a seed germinates across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -11120,7 +11120,7 @@
     "title": "How Mycorrhizal Fungi Help Plants",
     "slug": "mycorrhizal-network",
     "category": "Everyday systems and the natural world",
-    "objective": "Trace mycorrhizal fungi help plants across four distinct stages.",
+    "objective": "Trace how mycorrhizal fungi help plants across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -11179,7 +11179,7 @@
     "title": "How a Tornado Can Form",
     "slug": "tornado-formation",
     "category": "Everyday systems and the natural world",
-    "objective": "Trace a tornado can form across four distinct stages.",
+    "objective": "Trace how a tornado can form across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
@@ -11238,7 +11238,7 @@
     "title": "How a Carbon Cycle Moves Matter",
     "slug": "carbon-cycle",
     "category": "Everyday systems and the natural world",
-    "objective": "Trace a carbon cycle moves matter across four distinct stages.",
+    "objective": "Trace how a carbon cycle moves matter across four distinct stages.",
     "control": {
       "label": "Choose a virtual mechanism stage",
       "options": [
