@@ -15,3 +15,7 @@ header.learning-header{width:100%;max-width:1320px;margin:0 auto;padding:30px 44
 
 @media(max-width:550px){.learning-header .brand-note{display:none}}
 @media(max-width:390px){.learning-header .brand{font-size:24px}}
+
+/* Keep navigation within the page when text or display scale increases. */
+header.learning-header{flex-wrap:wrap}
+.learning-header #site-menu{flex-wrap:wrap;max-width:100%}
