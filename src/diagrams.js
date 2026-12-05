@@ -60,6 +60,29 @@ function featuredScene(id,n){
     <path d="M414 131h32v112h-32M543 131h-32v112h32" fill="#e59f6e" stroke="#ffe1bf" stroke-width="3"/><rect x="397" y="125" width="20" height="124" rx="5" fill="#496572"/><rect x="540" y="125" width="20" height="124" rx="5" fill="#496572"/>
     <text x="370" y="297" fill="${white}" font-size="14">Pads clamp disc</text><text x="36" y="273" fill="${white}" font-size="14">100 N input → ${100*ratio} N piston force</text><text x="36" y="320" fill="#b5dce2" font-size="13">Same pressure · larger caliper area multiplies force, not energy</text>`;
   }
+  if(id===6){const spinning=n===1||n===3,water=n<2,draining=n===2;
+    return `${bg}<text x="30" y="34" fill="${white}" font-size="17" font-weight="700">WASHING MACHINE</text><text x="428" y="34" fill="#b5dce2" font-size="13">${['Fill','Tumble','Drain','Spin'][n]}</text>
+    <rect x="120" y="49" width="350" height="267" rx="22" fill="#34515b" stroke="#a5c2c8" stroke-width="7"/><rect x="147" y="70" width="296" height="45" rx="8" fill="#1c3540"/><circle cx="399" cy="91" r="12" fill="${n===0?amber:cyan}"/><rect x="171" y="135" width="248" height="155" rx="70" fill="#182e37" stroke="#879ea5" stroke-width="7"/>
+    <circle cx="295" cy="210" r="72" fill="${water?'#225c70':'#25434d'}" stroke="${cyan}" stroke-width="5"/><g transform="translate(295 210)"><path d="M-47 -18Q-20 -38 3 -14Q36 -27 49 -7Q46 24 16 16Q-5 45 -39 20Z" fill="#d7e6e3"/><path d="M-46 35Q-5 10 39 37" fill="none" stroke="#a8c6ca" stroke-width="10"/>${spinning?'<animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2.5s" repeatCount="indefinite" additive="sum"/>':''}</g>
+    ${water?'<path d="M225 237Q295 219 365 237" fill="none" stroke="#77d4e5" stroke-width="5" opacity=".85"/>':''}
+    <path d="M190 62H65V130H157" fill="none" stroke="${cyan}" stroke-width="10"/><path d="M436 273H516V308H554" fill="none" stroke="${draining?cyan:'#54717a'}" stroke-width="10"/><rect x="479" y="259" width="38" height="28" rx="7" fill="#d2a277"/><text x="22" y="155" fill="${white}" font-size="13">Inlet valve</text><text x="466" y="248" fill="${white}" font-size="13">Drain pump</text>
+    <text x="29" y="338" fill="#b5dce2" font-size="14">${['Water enters the outer tub','Drum alternates to move fabric','Pump removes water','Fast drum rotation extracts liquid water'][n]}</text>`;
+  }
+  if(id===7){const y=203-n*42,weight=90+n*42;
+    return `${bg}<text x="30" y="34" fill="${white}" font-size="17" font-weight="700">TRACTION ELEVATOR</text><text x="407" y="34" fill="#b5dce2" font-size="13">Floor ${n+1}</text>
+    <rect x="130" y="45" width="350" height="260" rx="10" fill="#1a3943" stroke="#678c97" stroke-width="5"/><path d="M197 47V292M390 47V292" stroke="#5f8994" stroke-width="5"/><path d="M285 63V286" stroke="#476975" stroke-width="2" stroke-dasharray="7 8"/>
+    <g transform="translate(300 75)"><circle r="35" fill="#2f535f" stroke="${amber}" stroke-width="7"/><path d="M-20 0h40M0-20v40" stroke="#a4bec3" stroke-width="5"/>${n>0?'<animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite" additive="sum"/>':''}</g>
+    <path d="M265 75V${y}M335 75V${weight}" fill="none" stroke="${amber}" stroke-width="7"/><rect x="205" y="${y}" width="113" height="72" rx="6" fill="#6ea6b1" stroke="${white}" stroke-width="4"/><path d="M258 ${y+4}v64" stroke="#d0e5e4" stroke-width="3"/><rect x="344" y="${weight}" width="58" height="65" rx="6" fill="#c49e71" stroke="#f1d3aa" stroke-width="3"/>
+    ${Array.from({length:4},(_,i)=>`<path d="M135 ${275-i*59}h60" stroke="${i===n?cyan:'#63838c'}" stroke-width="4"/><text x="62" y="${280-i*59}" fill="${i===n?white:'#90afb6'}" font-size="13">Floor ${i+1}</text>`).join('')}
+    <text x="210" y="325" fill="${white}" font-size="14">Car rises as counterweight descends</text>`;
+  }
+  if(id===8){const aligned=n===1,turn=n===1;
+    return `${bg}<text x="30" y="34" fill="${white}" font-size="17" font-weight="700">PIN-TUMBLER LOCK</text><text x="423" y="34" fill="#b5dce2" font-size="13">${['Locked','Matching key','Wrong key'][Math.min(n,2)]}</text>
+    <rect x="91" y="79" width="419" height="211" rx="15" fill="#455b60" stroke="#a8c0c0" stroke-width="5"/><rect x="105" y="167" width="390" height="105" rx="10" fill="#a6b6b1" stroke="#e2dbbc" stroke-width="4"/>
+    ${Array.from({length:5},(_,i)=>{const x=164+i*68,cut=[21,29,18,34,24][i],split=aligned?168:195+cut/2;return `<rect x="${x}" y="105" width="22" height="${split-105}" rx="4" fill="#e6b87e"/><rect x="${x}" y="${split}" width="22" height="${250-split}" rx="3" fill="#d1e3dc"/><path d="M${x+11} 91v13" stroke="#efd9b5" stroke-width="3"/>`}).join('')}
+    <path d="M95 168h410" stroke="${aligned||turn?cyan:amber}" stroke-width="4"/><path d="M58 232H430l25-34h-50l-16 12h-60l-11-14h-55l-16 14h-54l-13-18h-50l-18 18H58Z" fill="${n===0?'#435961':'#e5b77e'}" stroke="${white}" stroke-width="3"/>
+    ${turn?'<path d="M475 135a42 42 0 0 1 0 70" fill="none" stroke="#edab79" stroke-width="5"/>':''}<text x="40" y="327" fill="${white}" font-size="14">${n===0?'Pin stacks cross the shear line':turn?'Aligned pins let the plug rotate':'Wrong cuts leave pins crossing the shear line'}</text>`;
+  }
   return '';
 }
 // Detail layers for the first five mechanisms. These follow the existing simulation state.
@@ -86,7 +109,7 @@ function mechanismDetail(id,n){
 }
 export function diagram(id,n,caption){if(id>=151)return newDiagram(id,n,caption);if(id>=101)return expansionDiagram(id,n,caption);if(id>=51)return extendedDiagram(id,n,caption);let s='';
 switch(id){
-case 1:case 2:case 3:{return `<svg viewBox="0 0 600 350" role="img" aria-label="${caption.replaceAll('&','&amp;').replaceAll('"','&quot;')}"><title>${caption.replaceAll('&','&amp;').replaceAll('<','&lt;')}</title>${featuredScene(id,n)}</svg>`;}
+case 1:case 2:case 3:case 6:case 7:case 8:{return `<svg viewBox="0 0 600 350" role="img" aria-label="${caption.replaceAll('&','&amp;').replaceAll('"','&quot;')}"><title>${caption.replaceAll('&','&amp;').replaceAll('<','&lt;')}</title>${featuredScene(id,n)}</svg>`;}
 case 4:case 5:{return `<svg viewBox="0 0 600 350" role="img" aria-label="${caption.replaceAll('&','&amp;').replaceAll('"','&quot;')}"><title>${caption.replaceAll('&','&amp;').replaceAll('<','&lt;')}</title>${refrigerationScene(id,n)}`;}
 case 6:{s=rect(150,30,300,270)+c(300,160,105)+c(300,160,83,n===0?'#acdce9':'#fff')+Array.from({length:16},(_,i)=>{let a=i*Math.PI/8;return c(300+92*Math.cos(a),160+92*Math.sin(a),2,ink)}).join('')+path(`M250 150Q300 ${n===3?100:220} 350 160`,gold,16)+box(30,70,95,45,'Inlet',n===0)+arrow(125,95,190,95)+box(475,235,95,45,'Pump',n>1)+arrow(400,260,475,260)+t(235,45,'Outer tub')+t(240,280,n===3?'Fast spin':'Inner drum')+t(40,320,['Fill water','Tumble fabric','Drain water','Extract liquid water'][n]);break;}
 case 7:{let y=230-n*55;s=line(180,25,180,295)+line(420,25,420,295)+c(300,40,28)+path(`M272 40V${y}M328 40V${285-y}`,ink,5)+rect(225,y,95,60,gold)+rect(325,285-y,45,80,'#b8c7cc')+t(30,55,'Motor + sheave')+t(380,160,'Counterweight')+t(235,y+35,'Car')+Array.from({length:4},(_,i)=>t(100,260-i*55,`Floor ${i+1}`)+line(180,260-i*55,215,260-i*55)).join('')+t(30,320,'Ropes move car and counterweight in opposite directions',15);break;}
