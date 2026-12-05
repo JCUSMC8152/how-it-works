@@ -11,7 +11,7 @@ function illustratedMotion(id,n,route,label){
   if(id===1)art=rotor(310,265,18,4);
   else if(id===2)art=`${rotor(160,155,22,8)}${rotor(420,155,15,8)}${flow('#a65c25',4)}`;
   else if(id===3)art=`<rect x="91" y="117" width="8" height="55" rx="2" fill="#f5bf75"><animate attributeName="x" values="91;99;91" dur="2s" repeatCount="indefinite"/></rect>${flow('#3b9db4',5)}`;
-  else if(id===4||id===5)art=`${rotor(430,110,18,5)}${flow('#399bb1',5)}`;
+  else if(id===4||id===5)art=''; // The complete refrigeration scene animates its own fan and loop.
   else if(id===6)art=`<g transform="translate(300 160)"><g fill="#e7ad6c" opacity=".85"><path d="M-40 -20Q0 -65 42 -15Q14 -29 -10 -6Z"/><path d="M-25 30Q10 4 47 28Q4 14 -25 30Z"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3s" repeatCount="indefinite" additive="sum"/></g></g>`;
   else if(id===7)art=rotor(300,40,17,6);
   else if(id===8)art=`<path d="M125 230H440" fill="none" stroke="#b45b13" stroke-width="5" stroke-dasharray="20 18"><animate attributeName="stroke-dashoffset" from="38" to="0" dur="2s" repeatCount="indefinite"/></path>`;
