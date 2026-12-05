@@ -8,7 +8,7 @@ const rotor=(x,y,r,blades=4)=>`<g transform="translate(${x} ${y})"><circle r="${
 function illustratedMotion(id,n,route,label){
   const flow=(color='#378ca4',width=5)=>`<path d="${route}" fill="none" stroke="${color}" stroke-width="${width}" stroke-linecap="round" stroke-dasharray="12 18" opacity=".9"><animate attributeName="stroke-dashoffset" from="30" to="0" dur="1.5s" repeatCount="indefinite"/></path>`;
   let art='';
-  if([1,2,3,6,7,8,9,10,11,12,13].includes(id))art=''; // Each featured scene owns its component motion.
+  if(id<=20)art=''; // Each featured scene owns its component motion.
   else if(id===4||id===5)art=''; // The complete refrigeration scene animates its own fan and loop.
   else if(id===6)art=`<g transform="translate(300 160)"><g fill="#e7ad6c" opacity=".85"><path d="M-40 -20Q0 -65 42 -15Q14 -29 -10 -6Z"/><path d="M-25 30Q10 4 47 28Q4 14 -25 30Z"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3s" repeatCount="indefinite" additive="sum"/></g></g>`;
   else if(id===7)art=rotor(300,40,17,6);
@@ -28,7 +28,7 @@ const off={53:[1,2,3],54:[0,3],56:[0,3],57:[0,3],58:[0,2],62:[2],63:[0],64:[0,2,
 if(off[id]?.includes(n))return;
 }
 const active=[...svg.querySelectorAll('text')].filter(t=>stage.toLowerCase().split(/[^a-z]+/).filter(w=>w.length>3).some(w=>t.textContent.toLowerCase().includes(w)));
-active.forEach(t=>{t.setAttribute('fill','#8f4209');t.setAttribute('font-weight','800')});
+active.forEach(t=>{t.setAttribute('fill',id<=20?'#ffd28b':'#8f4209');t.setAttribute('font-weight','800')});
 // Some states explicitly have no flow or have a different direction/path.
 if((id===4&&n===0)||(id===5&&n===2)||([12,15,16,17,19].includes(id)&&n===0)||(id===13&&n===0)||(id===14&&(n===0||n===3))||(id===19&&n>1)||(id===26&&n===3)||(id===8&&n===0)||(id===47&&n!==0))return;
 let route=d;
