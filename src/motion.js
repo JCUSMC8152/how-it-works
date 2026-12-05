@@ -28,7 +28,7 @@ const off={53:[1,2,3],54:[0,3],56:[0,3],57:[0,3],58:[0,2],62:[2],63:[0],64:[0,2,
 if(off[id]?.includes(n))return;
 }
 const active=[...svg.querySelectorAll('text')].filter(t=>stage.toLowerCase().split(/[^a-z]+/).filter(w=>w.length>3).some(w=>t.textContent.toLowerCase().includes(w)));
-active.forEach(t=>{t.setAttribute('fill','#8f4209');t.setAttribute('font-weight','800')});
+active.forEach(t=>{t.setAttribute('fill',id<=20?'#ffd28b':'#8f4209');t.setAttribute('font-weight','800')});
 // Some states explicitly have no flow or have a different direction/path.
 if((id===4&&n===0)||(id===5&&n===2)||([12,15,16,17,19].includes(id)&&n===0)||(id===13&&n===0)||(id===14&&(n===0||n===3))||(id===19&&n>1)||(id===26&&n===3)||(id===8&&n===0)||(id===47&&n!==0))return;
 let route=d;
