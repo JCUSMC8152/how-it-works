@@ -8,9 +8,7 @@ const rotor=(x,y,r,blades=4)=>`<g transform="translate(${x} ${y})"><circle r="${
 function illustratedMotion(id,n,route,label){
   const flow=(color='#378ca4',width=5)=>`<path d="${route}" fill="none" stroke="${color}" stroke-width="${width}" stroke-linecap="round" stroke-dasharray="12 18" opacity=".9"><animate attributeName="stroke-dashoffset" from="30" to="0" dur="1.5s" repeatCount="indefinite"/></path>`;
   let art='';
-  if(id===1)art=rotor(310,265,18,4);
-  else if(id===2)art=`${rotor(160,155,22,8)}${rotor(420,155,15,8)}${flow('#a65c25',4)}`;
-  else if(id===3)art=`<rect x="91" y="117" width="8" height="55" rx="2" fill="#f5bf75"><animate attributeName="x" values="91;99;91" dur="2s" repeatCount="indefinite"/></rect>${flow('#3b9db4',5)}`;
+  if(id<=3)art=''; // Each featured scene owns its component motion.
   else if(id===4||id===5)art=''; // The complete refrigeration scene animates its own fan and loop.
   else if(id===6)art=`<g transform="translate(300 160)"><g fill="#e7ad6c" opacity=".85"><path d="M-40 -20Q0 -65 42 -15Q14 -29 -10 -6Z"/><path d="M-25 30Q10 4 47 28Q4 14 -25 30Z"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3s" repeatCount="indefinite" additive="sum"/></g></g>`;
   else if(id===7)art=rotor(300,40,17,6);
