@@ -27,6 +27,41 @@ function refrigerationScene(id,n){
   <g transform="translate(525 165)"><circle r="25" fill="#172c35" stroke="#d3a180" stroke-width="2"/><g fill="#e6b18f"><path d="M0 -5Q11 -29 18 -13Q17 -5 4 5Z"/><path d="M0 -5Q11 -29 18 -13Q17 -5 4 5Z" transform="rotate(120)"/><path d="M0 -5Q11 -29 18 -13Q17 -5 4 5Z" transform="rotate(240)"/>${on?'<animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2s" repeatCount="indefinite"/>':''}</g><circle r="4" fill="#fff1e5"/></g>
   <text x="34" y="335" fill="#bce7ef" font-size="14">${halted?'Circulation stopped in this state':id===4?'Heat moves from cabinet to room with electrical work':'Heat moves from indoors to outdoors with electrical work'}</text></svg>`;
 }
+function featuredScene(id,n){
+  const bg='<rect width="600" height="350" rx="18" fill="#132a32"/>', cyan='#66cddd',amber='#edab79',white='#edf8f7';
+  if(id===1){const y=[179,102,179,102][n],ignition=n===2;
+    return `${bg}<text x="35" y="34" fill="${white}" font-size="17" font-weight="700">FOUR-STROKE ENGINE</text><text x="390" y="34" fill="#b5dce2" font-size="13">2 crank turns per cycle</text>
+    <rect x="196" y="55" width="210" height="212" rx="17" fill="#263f48" stroke="#74a6b0" stroke-width="4"/><path d="M215 76h172M215 257h172" stroke="#83a9b3" stroke-width="7"/>
+    <rect x="216" y="${y}" width="170" height="39" rx="7" fill="#abbec4" stroke="${white}" stroke-width="3"/><path d="M240 ${y+10}h122M240 ${y+20}h122" stroke="#52717b" stroke-width="3"/><path d="M301 ${y+39}L323 286" stroke="#c5d6d7" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="323" cy="285" r="31" fill="#1c343c" stroke="${amber}" stroke-width="5"/><path d="M323 285l22-17" stroke="${amber}" stroke-width="6" stroke-linecap="round"/><circle cx="323" cy="285" r="7" fill="${white}"/>
+    <path d="M235 55v${n===0?39:16}m110-16v${n===3?39:16}" stroke="${cyan}" stroke-width="12" stroke-linecap="round"/><path d="M220 79h30m82 0h30" stroke="#bce0e5" stroke-width="5"/>
+    <path d="M301 43v28" stroke="${amber}" stroke-width="5"/><path d="M292 46l9 9 9-9" fill="none" stroke="${amber}" stroke-width="3"/>
+    ${ignition?'<path d="M282 91l15-16 5 18 18-13" fill="none" stroke="#ffc064" stroke-width="5"/>':''}
+    <text x="24" y="92" fill="${cyan}" font-size="14">Intake valve</text><path d="M138 89h80" stroke="${cyan}" stroke-width="2"/><text x="437" y="92" fill="${amber}" font-size="14">Exhaust valve</text><path d="M404 89h24" stroke="${amber}" stroke-width="2"/>
+    <text x="435" y="195" fill="${white}" font-size="14">${['Intake','Compression','Power','Exhaust'][n]}</text><text x="435" y="220" fill="#b5dce2" font-size="13">${['charge enters','charge squeezed','gas expands','gas exits'][n]}</text>
+    <text x="36" y="314" fill="${white}" font-size="14">Piston ↕  ·  connecting rod  ·  crankshaft ↻</text>`;
+  }
+  if(id===2){let ratio=[1,2,5][n],rear=ratio===1?42:ratio===2?31:20;
+    return `${bg}<text x="31" y="34" fill="${white}" font-size="17" font-weight="700">BICYCLE DRIVETRAIN</text><text x="372" y="34" fill="#b5dce2" font-size="13">Ideal ratio ${ratio}:1</text>
+    <path d="M95 257h408" stroke="#46636a" stroke-width="5"/><circle cx="142" cy="229" r="72" fill="#1e3b44" stroke="${cyan}" stroke-width="7"/><circle cx="460" cy="229" r="72" fill="#1e3b44" stroke="${cyan}" stroke-width="7"/>
+    ${Array.from({length:8},(_,i)=>{let a=i*Math.PI/4;return `<path d="M142 229L${142+69*Math.cos(a)} ${229+69*Math.sin(a)}M460 229L${460+69*Math.cos(a)} ${229+69*Math.sin(a)}" stroke="#4e8792" stroke-width="2"/>`}).join('')}
+    <path d="M142 229L253 113L327 229L142 229L253 113L345 113L460 229M327 229L460 229" fill="none" stroke="#d5e8e6" stroke-width="8" stroke-linejoin="round"/>
+    <circle cx="327" cy="229" r="40" fill="#243d47" stroke="${amber}" stroke-width="7"/><circle cx="460" cy="229" r="${rear}" fill="#243d47" stroke="${amber}" stroke-width="5"/><path d="M327 229l32 25m-32-25l-26-28" stroke="${amber}" stroke-width="6" stroke-linecap="round"/>
+    <path d="M327 189L460 ${229-rear}M327 269L460 ${229+rear}" stroke="${amber}" stroke-width="5" stroke-dasharray="10 9" fill="none"><animate attributeName="stroke-dashoffset" from="19" to="0" dur=".8s" repeatCount="indefinite"/></path>
+    <path d="M253 113l-20-34h-26m44 34h44" stroke="#d5e8e6" stroke-width="7" fill="none"/><path d="M345 113l16-40h28" stroke="#d5e8e6" stroke-width="6" fill="none"/>
+    <text x="234" y="304" fill="${white}" font-size="14">Pedals turn chainring</text><text x="414" y="304" fill="${white}" font-size="14">Rear wheel</text><text x="30" y="329" fill="#b5dce2" font-size="13">${(2.1*ratio).toFixed(1)} m / pedal turn · higher ratio trades torque for distance</text>`;
+  }
+  if(id===3){let ratio=[1,2,4][n];
+    return `${bg}<text x="28" y="34" fill="${white}" font-size="17" font-weight="700">HYDRAULIC DISC BRAKE</text><text x="400" y="34" fill="#b5dce2" font-size="13">Pressure transmitted</text>
+    <path d="M110 111l59 18-30 35" fill="none" stroke="${amber}" stroke-width="12" stroke-linecap="round"/><circle cx="111" cy="111" r="12" fill="${white}"/><text x="35" y="91" fill="${white}" font-size="14">Pedal / force</text>
+    <rect x="167" y="111" width="91" height="61" rx="10" fill="#294651" stroke="${cyan}" stroke-width="3"/><rect x="179" y="118" width="12" height="47" fill="${amber}"/><text x="163" y="202" fill="#b5dce2" font-size="13">Master piston · 1 cm²</text>
+    <path d="M258 142H342V89H417" fill="none" stroke="#2e5560" stroke-width="20" stroke-linejoin="round"/><path d="M258 142H342V89H417" fill="none" stroke="${cyan}" stroke-width="5" stroke-dasharray="11 11"><animate attributeName="stroke-dashoffset" from="22" to="0" dur="1.4s" repeatCount="indefinite"/></path>
+    <circle cx="478" cy="188" r="91" fill="#34505a" stroke="#a1bac0" stroke-width="9"/><circle cx="478" cy="188" r="50" fill="#192f38" stroke="#789ca6" stroke-width="4"/><circle cx="478" cy="188" r="18" fill="#b9ced0"/>
+    <path d="M414 131h32v112h-32M543 131h-32v112h32" fill="#e59f6e" stroke="#ffe1bf" stroke-width="3"/><rect x="397" y="125" width="20" height="124" rx="5" fill="#496572"/><rect x="540" y="125" width="20" height="124" rx="5" fill="#496572"/>
+    <text x="370" y="297" fill="${white}" font-size="14">Pads clamp disc</text><text x="36" y="273" fill="${white}" font-size="14">100 N input → ${100*ratio} N piston force</text><text x="36" y="320" fill="#b5dce2" font-size="13">Same pressure · larger caliper area multiplies force, not energy</text>`;
+  }
+  return '';
+}
 // Detail layers for the first five mechanisms. These follow the existing simulation state.
 function mechanismDetail(id,n){
   if(id===1)return `<g aria-hidden="true" opacity=".72">${Array.from({length:5},(_,i)=>line(198+i*40,44,198+i*40,230,'#aecad0',1)).join('')}<path d="M190 240H370M195 250H365" stroke="#678d98" stroke-width="5" fill="none"/>${n===2?'<path d="M230 98Q247 75 260 98M293 95Q309 72 328 98" fill="none" stroke="#e88539" stroke-width="5"/>':''}<circle cx="310" cy="265" r="11" fill="#f6d99d" stroke="#173b48" stroke-width="3"/></g>`;
@@ -51,9 +86,7 @@ function mechanismDetail(id,n){
 }
 export function diagram(id,n,caption){if(id>=151)return newDiagram(id,n,caption);if(id>=101)return expansionDiagram(id,n,caption);if(id>=51)return extendedDiagram(id,n,caption);let s='';
 switch(id){
-case 1:{let y=[160,90,160,90][n];s=rect(190,35,180,205)+rect(202,y,156,30,'#adc4cb')+line(280,y+30,310,265,ink,9)+c(310,265,30)+line(310,265,330,250,gold,7)+t(390,265,'Crankshaft')+line(210,65,210,n===0?95:65,blue,10)+line(350,65,350,n===3?95:65,red,10)+t(85,35,'Intake valve')+t(360,35,'Exhaust valve')+t(230,y-12,n===2?'Expanding gas':'Cylinder charge')+(n===2?poly('275,45 285,65 275,80 280,60','#f5b44b'):'')+t(20,330,'One cycle = two crankshaft revolutions');break;}
-case 2:{let r=[1,2,5][n];s=wheel(160,155,65)+wheel(420,155,65/r)+line(160,90,420,155-65/r)+line(160,220,420,155+65/r)+line(160,155,120,195,gold,8)+t(85,55,'Front chainring')+t(370,55,'Rear sprocket')+arrow(200,270,430,270,`${(2.1*r).toFixed(1)} m / pedal turn`)+t(40,310,'Same wheel torque → higher ratio needs more pedal torque',15);break;}
-case 3:{let r=[1,2,4][n];s=rect(80,110,110,70)+rect(90,115,12,60,gold)+path('M190 145H360V180H430',blue,10)+rect(430,120,75,120)+rect(440+30/r,130,30,100,gold)+rect(520,70,15,220,'#a7b8be')+arrow(20,145,80,145,'100 N')+t(70,85,'Master 1 cm²')+t(370,95,`Caliper ${r} cm²`)+t(380,280,`${100*r} N at piston`)+t(220,125,'Fluid: 1 MPa')+t(500,310,'Disc');break;}
+case 1:case 2:case 3:{return `<svg viewBox="0 0 600 350" role="img" aria-label="${caption.replaceAll('&','&amp;').replaceAll('"','&quot;')}"><title>${caption.replaceAll('&','&amp;').replaceAll('<','&lt;')}</title>${featuredScene(id,n)}</svg>`;}
 case 4:case 5:{return `<svg viewBox="0 0 600 350" role="img" aria-label="${caption.replaceAll('&','&amp;').replaceAll('"','&quot;')}"><title>${caption.replaceAll('&','&amp;').replaceAll('<','&lt;')}</title>${refrigerationScene(id,n)}`;}
 case 6:{s=rect(150,30,300,270)+c(300,160,105)+c(300,160,83,n===0?'#acdce9':'#fff')+Array.from({length:16},(_,i)=>{let a=i*Math.PI/8;return c(300+92*Math.cos(a),160+92*Math.sin(a),2,ink)}).join('')+path(`M250 150Q300 ${n===3?100:220} 350 160`,gold,16)+box(30,70,95,45,'Inlet',n===0)+arrow(125,95,190,95)+box(475,235,95,45,'Pump',n>1)+arrow(400,260,475,260)+t(235,45,'Outer tub')+t(240,280,n===3?'Fast spin':'Inner drum')+t(40,320,['Fill water','Tumble fabric','Drain water','Extract liquid water'][n]);break;}
 case 7:{let y=230-n*55;s=line(180,25,180,295)+line(420,25,420,295)+c(300,40,28)+path(`M272 40V${y}M328 40V${285-y}`,ink,5)+rect(225,y,95,60,gold)+rect(325,285-y,45,80,'#b8c7cc')+t(30,55,'Motor + sheave')+t(380,160,'Counterweight')+t(235,y+35,'Car')+Array.from({length:4},(_,i)=>t(100,260-i*55,`Floor ${i+1}`)+line(180,260-i*55,215,260-i*55)).join('')+t(30,320,'Ropes move car and counterweight in opposite directions',15);break;}
