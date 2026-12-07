@@ -21,11 +21,14 @@
       "status": "reviewing",
       "evidence": {
         "screenshots": [],
-        "tests": [],
-        "commit": null,
+        "tests": [
+          "2026-12-07: npm test 211/211 passed",
+          "2026-12-07: python3 build.py generated 200 lessons and 206 indexed pages"
+        ],
+        "commit": "d44e8b357fef6cc199d73c167d9562d9a090bd67",
         "deployment": null
       },
-      "review_notes": "Crank and piston synchronization under rework."
+      "review_notes": "Live main inspected against What If engine-overheating reference. Disconnected crank found. Branch synchronizes piston, rod and crank but rendered branch, responsive, reduced-motion and interaction reviews remain. Not qualified."
     },
     {
       "id": 2,
