@@ -25,10 +25,10 @@
           "2026-12-07: npm test 211/211 passed",
           "2026-12-07: python3 build.py generated 200 lessons and 206 indexed pages"
         ],
-        "commit": "d44e8b357fef6cc199d73c167d9562d9a090bd67",
+        "commit": "278f03e15c403504b49263781830fee110b6a6c6",
         "deployment": null
       },
-      "review_notes": "Live main inspected against What If engine-overheating reference. Disconnected crank found. Branch synchronizes piston, rod and crank but rendered branch, responsive, reduced-motion and interaction reviews remain. Not qualified."
+      "review_notes": "Live main inspected against What If engine-overheating reference. Disconnected crank found. Branch synchronizes a finite piston stroke, rod and crank and keeps paused/reduced-motion at the stroke start. Rendered branch, responsive, interaction and production reviews remain. Not qualified."
     },
     {
       "id": 2,
