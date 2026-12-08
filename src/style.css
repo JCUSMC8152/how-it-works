@@ -35,6 +35,7 @@ input::placeholder{color:#b8ccc7}
 #caption,#result{background:#25363a;color:#eff5f3;border-color:#ffc18d}
 details{border-color:#496063}
 #diagram{background:#f7faf9;color:#173b48;color-scheme:light}
+#diagram.featured{background:#132a32;color:#edf8f7;color-scheme:dark}
 #diagram:focus-visible{outline-color:#126680}
 
 
