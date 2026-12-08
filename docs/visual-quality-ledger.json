@@ -81,14 +81,17 @@
     {
       "id": 2,
       "slug": "bicycle-gears",
-      "status": "pending",
+      "status": "reviewing",
       "evidence": {
         "screenshots": [],
-        "tests": [],
+        "tests": [
+          "2026-12-08: npm test 211/211 passed",
+          "2026-12-08: python3 build.py generated 200 lessons and 206 indexed pages"
+        ],
         "commit": null,
         "deployment": null
       },
-      "review_notes": ""
+      "review_notes": "Bicycle drivetrain rework: synchronizing wheel, pedal, chainring and rear sprocket at selected 1:1, 2:1 and 5:1 ratios. Rendered state and motion review pending; no production claim."
     },
     {
       "id": 3,
