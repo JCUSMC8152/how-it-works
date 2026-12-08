@@ -29,9 +29,9 @@ function refrigerationScene(id,n){
 }
 function featuredScene(id,n){
   const bg='<rect width="600" height="350" rx="18" fill="#132a32"/>', cyan='#66cddd',amber='#edab79',white='#edf8f7';
-  if(id===1){const y=[179,102,179,102][n],ignition=n===2;
-    const startTop=n===0||n===2, y0=startTop?102:179, y1=startTop?179:102;
-    const pin0=startTop?265:305,pin1=startTop?305:265,side=startTop?343:303;
+  if(id===1){const ignition=n===2;
+    const startTop=n===0||n===2, y0=startTop?102:162, y1=startTop?162:102;
+    const ym=startTop?142:130,pin0=startTop?255:315,pin1=startTop?315:255,side=startTop?353:293;
     const motion=(attributeName,values)=>`<animate attributeName="${attributeName}" values="${values}" dur="2.4s" fill="freeze"/>`;
     const charge=[
       `<path d="M166 88h62v30h39" fill="none" stroke="${cyan}" stroke-width="12" stroke-linecap="butt" opacity=".8"><animate attributeName="stroke-dasharray" values="20 120;65 75;110 30" dur="2.4s" fill="freeze"/></path><text x="38" y="124" fill="${cyan}" font-size="13">Fresh charge enters</text>`,
@@ -41,8 +41,8 @@ function featuredScene(id,n){
     return `${bg}<text x="35" y="34" fill="${white}" font-size="17" font-weight="700">FOUR-STROKE ENGINE</text><text x="390" y="34" fill="#b5dce2" font-size="13">2 crank turns per cycle</text>
     <rect x="196" y="55" width="210" height="212" rx="17" fill="#263f48" stroke="#74a6b0" stroke-width="4"/><path d="M215 76h172M215 257h172" stroke="#83a9b3" stroke-width="7"/>
     ${charge}
-    <g transform="translate(0 ${y0})"><rect x="216" y="0" width="170" height="39" rx="7" fill="#abbec4" stroke="${white}" stroke-width="3"/><path d="M240 10h122M240 20h122" stroke="#52717b" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 ${y0};0 ${Math.round((y0+y1)/2)};0 ${y1}" dur="2.4s" fill="freeze"/></g>
-    <path d="M301 ${y0+39}L323 ${pin0}" stroke="#c5d6d7" stroke-width="11" stroke-linecap="round">${motion('d',`M301 ${y0+39}L323 ${pin0};M301 ${Math.round((y0+y1)/2)+39}L${side} 285;M301 ${y1+39}L323 ${pin1}`)}</path>
+    <g transform="translate(0 ${y0})"><rect x="216" y="0" width="170" height="39" rx="7" fill="#abbec4" stroke="${white}" stroke-width="3"/><path d="M240 10h122M240 20h122" stroke="#52717b" stroke-width="3"/><animateTransform attributeName="transform" type="translate" values="0 ${y0};0 ${ym};0 ${y1}" dur="2.4s" fill="freeze"/></g>
+    <path d="M301 ${y0+39}L323 ${pin0}" stroke="#c5d6d7" stroke-width="11" stroke-linecap="round">${motion('d',`M301 ${y0+39}L323 ${pin0};M301 ${ym+39}L${side} 285;M301 ${y1+39}L323 ${pin1}`)}</path>
     <circle cx="323" cy="285" r="31" fill="#1c343c" stroke="${amber}" stroke-width="5"/><path d="M323 285L323 ${pin0}" stroke="${amber}" stroke-width="6" stroke-linecap="round">${motion('d',`M323 285L323 ${pin0};M323 285L${side} 285;M323 285L323 ${pin1}`)}</path><circle cx="323" cy="${pin0}" r="7" fill="${white}">${motion('cx',`323;${side};323`)}${motion('cy',`${pin0};285;${pin1}`)}</circle>
     <path d="M235 55v${n===0?39:16}m110-16v${n===3?39:16}" stroke="${cyan}" stroke-width="12" stroke-linecap="round"/><path d="M220 79h30m82 0h30" stroke="#bce0e5" stroke-width="5"/>
     <path d="M301 43v28" stroke="${amber}" stroke-width="5"/><path d="M292 46l9 9 9-9" fill="none" stroke="${amber}" stroke-width="3"/>
