@@ -65,7 +65,9 @@
           "2026-12-08: all four activity states rendered with matching model labels and paused reduced-motion SVG",
           "2026-12-08: hosted preview opened and Next step changed stage from Whole engine to Intake",
           "2026-12-08: mobile Enlarge diagram toggled aria-pressed=true and internal pan while document width stayed 393px",
-          "2026-12-08: hosted preview keyboard Enter on focused Next step advanced Intake to Compression"
+          "2026-12-08: hosted preview keyboard Enter on focused Next step advanced Intake to Compression",
+          "2026-12-08: hosted preview keyboard Enter advanced focused Next step from Intake to Compression",
+          "2026-12-08: Cloudflare preview 13dec322-949e-46ac-ab68-bea449f79af2 deployment succeeded; hosted lesson opened and step changed"
         ],
         "commit": "481015774da2cad217ced940c2a8d4194d4e68b2",
         "deployment": {
@@ -74,7 +76,7 @@
           "production": null
         }
       },
-      "review_notes": "All four activity states, moving desktop scene, mobile reduced-motion scene, enlarged mobile viewport, and hosted preview controls reviewed against What If engine reference. Source geometry keeps the rod approximately constant length at endpoints and stroke midpoint. Production merge/deployment and live-domain check remain. Not yet qualified."
+      "review_notes": "Desktop/mobile/four-state visual, motion, reduced-motion, enlarged viewport and keyboard checks reviewed against What If engine reference. Production merge was rejected by automatic approval review because production/live-domain verification and final ledger qualification remain pending. No production deployment or complete claim. Approval is required before publication."
     },
     {
       "id": 2,
