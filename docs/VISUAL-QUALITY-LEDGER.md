@@ -4,8 +4,8 @@ An experience passes after the rendered scene is compared with [What If engine o
 
 | ID | Experience | Status | Rendered review notes |
 | --- | --- | --- | --- |
-| 001 | Inside a Four-Stroke Engine | Local review in progress | Linked stroke motion reviewed locally. Production verification pending. |
-| 002 | How Bicycle Gears Work | Local review in progress | Chain, pedals and wheels move at the selected ratio. Production verification pending. |
+| 001 | Inside a Four-Stroke Engine | Passed and published | Live compression shows both valves closed and the connected piston and crank. |
+| 002 | How Bicycle Gears Work | Passed and published | Live 50/10 selection shows 5:1 gearing and one rear turn per 0.6 seconds of animation. |
 | 003 | How Hydraulic Brakes Work | Pending visual rework | Caliper area changes the reading with virtually identical pad geometry. |
 | 004 | How a Refrigerator Moves Heat | Pending visual rework | Show heat crossing each coil when the compressor runs. |
 | 005 | How an Air Conditioner Works | Pending visual rework | Show indoor and outdoor air paths with clear operating modes. |
@@ -34,7 +34,7 @@ Source commit: `6e4aaedf806d40c0cec9086e2145ab3e2de84104`. The piston and crank 
 - [phone-0](visual-review/hiw-001-phone-0.png)
 - [phone-3](visual-review/hiw-001-phone-3.png)
 
-Production deployment and post-deployment verification: pending.
+Production verification is recorded below.
 
 ## Desktop review of the first and last activity options
 
@@ -47,9 +47,17 @@ All 20 pairs were captured and visually inspected. This sampling does not establ
 
 ## 002 · How Bicycle Gears Work
 
-Source commit: `91dd900dfe2994b9903c616acb9a29deb4c468b1`. Sprocket size follows tooth count, and the chain links, cranks and wheel spokes move together during guided playback. The reduced-motion view preserves the selected gear geometry, ratio, distance and torque explanation. The local build and 211 model tests passed. Chromium verified the three selectable gear ratios, animation periods, keyboard playback, reduced-motion state and 393 px reflow. Production verification is pending.
+Source commit: `91dd900dfe2994b9903c616acb9a29deb4c468b1`. Sprocket size follows tooth count, and the chain links, cranks and wheel spokes move together during guided playback. The reduced-motion view preserves the selected gear geometry, ratio, distance and torque explanation. The local build and 211 model tests passed. Chromium verified the three selectable gear ratios, animation periods, keyboard playback, reduced-motion state and 393 px reflow. Production verification is recorded below.
 
 - [desktop-0](visual-review/hiw-002-desktop-0.png)
 - [desktop-2](visual-review/hiw-002-desktop-2.png)
 - [phone-0](visual-review/hiw-002-phone-0.png)
 - [phone-2](visual-review/hiw-002-phone-2.png)
+
+## Production release · 2026-12-08
+
+- Exact IDs passed and published: 001, 002.
+- Merged source commit: `39e38a2b89ce1a73cd500c755adf340318f5c85a`. Pull request [#16](https://github.com/JCUSMC8152/how-it-works/pull/16).
+- Cloudflare preview `0b9c3280-932a-4366-b571-0d76b2e5e24d` and production `539ce532-d035-43d6-a7c5-c09b6043575f`. Previous production deployment `6f94fae8-409e-4f8d-a1c1-c7e501a4e965` retained for rollback.
+- Built all 200 lessons and 206 indexed pages. 211 model tests passed. 23 representative route and asset responses matched the tested build byte for byte on preview and on the public domain.
+- Live browser confirmed 001 compression with both valves closed and four animated elements. Live browser confirmed the 002 50/10 option with 5:1 gearing, 10.5 m per pedal turn, and the linked animation periods. Desktop and 393 px reduced-motion screenshots are linked in the sections above.
