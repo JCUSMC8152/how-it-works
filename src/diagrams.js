@@ -34,10 +34,10 @@ function featuredScene(id,n){
     const pin0=startTop?265:305,pin1=startTop?305:265,side=startTop?343:303;
     const motion=(attributeName,values)=>`<animate attributeName="${attributeName}" values="${values}" dur="2.4s" fill="freeze"/>`;
     const charge=[
-      `<path d="M166 88h62v30h39" fill="none" stroke="${cyan}" stroke-width="12" stroke-linecap="round" opacity=".8"><animate attributeName="stroke-dasharray" values="0 140;40 100;110 30" dur="2.4s" fill="freeze"/></path><text x="38" y="124" fill="${cyan}" font-size="13">Fresh charge enters</text>`,
+      `<path d="M166 88h62v30h39" fill="none" stroke="${cyan}" stroke-width="12" stroke-linecap="butt" opacity=".8"><animate attributeName="stroke-dasharray" values="20 120;65 75;110 30" dur="2.4s" fill="freeze"/></path><text x="38" y="124" fill="${cyan}" font-size="13">Fresh charge enters</text>`,
       `<g fill="${cyan}" opacity=".75">${[[265,89],[282,93],[299,87],[317,95],[335,89]].map(([x,v])=>`<circle cx="${x}" cy="${v}" r="5"/>`).join('')}<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 -11" dur="2.4s" fill="freeze"/></g><text x="37" y="124" fill="${cyan}" font-size="13">Trapped charge compressed</text>`,
       `<path d="M267 98q16-29 30-4q8-38 27-4q13-20 24 5" fill="#ef8b52" stroke="#ffcc7d" stroke-width="3" opacity=".9"><animate attributeName="opacity" values=".2;1;.65" dur="2.4s" fill="freeze"/></path><text x="37" y="124" fill="${amber}" font-size="13">Expanding gas drives piston</text>`,
-      `<path d="M341 112h35V88h63" fill="none" stroke="${amber}" stroke-width="12" stroke-linecap="round" opacity=".85"><animate attributeName="stroke-dasharray" values="0 150;50 100;120 30" dur="2.4s" fill="freeze"/></path><text x="37" y="124" fill="${amber}" font-size="13">Spent gas exits</text>`][n];
+      `<path d="M341 112h35V88h63" fill="none" stroke="${amber}" stroke-width="12" stroke-linecap="butt" opacity=".85"><animate attributeName="stroke-dasharray" values="20 130;70 80;120 30" dur="2.4s" fill="freeze"/></path><text x="37" y="124" fill="${amber}" font-size="13">Spent gas exits</text>`][n];
     return `${bg}<text x="35" y="34" fill="${white}" font-size="17" font-weight="700">FOUR-STROKE ENGINE</text><text x="390" y="34" fill="#b5dce2" font-size="13">2 crank turns per cycle</text>
     <rect x="196" y="55" width="210" height="212" rx="17" fill="#263f48" stroke="#74a6b0" stroke-width="4"/><path d="M215 76h172M215 257h172" stroke="#83a9b3" stroke-width="7"/>
     ${charge}
