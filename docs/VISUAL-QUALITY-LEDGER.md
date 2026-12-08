@@ -5,7 +5,7 @@ An experience passes after the rendered scene is compared with [What If engine o
 | ID | Experience | Status | Rendered review notes |
 | --- | --- | --- | --- |
 | 001 | Inside a Four-Stroke Engine | Local review in progress | Linked stroke motion reviewed locally. Production verification pending. |
-| 002 | How Bicycle Gears Work | Pending visual rework | Pedal, sprocket and rear wheel should turn at model ratios. |
+| 002 | How Bicycle Gears Work | Local review in progress | Chain, pedals and wheels move at the selected ratio. Production verification pending. |
 | 003 | How Hydraulic Brakes Work | Pending visual rework | Caliper area changes the reading with virtually identical pad geometry. |
 | 004 | How a Refrigerator Moves Heat | Pending visual rework | Show heat crossing each coil when the compressor runs. |
 | 005 | How an Air Conditioner Works | Pending visual rework | Show indoor and outdoor air paths with clear operating modes. |
@@ -44,3 +44,12 @@ Production deployment and post-deployment verification: pending.
 - [Experiences 16–20](visual-review/hiw-audit-4.jpg)
 
 All 20 pairs were captured and visually inspected. This sampling does not establish complete motion, responsive or accessibility coverage for experiences 002–020.
+
+## 002 · How Bicycle Gears Work
+
+Source commit: `91dd900dfe2994b9903c616acb9a29deb4c468b1`. Sprocket size follows tooth count, and the chain links, cranks and wheel spokes move together during guided playback. The reduced-motion view preserves the selected gear geometry, ratio, distance and torque explanation. The local build and 211 model tests passed. Chromium verified the three selectable gear ratios, animation periods, keyboard playback, reduced-motion state and 393 px reflow. Production verification is pending.
+
+- [desktop-0](visual-review/hiw-002-desktop-0.png)
+- [desktop-2](visual-review/hiw-002-desktop-2.png)
+- [phone-0](visual-review/hiw-002-phone-0.png)
+- [phone-2](visual-review/hiw-002-phone-2.png)
