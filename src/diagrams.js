@@ -65,15 +65,36 @@ function featuredScene(id,n){
     <text x="425" y="250" fill="${white}" font-size="15">Crankshaft</text>
     <text x="30" y="321" fill="#d7e9ea" font-size="15">${['Fresh charge enters the expanding chamber.','Closed valves trap the charge as chamber volume falls.','Combustion raises pressure and expanding gas pushes the piston.','The rising piston pushes spent gas through the open valve.'][n]}</text>`;
   }
-  if(id===2){let ratio=[1,2,5][n],rear=ratio===1?42:ratio===2?31:20;
-    return `${bg}<text x="31" y="34" fill="${white}" font-size="17" font-weight="700">BICYCLE DRIVETRAIN</text><text x="372" y="34" fill="#b5dce2" font-size="13">Ideal ratio ${ratio}:1</text>
-    <path d="M95 257h408" stroke="#46636a" stroke-width="5"/><circle cx="142" cy="229" r="72" fill="#1e3b44" stroke="${cyan}" stroke-width="7"/><circle cx="460" cy="229" r="72" fill="#1e3b44" stroke="${cyan}" stroke-width="7"/>
-    ${Array.from({length:8},(_,i)=>{let a=i*Math.PI/4;return `<path d="M142 229L${142+69*Math.cos(a)} ${229+69*Math.sin(a)}M460 229L${460+69*Math.cos(a)} ${229+69*Math.sin(a)}" stroke="#4e8792" stroke-width="2"/>`}).join('')}
-    <path d="M142 229L253 113L327 229L142 229L253 113L345 113L460 229M327 229L460 229" fill="none" stroke="#d5e8e6" stroke-width="8" stroke-linejoin="round"/>
-    <circle cx="327" cy="229" r="40" fill="#243d47" stroke="${amber}" stroke-width="7"/><circle cx="460" cy="229" r="${rear}" fill="#243d47" stroke="${amber}" stroke-width="5"/><path d="M327 229l32 25m-32-25l-26-28" stroke="${amber}" stroke-width="6" stroke-linecap="round"/>
-    <path d="M327 189L460 ${229-rear}M327 269L460 ${229+rear}" stroke="${amber}" stroke-width="5" stroke-dasharray="10 9" fill="none"><animate attributeName="stroke-dashoffset" from="19" to="0" dur=".8s" repeatCount="indefinite"/></path>
-    <path d="M253 113l-20-34h-26m44 34h44" stroke="#d5e8e6" stroke-width="7" fill="none"/><path d="M345 113l16-40h28" stroke="#d5e8e6" stroke-width="6" fill="none"/>
-    <text x="234" y="304" fill="${white}" font-size="14">Pedals turn chainring</text><text x="414" y="304" fill="${white}" font-size="14">Rear wheel</text><text x="30" y="329" fill="#b5dce2" font-size="13">${(2.1*ratio).toFixed(1)} m / pedal turn · higher ratio trades torque for distance</text>`;
+  if(id===2){
+    const [front,rear]=[[30,30],[40,20],[50,10]][n];
+    const ratio=front/rear, f=front*1.08, r=rear*1.08, x=315, rearX=484, y=213;
+    const tangent=(f-r)/(rearX-x), rise=Math.sqrt(1-tangent*tangent);
+    const chain=`M${x+f*tangent} ${y-f*rise}L${rearX+r*tangent} ${y-r*rise}A${r} ${r} 0 0 1 ${rearX+r*tangent} ${y+r*rise}L${x+f*tangent} ${y+f*rise}A${f} ${f} 0 1 1 ${x+f*tangent} ${y-f*rise}Z`;
+    const spin=(turns)=>`<animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="${3/turns}s" repeatCount="indefinite"/>`;
+    const wheel=(cx,turns)=>`<g transform="translate(${cx} ${y})">
+      <circle r="74" fill="#152e38" stroke="#37616c" stroke-width="10"/>
+      <circle r="68" fill="none" stroke="${cyan}" stroke-width="3"/>
+      <g>${Array.from({length:12},(_,i)=>`<path d="M0 0V-65" stroke="#648d97" stroke-width="2" transform="rotate(${i*30})"/>`).join('')}
+        <path d="M0-67v-9" stroke="#ffcf99" stroke-width="6"/>${spin(turns)}
+      </g><circle r="6" fill="#d5e8e6"/>
+    </g>`;
+    const sprocket=(cx,radius,teeth,rate,pedal)=>`<g transform="translate(${cx} ${y})"><g>
+      <circle r="${radius}" fill="#243d47" stroke="${amber}" stroke-width="4"/>
+      ${Array.from({length:teeth},(_,i)=>`<path d="M0 -${radius-3}v-5" stroke="${amber}" stroke-width="2" transform="rotate(${i*360/teeth})"/>`).join('')}
+      <path d="M0 0v${-radius*.75}" stroke="#fbe4c8" stroke-width="3"/>
+      ${pedal?'<path d="M0 0l29 13h12" fill="none" stroke="#f3eee7" stroke-width="6" stroke-linecap="round"/>':''}
+      ${spin(rate)}</g></g>`;
+    return `${bg}<text x="30" y="34" fill="${white}" font-size="18" font-weight="700">BICYCLE DRIVETRAIN</text>
+    <text x="448" y="34" fill="#b5dce2" font-size="15">${ratio} : 1 ratio</text>
+    <path d="M39 290H560" stroke="#46636a" stroke-width="3"/>
+    ${wheel(116,ratio)}${wheel(rearX,ratio)}
+    <path d="M116 213L204 119L315 213L116 213L204 119L374 119L484 213H315L374 119" fill="none" stroke="#bcd0d1" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M204 119l-24-34h-23m40 35h37M374 119l-6-28h33" stroke="#d5e8e6" stroke-width="6" fill="none" stroke-linecap="round"/>
+    ${sprocket(x,f,front,1,true)}${sprocket(rearX,r,rear,ratio,false)}
+    <path d="${chain}" fill="none" stroke="#8f684c" stroke-width="4"/>
+    <path d="${chain}" fill="none" stroke="#ffd28b" stroke-width="3" stroke-dasharray="4 4"><animate attributeName="stroke-dashoffset" from="0" to="8" dur="${8*3/(2*Math.PI*f)}s" repeatCount="indefinite"/></path>
+    <text x="229" y="311" fill="${white}" font-size="14">Front · ${front} teeth</text><text x="427" y="311" fill="${white}" font-size="14">Rear · ${rear} teeth</text>
+    <text x="27" y="336" fill="#b5dce2" font-size="14">One pedal turn → ${ratio} wheel ${ratio===1?'turn':'turns'} · ${(2.1*ratio).toFixed(1)} m of travel</text>`;
   }
   if(id===3){let ratio=[1,2,4][n];
     return `${bg}<text x="28" y="34" fill="${white}" font-size="17" font-weight="700">HYDRAULIC DISC BRAKE</text><text x="400" y="34" fill="#b5dce2" font-size="13">Pressure transmitted</text>
