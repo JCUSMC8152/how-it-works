@@ -30,18 +30,51 @@
             "path": "CGHMain: C:\\Users\\crawf\\Downloads\\hiw-quality-preview-20261208\\id1-desktop-motion-cdp.png",
             "sha256": "65fe75dcccb1a1afdad3f5a9ba9c9aff151c368a979e858adbff2f365e959222",
             "context": "1400px desktop, piston/rod/crank during intake stroke; rendered and inspected 2026-12-08"
+          },
+          {
+            "path": "CGHMain: C:\\Users\\crawf\\Downloads\\hiw-quality-preview-20261208\\id1-state-0.png",
+            "sha256": "25bd8ea206c39dd595e0ee0031e5c7c97c1e8f8bf45f96ef190182065744b775",
+            "context": "Activity state 0, reduced motion, rendered 2026-12-08"
+          },
+          {
+            "path": "CGHMain: C:\\Users\\crawf\\Downloads\\hiw-quality-preview-20261208\\id1-state-1.png",
+            "sha256": "d2ba36bbdb8a45c7b9154e81b80dc1e2a14cd9c73635cff13202ddf6affedab3",
+            "context": "Activity state 1, reduced motion, rendered 2026-12-08"
+          },
+          {
+            "path": "CGHMain: C:\\Users\\crawf\\Downloads\\hiw-quality-preview-20261208\\id1-state-2.png",
+            "sha256": "f1e7e1b04af9d9931dea7363a0f3e2764cd93fc43a353e9814d8bffd06963c36",
+            "context": "Activity state 2, reduced motion, rendered 2026-12-08"
+          },
+          {
+            "path": "CGHMain: C:\\Users\\crawf\\Downloads\\hiw-quality-preview-20261208\\id1-state-3.png",
+            "sha256": "c765491a6805d939e247b2719391cc6eb623f8ad8c8739f8d75cd33281fe0a31",
+            "context": "Activity state 3, reduced motion, rendered 2026-12-08"
+          },
+          {
+            "path": "CGHMain: C:\\Users\\crawf\\Downloads\\hiw-quality-preview-20261208\\id1-state-review.png",
+            "sha256": "0bbfd48f2a02420d6d05b4f3aad848bcdf492f718440248ceba11fa5c351bfe6",
+            "context": "Four-state visual comparison collage, reviewed 2026-12-08"
           }
         ],
         "tests": [
           "2026-12-08: npm test 211/211 passed",
           "2026-12-08: python3 build.py generated 200 lessons and 206 indexed pages",
           "2026-12-08: Edge CDP mobile 393px innerWidth=scrollWidth=393; reduced motion true and SVG paused; Next step and Let me try passed",
-          "2026-12-08: Edge CDP desktop 1400px; piston screen y moved 832.9 to 885.2 during Play; Next step and Let me try passed"
+          "2026-12-08: Edge CDP desktop 1400px; piston screen y moved 832.9 to 885.2 during Play; Next step and Let me try passed",
+          "2026-12-08: all four activity states rendered with matching model labels and paused reduced-motion SVG",
+          "2026-12-08: hosted preview opened and Next step changed stage from Whole engine to Intake",
+          "2026-12-08: mobile Enlarge diagram toggled aria-pressed=true and internal pan while document width stayed 393px",
+          "2026-12-08: hosted preview keyboard Enter on focused Next step advanced Intake to Compression"
         ],
-        "commit": "296327ea33e588c4c579be80a489424d55cfaacb",
-        "deployment": null
+        "commit": "481015774da2cad217ced940c2a8d4194d4e68b2",
+        "deployment": {
+          "preview": "13dec322-949e-46ac-ab68-bea449f79af2",
+          "preview_url": "https://13dec322.cgh-how-it-works.pages.dev/four-stroke-engine/",
+          "production": null
+        }
       },
-      "review_notes": "Desktop and mobile initial scenes inspected against What If engine cooling reference. Four state scenes, enlarged mobile diagram, keyboard controls, motion end state, and production deployment remain to review. Not qualified."
+      "review_notes": "All four activity states, moving desktop scene, mobile reduced-motion scene, enlarged mobile viewport, and hosted preview controls reviewed against What If engine reference. Source geometry keeps the rod approximately constant length at endpoints and stroke midpoint. Production merge/deployment and live-domain check remain. Not yet qualified."
     },
     {
       "id": 2,
