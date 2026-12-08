@@ -51,15 +51,17 @@ function featuredScene(id,n){
     <text x="435" y="195" fill="${white}" font-size="14">${['Intake','Compression','Power','Exhaust'][n]}</text><text x="435" y="220" fill="#b5dce2" font-size="13">${['charge enters','charge squeezed','gas expands','gas exits'][n]}</text>
     <text x="36" y="314" fill="${white}" font-size="14">Piston ↕  ·  connecting rod  ·  crankshaft ↻</text>`;
   }
-  if(id===2){let ratio=[1,2,5][n],rear=ratio===1?42:ratio===2?31:20;
-    return `${bg}<text x="31" y="34" fill="${white}" font-size="17" font-weight="700">BICYCLE DRIVETRAIN</text><text x="372" y="34" fill="#b5dce2" font-size="13">Ideal ratio ${ratio}:1</text>
-    <path d="M95 257h408" stroke="#46636a" stroke-width="5"/><circle cx="142" cy="229" r="72" fill="#1e3b44" stroke="${cyan}" stroke-width="7"/><circle cx="460" cy="229" r="72" fill="#1e3b44" stroke="${cyan}" stroke-width="7"/>
-    ${Array.from({length:8},(_,i)=>{let a=i*Math.PI/4;return `<path d="M142 229L${142+69*Math.cos(a)} ${229+69*Math.sin(a)}M460 229L${460+69*Math.cos(a)} ${229+69*Math.sin(a)}" stroke="#4e8792" stroke-width="2"/>`}).join('')}
+  if(id===2){const ratio=[1,2,5][n],frontTeeth=[30,40,50][n],rearTeeth=[30,20,10][n],rearRadius=40/ratio;
+    const wheel=x=>`<g transform="translate(${x} 229)"><circle r="72" fill="#1e3b44" stroke="${cyan}" stroke-width="7"/><g stroke="#80bdc7" stroke-width="2">${Array.from({length:8},(_,i)=>`<path d="M0 0V-67" transform="rotate(${i*45})"/>`).join('')}<circle cx="0" cy="-64" r="5" fill="${amber}" stroke="none"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="${(3/ratio).toFixed(2)}s" repeatCount="indefinite" additive="sum"/></g><circle r="9" fill="#d5e8e6"/></g>`;
+    return `${bg}<text x="31" y="34" fill="${white}" font-size="17" font-weight="700">BICYCLE DRIVETRAIN</text><text x="398" y="34" fill="#b5dce2" font-size="13">${frontTeeth} / ${rearTeeth} teeth</text><text x="31" y="56" fill="#b5dce2" font-size="12">Rotation slowed; relative rate preserved</text>
+    <path d="M95 301h408" stroke="#46636a" stroke-width="5"/>${wheel(142)}${wheel(460)}
     <path d="M142 229L253 113L327 229L142 229L253 113L345 113L460 229M327 229L460 229" fill="none" stroke="#d5e8e6" stroke-width="8" stroke-linejoin="round"/>
-    <circle cx="327" cy="229" r="40" fill="#243d47" stroke="${amber}" stroke-width="7"/><circle cx="460" cy="229" r="${rear}" fill="#243d47" stroke="${amber}" stroke-width="5"/><path d="M327 229l32 25m-32-25l-26-28" stroke="${amber}" stroke-width="6" stroke-linecap="round"/>
-    <path d="M327 189L460 ${229-rear}M327 269L460 ${229+rear}" stroke="${amber}" stroke-width="5" stroke-dasharray="10 9" fill="none"><animate attributeName="stroke-dashoffset" from="19" to="0" dur=".8s" repeatCount="indefinite"/></path>
-    <path d="M253 113l-20-34h-26m44 34h44" stroke="#d5e8e6" stroke-width="7" fill="none"/><path d="M345 113l16-40h28" stroke="#d5e8e6" stroke-width="6" fill="none"/>
-    <text x="234" y="304" fill="${white}" font-size="14">Pedals turn chainring</text><text x="414" y="304" fill="${white}" font-size="14">Rear wheel</text><text x="30" y="329" fill="#b5dce2" font-size="13">${(2.1*ratio).toFixed(1)} m / pedal turn · higher ratio trades torque for distance</text>`;
+    <path d="M253 113l-20-34h-26m44 34h44M345 113l16-40h28" stroke="#d5e8e6" stroke-width="7" fill="none"/>
+    <g transform="translate(327 229)"><circle r="40" fill="#243d47" stroke="${amber}" stroke-width="6"/><g stroke="#ffd4ae" stroke-width="3">${Array.from({length:12},(_,i)=>`<path d="M0 -31v-10" transform="rotate(${i*30})"/>`).join('')}<path d="M0 0L30 23M0 0L-25-25" stroke-width="6"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3s" repeatCount="indefinite" additive="sum"/></g><circle r="6" fill="${white}"/></g>
+    <g transform="translate(460 229)"><circle r="${rearRadius}" fill="#243d47" stroke="${amber}" stroke-width="4"/><path d="M0 -${Math.max(5,rearRadius-3)}V${Math.max(5,rearRadius-3)}M-${Math.max(5,rearRadius-3)} 0H${Math.max(5,rearRadius-3)}" stroke="#ffd4ae" stroke-width="3"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="${(3/ratio).toFixed(2)}s" repeatCount="indefinite" additive="sum"/></path></g>
+    <path d="M327 189L460 ${229-rearRadius}M327 269L460 ${229+rearRadius}" stroke="#6a8590" stroke-width="11" fill="none"/><path d="M327 189L460 ${229-rearRadius}M327 269L460 ${229+rearRadius}" stroke="${amber}" stroke-width="4" stroke-dasharray="12 8" fill="none"><animate attributeName="stroke-dashoffset" from="20" to="0" dur=".48s" repeatCount="indefinite"/></path>
+    <text x="255" y="170" fill="${white}" font-size="13">PEDAL 60 RPM</text><text x="400" y="170" fill="${white}" font-size="13">WHEEL ${60*ratio} RPM</text>
+    <text x="30" y="329" fill="#b5dce2" font-size="13">${(2.1*ratio).toFixed(1)} m / pedal turn · ${ratio}× ideal pedal torque for the same wheel torque</text>`;
   }
   if(id===3){let ratio=[1,2,4][n];
     return `${bg}<text x="28" y="34" fill="${white}" font-size="17" font-weight="700">HYDRAULIC DISC BRAKE</text><text x="400" y="34" fill="#b5dce2" font-size="13">Pressure transmitted</text>
