@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": [
     "Recognizable components",
@@ -83,15 +83,45 @@
       "slug": "bicycle-gears",
       "status": "reviewing",
       "evidence": {
-        "screenshots": [],
+        "screenshots": [
+          {
+            "path": "CGHMain: C:\\Users\\crawf\\Downloads\\hiw-quality-preview-20261208\\id2-state-0.png",
+            "sha256": "99d9f2e9264e69103c810fec2bd42cf8c40753da367ea01189f9b9e9fd6e38b9",
+            "context": "30/30 teeth, 1:1, desktop reduced motion; rendered and inspected 2026-12-08"
+          },
+          {
+            "path": "CGHMain: C:\\Users\\crawf\\Downloads\\hiw-quality-preview-20261208\\id2-state-1.png",
+            "sha256": "9d909f0c67c479ebcc0862502cd3cb399702d06f3ddb36bbb488ad96afb90f3f",
+            "context": "40/20 teeth, 2:1, desktop reduced motion; rendered and inspected 2026-12-08"
+          },
+          {
+            "path": "CGHMain: C:\\Users\\crawf\\Downloads\\hiw-quality-preview-20261208\\id2-state-2.png",
+            "sha256": "b51820eec323eb95eacd754e6974d92f2a5637224f48c814484de83dc660db38",
+            "context": "50/10 teeth, 5:1, desktop reduced motion; rendered and inspected 2026-12-08"
+          },
+          {
+            "path": "CGHMain: C:\\Users\\crawf\\Downloads\\hiw-quality-preview-20261208\\id2-state-review.png",
+            "sha256": "353bf03c740496557ced15dd7d5508061cfd56bf624f960dcf86928faab1a8a5",
+            "context": "Three-state desktop collage; compared with What If engine-overheating reference 2026-12-08"
+          },
+          {
+            "path": "CGHMain: C:\\Users\\crawf\\Downloads\\hiw-quality-preview-20261208\\id2-mobile-reduced-cdp.png",
+            "sha256": "84c518820057d9966dfe3d4fbcd5fe3ca4ae39e24eb1914555bbe09c0b0ce2d0",
+            "context": "393px full-page mobile, reduced motion, 50/10 state; inspected 2026-12-08; diagram labels too small"
+          }
+        ],
         "tests": [
           "2026-12-08: npm test 211/211 passed",
-          "2026-12-08: python3 build.py generated 200 lessons and 206 indexed pages"
+          "2026-12-08: python3 build.py generated 200 lessons and 206 indexed pages",
+          "2026-12-08: 30/30, 40/20, 50/10 selection rendered distinct sprocket sizes and matching model output",
+          "2026-12-08: Edge CDP Let me try 50/10 rear-wheel marker moved 161.2 px over 250 ms with animations unpaused",
+          "2026-12-08: Edge CDP 393px innerWidth=scrollWidth=393; reduced motion paused animations; result text preserved",
+          "2026-12-08: actual desktop and mobile renders compared to What If engine-overheating experience; mobile label readability failed"
         ],
-        "commit": null,
+        "commit": "e364433f8385f51a8eed406cc190d5a111db9b88",
         "deployment": null
       },
-      "review_notes": "Bicycle drivetrain rework: synchronizing wheel, pedal, chainring and rear sprocket at selected 1:1, 2:1 and 5:1 ratios. Rendered state and motion review pending; no production claim."
+      "review_notes": "Desktop drivetrain has recognizable bicycle frame, chainring, rear sprocket, wheels, pedals and ratio-specific tooth geometry, speed, distance and torque. Actual moving wheel marker confirmed. Mobile 393px render has labels too small inside SVG; responsive visual hierarchy fails. No hosted preview or production deployment for this revision. PR #15 remains draft and ID 2 is not qualified."
     },
     {
       "id": 3,
