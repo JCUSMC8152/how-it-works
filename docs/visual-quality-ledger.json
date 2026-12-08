@@ -22,13 +22,13 @@
       "evidence": {
         "screenshots": [],
         "tests": [
-          "2026-12-07: npm test 211/211 passed",
-          "2026-12-07: python3 build.py generated 200 lessons and 206 indexed pages"
+          "2026-12-08: npm test 211/211 passed",
+          "2026-12-08: python3 build.py generated 200 lessons and 206 indexed pages"
         ],
-        "commit": "278f03e15c403504b49263781830fee110b6a6c6",
+        "commit": "296327ea33e588c4c579be80a489424d55cfaacb",
         "deployment": null
       },
-      "review_notes": "Live main inspected against What If engine-overheating reference. Disconnected crank found. Branch synchronizes a finite piston stroke, rod and crank and keeps paused/reduced-motion at the stroke start. Rendered branch, responsive, interaction and production reviews remain. Not qualified."
+      "review_notes": "Rendered desktop preview inspected against What If engine reference. Earlier capture showed full page and controls but was superseded by rod-length correction. Narrow headless Edge capture was cropped and is not accepted as mobile evidence. Final desktop/mobile/reduced-motion interaction review and production deployment remain. Not qualified."
     },
     {
       "id": 2,
