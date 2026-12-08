@@ -39,5 +39,7 @@ if(id===1&&[1,3].includes(n))route='M280 190V90';
 if(id===12&&n===2)route='M430 60V25H165V60';
 if(id===20&&n===1)route='M130 155H165V90H360V155H445';
 if(id===32&&n===2)route='M210 150L300 100V30';
+if(id===1){if(playing&&!reduced)svg.unpauseAnimations();else{svg.pauseAnimations();svg.setCurrentTime(.85)}return}
 if(id<=20){svg.insertAdjacentHTML('beforeend',illustratedMotion(id,n,route,label));if(!playing||reduced){svg.pauseAnimations();svg.setCurrentTime(1.5)}else svg.unpauseAnimations();return}
 const ns='http://www.w3.org/2000/svg',g=document.createElementNS(ns,'g'),dot=document.createElementNS(ns,'circle'),title=document.createElementNS(ns,'title');g.setAttribute('aria-label',label);title.textContent=label;g.append(title);dot.setAttribute('r','7');dot.setAttribute('fill','#b45b13');dot.setAttribute('stroke','#fff');dot.setAttribute('stroke-width','2');const motion=document.createElementNS(ns,'animateMotion');motion.setAttribute('path',route);motion.setAttribute('dur','3.5s');motion.setAttribute('repeatCount','indefinite');dot.append(motion);g.append(dot);svg.append(g);if(!playing||reduced){svg.pauseAnimations();svg.setCurrentTime(1.5)}else svg.unpauseAnimations();}
+
