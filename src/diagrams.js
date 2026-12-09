@@ -33,7 +33,7 @@ function refrigerationMobileScene(id,n){
   const tube=(d,color)=>`<path d="${d}" fill="none" stroke="#304952" stroke-width="16" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${color}" stroke-width="5" stroke-dasharray="12 10" opacity="${on?1:.3}">${on?'<animate attributeName="stroke-dashoffset" from="22" to="0" dur="1.6s" repeatCount="indefinite"/>':''}</path>`;
   return `<rect width="400" height="490" rx="18" fill="#132a32"/>
     <text x="22" y="33" fill="${white}" font-size="21" font-weight="700">${id===4?'REFRIGERATOR':'AIR CONDITIONER'}</text>
-    <text x="22" y="61" fill="${muted}" font-size="17">${on?'Cooling cycle running':'Cooling cycle stopped'}</text>
+    <text x="22" y="61" fill="${muted}" font-size="17">${id===4?(on?'Cooling cycle running':'Cooling cycle stopped'):`26 °C room · ${[20,24,28][n]} °C set · ${on?'on':'off'}`}</text>
     ${tube('M225 110V85H175V110',cool)}${tube('M95 230V330H164',cool)}${tube('M236 330H305V230',hot)}${tube('M305 110V85H225',hot)}
     <rect x="20" y="110" width="160" height="120" rx="13" fill="#1d3e48" stroke="${cool}" stroke-width="3"/>
     <path d="M39 165h122m-122 12h122m-122 12h122" stroke="${cool}" stroke-width="3" opacity=".7"/>
