@@ -58,16 +58,23 @@
       "id": 3,
       "slug": "hydraulic-brakes",
       "title": "How Hydraulic Brakes Work",
-      "status": "pending_visual_rework",
+      "status": "reviewing",
       "evidence": {
         "screenshots": [],
-        "tests": [],
-        "source_commit": null,
+        "tests": [
+          "2026-12-09: 211 baseline model tests passed on local candidate; build generated 200 lessons and 206 pages.",
+          "2026-12-09: Current-main-based diagram module passed syntax check and generated all three hydraulic force states at both 400×480 phone and 600×350 desktop viewports; published bicycle scene remained unchanged.",
+          "2026-12-09: Six hydraulic SVG states rendered to PNG with Inkscape; phone 4:1 and desktop 4:1 illustrations inspected."
+        ],
+        "source_commit": "f32fd21ce257cb44489890ffe205ed09d110703e",
         "merged_commit": null,
         "preview_deployment": null,
         "production_deployment": null
       },
-      "open_findings": []
+      "open_findings": [
+        "Integrated browser interaction, reduced-motion, mobile overflow and accessibility checks remain.",
+        "Hosted preview, production deployment and live review remain."
+      ]
     },
     {
       "id": 4,
