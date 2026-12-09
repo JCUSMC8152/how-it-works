@@ -27,7 +27,7 @@ function refrigerationScene(id,n){
   <g transform="translate(525 165)"><circle r="25" fill="#172c35" stroke="#d3a180" stroke-width="2"/><g fill="#e6b18f"><path d="M0 -5Q11 -29 18 -13Q17 -5 4 5Z"/><path d="M0 -5Q11 -29 18 -13Q17 -5 4 5Z" transform="rotate(120)"/><path d="M0 -5Q11 -29 18 -13Q17 -5 4 5Z" transform="rotate(240)"/>${on?'<animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2s" repeatCount="indefinite"/>':''}</g><circle r="4" fill="#fff1e5"/></g>
   <text x="34" y="335" fill="#bce7ef" font-size="14">${halted?'Circulation stopped in this state':id===4?'Heat moves from cabinet to room with electrical work':'Heat moves from indoors to outdoors with electrical work'}</text>`;
 }
-function featuredScene(id,n){
+function featuredScene(id,n,mobile=false){
   const bg='<rect width="600" height="350" rx="18" fill="#132a32"/>', cyan='#66cddd',amber='#edab79',white='#edf8f7';
   if(id===1){
     const down=n===0||n===2, intake=n===0, exhaust=n===3;
@@ -97,6 +97,20 @@ function featuredScene(id,n){
     <text x="27" y="336" fill="#b5dce2" font-size="14">One pedal turn → ${ratio} wheel ${ratio===1?'turn':'turns'} · ${(2.1*ratio).toFixed(1)} m of travel</text>`;
   }
   if(id===3){let ratio=[1,2,4][n];
+    if(mobile)return `<rect width="400" height="480" rx="18" fill="#132a32"/>
+      <text x="24" y="36" fill="${white}" font-size="21" font-weight="700">HYDRAULIC BRAKE</text>
+      <text x="24" y="65" fill="#b5dce2" font-size="17">Caliper area · ${ratio}× master area</text>
+      <path d="M48 128l64 19-24 36" fill="none" stroke="${amber}" stroke-width="12" stroke-linecap="round"/><circle cx="48" cy="128" r="11" fill="${white}"/>
+      <text x="24" y="105" fill="${white}" font-size="17">100 N input</text>
+      <rect x="112" y="119" width="82" height="59" rx="9" fill="#294651" stroke="${cyan}" stroke-width="3"/><rect x="123" y="125" width="11" height="47" fill="${amber}"/>
+      <text x="102" y="210" fill="#b5dce2" font-size="16">Master · 1 cm²</text>
+      <path d="M194 148H270V223H315" fill="none" stroke="#2e5560" stroke-width="19" stroke-linejoin="round"/><path d="M194 148H270V223H315" fill="none" stroke="${cyan}" stroke-width="5" stroke-dasharray="13 10"><animate attributeName="stroke-dashoffset" from="23" to="0" dur="1.5s" repeatCount="indefinite"/></path>
+      <text x="24" y="263" fill="${cyan}" font-size="17">Same pressure through fluid</text>
+      <circle cx="313" cy="322" r="73" fill="#34505a" stroke="#a1bac0" stroke-width="8"/><circle cx="313" cy="322" r="40" fill="#192f38" stroke="#789ca6" stroke-width="4"/><circle cx="313" cy="322" r="13" fill="#b9ced0"/>
+      <path d="M253 285h23v74h-23M373 285h-23v74h23" fill="${amber}" stroke="#ffe1bf" stroke-width="3"/><rect x="240" y="280" width="12" height="84" rx="4" fill="#496572"/><rect x="374" y="280" width="12" height="84" rx="4" fill="#496572"/>
+      <text x="24" y="404" fill="${white}" font-size="19" font-weight="700">${100*ratio} N at caliper piston</text>
+      <text x="24" y="433" fill="#b5dce2" font-size="17">${ratio}× force · 1/${ratio} travel</text>
+      <text x="24" y="460" fill="#b5dce2" font-size="16">Pads clamp disc; friction makes heat</text>`;
     return `${bg}<text x="28" y="34" fill="${white}" font-size="17" font-weight="700">HYDRAULIC DISC BRAKE</text><text x="400" y="34" fill="#b5dce2" font-size="13">Pressure transmitted</text>
     <path d="M110 111l59 18-30 35" fill="none" stroke="${amber}" stroke-width="12" stroke-linecap="round"/><circle cx="111" cy="111" r="12" fill="${white}"/><text x="35" y="91" fill="${white}" font-size="14">Pedal / force</text>
     <rect x="167" y="111" width="91" height="61" rx="10" fill="#294651" stroke="${cyan}" stroke-width="3"/><rect x="179" y="118" width="12" height="47" fill="${amber}"/><text x="163" y="202" fill="#b5dce2" font-size="13">Master piston · 1 cm²</text>
@@ -235,7 +249,7 @@ function mechanismDetail(id,n){
 }
 export function diagram(id,n,caption){if(id>=151)return newDiagram(id,n,caption);if(id>=101)return expansionDiagram(id,n,caption);if(id>=51)return extendedDiagram(id,n,caption);let s='';
 switch(id){
-case 1:case 2:case 3:case 6:case 7:case 8:case 9:case 10:case 11:case 12:case 13:case 14:case 15:case 16:case 17:case 18:case 19:case 20:{return `<svg viewBox="0 0 600 350" role="img" aria-label="${caption.replaceAll('&','&amp;').replaceAll('"','&quot;')}"><title>${caption.replaceAll('&','&amp;').replaceAll('<','&lt;')}</title>${featuredScene(id,n)}</svg>`;}
+case 1:case 2:case 3:case 6:case 7:case 8:case 9:case 10:case 11:case 12:case 13:case 14:case 15:case 16:case 17:case 18:case 19:case 20:{const mobile=id===3&&typeof window!=='undefined'&&window.matchMedia('(max-width: 500px)').matches;return `<svg viewBox="0 0 ${mobile?'400 480':'600 350'}" role="img" aria-label="${caption.replaceAll('&','&amp;').replaceAll('"','&quot;')}"><title>${caption.replaceAll('&','&amp;').replaceAll('<','&lt;')}</title>${featuredScene(id,n,mobile)}</svg>`;}
 case 4:case 5:{return `<svg viewBox="0 0 600 350" role="img" aria-label="${caption.replaceAll('&','&amp;').replaceAll('"','&quot;')}"><title>${caption.replaceAll('&','&amp;').replaceAll('<','&lt;')}</title>${refrigerationScene(id,n)}`;}
 case 6:{s=rect(150,30,300,270)+c(300,160,105)+c(300,160,83,n===0?'#acdce9':'#fff')+Array.from({length:16},(_,i)=>{let a=i*Math.PI/8;return c(300+92*Math.cos(a),160+92*Math.sin(a),2,ink)}).join('')+path(`M250 150Q300 ${n===3?100:220} 350 160`,gold,16)+box(30,70,95,45,'Inlet',n===0)+arrow(125,95,190,95)+box(475,235,95,45,'Pump',n>1)+arrow(400,260,475,260)+t(235,45,'Outer tub')+t(240,280,n===3?'Fast spin':'Inner drum')+t(40,320,['Fill water','Tumble fabric','Drain water','Extract liquid water'][n]);break;}
 case 7:{let y=230-n*55;s=line(180,25,180,295)+line(420,25,420,295)+c(300,40,28)+path(`M272 40V${y}M328 40V${285-y}`,ink,5)+rect(225,y,95,60,gold)+rect(325,285-y,45,80,'#b8c7cc')+t(30,55,'Motor + sheave')+t(380,160,'Counterweight')+t(235,y+35,'Car')+Array.from({length:4},(_,i)=>t(100,260-i*55,`Floor ${i+1}`)+line(180,260-i*55,215,260-i*55)).join('')+t(30,320,'Ropes move car and counterweight in opposite directions',15);break;}
