@@ -60,11 +60,17 @@
       "title": "How Hydraulic Brakes Work",
       "status": "reviewing",
       "evidence": {
-        "screenshots": [],
+        "screenshots": [
+          "docs/visual-review/hydraulic-phone-0.png",
+          "docs/visual-review/hydraulic-phone-1.png",
+          "docs/visual-review/hydraulic-phone-2.png",
+          "docs/visual-review/hydraulic-desktop-2.png"
+        ],
         "tests": [
           "2026-12-09: 211 baseline model tests passed on local candidate; build generated 200 lessons and 206 pages.",
           "2026-12-09: Current-main-based diagram module passed syntax check and generated all three hydraulic force states at both 400×480 phone and 600×350 desktop viewports; published bicycle scene remained unchanged.",
-          "2026-12-09: Six hydraulic SVG states rendered to PNG with Inkscape; phone 4:1 and desktop 4:1 illustrations inspected."
+          "2026-12-09: Six hydraulic SVG states rendered to PNG with Inkscape; phone 4:1 and desktop 4:1 illustrations inspected.",
+          "2026-12-09: Static SVG renders committed as review images; these are not browser screenshots."
         ],
         "source_commit": "f32fd21ce257cb44489890ffe205ed09d110703e",
         "merged_commit": null,
@@ -82,11 +88,14 @@
       "title": "How a Refrigerator Moves Heat",
       "status": "reviewing",
       "evidence": {
-        "screenshots": [],
+        "screenshots": [
+          "docs/visual-review/cooling-4-1.png"
+        ],
         "tests": [
           "2026-12-09: 211 local model tests passed and 200 lessons / 206 pages built.",
           "2026-12-09: Current-main-based module passed syntax and rendered all phone/desktop refrigeration states with matching heat-flow or stopped captions.",
-          "2026-12-09: Phone SVGs rendered with Inkscape; running refrigerator and stopped air-conditioner states inspected."
+          "2026-12-09: Phone SVGs rendered with Inkscape; running refrigerator and stopped air-conditioner states inspected.",
+          "2026-12-09: Static SVG renders committed as review images; these are not browser screenshots."
         ],
         "source_commit": "e498a4edce010c1e4f789a1a9eb3fcea8fb0d013",
         "merged_commit": null,
@@ -104,11 +113,14 @@
       "title": "How an Air Conditioner Works",
       "status": "reviewing",
       "evidence": {
-        "screenshots": [],
+        "screenshots": [
+          "docs/visual-review/cooling-5-2.png"
+        ],
         "tests": [
           "2026-12-09: 211 local model tests passed and 200 lessons / 206 pages built.",
           "2026-12-09: Current-main-based module passed syntax and rendered all phone/desktop refrigeration states with matching heat-flow or stopped captions.",
-          "2026-12-09: Phone SVGs rendered with Inkscape; running refrigerator and stopped air-conditioner states inspected."
+          "2026-12-09: Phone SVGs rendered with Inkscape; running refrigerator and stopped air-conditioner states inspected.",
+          "2026-12-09: Static SVG renders committed as review images; these are not browser screenshots."
         ],
         "source_commit": "e498a4edce010c1e4f789a1a9eb3fcea8fb0d013",
         "merged_commit": null,
