@@ -157,126 +157,131 @@
       "id": 6,
       "slug": "washing-machine",
       "title": "How a Washing Machine Works",
-      "status": "passed_preview",
+      "status": "passed_published",
       "evidence": {
         "screenshots": [
           "docs/visual-review/windows-20261210/preview-006-010-hiw-006-desktop-state-3.png",
-          "docs/visual-review/windows-20261210/preview-006-010-hiw-006-phone-state-3.png"
+          "docs/visual-review/windows-20261210/preview-006-010-hiw-006-phone-state-3.png",
+          "docs/visual-review/windows-20261210/live-006-010-hiw-006-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-006-010-hiw-006-phone-state-3.png"
         ],
         "tests": [
           "2026-12-10: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
-          "2026-12-10: Windows Edge local review exercised all states in lessons 006-010 at 1400×1000 and 393×900 with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-10: Windows Edge local review exercised all 40 states in lessons 006-010 at 1400×1000 and 393×900 with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions.",
           "2026-12-10: Enter-key control advanced; desktop SVG motion advanced; prefers-reduced-motion phone SVG remained paused in an equivalent representative state.",
-          "2026-12-10: Cloudflare preview 00ffa9b0-fb56-4baa-9b80-0fd289f99a48 passed the same 40-state hosted review. Representative desktop and phone renders were manually inspected against the live What If engine-overheating reference; hashes are recorded in edge-preview-006-010-review.json."
+          "2026-12-10: Cloudflare preview 00ffa9b0-fb56-4baa-9b80-0fd289f99a48 passed the same 40-state hosted review; representative desktop and phone renders were inspected against the live What If engine-overheating reference.",
+          "2026-12-10: Production deployment cc0989f5-bed1-4742-8756-6067235502c3 passed the live custom-domain 40-state Edge review. Representative live desktop and reduced-motion phone screenshots were inspected against the live What If reference; hashes are recorded in edge-live-006-010-review.json."
         ],
         "source_commit": "ab0fc4fbf0ce80392ddb9f69a54488674659fed0",
-        "merged_commit": null,
+        "merged_commit": "a3fa496382d4aaa41fa39d2ab832e3861cb69683",
         "preview_deployment": "00ffa9b0-fb56-4baa-9b80-0fd289f99a48",
-        "production_deployment": null
+        "production_deployment": "cc0989f5-bed1-4742-8756-6067235502c3"
       },
-      "open_findings": [
-        "Production merge, deployment and live custom-domain review pending."
-      ]
+      "open_findings": []
     },
     {
       "id": 7,
       "slug": "traction-elevator",
       "title": "How an Elevator Works",
-      "status": "passed_preview",
+      "status": "passed_published",
       "evidence": {
         "screenshots": [
           "docs/visual-review/windows-20261210/preview-006-010-hiw-007-desktop-state-3.png",
-          "docs/visual-review/windows-20261210/preview-006-010-hiw-007-phone-state-3.png"
+          "docs/visual-review/windows-20261210/preview-006-010-hiw-007-phone-state-3.png",
+          "docs/visual-review/windows-20261210/live-006-010-hiw-007-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-006-010-hiw-007-phone-state-3.png"
         ],
         "tests": [
           "2026-12-10: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
-          "2026-12-10: Windows Edge local review exercised all states in lessons 006-010 at 1400×1000 and 393×900 with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-10: Windows Edge local review exercised all 40 states in lessons 006-010 at 1400×1000 and 393×900 with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions.",
           "2026-12-10: Enter-key control advanced; desktop SVG motion advanced; prefers-reduced-motion phone SVG remained paused in an equivalent representative state.",
-          "2026-12-10: Cloudflare preview 00ffa9b0-fb56-4baa-9b80-0fd289f99a48 passed the same 40-state hosted review. Representative desktop and phone renders were manually inspected against the live What If engine-overheating reference; hashes are recorded in edge-preview-006-010-review.json."
+          "2026-12-10: Cloudflare preview 00ffa9b0-fb56-4baa-9b80-0fd289f99a48 passed the same 40-state hosted review; representative desktop and phone renders were inspected against the live What If engine-overheating reference.",
+          "2026-12-10: Production deployment cc0989f5-bed1-4742-8756-6067235502c3 passed the live custom-domain 40-state Edge review. Representative live desktop and reduced-motion phone screenshots were inspected against the live What If reference; hashes are recorded in edge-live-006-010-review.json."
         ],
         "source_commit": "ab0fc4fbf0ce80392ddb9f69a54488674659fed0",
-        "merged_commit": null,
+        "merged_commit": "a3fa496382d4aaa41fa39d2ab832e3861cb69683",
         "preview_deployment": "00ffa9b0-fb56-4baa-9b80-0fd289f99a48",
-        "production_deployment": null
+        "production_deployment": "cc0989f5-bed1-4742-8756-6067235502c3"
       },
-      "open_findings": [
-        "Production merge, deployment and live custom-domain review pending."
-      ]
+      "open_findings": []
     },
     {
       "id": 8,
       "slug": "lock-and-key",
       "title": "How a Lock and Key Work",
-      "status": "passed_preview",
+      "status": "passed_published",
       "evidence": {
         "screenshots": [
           "docs/visual-review/windows-20261210/preview-006-010-hiw-008-desktop-state-1.png",
-          "docs/visual-review/windows-20261210/preview-006-010-hiw-008-phone-state-1.png"
+          "docs/visual-review/windows-20261210/preview-006-010-hiw-008-phone-state-1.png",
+          "docs/visual-review/windows-20261210/live-006-010-hiw-008-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/live-006-010-hiw-008-phone-state-1.png"
         ],
         "tests": [
           "2026-12-10: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
-          "2026-12-10: Windows Edge local review exercised all states in lessons 006-010 at 1400×1000 and 393×900 with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-10: Windows Edge local review exercised all 40 states in lessons 006-010 at 1400×1000 and 393×900 with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions.",
           "2026-12-10: Enter-key control advanced; desktop SVG motion advanced; prefers-reduced-motion phone SVG remained paused in an equivalent representative state.",
-          "2026-12-10: Cloudflare preview 00ffa9b0-fb56-4baa-9b80-0fd289f99a48 passed the same 40-state hosted review. Representative desktop and phone renders were manually inspected against the live What If engine-overheating reference; hashes are recorded in edge-preview-006-010-review.json."
+          "2026-12-10: Cloudflare preview 00ffa9b0-fb56-4baa-9b80-0fd289f99a48 passed the same 40-state hosted review; representative desktop and phone renders were inspected against the live What If engine-overheating reference.",
+          "2026-12-10: Production deployment cc0989f5-bed1-4742-8756-6067235502c3 passed the live custom-domain 40-state Edge review. Representative live desktop and reduced-motion phone screenshots were inspected against the live What If reference; hashes are recorded in edge-live-006-010-review.json."
         ],
         "source_commit": "ab0fc4fbf0ce80392ddb9f69a54488674659fed0",
-        "merged_commit": null,
+        "merged_commit": "a3fa496382d4aaa41fa39d2ab832e3861cb69683",
         "preview_deployment": "00ffa9b0-fb56-4baa-9b80-0fd289f99a48",
-        "production_deployment": null
+        "production_deployment": "cc0989f5-bed1-4742-8756-6067235502c3"
       },
-      "open_findings": [
-        "Production merge, deployment and live custom-domain review pending."
-      ]
+      "open_findings": []
     },
     {
       "id": 9,
       "slug": "levers-and-pulleys",
       "title": "How Levers and Pulleys Help Us Lift",
-      "status": "passed_preview",
+      "status": "passed_published",
       "evidence": {
         "screenshots": [
           "docs/visual-review/windows-20261210/preview-006-010-hiw-009-desktop-state-3.png",
-          "docs/visual-review/windows-20261210/preview-006-010-hiw-009-phone-state-3.png"
+          "docs/visual-review/windows-20261210/preview-006-010-hiw-009-phone-state-3.png",
+          "docs/visual-review/windows-20261210/live-006-010-hiw-009-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-006-010-hiw-009-phone-state-3.png"
         ],
         "tests": [
           "2026-12-10: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
-          "2026-12-10: Windows Edge local review exercised all states in lessons 006-010 at 1400×1000 and 393×900 with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-10: Windows Edge local review exercised all 40 states in lessons 006-010 at 1400×1000 and 393×900 with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions.",
           "2026-12-10: Enter-key control advanced; desktop SVG motion advanced; prefers-reduced-motion phone SVG remained paused in an equivalent representative state.",
-          "2026-12-10: Cloudflare preview 00ffa9b0-fb56-4baa-9b80-0fd289f99a48 passed the same 40-state hosted review. Representative desktop and phone renders were manually inspected against the live What If engine-overheating reference; hashes are recorded in edge-preview-006-010-review.json."
+          "2026-12-10: Cloudflare preview 00ffa9b0-fb56-4baa-9b80-0fd289f99a48 passed the same 40-state hosted review; representative desktop and phone renders were inspected against the live What If engine-overheating reference.",
+          "2026-12-10: Production deployment cc0989f5-bed1-4742-8756-6067235502c3 passed the live custom-domain 40-state Edge review. Representative live desktop and reduced-motion phone screenshots were inspected against the live What If reference; hashes are recorded in edge-live-006-010-review.json."
         ],
         "source_commit": "ab0fc4fbf0ce80392ddb9f69a54488674659fed0",
-        "merged_commit": null,
+        "merged_commit": "a3fa496382d4aaa41fa39d2ab832e3861cb69683",
         "preview_deployment": "00ffa9b0-fb56-4baa-9b80-0fd289f99a48",
-        "production_deployment": null
+        "production_deployment": "cc0989f5-bed1-4742-8756-6067235502c3"
       },
-      "open_findings": [
-        "Production merge, deployment and live custom-domain review pending."
-      ]
+      "open_findings": []
     },
     {
       "id": 10,
       "slug": "jet-engine",
       "title": "How a Jet Engine Produces Thrust",
-      "status": "passed_preview",
+      "status": "passed_published",
       "evidence": {
         "screenshots": [
           "docs/visual-review/windows-20261210/preview-006-010-hiw-010-desktop-state-4.png",
-          "docs/visual-review/windows-20261210/preview-006-010-hiw-010-phone-state-4.png"
+          "docs/visual-review/windows-20261210/preview-006-010-hiw-010-phone-state-4.png",
+          "docs/visual-review/windows-20261210/live-006-010-hiw-010-desktop-state-4.png",
+          "docs/visual-review/windows-20261210/live-006-010-hiw-010-phone-state-4.png"
         ],
         "tests": [
           "2026-12-10: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
-          "2026-12-10: Windows Edge local review exercised all states in lessons 006-010 at 1400×1000 and 393×900 with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-10: Windows Edge local review exercised all 40 states in lessons 006-010 at 1400×1000 and 393×900 with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions.",
           "2026-12-10: Enter-key control advanced; desktop SVG motion advanced; prefers-reduced-motion phone SVG remained paused in an equivalent representative state.",
-          "2026-12-10: Cloudflare preview 00ffa9b0-fb56-4baa-9b80-0fd289f99a48 passed the same 40-state hosted review. Representative desktop and phone renders were manually inspected against the live What If engine-overheating reference; hashes are recorded in edge-preview-006-010-review.json."
+          "2026-12-10: Cloudflare preview 00ffa9b0-fb56-4baa-9b80-0fd289f99a48 passed the same 40-state hosted review; representative desktop and phone renders were inspected against the live What If engine-overheating reference.",
+          "2026-12-10: Production deployment cc0989f5-bed1-4742-8756-6067235502c3 passed the live custom-domain 40-state Edge review. Representative live desktop and reduced-motion phone screenshots were inspected against the live What If reference; hashes are recorded in edge-live-006-010-review.json."
         ],
         "source_commit": "ab0fc4fbf0ce80392ddb9f69a54488674659fed0",
-        "merged_commit": null,
+        "merged_commit": "a3fa496382d4aaa41fa39d2ab832e3861cb69683",
         "preview_deployment": "00ffa9b0-fb56-4baa-9b80-0fd289f99a48",
-        "production_deployment": null
+        "production_deployment": "cc0989f5-bed1-4742-8756-6067235502c3"
       },
-      "open_findings": [
-        "Production merge, deployment and live custom-domain review pending."
-      ]
+      "open_findings": []
     },
     {
       "id": 11,
