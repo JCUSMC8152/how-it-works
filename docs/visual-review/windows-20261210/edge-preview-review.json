@@ -1,0 +1,337 @@
+{
+  "created": "2026-12-10",
+  "base": "https://f7cec61a.cgh-how-it-works.pages.dev",
+  "deployment": "f7cec61a-3891-4d19-be50-ecf4cc60a24d",
+  "source": "f3aa17a8fef411a81d646ba2e73a71585f7cbebe",
+  "results": [
+    {
+      "id": 3,
+      "slug": "hydraulic-brakes",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "status": "complete",
+        "title": "How Hydraulic Brakes Work | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Pressure stays 1 MPa. Caliper force = 100 N; output travel = 10.0 mm for 10 mm input travel. Work stays 1 J.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "1",
+          "result": "Pressure stays 1 MPa. Caliper force = 100 N; output travel = 10.0 mm for 10 mm input travel. Work stays 1 J.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "HYDRAULIC DISC BRAKE | Pressure transmitted | Pedal / force | Master piston · 1 cm² | Pads clamp disc | 100 N input → 100 N piston force | Same pressure · larger caliper area multiplies force, not energy"
+        },
+        {
+          "option": "2",
+          "result": "Pressure stays 1 MPa. Caliper force = 200 N; output travel = 5.0 mm for 10 mm input travel. Work stays 1 J.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "HYDRAULIC DISC BRAKE | Pressure transmitted | Pedal / force | Master piston · 1 cm² | Pads clamp disc | 100 N input → 200 N piston force | Same pressure · larger caliper area multiplies force, not energy"
+        },
+        {
+          "option": "4",
+          "result": "Pressure stays 1 MPa. Caliper force = 400 N; output travel = 2.5 mm for 10 mm input travel. Work stays 1 J.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "HYDRAULIC DISC BRAKE | Pressure transmitted | Pedal / force | Master piston · 1 cm² | Pads clamp disc | 100 N input → 400 N piston force | Same pressure · larger caliper area multiplies force, not energy"
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Brake system",
+        "after": "2 / 4 · Master cylinder",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.86667001247406,
+        "paused": false,
+        "pressed": "true"
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-quality-20261210\\docs\\visual-review\\windows-20261210\\preview-hiw-003-desktop-state-2.png",
+        "sha256": "627bb46b24c88bd9bbe5ec52b252c5d33985ad5388ee07ab29adb5279cbdd056",
+        "bytes": 156695
+      },
+      "exceptions": []
+    },
+    {
+      "id": 3,
+      "slug": "hydraulic-brakes",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "status": "complete",
+        "title": "How Hydraulic Brakes Work | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 480",
+        "svgTitle": "Pressure stays 1 MPa. Caliper force = 100 N; output travel = 10.0 mm for 10 mm input travel. Work stays 1 J.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "1",
+          "result": "Pressure stays 1 MPa. Caliper force = 100 N; output travel = 10.0 mm for 10 mm input travel. Work stays 1 J.",
+          "viewBox": "0 0 400 480",
+          "paused": true,
+          "text": "HYDRAULIC BRAKE | Caliper area · 1× master area | 100 N input | Master · 1 cm² | Same pressure through fluid | 100 N at caliper piston | 1× force · 1/1 travel | Pads clamp disc; friction makes heat"
+        },
+        {
+          "option": "2",
+          "result": "Pressure stays 1 MPa. Caliper force = 200 N; output travel = 5.0 mm for 10 mm input travel. Work stays 1 J.",
+          "viewBox": "0 0 400 480",
+          "paused": true,
+          "text": "HYDRAULIC BRAKE | Caliper area · 2× master area | 100 N input | Master · 1 cm² | Same pressure through fluid | 200 N at caliper piston | 2× force · 1/2 travel | Pads clamp disc; friction makes heat"
+        },
+        {
+          "option": "4",
+          "result": "Pressure stays 1 MPa. Caliper force = 400 N; output travel = 2.5 mm for 10 mm input travel. Work stays 1 J.",
+          "viewBox": "0 0 400 480",
+          "paused": true,
+          "text": "HYDRAULIC BRAKE | Caliper area · 4× master area | 100 N input | Master · 1 cm² | Same pressure through fluid | 400 N at caliper piston | 4× force · 1/4 travel | Pads clamp disc; friction makes heat"
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Brake system",
+        "after": "2 / 4 · Master cylinder",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-quality-20261210\\docs\\visual-review\\windows-20261210\\preview-hiw-003-phone-state-2.png",
+        "sha256": "6f431a6d0263426b477e96c5cd9308568de0584a266d0d18c4d53d3971bbe667",
+        "bytes": 97630
+      },
+      "exceptions": []
+    },
+    {
+      "id": 4,
+      "slug": "refrigerator-heat",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "status": "complete",
+        "title": "How a Refrigerator Moves Heat | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Compressor running: cabinet heat enters the evaporator. Room heat output = cabinet heat removed + compressor work.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Off",
+          "result": "Compressor off: no driven refrigerant circulation. Heat can still leak into the cabinet.",
+          "viewBox": "0 0 600 350",
+          "paused": false,
+          "text": "COLD CABINET | ROOM AIR | EVAPORATOR | Absorbs heat here | CONDENSER | Releases heat here | COMPRESSOR | EXPANSION DEVICE | Circulation stopped in this state"
+        },
+        {
+          "option": "Running",
+          "result": "Compressor running: cabinet heat enters the evaporator. Room heat output = cabinet heat removed + compressor work.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "COLD CABINET | ROOM AIR | EVAPORATOR | Absorbs heat here | CONDENSER | Releases heat here | COMPRESSOR | EXPANSION DEVICE | Heat moves from cabinet to room with electrical work"
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Closed loop",
+        "after": "2 / 5 · Evaporator",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.8666659593582153,
+        "paused": false,
+        "pressed": "true"
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-quality-20261210\\docs\\visual-review\\windows-20261210\\preview-hiw-004-desktop-state-1.png",
+        "sha256": "e531059ab3e7c9afab7846322bb72ede4febed92f7fafccede345aaf28415c27",
+        "bytes": 158110
+      },
+      "exceptions": []
+    },
+    {
+      "id": 4,
+      "slug": "refrigerator-heat",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "status": "complete",
+        "title": "How a Refrigerator Moves Heat | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 490",
+        "svgTitle": "Compressor running: cabinet heat enters the evaporator. Room heat output = cabinet heat removed + compressor work.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Off",
+          "result": "Compressor off: no driven refrigerant circulation. Heat can still leak into the cabinet.",
+          "viewBox": "0 0 400 490",
+          "paused": false,
+          "text": "REFRIGERATOR | Cooling cycle stopped | EVAPORATOR | Absorbs heat | CONDENSER | Releases heat | Expansion device → | COMPRESSOR | No driven circulation in this state | No active heat pumping"
+        },
+        {
+          "option": "Running",
+          "result": "Compressor running: cabinet heat enters the evaporator. Room heat output = cabinet heat removed + compressor work.",
+          "viewBox": "0 0 400 490",
+          "paused": true,
+          "text": "REFRIGERATOR | Cooling cycle running | EVAPORATOR | Absorbs heat | CONDENSER | Releases heat | Expansion device → | COMPRESSOR | Room heat = cabinet heat + work | Heat leaves cabinet → room air"
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Closed loop",
+        "after": "2 / 5 · Evaporator",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-quality-20261210\\docs\\visual-review\\windows-20261210\\preview-hiw-004-phone-state-1.png",
+        "sha256": "d6d37226b869c4884d89304a026c56964e6c3c2c126935bb1052c3831869620a",
+        "bytes": 97338
+      },
+      "exceptions": []
+    },
+    {
+      "id": 5,
+      "slug": "air-conditioner",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "status": "complete",
+        "title": "How an Air Conditioner Works | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Cooling on: 26 °C is above 24 °C.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "20 °C",
+          "result": "Cooling on: 26 °C is above 20 °C.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "INDOOR AIR | OUTDOOR AIR | EVAPORATOR | Absorbs heat here | CONDENSER | Releases heat here | COMPRESSOR | EXPANSION DEVICE | Heat moves from indoors to outdoors with electrical work"
+        },
+        {
+          "option": "24 °C",
+          "result": "Cooling on: 26 °C is above 24 °C.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "INDOOR AIR | OUTDOOR AIR | EVAPORATOR | Absorbs heat here | CONDENSER | Releases heat here | COMPRESSOR | EXPANSION DEVICE | Heat moves from indoors to outdoors with electrical work"
+        },
+        {
+          "option": "28 °C",
+          "result": "Cooling off: 26 °C is below 28 °C.",
+          "viewBox": "0 0 600 350",
+          "paused": false,
+          "text": "INDOOR AIR | OUTDOOR AIR | EVAPORATOR | Absorbs heat here | CONDENSER | Releases heat here | COMPRESSOR | EXPANSION DEVICE | Circulation stopped in this state"
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Two spaces",
+        "after": "2 / 5 · Demand",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.866603970527649,
+        "paused": false,
+        "pressed": "true"
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-quality-20261210\\docs\\visual-review\\windows-20261210\\preview-hiw-005-desktop-state-2.png",
+        "sha256": "e9bdcb03f445bf149170c61d43c7f0befe3c84a65e11ff57daa50528ee5bdd65",
+        "bytes": 156677
+      },
+      "exceptions": []
+    },
+    {
+      "id": 5,
+      "slug": "air-conditioner",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "status": "complete",
+        "title": "How an Air Conditioner Works | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 490",
+        "svgTitle": "Cooling on: 26 °C is above 24 °C.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "20 °C",
+          "result": "Cooling on: 26 °C is above 20 °C.",
+          "viewBox": "0 0 400 490",
+          "paused": true,
+          "text": "AIR CONDITIONER | 26 °C room · 20 °C set · on | EVAPORATOR | Absorbs heat | CONDENSER | Releases heat | Expansion device → | COMPRESSOR | Outside heat = indoor heat + work | Heat leaves indoor air → outdoors"
+        },
+        {
+          "option": "24 °C",
+          "result": "Cooling on: 26 °C is above 24 °C.",
+          "viewBox": "0 0 400 490",
+          "paused": true,
+          "text": "AIR CONDITIONER | 26 °C room · 24 °C set · on | EVAPORATOR | Absorbs heat | CONDENSER | Releases heat | Expansion device → | COMPRESSOR | Outside heat = indoor heat + work | Heat leaves indoor air → outdoors"
+        },
+        {
+          "option": "28 °C",
+          "result": "Cooling off: 26 °C is below 28 °C.",
+          "viewBox": "0 0 400 490",
+          "paused": false,
+          "text": "AIR CONDITIONER | 26 °C room · 28 °C set · off | EVAPORATOR | Absorbs heat | CONDENSER | Releases heat | Expansion device → | COMPRESSOR | No driven circulation in this state | No active heat pumping"
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Two spaces",
+        "after": "2 / 5 · Demand",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-quality-20261210\\docs\\visual-review\\windows-20261210\\preview-hiw-005-phone-state-2.png",
+        "sha256": "af3d68a38569c1ceadc37b9d4044d40be92bd2469ab13bc6f4cf1475b22bc4c5",
+        "bytes": 97054
+      },
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}
