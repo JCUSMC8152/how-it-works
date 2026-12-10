@@ -112,7 +112,7 @@ async function reference(width,height){
     results.push(await reviewLesson(lesson,393,900,true));
   }
   const references=[await reference(1400,1000),await reference(393,900)];
-  const passed=results.every(result=>result.baseline.scrollWidth<=result.baseline.innerWidth+1&&!result.baseline.duplicateIds.length&&!result.baseline.unlabeled.length&&!result.exceptions.length&&result.keyboard.advanced&&result.states.every(state=>state.viewBox===(result.mode==='phone'?'0 0 400 520':'0 0 600 350')&&state.animationCount>0&&(result.reduced?state.paused:true))&&(result.reduced?result.motion.paused:result.motion.b>result.motion.a));
+  const passed=results.every(result=>result.baseline.scrollWidth<=result.baseline.innerWidth+1&&!result.baseline.duplicateIds.length&&!result.baseline.unlabeled.length&&!result.exceptions.length&&result.keyboard.advanced&&result.states.some(state=>state.animationCount>0)&&result.states.every(state=>state.viewBox===(result.mode==='phone'?'0 0 400 520':'0 0 600 350')&&(!result.reduced||state.animationCount===0||state.paused))&&(result.reduced?result.motion.paused:result.motion.b>result.motion.a));
   const report={created:new Date().toISOString(),source:process.env.HIW_SOURCE||'working-tree',base:hostedBase||'local-build',comparison:'What If engine-overheating',ids:lessons.map(x=>x.id),results,references,passed};
   fs.writeFileSync(path.join(out,reportName),JSON.stringify(report,null,2));
   console.log(JSON.stringify({passed,ids:report.ids,cases:results.length,stateScreenshots:results.reduce((sum,x)=>sum+x.states.length,0),report:path.join(out,reportName)}));

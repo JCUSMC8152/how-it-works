@@ -69,7 +69,7 @@ function machineMobileScene(id,n){
       <path d="M286 328H350V389H382" fill="none" stroke="${draining?cyan:'#55727b'}" stroke-width="12"/><g transform="translate(332 352)"><circle r="23" fill="#304e58" stroke="${draining?amber:'#728d94'}" stroke-width="4"/><path d="M-9-8L12 0L-9 8Z" fill="${draining?amber:'#728d94'}"/>${draining?'<animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.4s" repeatCount="indefinite" additive="sum"/>':''}</g>
       <text x="22" y="401" fill="${white}" font-size="18" font-weight="700">${['Valve opens → water enters outer tub','Slow reversing drum → fabric moves through water','Pump turns → used water leaves tub','Fast drum → liquid crosses perforations'][n]}</text>
       <text x="22" y="437" fill="${muted}" font-size="16">${['Drum stays inside the water-holding tub','Detergent helps keep soil suspended','Drum can pause while the pump drains','Pump carries extracted water to the drain'][n]}</text>
-      <text x="22" y="477" fill="#ffd0ac" font-size="16">${n===3?'Spin removes liquid mechanically; it does not heat-dry.':'Inner drum holds clothes · outer tub holds water'}</text>`;
+      <text x="22" y="468" fill="#ffd0ac" font-size="16">${n===3?'Mechanical spin removes liquid.':'Inner drum holds clothes;'}</text><text x="22" y="494" fill="#ffd0ac" font-size="16">${n===3?'It does not heat-dry clothes.':'outer tub holds water.'}</text>`;
   }
   if(id===7){
     const carY=[330,274,218,162][n],weightY=[151,207,263,319][n];
@@ -81,20 +81,20 @@ function machineMobileScene(id,n){
       <g><animateTransform attributeName="transform" type="translate" from="0 330" to="0 ${carY}" dur="1s" fill="freeze"/><rect x="116" width="106" height="58" rx="7" fill="#70a7b2" stroke="${white}" stroke-width="4"/><rect x="119" y="4" width="47" height="50" fill="#547c86"><animate attributeName="x" from="119" to="112" begin="1s" dur=".5s" fill="freeze"/></rect><rect x="171" y="4" width="48" height="50" fill="#547c86"><animate attributeName="x" from="171" to="178" begin="1s" dur=".5s" fill="freeze"/></rect><path d="M169 4v50" stroke="#d6e8e7" stroke-width="3"/></g>
       <g><animateTransform attributeName="transform" type="translate" from="0 151" to="0 ${weightY}" dur="1s" fill="freeze"/><rect x="236" width="42" height="66" rx="6" fill="#c29c70" stroke="#f2d4aa" stroke-width="3"/></g>
       <rect x="113" y="423" width="112" height="15" rx="7" fill="#8a6d58"/><rect x="233" y="423" width="48" height="15" rx="7" fill="#8a6d58"/>
-      <text x="22" y="460" fill="${white}" font-size="18" font-weight="700">Car and counterweight move opposite ways</text><text x="22" y="490" fill="${muted}" font-size="16">Counterweight balances part of the load; motor handles the difference.</text>`;
+      <text x="22" y="455" fill="${white}" font-size="18" font-weight="700">Car and counterweight move opposite ways</text><text x="22" y="483" fill="${muted}" font-size="16">Counterweight balances part of the load;</text><text x="22" y="508" fill="${muted}" font-size="16">motor handles the difference.</text>`;
   }
   if(id===8){
     const aligned=n===1,split=aligned?[240,240,240,240]:n===0?[275,263,284,269]:[230,259,278,237];
     const key=n>0;
     return `${bg}<text x="22" y="35" fill="${white}" font-size="21" font-weight="700">PIN-TUMBLER LOCK</text><text x="286" y="35" fill="${aligned?'#d8ff74':'#ffd0ac'}" font-size="17" font-weight="700">${['NO KEY','MATCH','DIFFERENT'][n]}</text>
       <rect x="42" y="86" width="316" height="252" rx="18" fill="#465d63" stroke="#a8c1c1" stroke-width="5"/><rect x="55" y="220" width="290" height="102" rx="13" fill="#a9b9b3" stroke="#e5ddbd" stroke-width="4"/>
-      <path d="M38 240H362" stroke="${aligned?cyan:amber}" stroke-width="5"/><text x="22" y="207" fill="${muted}" font-size="15">SHEAR LINE</text>
+      <path d="M38 240H362" stroke="${aligned?cyan:amber}" stroke-width="5"/><text x="22" y="198" fill="${muted}" font-size="15">SHEAR LINE</text>
       ${split.map((y,i)=>{const x=95+i*65;return `<path d="M${x+11} 105v22" stroke="#ecd5b2" stroke-width="4"/><rect x="${x}" y="127" width="22" height="${y-127}" rx="4" fill="#e7b97f"/><rect x="${x}" y="${y}" width="22" height="${304-y}" rx="3" fill="#d5e6df"/>`}).join('')}
       ${key?`<g><path d="M-20 311H302l18-28h-39l-17 13h-49l-13-18h-47l-15 18H92l-14-14H28L8 296H-20Z" fill="#e6b77d" stroke="${white}" stroke-width="3"/><animateTransform attributeName="transform" type="translate" from="-80 0" to="55 0" dur="1.5s" fill="freeze"/></g>`:''}
       ${aligned?'<g transform="rotate(0 200 271)"><path d="M314 270h55" stroke="#e6b77d" stroke-width="14" stroke-linecap="round"/><animateTransform attributeName="transform" type="rotate" from="0 200 271" to="12 200 271" dur="1.4s" fill="freeze"/></g>':''}
       <text x="22" y="375" fill="${white}" font-size="18" font-weight="700">${aligned?'All boundaries align → plug can rotate':n===0?'Pins cross boundary → plug is blocked':'Wrong cuts leave some pins across boundary'}</text>
       <text x="22" y="414" fill="${muted}" font-size="16">${aligned?'Key lifts every stack by its designed amount.':'The fixed shell holds driver pins above the rotating plug.'}</text>
-      <text x="22" y="464" fill="#ffd0ac" font-size="16">Normal operation only · no bypass or picking instruction</text>`;
+      <text x="22" y="462" fill="#ffd0ac" font-size="16">Normal operation only.</text><text x="22" y="489" fill="#ffd0ac" font-size="16">No bypass or picking instruction.</text>`;
   }
   if(id===9){
     const ratio=[1,4,2,4][n],pulley=n>=2,effort=100/ratio,travel=.2*ratio;
@@ -109,13 +109,15 @@ function machineMobileScene(id,n){
       <path d="M42 76H358" stroke="#91afb4" stroke-width="9"/>
       ${four?'<circle cx="145" cy="112" r="28" fill="#345966" stroke="#66cddd" stroke-width="5"/><circle cx="265" cy="112" r="28" fill="#345966" stroke="#66cddd" stroke-width="5"/>':'<circle cx="245" cy="112" r="28" fill="#345966" stroke="#66cddd" stroke-width="5"/>'}
       <path d="${ropeLow}" fill="none" stroke="${amber}" stroke-width="6"><animate attributeName="d" values="${ropeLow};${ropeHigh};${ropeLow}" dur="2.2s" repeatCount="indefinite"/></path>
-      <g><animateTransform attributeName="transform" type="translate" values="0 12;0 -12;0 12" dur="2.2s" repeatCount="indefinite"/>${four?'<circle cx="115" cy="255" r="28" fill="#345966" stroke="#edab79" stroke-width="5"/><circle cx="235" cy="255" r="28" fill="#345966" stroke="#edab79" stroke-width="5"/>':'<circle cx="185" cy="255" r="28" fill="#345966" stroke="#edab79" stroke-width="5"/>'}<rect x="125" y="293" width="120" height="64" rx="8" fill="#719aa4" stroke="#edf8f7" stroke-width="4"/><text x="146" y="331" fill="#edf8f7" font-size="16">100 N load</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 12;0 -12;0 12" dur="2.2s" repeatCount="indefinite"/>${four?'<circle cx="115" cy="255" r="28" fill="#345966" stroke="#edab79" stroke-width="5"/><circle cx="235" cy="255" r="28" fill="#345966" stroke="#edab79" stroke-width="5"/>':'<circle cx="185" cy="255" r="28" fill="#345966" stroke="#edab79" stroke-width="5"/>'}<path d="M185 283v10" stroke="#edf8f7" stroke-width="5"/><rect x="125" y="293" width="120" height="64" rx="8" fill="#719aa4" stroke="#edf8f7" stroke-width="4"/><text x="146" y="331" fill="#edf8f7" font-size="16">100 N load</text></g>
       <path d="M${four?311:269} 285v48m-12-17 12 17 12-17" fill="none" stroke="${cyan}" stroke-width="5"/>
       <text x="22" y="395" fill="${white}" font-size="18" font-weight="700">${ratio} supporting segments share the load</text><text x="22" y="431" fill="${muted}" font-size="16">${effort.toFixed(0)} N × ${travel.toFixed(1)} m = 100 N × 0.2 m = 20 J</text><text x="22" y="476" fill="#ffd0ac" font-size="16">Pull ${ratio}× farther to raise the load 0.2 m.</text>`;
   }
   if(id===10){
     const names=['INTAKE','COMPRESSOR','COMBUSTOR','TURBINE','NOZZLE'],active=names[n],hot=n>=2;
     const stroke=i=>i===n?'#d8ff74':i<2?cyan:amber;
+    const cause=[['Intake guides air into the engine','with low turbulence.'],['Compressor rotors add pressure','using shaft work.'],['Fuel adds energy to','the compressed air.'],['Hot gas drives the turbine','and compressor shaft.'],['Nozzle accelerates gas rearward','→ thrust forward.']][n];
+    const effect=n===3?['Turbine extracts shaft power;','it is not the thrust-producing fan.']:n===4?['Exhaust momentum change','produces forward force.']:['Flow continues through each','component in order.'];
     return `${bg}<text x="22" y="35" fill="${white}" font-size="21" font-weight="700">TURBOJET CUTAWAY</text><text x="286" y="35" fill="#d8ff74" font-size="16" font-weight="700">${active}</text>
       <path d="M20 132L83 156L129 125H274L319 151L382 132M20 325L83 302L129 332H274L319 305L382 325" fill="#314e56" stroke="#aac7cb" stroke-width="4"/>
       <path d="M26 228H375" stroke="#8eb2b9" stroke-width="9"/>
@@ -125,9 +127,9 @@ function machineMobileScene(id,n){
       <g transform="translate(307 228)" fill="${stroke(3)}">${Array.from({length:7},(_,i)=>`<path d="M0 0Q17-14 32 0L0 0" transform="rotate(${i*51.43})"/>`).join('')}<animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2.1s" repeatCount="indefinite" additive="sum"/></g>
       <path d="M151 228H307" stroke="#d3e3e2" stroke-width="6"/>
       ${n===4?'<path d="M352 205Q391 228 352 251" fill="#ffb578" opacity=".8"><animate attributeName="d" values="M352 205Q391 228 352 251;M352 197Q399 228 352 259;M352 205Q391 228 352 251" dur="1s" repeatCount="indefinite"/></path>':''}
-      <text x="22" y="379" fill="${white}" font-size="18" font-weight="700">${['Air is guided into the engine','Rotors add pressure using shaft work','Fuel adds energy to compressed air','Hot gas drives turbine and compressor shaft','Nozzle accelerates gas rearward → thrust forward'][n]}</text>
-      <text x="22" y="427" fill="${muted}" font-size="16">${n===3?'Turbine extracts shaft power; it is not the thrust-producing fan.':n===4?'Momentum change of the exhaust produces forward force.':'Flow continues through every component in order.'}</text>
-      <path d="M119 473H35m18-12-18 12 18 12" fill="none" stroke="${cyan}" stroke-width="6"/><text x="138" y="480" fill="#ffd0ac" font-size="17">Forward thrust</text>`;
+      <text x="22" y="374" fill="${white}" font-size="18" font-weight="700">${cause[0]}</text><text x="22" y="399" fill="${white}" font-size="18" font-weight="700">${cause[1]}</text>
+      <text x="22" y="430" fill="${muted}" font-size="16">${effect[0]}</text><text x="22" y="454" fill="${muted}" font-size="16">${effect[1]}</text>
+      <path d="M119 492H35m18-12-18 12 18 12" fill="none" stroke="${cyan}" stroke-width="6"/><text x="138" y="499" fill="#ffd0ac" font-size="17">Forward thrust</text>`;
   }
   return '';
 }
@@ -283,7 +285,7 @@ function featuredScene(id,n,mobile=false){
     return `${bg}<text x="30" y="34" fill="${white}" font-size="17" font-weight="700">${ratio}-STRAND PULLEY</text><text x="455" y="34" fill="#b5dce2" font-size="13">${effort.toFixed(0)} N input</text><path d="M64 63H510" stroke="#97afb2" stroke-width="8"/>
       ${four?`<circle cx="280" cy="85" r="30" fill="#355866" stroke="${cyan}" stroke-width="5"/><circle cx="400" cy="85" r="30" fill="#355866" stroke="${cyan}" stroke-width="5"/>`:`<circle cx="340" cy="85" r="30" fill="#355866" stroke="${cyan}" stroke-width="5"/>`}
       <path d="${low}" fill="none" stroke="${amber}" stroke-width="6"><animate attributeName="d" values="${low};${high};${low}" dur="2.2s" repeatCount="indefinite"/></path>
-      <g><animateTransform attributeName="transform" type="translate" values="0 10;0 -10;0 10" dur="2.2s" repeatCount="indefinite"/>${four?`<circle cx="220" cy="200" r="30" fill="#355866" stroke="${amber}" stroke-width="5"/><circle cx="340" cy="200" r="30" fill="#355866" stroke="${amber}" stroke-width="5"/>`:`<circle cx="280" cy="200" r="30" fill="#355866" stroke="${amber}" stroke-width="5"/>`}<rect x="225" y="244" width="110" height="55" rx="8" fill="#739aa4" stroke="${white}" stroke-width="4"/><text x="238" y="276" fill="${white}" font-size="14">100 N load</text></g>
+      <g><animateTransform attributeName="transform" type="translate" values="0 10;0 -10;0 10" dur="2.2s" repeatCount="indefinite"/>${four?`<circle cx="220" cy="200" r="30" fill="#355866" stroke="${amber}" stroke-width="5"/><circle cx="340" cy="200" r="30" fill="#355866" stroke="${amber}" stroke-width="5"/>`:`<circle cx="280" cy="200" r="30" fill="#355866" stroke="${amber}" stroke-width="5"/>`}<path d="M280 230v14" stroke="${white}" stroke-width="5"/><rect x="225" y="244" width="110" height="55" rx="8" fill="#739aa4" stroke="${white}" stroke-width="4"/><text x="238" y="276" fill="${white}" font-size="14">100 N load</text></g>
       <path d="M${four?430:370} 226v48m-10-14 10 14 10-14" stroke="${cyan}" fill="none" stroke-width="4"/><text x="452" y="252" fill="${white}" font-size="13">Pull ${travel.toFixed(1)} m</text><text x="28" y="329" fill="#b5dce2" font-size="14">${ratio} supporting segments · ${effort.toFixed(0)} N × ${travel.toFixed(1)} m = 20 J</text>`;
   }
   if(id===10){const hot=n>=2,hi='#d8ff74',stage=['Intake','Compressor','Combustor','Turbine','Nozzle'][n];
