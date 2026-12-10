@@ -1,3093 +1,1 @@
-{
-  "schema": 1,
-  "updated": "2026-12-10",
-  "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
-  "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
-  "lessons": [
-    {
-      "id": 1,
-      "slug": "four-stroke-engine",
-      "title": "Inside a Four-Stroke Engine",
-      "status": "passed_published",
-      "evidence": {
-        "screenshots": [
-          "docs/visual-review/hiw-001-desktop-0.png",
-          "docs/visual-review/hiw-001-desktop-2.png",
-          "docs/visual-review/hiw-001-phone-0.png",
-          "docs/visual-review/hiw-001-phone-3.png"
-        ],
-        "tests": [
-          "npm test: 211/211",
-          "python3 build.py: 200 lessons, 206 indexed pages",
-          "Chromium desktop and 393px reduced-motion render, controls, and model checks recorded in VISUAL-QUALITY-LEDGER.md"
-        ],
-        "source_commit": "6e4aaedf806d40c0cec9086e2145ab3e2de84104",
-        "merged_commit": "39e38a2b89ce1a73cd500c755adf340318f5c85a",
-        "preview_deployment": "0b9c3280-932a-4366-b571-0d76b2e5e24d",
-        "production_deployment": "539ce532-d035-43d6-a7c5-c09b6043575f"
-      },
-      "open_findings": []
-    },
-    {
-      "id": 2,
-      "slug": "bicycle-gears",
-      "title": "How Bicycle Gears Work",
-      "status": "reviewed_preview_pending",
-      "evidence": {
-        "screenshots": [
-          "docs/visual-review/hiw-002-desktop-0.png",
-          "docs/visual-review/hiw-002-desktop-2.png",
-          "docs/visual-review/hiw-002-phone-0.png",
-          "docs/visual-review/hiw-002-phone-2.png",
-          "docs/visual-review/windows-20261210/hiw-002-desktop-state-2.png",
-          "docs/visual-review/windows-20261210/hiw-002-phone-state-2.png",
-          "docs/visual-review/windows-20261210/whatif-engine-reference-desktop.png",
-          "docs/visual-review/windows-20261210/whatif-engine-reference-phone.png"
-        ],
-        "tests": [
-          "npm test: 211/211",
-          "python3 build.py: 200 lessons, 206 indexed pages",
-          "Chromium desktop and 393px reduced-motion render, controls, and model checks recorded in VISUAL-QUALITY-LEDGER.md",
-          "2026-12-10 Windows Edge rendered review reconfirmed zero phone overflow and no script/accessibility scan errors, but the unchanged 600Ã—350 phone viewBox leaves the tooth-count labels below the quality gate.",
-          "2026-12-10: Dedicated 400Ã—480 phone composition rendered in Edge with a recognizable bicycle and separated chainring/cog close-up, 17px tooth-count labels, ratio, wheel-turn effect, torque tradeoff and travel result for all three activities.",
-          "2026-12-10: Edge desktop SVG time advanced while playing; the 393px prefers-reduced-motion render remained paused. Enter on the focused Next step control advanced the stage in both modes; no overflow, duplicate IDs, unlabeled controls or JavaScript exceptions were detected.",
-          "2026-12-10: Desktop and phone renders were visually inspected against the live What If engine-overheating reference. Screenshot hashes and complete state outputs are recorded in edge-id2-review.json."
-        ],
-        "source_commit": "b5f5335cf2817a744ca9771819dc4d320a757c7d",
-        "merged_commit": "39e38a2b89ce1a73cd500c755adf340318f5c85a",
-        "preview_deployment": "0b9c3280-932a-4366-b571-0d76b2e5e24d",
-        "production_deployment": "539ce532-d035-43d6-a7c5-c09b6043575f"
-      },
-      "open_findings": [
-        "Preview deployment and hosted Edge review are required before merge; production deployment and custom-domain review are required before passed_published."
-      ]
-    },
-    {
-      "id": 3,
-      "slug": "hydraulic-brakes",
-      "title": "How Hydraulic Brakes Work",
-      "status": "passed_published",
-      "evidence": {
-        "screenshots": [
-          "docs/visual-review/hydraulic-phone-0.png",
-          "docs/visual-review/hydraulic-phone-1.png",
-          "docs/visual-review/hydraulic-phone-2.png",
-          "docs/visual-review/hydraulic-desktop-2.png",
-          "docs/visual-review/windows-20261210/hiw-003-desktop-state-2.png",
-          "docs/visual-review/windows-20261210/hiw-003-phone-state-2.png",
-          "docs/visual-review/windows-20261210/preview-hiw-003-desktop-state-2.png",
-          "docs/visual-review/windows-20261210/preview-hiw-003-phone-state-2.png",
-          "docs/visual-review/windows-20261210/live-hiw-003-desktop-state-2.png",
-          "docs/visual-review/windows-20261210/live-hiw-003-phone-state-2.png"
-        ],
-        "tests": [
-          "2026-12-09: 211 baseline model tests passed on local candidate; build generated 200 lessons and 206 pages.",
-          "2026-12-09: Current-main-based diagram module passed syntax check and generated all three hydraulic force states at both 400Ã—480 phone and 600Ã—350 desktop viewports; published bicycle scene remained unchanged.",
-          "2026-12-09: Six hydraulic SVG states rendered to PNG with Inkscape; phone 4:1 and desktop 4:1 illustrations inspected.",
-          "2026-12-09: Static SVG renders committed as review images; these are not browser screenshots.",
-          "2026-12-10: Windows Edge rendered the integrated built page at 1400Ã—1000 and 393Ã—900. Review confirmed recognizable master cylinder, line, caliper, pads and disc; state-specific force/travel output; zero phone overflow; no duplicate IDs, unlabeled controls or JavaScript exceptions.",
-          "2026-12-10: Desktop SVG time advanced while playing; at 393px with prefers-reduced-motion the SVG remained paused. Enter on the focused Next step control advanced from Brake system to Master cylinder in desktop and phone Edge.",
-          "2026-12-10: Rendered result compared side-by-side with the live What If engine-overheating reference; evidence and SHA-256 hashes are in edge-quality-review.json and edge-keyboard-review.json.",
-          "2026-12-10: Cloudflare preview f7cec61a-3891-4d19-be50-ecf4cc60a24d passed the same Windows Edge desktop/phone state, keyboard, overflow, exception, motion and reduced-motion checks. Hosted screenshots were inspected; results are in edge-preview-review.json.",
-          "2026-12-10: Production deployment fc06ae2a-c5dd-47bc-9e62-d9e9a48164d5 passed the targeted Windows Edge desktop/phone review on the custom domain. Live screenshots were inspected against the What If reference; results are in edge-live-review.json."
-        ],
-        "source_commit": "0a5f69a330ade2a01c57d7e1dcee0be3dc507679",
-        "merged_commit": "a461ab0bf4cc4602648ea18933ea75b1dd337f13",
-        "preview_deployment": "f7cec61a-3891-4d19-be50-ecf4cc60a24d",
-        "production_deployment": "fc06ae2a-c5dd-47bc-9e62-d9e9a48164d5"
-      },
-      "open_findings": []
-    },
-    {
-      "id": 4,
-      "slug": "refrigerator-heat",
-      "title": "How a Refrigerator Moves Heat",
-      "status": "passed_published",
-      "evidence": {
-        "screenshots": [
-          "docs/visual-review/cooling-4-1.png",
-          "docs/visual-review/windows-20261210/hiw-004-desktop-state-1.png",
-          "docs/visual-review/windows-20261210/hiw-004-phone-state-1.png",
-          "docs/visual-review/windows-20261210/preview-hiw-004-desktop-state-1.png",
-          "docs/visual-review/windows-20261210/preview-hiw-004-phone-state-1.png",
-          "docs/visual-review/windows-20261210/live-hiw-004-desktop-state-1.png",
-          "docs/visual-review/windows-20261210/live-hiw-004-phone-state-1.png"
-        ],
-        "tests": [
-          "2026-12-09: 211 local model tests passed and 200 lessons / 206 pages built.",
-          "2026-12-09: Current-main-based module passed syntax and rendered all phone/desktop refrigeration states with matching heat-flow or stopped captions.",
-          "2026-12-09: Phone SVGs rendered with Inkscape; running refrigerator and stopped air-conditioner states inspected.",
-          "2026-12-09: Static SVG renders committed as review images; these are not browser screenshots.",
-          "2026-12-10: Windows Edge rendered the integrated built page at 1400Ã—1000 and 393Ã—900. Review confirmed recognizable evaporator, condenser, compressor, expansion device and heat-transfer boundaries; state-specific running output; zero phone overflow; no duplicate IDs, unlabeled controls or JavaScript exceptions.",
-          "2026-12-10: Desktop SVG time advanced while playing; at 393px with prefers-reduced-motion the SVG remained paused. Enter on the focused Next step control advanced from Closed loop to Evaporator in desktop and phone Edge.",
-          "2026-12-10: Rendered result compared side-by-side with the live What If engine-overheating reference; evidence and SHA-256 hashes are in edge-quality-review.json and edge-keyboard-review.json.",
-          "2026-12-10: Cloudflare preview f7cec61a-3891-4d19-be50-ecf4cc60a24d passed the same Windows Edge desktop/phone state, keyboard, overflow, exception, motion and reduced-motion checks. Hosted screenshots were inspected; results are in edge-preview-review.json.",
-          "2026-12-10: Production deployment fc06ae2a-c5dd-47bc-9e62-d9e9a48164d5 passed the targeted Windows Edge desktop/phone review on the custom domain. Live screenshots were inspected against the What If reference; results are in edge-live-review.json."
-        ],
-        "source_commit": "0a5f69a330ade2a01c57d7e1dcee0be3dc507679",
-        "merged_commit": "a461ab0bf4cc4602648ea18933ea75b1dd337f13",
-        "preview_deployment": "f7cec61a-3891-4d19-be50-ecf4cc60a24d",
-        "production_deployment": "fc06ae2a-c5dd-47bc-9e62-d9e9a48164d5"
-      },
-      "open_findings": []
-    },
-    {
-      "id": 5,
-      "slug": "air-conditioner",
-      "title": "How an Air Conditioner Works",
-      "status": "passed_published",
-      "evidence": {
-        "screenshots": [
-          "docs/visual-review/cooling-5-2.png",
-          "docs/visual-review/windows-20261210/hiw-005-desktop-state-2.png",
-          "docs/visual-review/windows-20261210/hiw-005-phone-state-2.png",
-          "docs/visual-review/windows-20261210/preview-hiw-005-desktop-state-2.png",
-          "docs/visual-review/windows-20261210/preview-hiw-005-phone-state-2.png",
-          "docs/visual-review/windows-20261210/live-hiw-005-desktop-state-2.png",
-          "docs/visual-review/windows-20261210/live-hiw-005-phone-state-2.png"
-        ],
-        "tests": [
-          "2026-12-09: 211 local model tests passed and 200 lessons / 206 pages built.",
-          "2026-12-09: Current-main-based module passed syntax and rendered all phone/desktop refrigeration states with matching heat-flow or stopped captions.",
-          "2026-12-09: Phone SVGs rendered with Inkscape; running refrigerator and stopped air-conditioner states inspected.",
-          "2026-12-09: Static SVG renders committed as review images; these are not browser screenshots.",
-          "2026-12-10: Windows Edge rendered the integrated built page at 1400Ã—1000 and 393Ã—900. Review confirmed recognizable indoor evaporator, outdoor condenser, compressor, expansion device and airflow fan; state-specific thermostat demand and stopped-circulation output; zero phone overflow; no duplicate IDs, unlabeled controls or JavaScript exceptions.",
-          "2026-12-10: Desktop SVG time advanced while playing; at 393px with prefers-reduced-motion the SVG remained paused. Enter on the focused Next step control advanced from Two spaces to Demand in desktop and phone Edge.",
-          "2026-12-10: Rendered result compared side-by-side with the live What If engine-overheating reference; evidence and SHA-256 hashes are in edge-quality-review.json and edge-keyboard-review.json.",
-          "2026-12-10: Cloudflare preview f7cec61a-3891-4d19-be50-ecf4cc60a24d passed the same Windows Edge desktop/phone state, keyboard, overflow, exception, motion and reduced-motion checks. Hosted screenshots were inspected; results are in edge-preview-review.json.",
-          "2026-12-10: Production deployment fc06ae2a-c5dd-47bc-9e62-d9e9a48164d5 passed the targeted Windows Edge desktop/phone review on the custom domain. Live screenshots were inspected against the What If reference; results are in edge-live-review.json."
-        ],
-        "source_commit": "0a5f69a330ade2a01c57d7e1dcee0be3dc507679",
-        "merged_commit": "a461ab0bf4cc4602648ea18933ea75b1dd337f13",
-        "preview_deployment": "f7cec61a-3891-4d19-be50-ecf4cc60a24d",
-        "production_deployment": "fc06ae2a-c5dd-47bc-9e62-d9e9a48164d5"
-      },
-      "open_findings": []
-    },
-    {
-      "id": 6,
-      "slug": "washing-machine",
-      "title": "How a Washing Machine Works",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 7,
-      "slug": "traction-elevator",
-      "title": "How an Elevator Works",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 8,
-      "slug": "lock-and-key",
-      "title": "How a Lock and Key Work",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 9,
-      "slug": "levers-and-pulleys",
-      "title": "How Levers and Pulleys Help Us Lift",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 10,
-      "slug": "jet-engine",
-      "title": "How a Jet Engine Produces Thrust",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 11,
-      "slug": "electricity-to-home",
-      "title": "How Electricity Reaches Your Home",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 12,
-      "slug": "battery-energy",
-      "title": "How a Battery Stores and Supplies Energy",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 13,
-      "slug": "solar-panels",
-      "title": "How Solar Panels Generate Electricity",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 14,
-      "slug": "wind-turbine",
-      "title": "How a Wind Turbine Generates Electricity",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 15,
-      "slug": "electric-motor",
-      "title": "How an Electric Motor Turns",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 16,
-      "slug": "electric-generator",
-      "title": "How a Generator Makes Electricity",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 17,
-      "slug": "household-circuit",
-      "title": "How a Household Circuit Works",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 18,
-      "slug": "breakers-and-gfcis",
-      "title": "How Circuit Breakers and GFCIs Protect People",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 19,
-      "slug": "led-light",
-      "title": "How LEDs Produce Light",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 20,
-      "slug": "ev-charging",
-      "title": "How an EV Charges",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 21,
-      "slug": "opening-an-app",
-      "title": "What Happens When You Open an App",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 22,
-      "slug": "internet-message",
-      "title": "How the Internet Delivers a Message",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 23,
-      "slug": "wifi-connection",
-      "title": "How Wi-Fi Connects Devices",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 24,
-      "slug": "browser-page",
-      "title": "How a Web Browser Loads a Page",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 25,
-      "slug": "gps-location",
-      "title": "How GPS Finds Your Location",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 26,
-      "slug": "touchscreen",
-      "title": "How a Touchscreen Detects Your Finger",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 27,
-      "slug": "digital-photo",
-      "title": "How a Digital Photo Becomes an Image",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 28,
-      "slug": "qr-information",
-      "title": "How QR Codes Store Information",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 29,
-      "slug": "file-compression",
-      "title": "How Files Get Compressed",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 30,
-      "slug": "ai-text-generation",
-      "title": "How an AI Language Model Generates Text",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 31,
-      "slug": "heart-circulation",
-      "title": "How Your Heart Circulates Blood",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 32,
-      "slug": "lung-gas-exchange",
-      "title": "How Your Lungs Exchange Gases",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 33,
-      "slug": "ear-hearing",
-      "title": "How Your Ear Hears Sound",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 34,
-      "slug": "eye-image",
-      "title": "How Your Eyes Form an Image",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 35,
-      "slug": "digestion",
-      "title": "How Digestion Breaks Down Food",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 36,
-      "slug": "muscles-and-joints",
-      "title": "How Muscles Move a Joint",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 37,
-      "slug": "kidney-filtration",
-      "title": "How Your Kidneys Filter Blood",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 38,
-      "slug": "body-temperature",
-      "title": "How Your Body Controls Temperature",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 39,
-      "slug": "reflex-arc",
-      "title": "How a Reflex Works",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 40,
-      "slug": "vaccines-and-memory",
-      "title": "How Vaccines Prepare the Immune System",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 41,
-      "slug": "tap-water",
-      "title": "Where Tap Water Comes From",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 42,
-      "slug": "wastewater",
-      "title": "What Happens After You Flush",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 43,
-      "slug": "grocery-supply-chain",
-      "title": "How a Grocery Store Gets Stocked",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 44,
-      "slug": "paycheck",
-      "title": "How a Paycheck Works",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 45,
-      "slug": "card-payment",
-      "title": "How a Card Payment Reaches a Business",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 46,
-      "slug": "package-delivery",
-      "title": "How a Package Reaches Your Door",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 47,
-      "slug": "traffic-signals",
-      "title": "How Traffic Signals Coordinate an Intersection",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 48,
-      "slug": "plant-growth",
-      "title": "How a Plant Turns Sunlight into Growth",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 49,
-      "slug": "clouds-and-rain",
-      "title": "How Clouds Form and Rain Falls",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 50,
-      "slug": "bridge-loads",
-      "title": "How a Bridge Carries Weight",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 51,
-      "slug": "lever-force-distance",
-      "title": "How a Lever Trades Force for Distance",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 52,
-      "slug": "screw-jack",
-      "title": "How a Screw Jack Lifts",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 53,
-      "slug": "ratchet-pawl",
-      "title": "How a Ratchet Holds Its Place",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 54,
-      "slug": "ball-bearing",
-      "title": "How Ball Bearings Support a Shaft",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 55,
-      "slug": "open-differential",
-      "title": "How an Open Differential Turns Corners",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 56,
-      "slug": "friction-clutch",
-      "title": "How a Clutch Connects Rotation",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 57,
-      "slug": "centrifugal-pump",
-      "title": "How a Centrifugal Pump Moves Water",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 58,
-      "slug": "check-valve",
-      "title": "How a Check Valve Prevents Backflow",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 59,
-      "slug": "zipper",
-      "title": "How a Zipper Joins Two Edges",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 60,
-      "slug": "sewing-lockstitch",
-      "title": "How a Sewing Machine Makes a Lockstitch",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 61,
-      "slug": "ac-transformer",
-      "title": "How a Transformer Changes AC Voltage",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 62,
-      "slug": "bridge-rectifier",
-      "title": "How a Bridge Rectifier Makes One-Way Current",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 63,
-      "slug": "capacitor-energy",
-      "title": "How a Capacitor Stores Energy",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 64,
-      "slug": "induction-cooking",
-      "title": "How Induction Cooking Heats a Pan",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 65,
-      "slug": "microwave-heating",
-      "title": "How a Microwave Oven Transfers Energy",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 66,
-      "slug": "heat-pump-heating",
-      "title": "How a Heat Pump Warms a Home",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 67,
-      "slug": "insulation-heat-flow",
-      "title": "How Insulation Slows Heat Flow",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 68,
-      "slug": "vacuum-flask",
-      "title": "How a Vacuum Flask Keeps Drinks Warm",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 69,
-      "slug": "loudspeaker",
-      "title": "How a Loudspeaker Makes Sound",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 70,
-      "slug": "dynamic-microphone",
-      "title": "How a Dynamic Microphone Detects Sound",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 71,
-      "slug": "binary-numbers",
-      "title": "How Binary Numbers Represent a Count",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 72,
-      "slug": "logic-gates",
-      "title": "How Logic Gates Combine Decisions",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 73,
-      "slug": "transistor-switch",
-      "title": "How a Transistor Acts as a Switch",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 74,
-      "slug": "cache-reuse",
-      "title": "How a Cache Reuses an Earlier Result",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 75,
-      "slug": "database-index",
-      "title": "How a Database Index Finds a Record",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 76,
-      "slug": "binary-search",
-      "title": "How Binary Search Narrows a List",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 77,
-      "slug": "public-key-encryption",
-      "title": "How Public-Key Encryption Separates Keys",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 78,
-      "slug": "password-hashing",
-      "title": "How Password Hashing Checks a Login",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 79,
-      "slug": "parity-bit",
-      "title": "How a Parity Bit Detects Some Errors",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 80,
-      "slug": "rgb-pixels",
-      "title": "How RGB Pixels Make a Color Image",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 81,
-      "slug": "insulin-feedback",
-      "title": "How Insulin Helps Regulate Blood Glucose",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 82,
-      "slug": "blood-clotting",
-      "title": "How Blood Forms a Clot",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 83,
-      "slug": "bone-repair",
-      "title": "How a Broken Bone Repairs",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 84,
-      "slug": "vestibular-balance",
-      "title": "How the Inner Ear Senses Motion",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 85,
-      "slug": "sense-of-smell",
-      "title": "How Smell Begins in the Nose",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 86,
-      "slug": "sense-of-taste",
-      "title": "How Taste Receptors Start a Signal",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 87,
-      "slug": "skin-barrier",
-      "title": "How Skin Forms a Living Barrier",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 88,
-      "slug": "bile-fat-digestion",
-      "title": "How Bile Helps Digest Fat",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 89,
-      "slug": "hemoglobin-oxygen",
-      "title": "How Hemoglobin Carries Oxygen",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 90,
-      "slug": "circadian-clock",
-      "title": "How Light Helps Set the Body Clock",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 91,
-      "slug": "earth-seasons",
-      "title": "How Earthâ€™s Tilt Creates Seasons",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 92,
-      "slug": "moon-phases",
-      "title": "How the Moonâ€™s Phases Change",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 93,
-      "slug": "solar-eclipse-shadow",
-      "title": "How a Solar Eclipse Casts a Shadow",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 94,
-      "slug": "tides",
-      "title": "How the Moon and Sun Drive Tides",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 95,
-      "slug": "river-meanders",
-      "title": "How River Meanders Move",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 96,
-      "slug": "groundwater-aquifer",
-      "title": "How Groundwater Moves Through an Aquifer",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 97,
-      "slug": "plate-boundaries",
-      "title": "How Tectonic Plates Meet",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 98,
-      "slug": "rock-cycle",
-      "title": "How Rocks Change Through the Rock Cycle",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 99,
-      "slug": "composting",
-      "title": "How Composting Recycles Organic Matter",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 100,
-      "slug": "flower-pollination",
-      "title": "How Pollination Begins Seed Formation",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 101,
-      "slug": "rack-pinion-steering",
-      "title": "How Rack-and-Pinion Steering Turns Wheels",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 102,
-      "slug": "cam-follower-valve",
-      "title": "How a Cam Opens a Valve",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 103,
-      "slug": "flywheel-energy",
-      "title": "How a Flywheel Stores Rotational Energy",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 104,
-      "slug": "belt-drive",
-      "title": "How a Belt Drive Transfers Rotation",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 105,
-      "slug": "worm-gear",
-      "title": "How a Worm Gear Reduces Speed",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 106,
-      "slug": "double-acting-cylinder",
-      "title": "How a Hydraulic Cylinder Extends and Retracts",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 107,
-      "slug": "pneumatic-cylinder",
-      "title": "How a Pneumatic Cylinder Uses Compressed Air",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 108,
-      "slug": "disc-brake-friction",
-      "title": "How a Disc Brake Turns Motion into Heat",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 109,
-      "slug": "spring-elastic-energy",
-      "title": "How a Spring Stores Elastic Energy",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 110,
-      "slug": "siphon-liquid",
-      "title": "How a Siphon Transfers Liquid",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 111,
-      "slug": "hydrogen-fuel-cell",
-      "title": "How a Fuel Cell Produces Electricity",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 112,
-      "slug": "water-electrolysis",
-      "title": "How Electrolysis Splits Water",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 113,
-      "slug": "regenerative-braking",
-      "title": "How Regenerative Braking Recovers Energy",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 114,
-      "slug": "solar-water-heating",
-      "title": "How a Solar Water Heater Collects Heat",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 115,
-      "slug": "district-heating",
-      "title": "How District Heating Shares Thermal Energy",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 116,
-      "slug": "ground-source-heat-pump",
-      "title": "How a Ground-Source Heat Pump Exchanges Heat",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 117,
-      "slug": "thermoelectric-cooling",
-      "title": "How a Thermoelectric Module Moves Heat",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 118,
-      "slug": "phase-change-storage",
-      "title": "How Phase-Change Material Stores Heat",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 119,
-      "slug": "hydroelectric-power",
-      "title": "How a Hydroelectric Plant Generates Power",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 120,
-      "slug": "power-inverter",
-      "title": "How an Inverter Makes Alternating Current",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 121,
-      "slug": "dns-resolution",
-      "title": "How DNS Resolves a Name",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 122,
-      "slug": "ip-routing",
-      "title": "How a Router Selects a Network Path",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 123,
-      "slug": "tcp-ordered-stream",
-      "title": "How TCP Reassembles an Ordered Stream",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 124,
-      "slug": "task-scheduling",
-      "title": "How an Operating System Schedules Tasks",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 125,
-      "slug": "virtual-memory",
-      "title": "How Virtual Memory Maps Addresses",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 126,
-      "slug": "database-transaction",
-      "title": "How a Database Transaction Commits",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 127,
-      "slug": "version-control-merge",
-      "title": "How Version Control Merges Changes",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 128,
-      "slug": "digital-signature",
-      "title": "How a Digital Signature Verifies a Message",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 129,
-      "slug": "huffman-coding",
-      "title": "How Huffman Coding Shortens Common Symbols",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 130,
-      "slug": "search-engine-index",
-      "title": "How a Search Engine Builds an Index",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 131,
-      "slug": "chemical-synapse",
-      "title": "How a Synapse Passes a Chemical Signal",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 132,
-      "slug": "action-potential",
-      "title": "How an Action Potential Travels",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 133,
-      "slug": "lymphatic-return",
-      "title": "How Lymph Returns Tissue Fluid",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 134,
-      "slug": "antibody-binding",
-      "title": "How Antibodies Bind Specific Targets",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 135,
-      "slug": "stretch-reflex",
-      "title": "How a Tendon Reflex Responds to Stretch",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 136,
-      "slug": "sweat-evaporation",
-      "title": "How Sweat Glands Support Evaporative Cooling",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 137,
-      "slug": "tooth-structure",
-      "title": "How a Tooth Detects Heat and Pressure",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 138,
-      "slug": "placental-exchange",
-      "title": "How a Placenta Exchanges Materials",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 139,
-      "slug": "dna-replication",
-      "title": "How DNA Replication Copies a Sequence",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 140,
-      "slug": "cellular-respiration",
-      "title": "How Cellular Respiration Transfers Energy",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 141,
-      "slug": "ocean-surface-currents",
-      "title": "How Ocean Surface Currents Circulate",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 142,
-      "slug": "coastal-upwelling",
-      "title": "How Upwelling Brings Deep Water Upward",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 143,
-      "slug": "sea-breeze",
-      "title": "How a Sea Breeze Forms",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 144,
-      "slug": "lightning-charge",
-      "title": "How Lightning Separates and Releases Charge",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 145,
-      "slug": "rainbow-optics",
-      "title": "How a Rainbow Separates Sunlight",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 146,
-      "slug": "glacier-flow",
-      "title": "How a Glacier Flows",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 147,
-      "slug": "river-delta",
-      "title": "How a River Delta Builds Land",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 148,
-      "slug": "food-web-energy",
-      "title": "How a Food Web Transfers Energy",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 149,
-      "slug": "nitrogen-cycle",
-      "title": "How Nitrogen Cycles Through Living Systems",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 150,
-      "slug": "coastal-erosion",
-      "title": "How Waves Reshape a Coast",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 151,
-      "slug": "differential-gears",
-      "title": "How a Differential Lets Wheels Turn at Different Speeds",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 152,
-      "slug": "torque-converter",
-      "title": "How a Torque Converter Transfers Rotation",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 153,
-      "slug": "continuously-variable-transmission",
-      "title": "How a CVT Changes Drive Ratio",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 154,
-      "slug": "universal-joint",
-      "title": "How a Universal Joint Transfers Rotation",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 155,
-      "slug": "lead-screw",
-      "title": "How a Lead Screw Converts Rotation to Travel",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 156,
-      "slug": "bicycle-derailleur",
-      "title": "How a Bicycle Derailleur Changes Gears",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 157,
-      "slug": "pressure-relief-valve",
-      "title": "How a Relief Valve Limits Pressure",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 158,
-      "slug": "wax-thermostat",
-      "title": "How a Thermostat Opens a Cooling Valve",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 159,
-      "slug": "shock-absorber",
-      "title": "How a Shock Absorber Damps Motion",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 160,
-      "slug": "planetary-gearset",
-      "title": "How a Planetary Gear Set Changes Ratios",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 161,
-      "slug": "transformer-voltage",
-      "title": "How a Transformer Changes AC Voltage",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 162,
-      "slug": "inductor-current",
-      "title": "How an Inductor Opposes Current Changes",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 163,
-      "slug": "capacitor-charge",
-      "title": "How a Capacitor Stores Charge",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 164,
-      "slug": "diode-junction",
-      "title": "How a Diode Directs Current",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 165,
-      "slug": "mosfet-switch",
-      "title": "How a MOSFET Switches a Load",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 166,
-      "slug": "photovoltaic-cell",
-      "title": "How a Photovoltaic Cell Produces Current",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 167,
-      "slug": "battery-cell-balancing",
-      "title": "How a Battery Management System Balances Cells",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 168,
-      "slug": "circuit-breaker-trip",
-      "title": "How a Circuit Breaker Trips",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 169,
-      "slug": "heat-exchanger",
-      "title": "How a Heat Exchanger Transfers Heat",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 170,
-      "slug": "synchronous-generator",
-      "title": "How a Synchronous Generator Produces AC",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 171,
-      "slug": "https-handshake",
-      "title": "How HTTPS Establishes an Encrypted Session",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 172,
-      "slug": "browser-rendering",
-      "title": "How a Browser Renders a Web Page",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 173,
-      "slug": "cache-hit-miss",
-      "title": "How a Cache Speeds Up a Request",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 174,
-      "slug": "load-balancer",
-      "title": "How a Load Balancer Routes Requests",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 175,
-      "slug": "error-correcting-code",
-      "title": "How Error-Correcting Codes Recover Bits",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 176,
-      "slug": "merkle-tree",
-      "title": "How a Merkle Tree Checks Data Integrity",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 177,
-      "slug": "qr-error-correction",
-      "title": "How a QR Code Survives Damage",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 178,
-      "slug": "cpu-pipeline",
-      "title": "How a Processor Pipeline Handles Instructions",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 179,
-      "slug": "flash-memory",
-      "title": "How a Solid-State Drive Stores Data",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 180,
-      "slug": "recommendation-ranking",
-      "title": "How a Recommendation System Ranks Items",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 181,
-      "slug": "intestinal-absorption",
-      "title": "How the Small Intestine Absorbs Nutrients",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 182,
-      "slug": "liver-nutrients",
-      "title": "How the Liver Processes Nutrients",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 183,
-      "slug": "insulin-glucose",
-      "title": "How Insulin Helps Cells Use Glucose",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 184,
-      "slug": "muscle-contraction",
-      "title": "How a Muscle Fiber Contracts",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 185,
-      "slug": "cochlear-frequency",
-      "title": "How the Cochlea Separates Sound Frequencies",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 186,
-      "slug": "skin-wound-healing",
-      "title": "How Skin Repairs a Small Cut",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 187,
-      "slug": "immune-memory",
-      "title": "How the Immune System Remembers an Infection",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 188,
-      "slug": "eye-accommodation",
-      "title": "How the Eye Focuses Near and Far",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 189,
-      "slug": "alveolar-gas-exchange",
-      "title": "How Breathing Exchanges Gases",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 190,
-      "slug": "diaphragm-breathing",
-      "title": "How the Diaphragm Changes Lung Volume",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 191,
-      "slug": "ocean-tides",
-      "title": "How Tides Rise and Fall",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 192,
-      "slug": "volcanic-eruption",
-      "title": "How a Volcano Erupts",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 193,
-      "slug": "seismic-waves",
-      "title": "How an Earthquake Sends Waves",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 194,
-      "slug": "soil-horizons",
-      "title": "How Soil Forms in Layers",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 195,
-      "slug": "sinkhole-formation",
-      "title": "How a Sinkhole Develops",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 196,
-      "slug": "coral-reef-growth",
-      "title": "How a Coral Reef Builds Structure",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 197,
-      "slug": "seed-germination",
-      "title": "How a Seed Germinates",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 198,
-      "slug": "mycorrhizal-network",
-      "title": "How Mycorrhizal Fungi Help Plants",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 199,
-      "slug": "tornado-formation",
-      "title": "How a Tornado Can Form",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    },
-    {
-      "id": 200,
-      "slug": "carbon-cycle",
-      "title": "How a Carbon Cycle Moves Matter",
-      "status": "pending_visual_rework",
-      "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
-      },
-      "open_findings": []
-    }
-  ]
-}
+YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éíßM8å:-jZ.¶›­–)Ş³W°¢'66†VÖ#¢À¢'WFFVB#¢###bÓ"Ó"À¢'&VfW&Væ6R#¢&‡GG3¢ò÷v†F–bæ7&vf÷&Fw&÷W†öÆF–æw2æ6öÒöVæv–æRÖ÷fW&†VG2ò"À¢&vFR#¢%&V6övæ—¦&ÆR6ö×öæVçG2Â7FFR×7V6–f–26W6RæBVffV7BÂÖVæ–ævgVÂÖ÷F–öâÂ†–W&&6‡’Â&W7öç6—fR66W76–&ÆR6öçG&öÇ2Â&VGV6VBÖÖ÷F–öâWV—fÆVçBÂ7GVÂ&VæFW"&Wf–WrÂFW7G2æB6öÖÖ—BöFWÆ÷–ÖVçBWf–FVæ6Râ"À¢&ÆW76öç2#¢°¢°¢&–B#¢À¢'6ÇVr#¢&f÷W"×7G&ö¶RÖVæv–æR"À¢'F—FÆR#¢$–ç6–FRf÷W"Õ7G&ö¶RVæv–æR"À¢'7FGW2#¢'76VE÷V&Æ—6†VB"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢°¢&Fö72÷f—7VÂ×&Wf–Wrö†—rÓÖFW6·F÷Óçær"À¢&Fö72÷f—7VÂ×&Wf–Wrö†—rÓÖFW6·F÷Ó"çær"À¢&Fö72÷f—7VÂ×&Wf–Wrö†—rÓ×†öæRÓçær"À¢&Fö72÷f—7VÂ×&Wf–Wrö†—rÓ×†öæRÓ2çær ¢ÒÀ¢'FW7G2#¢°¢&çÒFW7C¢#ó#"À¢'—F†öã2'V–ÆBç“¢#ÆW76öç2Â#b–æFW†VBvW2"À¢$6‡&öÖ—VÒFW6·F÷æB3“7‚&VGV6VBÖÖ÷F–öâ&VæFW"Â6öçG&öÇ2ÂæBÖöFVÂ6†V6·2&V6÷&FVB–âd•5TÂÕTÄ•E’ÔÄTDtU"æÖB ¢ÒÀ¢'6÷W&6Uö6öÖÖ—B#¢#fSFVFcƒfCC36V3“ƒfS#CV#6S&FSƒCB"À¢&ÖW&vVEö6öÖÖ—B#¢#3–S3†&#ƒ–6Ss66CS3sSVFc3C3†cV3ƒV"À¢'&Wf–WuöFWÆ÷–ÖVçB#¢##–33#ƒÓ“3&ÓC3cbÖ#SsÓCsf#&SVS#FB"À¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢#S3–6SS3"ÖC3RÓC6CbÖv3RÖ3–#cC3SsVb ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢"À¢'6ÇVr#¢&&–7–6ÆRÖvV'2"À¢'F—FÆR#¢$†÷r&–7–6ÆRvV'2v÷&²"À¢'7FGW2#¢'&Wf–Wu÷VÆ–f–VEöÖW&vU÷VæF–ær"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢°¢&Fö72÷f—7VÂ×&Wf–Wrö†—rÓ"ÖFW6·F÷Óçær"À¢&Fö72÷f—7VÂ×&Wf–Wrö†—rÓ"ÖFW6·F÷Ó"çær"À¢&Fö72÷f—7VÂ×&Wf–Wrö†—rÓ"×†öæRÓçær"À¢&Fö72÷f—7VÂ×&Wf–Wrö†—rÓ"×†öæRÓ"çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#ö†—rÓ"ÖFW6·F÷×7FFRÓ"çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#ö†—rÓ"×†öæR×7FFRÓ"çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#÷&Wf–WrÖ†—rÓ"ÖFW6·F÷×7FFRÓ"çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#÷&Wf–WrÖ†—rÓ"×†öæR×7FFRÓ"çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#÷v†F–bÖVæv–æR×&VfW&Væ6RÖFW6·F÷çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#÷v†F–bÖVæv–æR×&VfW&Væ6R×†öæRçær ¢ÒÀ¢'FW7G2#¢°¢&çÒFW7C¢#ó#"À¢'—F†öã2'V–ÆBç“¢#ÆW76öç2Â#b–æFW†VBvW2"À¢$6‡&öÖ—VÒFW6·F÷æB3“7‚&VGV6VBÖÖ÷F–öâ&VæFW"Â6öçG&öÇ2ÂæBÖöFVÂ6†V6·2&V6÷&FVB–âd•5TÂÕTÄ•E’ÔÄTDtU"æÖB"À¢###bÓ"Óv–æF÷w2VFvR&VæFW&VB&Wf–Wr&V6öæf—&ÖVB¦W&ò†öæR÷fW&fÆ÷ræBæò67&—Bö66W76–&–Æ—G’66âW'&÷'2Â'WBF†RVæ6†ævVBc9s3S†öæRf–Wt&÷‚ÆVfW2F†RFö÷F‚Ö6÷VçBÆ&VÇ2&VÆ÷rF†RVÆ—G’vFRâ"À¢###bÓ"Ó¢FVF–6FVBC9sCƒ†öæR6ö×÷6—F–öâ&VæFW&VB–âVFvRv—F‚&V6övæ—¦&ÆR&–7–6ÆRæB6W&FVB6†–ç&–ærö6ör6Æ÷6R×WÂw‚Fö÷F‚Ö6÷VçBÆ&VÇ2Â&F–òÂv†VVÂ×GW&âVffV7BÂF÷'VRG&FVöfbæBG&fVÂ&W7VÇBf÷"ÆÂF‡&VR7F—f—F–W2â"À¢###bÓ"Ó¢VFvRFW6·F÷5drF–ÖRGfæ6VBv†–ÆRÆ––æs²F†R3“7‚&VfW'2×&VGV6VBÖÖ÷F–öâ&VæFW"&VÖ–æVBW6VBâVçFW"öâF†Rfö7W6VBæW‡B7FW6öçG&öÂGfæ6VBF†R7FvR–â&÷F‚ÖöFW3²æò÷fW&fÆ÷rÂGWÆ–6FR”G2ÂVæÆ&VÆVB6öçG&öÇ2÷"¦f67&—BW†6WF–öç2vW&RFWFV7FVBâ"À¢###bÓ"Ó¢FW6·F÷æB†öæR&VæFW'2vW&Rf—7VÆÇ’–ç7V7FVBv–ç7BF†RÆ—fRv†B–bVæv–æRÖ÷fW&†VF–ær&VfW&Væ6Râ67&VVç6†÷B†6†W2æB6ö×ÆWFR7FFR÷WGWG2&R&V6÷&FVB–âVFvRÖ–C"×&Wf–Wræ§6öââ"À¢###bÓ"Ó¢6Æ÷VFfÆ&R&Wf–WrSƒ6#S–#2Öf#’ÓFVFbÖcFbÓvC–#SV#f"76VBF†R6ÖRVFvRFW6·F÷÷†öæR7FFRÂ¶W–&ö&BÂ÷fW&fÆ÷rÂW†6WF–öâÂÖ÷F–öâæB&VGV6VBÖÖ÷F–öâ6†V6·2âF†R†÷7FVB†öæRæBFW6·F÷&W7VÇG2vW&R–ç7V7FVC²Wf–FVæ6R—2&V6÷&FVB–âVFvR×&Wf–WrÖ–C"×&Wf–Wræ§6öââ ¢ÒÀ¢'6÷W&6Uö6öÖÖ—B#¢&#VcS33V6c#ƒvsCF6“ssƒ–F3FC3#sSv3vB"À¢&ÖW&vVEö6öÖÖ—B#¢#3–S3†&#ƒ–6Ss66CS3sSVFc3C3†cV3ƒV"À¢'&Wf–WuöFWÆ÷–ÖVçB#¢#Sƒ6#S–#2Öf#’ÓFVFbÖcFbÓvC–#SV#f""À¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢#S3–6SS3"ÖC3RÓC6CbÖv3RÖ3–#cC3SsVb ¢ÒÀ¢&÷Våöf–æF–æw2#¢°¢$ÖW&vRÂ&öGV7F–öâFWÆ÷–ÖVçBæB7W7FöÒÖFöÖ–âVFvR&Wf–Wr&R&WV—&VB&Vf÷&R76VE÷V&Æ—6†VBâ ¢Ğ¢ÒÀ¢°¢&–B#¢2À¢'6ÇVr#¢&‡–G&VÆ–2Ö'&¶W2"À¢'F—FÆR#¢$†÷r‡–G&VÆ–2'&¶W2v÷&²"À¢'7FGW2#¢'76VE÷V&Æ—6†VB"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢°¢&Fö72÷f—7VÂ×&Wf–Wrö‡–G&VÆ–2×†öæRÓçær"À¢&Fö72÷f—7VÂ×&Wf–Wrö‡–G&VÆ–2×†öæRÓçær"À¢&Fö72÷f—7VÂ×&Wf–Wrö‡–G&VÆ–2×†öæRÓ"çær"À¢&Fö72÷f—7VÂ×&Wf–Wrö‡–G&VÆ–2ÖFW6·F÷Ó"çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#ö†—rÓ2ÖFW6·F÷×7FFRÓ"çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#ö†—rÓ2×†öæR×7FFRÓ"çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#÷&Wf–WrÖ†—rÓ2ÖFW6·F÷×7FFRÓ"çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#÷&Wf–WrÖ†—rÓ2×†öæR×7FFRÓ"çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#öÆ—fRÖ†—rÓ2ÖFW6·F÷×7FFRÓ"çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#öÆ—fRÖ†—rÓ2×†öæR×7FFRÓ"çær ¢ÒÀ¢'FW7G2#¢°¢###bÓ"Ó“¢#&6VÆ–æRÖöFVÂFW7G276VBöâÆö6Â6æF–FFS²'V–ÆBvVæW&FVB#ÆW76öç2æB#bvW2â"À¢###bÓ"Ó“¢7W'&VçBÖÖ–âÖ&6VBF–w&ÒÖöGVÆR76VB7–çF‚6†V6²æBvVæW&FVBÆÂF‡&VR‡–G&VÆ–2f÷&6R7FFW2B&÷F‚C9sCƒ†öæRæBc9s3SFW6·F÷f–Ww÷'G3²V&Æ—6†VB&–7–6ÆR66VæR&VÖ–æVBVæ6†ævVBâ"À¢###bÓ"Ó“¢6—‚‡–G&VÆ–25dr7FFW2&VæFW&VBFòärv—F‚–æ·66S²†öæRC£æBFW6·F÷C£–ÆÇW7G&F–öç2–ç7V7FVBâ"À¢###bÓ"Ó“¢7FF–25dr&VæFW'26öÖÖ—GFVB2&Wf–Wr–ÖvW3²F†W6R&Ræ÷B'&÷w6W"67&VVç6†÷G2â"À¢###bÓ"Ó¢v–æF÷w2VFvR&VæFW&VBF†R–çFVw&FVB'V–ÇBvRBC9sæB3“<9s“â&Wf–Wr6öæf—&ÖVB&V6övæ—¦&ÆRÖ7FW"7–Æ–æFW"ÂÆ–æRÂ6Æ—W"ÂG2æBF—63²7FFR×7V6–f–2f÷&6R÷G&fVÂ÷WGWC²¦W&ò†öæR÷fW&fÆ÷s²æòGWÆ–6FR”G2ÂVæÆ&VÆVB6öçG&öÇ2÷"¦f67&—BW†6WF–öç2â"À¢###bÓ"Ó¢FW6·F÷5drF–ÖRGfæ6VBv†–ÆRÆ––æs²B3“7‚v—F‚&VfW'2×&VGV6VBÖÖ÷F–öâF†R5dr&VÖ–æVBW6VBâVçFW"öâF†Rfö7W6VBæW‡B7FW6öçG&öÂGfæ6VBg&öÒ'&¶R7—7FVÒFòÖ7FW"7–Æ–æFW"–âFW6·F÷æB†öæRVFvRâ"À¢###bÓ"Ó¢&VæFW&VB&W7VÇB6ö×&VB6–FRÖ'’×6–FRv—F‚F†RÆ—fRv†B–bVæv–æRÖ÷fW&†VF–ær&VfW&Væ6S²Wf–FVæ6RæB4„Ó#Sb†6†W2&R–âVFvR×VÆ—G’×&Wf–Wræ§6öâæBVFvRÖ¶W–&ö&B×&Wf–Wræ§6öââ"À¢###bÓ"Ó¢6Æ÷VFfÆ&R&Wf–Wrcv6V3cÓ3ƒ“ÓFC’Ö&SSÖV6cF63c#FB76VBF†R6ÖRv–æF÷w2VFvRFW6·F÷÷†öæR7FFRÂ¶W–&ö&BÂ÷fW&fÆ÷rÂW†6WF–öâÂÖ÷F–öâæB&VGV6VBÖÖ÷F–öâ6†V6·2â†÷7FVB67&VVç6†÷G2vW&R–ç7V7FVC²&W7VÇG2&R–âVFvR×&Wf–Wr×&Wf–Wræ§6öââ"À¢###bÓ"Ó¢&öGV7F–öâFWÆ÷–ÖVçBf3fS&Ö3VFBÓCv&2Ó–Sc"ÖC–S–CƒcFCR76VBF†RF&vWFVBv–æF÷w2VFvRFW6·F÷÷†öæR&Wf–WröâF†R7W7FöÒFöÖ–ââÆ—fR67&VVç6†÷G2vW&R–ç7V7FVBv–ç7BF†Rv†B–b&VfW&Væ6S²&W7VÇG2&R–âVFvRÖÆ—fR×&Wf–Wræ§6öââ ¢ÒÀ¢'6÷W&6Uö6öÖÖ—B#¢#Vcc–33FS&3SvCvSF6VS&S6F3Sscs’"À¢&ÖW&vVEö6öÖÖ—B#¢&Cc#&cF63Cc#cC†Vƒ“36VsV#FC33vc2"À¢'&Wf–WuöFWÆ÷–ÖVçB#¢&cv6V3cÓ3ƒ“ÓFC’Ö&SSÖV6cF63c#FB"À¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢&f3fS&Ö3VFBÓCv&2Ó–Sc"ÖC–S–CƒcFCR ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢BÀ¢'6ÇVr#¢'&Vg&–vW&F÷"Ö†VB"À¢'F—FÆR#¢$†÷r&Vg&–vW&F÷"Ö÷fW2†VB"À¢'7FGW2#¢'76VE÷V&Æ—6†VB"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢°¢&Fö72÷f—7VÂ×&Wf–Wrö6ööÆ–ærÓBÓçær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#ö†—rÓBÖFW6·F÷×7FFRÓçær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#ö†—rÓB×†öæR×7FFRÓçær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#÷&Wf–WrÖ†—rÓBÖFW6·F÷×7FFRÓçær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#÷&Wf–WrÖ†—rÓB×†öæR×7FFRÓçær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#öÆ—fRÖ†—rÓBÖFW6·F÷×7FFRÓçær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#öÆ—fRÖ†—rÓB×†öæR×7FFRÓçær ¢ÒÀ¢'FW7G2#¢°¢###bÓ"Ó“¢#Æö6ÂÖöFVÂFW7G276VBæB#ÆW76öç2ò#bvW2'V–ÇBâ"À¢###bÓ"Ó“¢7W'&VçBÖÖ–âÖ&6VBÖöGVÆR76VB7–çF‚æB&VæFW&VBÆÂ†öæRöFW6·F÷&Vg&–vW&F–öâ7FFW2v—F‚ÖF6†–ær†VBÖfÆ÷r÷"7F÷VB6F–öç2â"À¢###bÓ"Ó“¢†öæR5dw2&VæFW&VBv—F‚–æ·66S²'Vææ–ær&Vg&–vW&F÷"æB7F÷VB—"Ö6öæF—F–öæW"7FFW2–ç7V7FVBâ"À¢###bÓ"Ó“¢7FF–25dr&VæFW'26öÖÖ—GFVB2&Wf–Wr–ÖvW3²F†W6R&Ræ÷B'&÷w6W"67&VVç6†÷G2â"À¢###bÓ"Ó¢v–æF÷w2VFvR&VæFW&VBF†R–çFVw&FVB'V–ÇBvRBC9sæB3“<9s“â&Wf–Wr6öæf—&ÖVB&V6övæ—¦&ÆRWf÷&F÷"Â6öæFVç6W"Â6ö×&W76÷"ÂW‡ç6–öâFWf–6RæB†VB×G&ç6fW"&÷VæF&–W3²7FFR×7V6–f–2'Vææ–ær÷WGWC²¦W&ò†öæR÷fW&fÆ÷s²æòGWÆ–6FR”G2ÂVæÆ&VÆVB6öçG&öÇ2÷"¦f67&—BW†6WF–öç2â"À¢###bÓ"Ó¢FW6·F÷5drF–ÖRGfæ6VBv†–ÆRÆ––æs²B3“7‚v—F‚&VfW'2×&VGV6VBÖÖ÷F–öâF†R5dr&VÖ–æVBW6VBâVçFW"öâF†Rfö7W6VBæW‡B7FW6öçG&öÂGfæ6VBg&öÒ6Æ÷6VBÆö÷FòWf÷&F÷"–âFW6·F÷æB†öæRVFvRâ"À¢###bÓ"Ó¢&VæFW&VB&W7VÇB6ö×&VB6–FRÖ'’×6–FRv—F‚F†RÆ—fRv†B–bVæv–æRÖ÷fW&†VF–ær&VfW&Væ6S²Wf–FVæ6RæB4„Ó#Sb†6†W2&R–âVFvR×VÆ—G’×&Wf–Wræ§6öâæBVFvRÖ¶W–&ö&B×&Wf–Wræ§6öââ"À¢###bÓ"Ó¢6Æ÷VFfÆ&R&Wf–Wrcv6V3cÓ3ƒ“ÓFC’Ö&SSÖV6cF63c#FB76VBF†R6ÖRv–æF÷w2VFvRFW6·F÷÷†öæR7FFRÂ¶W–&ö&BÂ÷fW&fÆ÷rÂW†6WF–öâÂÖ÷F–öâæB&VGV6VBÖÖ÷F–öâ6†V6·2â†÷7FVB67&VVç6†÷G2vW&R–ç7V7FVC²&W7VÇG2&R–âVFvR×&Wf–Wr×&Wf–Wræ§6öââ"À¢###bÓ"Ó¢&öGV7F–öâFWÆ÷–ÖVçBf3fS&Ö3VFBÓCv&2Ó–Sc"ÖC–S–CƒcFCR76VBF†RF&vWFVBv–æF÷w2VFvRFW6·F÷÷†öæR&Wf–WröâF†R7W7FöÒFöÖ–ââÆ—fR67&VVç6†÷G2vW&R–ç7V7FVBv–ç7BF†Rv†B–b&VfW&Væ6S²&W7VÇG2&R–âVFvRÖÆ—fR×&Wf–Wræ§6öââ ¢ÒÀ¢'6÷W&6Uö6öÖÖ—B#¢#Vcc–33FS&3SvCvSF6VS&S6F3Sscs’"À¢&ÖW&vVEö6öÖÖ—B#¢&Cc#&cF63Cc#cC†Vƒ“36VsV#FC33vc2"À¢'&Wf–WuöFWÆ÷–ÖVçB#¢&cv6V3cÓ3ƒ“ÓFC’Ö&SSÖV6cF63c#FB"À¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢&f3fS&Ö3VFBÓCv&2Ó–Sc"ÖC–S–CƒcFCR ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢RÀ¢'6ÇVr#¢&—"Ö6öæF—F–öæW""À¢'F—FÆR#¢$†÷râ—"6öæF—F–öæW"v÷&·2"À¢'7FGW2#¢'76VE÷V&Æ—6†VB"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢°¢&Fö72÷f—7VÂ×&Wf–Wrö6ööÆ–ærÓRÓ"çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#ö†—rÓRÖFW6·F÷×7FFRÓ"çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#ö†—rÓR×†öæR×7FFRÓ"çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#÷&Wf–WrÖ†—rÓRÖFW6·F÷×7FFRÓ"çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#÷&Wf–WrÖ†—rÓR×†öæR×7FFRÓ"çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#öÆ—fRÖ†—rÓRÖFW6·F÷×7FFRÓ"çær"À¢&Fö72÷f—7VÂ×&Wf–Wr÷v–æF÷w2Ó##c#öÆ—fRÖ†—rÓR×†öæR×7FFRÓ"çær ¢ÒÀ¢'FW7G2#¢°¢###bÓ"Ó“¢#Æö6ÂÖöFVÂFW7G276VBæB#ÆW76öç2ò#bvW2'V–ÇBâ"À¢###bÓ"Ó“¢7W'&VçBÖÖ–âÖ&6VBÖöGVÆR76VB7–çF‚æB&VæFW&VBÆÂ†öæRöFW6·F÷&Vg&–vW&F–öâ7FFW2v—F‚ÖF6†–ær†VBÖfÆ÷r÷"7F÷VB6F–öç2â"À¢###bÓ"Ó“¢†öæR5dw2&VæFW&VBv—F‚–æ·66S²'Vææ–ær&Vg&–vW&F÷"æB7F÷VB—"Ö6öæF—F–öæW"7FFW2–ç7V7FVBâ"À¢###bÓ"Ó“¢7FF–25dr&VæFW'26öÖÖ—GFVB2&Wf–Wr–ÖvW3²F†W6R&Ræ÷B'&÷w6W"67&VVç6†÷G2â"À¢###bÓ"Ó¢v–æF÷w2VFvR&VæFW&VBF†R–çFVw&FVB'V–ÇBvRBC9sæB3“<9s“â&Wf–Wr6öæf—&ÖVB&V6övæ—¦&ÆR–æFö÷"Wf÷&F÷"Â÷WFFö÷"6öæFVç6W"Â6ö×&W76÷"ÂW‡ç6–öâFWf–6RæB—&fÆ÷rfã²7FFR×7V6–f–2F†W&Ö÷7FBFVÖæBæB7F÷VBÖ6—&7VÆF–öâ÷WGWC²¦W&ò†öæR÷fW&fÆ÷s²æòGWÆ–6FR”G2ÂVæÆ&VÆVB6öçG&öÇ2÷"¦f67&—BW†6WF–öç2â"À¢###bÓ"Ó¢FW6·F÷5drF–ÖRGfæ6VBv†–ÆRÆ––æs²B3“7‚v—F‚&VfW'2×&VGV6VBÖÖ÷F–öâF†R5dr&VÖ–æVBW6VBâVçFW"öâF†Rfö7W6VBæW‡B7FW6öçG&öÂGfæ6VBg&öÒGvò76W2FòFVÖæB–âFW6·F÷æB†öæRVFvRâ"À¢###bÓ"Ó¢&VæFW&VB&W7VÇB6ö×&VB6–FRÖ'’×6–FRv—F‚F†RÆ—fRv†B–bVæv–æRÖ÷fW&†VF–ær&VfW&Væ6S²Wf–FVæ6RæB4„Ó#Sb†6†W2&R–âVFvR×VÆ—G’×&Wf–Wræ§6öâæBVFvRÖ¶W–&ö&B×&Wf–Wræ§6öââ"À¢###bÓ"Ó¢6Æ÷VFfÆ&R&Wf–Wrcv6V3cÓ3ƒ“ÓFC’Ö&SSÖV6cF63c#FB76VBF†R6ÖRv–æF÷w2VFvRFW6·F÷÷†öæR7FFRÂ¶W–&ö&BÂ÷fW&fÆ÷rÂW†6WF–öâÂÖ÷F–öâæB&VGV6VBÖÖ÷F–öâ6†V6·2â†÷7FVB67&VVç6†÷G2vW&R–ç7V7FVC²&W7VÇG2&R–âVFvR×&Wf–Wr×&Wf–Wræ§6öââ"À¢###bÓ"Ó¢&öGV7F–öâFWÆ÷–ÖVçBf3fS&Ö3VFBÓCv&2Ó–Sc"ÖC–S–CƒcFCR76VBF†RF&vWFVBv–æF÷w2VFvRFW6·F÷÷†öæR&Wf–WröâF†R7W7FöÒFöÖ–ââÆ—fR67&VVç6†÷G2vW&R–ç7V7FVBv–ç7BF†Rv†B–b&VfW&Væ6S²&W7VÇG2&R–âVFvRÖÆ—fR×&Wf–Wræ§6öââ ¢ÒÀ¢'6÷W&6Uö6öÖÖ—B#¢#Vcc–33FS&3SvCvSF6VS&S6F3Sscs’"À¢&ÖW&vVEö6öÖÖ—B#¢&Cc#&cF63Cc#cC†Vƒ“36VsV#FC33vc2"À¢'&Wf–WuöFWÆ÷–ÖVçB#¢&cv6V3cÓ3ƒ“ÓFC’Ö&SSÖV6cF63c#FB"À¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢&f3fS&Ö3VFBÓCv&2Ó–Sc"ÖC–S–CƒcFCR ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢bÀ¢'6ÇVr#¢'v6†–ærÖÖ6†–æR"À¢'F—FÆR#¢$†÷rv6†–ærÖ6†–æRv÷&·2"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢rÀ¢'6ÇVr#¢'G&7F–öâÖVÆWfF÷""À¢'F—FÆR#¢$†÷râVÆWfF÷"v÷&·2"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢‚À¢'6ÇVr#¢&Æö6²ÖæBÖ¶W’"À¢'F—FÆR#¢$†÷rÆö6²æB¶W’v÷&²"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢’À¢'6ÇVr#¢&ÆWfW'2ÖæB×VÆÆW—2"À¢'F—FÆR#¢$†÷rÆWfW'2æBVÆÆW—2†VÇW2Æ–gB"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢À¢'6ÇVr#¢&¦WBÖVæv–æR"À¢'F—FÆR#¢$†÷r¦WBVæv–æR&öGV6W2F‡'W7B"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢À¢'6ÇVr#¢&VÆV7G&–6—G’×FòÖ†öÖR"À¢'F—FÆR#¢$†÷rVÆV7G&–6—G’&V6†W2–÷W"†öÖR"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢"À¢'6ÇVr#¢&&GFW'’ÖVæW&w’"À¢'F—FÆR#¢$†÷r&GFW'’7F÷&W2æB7WÆ–W2VæW&w’"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢2À¢'6ÇVr#¢'6öÆ"×æVÇ2"À¢'F—FÆR#¢$†÷r6öÆ"æVÇ2vVæW&FRVÆV7G&–6—G’"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢BÀ¢'6ÇVr#¢'v–æB×GW&&–æR"À¢'F—FÆR#¢$†÷rv–æBGW&&–æRvVæW&FW2VÆV7G&–6—G’"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢RÀ¢'6ÇVr#¢&VÆV7G&–2ÖÖ÷F÷""À¢'F—FÆR#¢$†÷râVÆV7G&–2Ö÷F÷"GW&ç2"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢bÀ¢'6ÇVr#¢&VÆV7G&–2ÖvVæW&F÷""À¢'F—FÆR#¢$†÷rvVæW&F÷"Ö¶W2VÆV7G&–6—G’"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢rÀ¢'6ÇVr#¢&†÷W6V†öÆBÖ6—&7V—B"À¢'F—FÆR#¢$†÷r†÷W6V†öÆB6—&7V—Bv÷&·2"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢‚À¢'6ÇVr#¢&'&V¶W'2ÖæBÖvf6—2"À¢'F—FÆR#¢$†÷r6—&7V—B'&V¶W'2æBtd4—2&÷FV7BV÷ÆR"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢’À¢'6ÇVr#¢&ÆVBÖÆ–v‡B"À¢'F—FÆR#¢$†÷rÄTG2&öGV6RÆ–v‡B"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢#À¢'6ÇVr#¢&WbÖ6†&v–ær"À¢'F—FÆR#¢$†÷râUb6†&vW2"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢#À¢'6ÇVr#¢&÷Væ–ærÖâÖ"À¢'F—FÆR#¢%v†B†Vç2v†Vâ–÷R÷Vââ"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢#"À¢'6ÇVr#¢&–çFW&æWBÖÖW76vR"À¢'F—FÆR#¢$†÷rF†R–çFW&æWBFVÆ—fW'2ÖW76vR"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢#2À¢'6ÇVr#¢'v–f’Ö6öææV7F–öâ"À¢'F—FÆR#¢$†÷rv’Ôf’6öææV7G2FWf–6W2"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢#BÀ¢'6ÇVr#¢&'&÷w6W"×vR"À¢'F—FÆR#¢$†÷rvV"'&÷w6W"ÆöG2vR"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢#RÀ¢'6ÇVr#¢&w2ÖÆö6F–öâ"À¢'F—FÆR#¢$†÷ru2f–æG2–÷W"Æö6F–öâ"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢#bÀ¢'6ÇVr#¢'F÷V6‡67&VVâ"À¢'F—FÆR#¢$†÷rF÷V6‡67&VVâFWFV7G2–÷W"f–ævW""À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢#rÀ¢'6ÇVr#¢&F–v—FÂ×†÷Fò"À¢'F—FÆR#¢$†÷rF–v—FÂ†÷Fò&V6öÖW2â–ÖvR"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢#‚À¢'6ÇVr#¢'"Ö–æf÷&ÖF–öâ"À¢'F—FÆR#¢$†÷r"6öFW27F÷&R–æf÷&ÖF–öâ"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢#’À¢'6ÇVr#¢&f–ÆRÖ6ö×&W76–öâ"À¢'F—FÆR#¢$†÷rf–ÆW2vWB6ö×&W76VB"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢3À¢'6ÇVr#¢&’×FW‡BÖvVæW&F–öâ"À¢'F—FÆR#¢$†÷râ’ÆæwVvRÖöFVÂvVæW&FW2FW‡B"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢3À¢'6ÇVr#¢&†V'BÖ6—&7VÆF–öâ"À¢'F—FÆR#¢$†÷r–÷W"†V'B6—&7VÆFW2&ÆööB"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢3"À¢'6ÇVr#¢&ÇVærÖv2ÖW†6†ævR"À¢'F—FÆR#¢$†÷r–÷W"ÇVæw2W†6†ævRv6W2"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢32À¢'6ÇVr#¢&V"Ö†V&–ær"À¢'F—FÆR#¢$†÷r–÷W"V"†V'26÷VæB"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢3BÀ¢'6ÇVr#¢&W–RÖ–ÖvR"À¢'F—FÆR#¢$†÷r–÷W"W–W2f÷&Òâ–ÖvR"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢3RÀ¢'6ÇVr#¢&F–vW7F–öâ"À¢'F—FÆR#¢$†÷rF–vW7F–öâ'&V·2F÷vâfööB"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢3bÀ¢'6ÇVr#¢&×W66ÆW2ÖæBÖ¦ö–çG2"À¢'F—FÆR#¢$†÷r×W66ÆW2Ö÷fR¦ö–çB"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢3rÀ¢'6ÇVr#¢&¶–FæW’Öf–ÇG&F–öâ"À¢'F—FÆR#¢$†÷r–÷W"¶–FæW—2f–ÇFW"&ÆööB"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢3‚À¢'6ÇVr#¢&&öG’×FV×W&GW&R"À¢'F—FÆR#¢$†÷r–÷W"&öG’6öçG&öÇ2FV×W&GW&R"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢3’À¢'6ÇVr#¢'&VfÆW‚Ö&2"À¢'F—FÆR#¢$†÷r&VfÆW‚v÷&·2"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢CÀ¢'6ÇVr#¢'f66–æW2ÖæBÖÖVÖ÷'’"À¢'F—FÆR#¢$†÷rf66–æW2&W&RF†R–Ö×VæR7—7FVÒ"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢CÀ¢'6ÇVr#¢'F×vFW""À¢'F—FÆR#¢%v†W&RFvFW"6öÖW2g&öÒ"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢C"À¢'6ÇVr#¢'v7FWvFW""À¢'F—FÆR#¢%v†B†Vç2gFW"–÷RfÇW6‚"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢C2À¢'6ÇVr#¢&w&ö6W'’×7WÇ’Ö6†–â"À¢'F—FÆR#¢$†÷rw&ö6W'’7F÷&RvWG27Fö6¶VB"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢CBÀ¢'6ÇVr#¢'–6†V6²"À¢'F—FÆR#¢$†÷r–6†V6²v÷&·2"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢CRÀ¢'6ÇVr#¢&6&B×–ÖVçB"À¢'F—FÆR#¢$†÷r6&B–ÖVçB&V6†W2'W6–æW72"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢CbÀ¢'6ÇVr#¢'6¶vRÖFVÆ—fW'’"À¢'F—FÆR#¢$†÷r6¶vR&V6†W2–÷W"Fö÷""À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢CrÀ¢'6ÇVr#¢'G&ff–2×6–væÇ2"À¢'F—FÆR#¢$†÷rG&ff–26–væÇ26ö÷&F–æFRâ–çFW'6V7F–öâ"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢C‚À¢'6ÇVr#¢'ÆçBÖw&÷wF‚"À¢'F—FÆR#¢$†÷rÆçBGW&ç27VæÆ–v‡B–çFòw&÷wF‚"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢C’À¢'6ÇVr#¢&6Æ÷VG2ÖæB×&–â"À¢'F—FÆR#¢$†÷r6Æ÷VG2f÷&ÒæB&–âfÆÇ2"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢SÀ¢'6ÇVr#¢&'&–FvRÖÆöG2"À¢'F—FÆR#¢$†÷r'&–FvR6'&–W2vV–v‡B"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢SÀ¢'6ÇVr#¢&ÆWfW"Öf÷&6RÖF—7Fæ6R"À¢'F—FÆR#¢$†÷rÆWfW"G&FW2f÷&6Rf÷"F—7Fæ6R"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢S"À¢'6ÇVr#¢'67&WrÖ¦6²"À¢'F—FÆR#¢$†÷r67&Wr¦6²Æ–gG2"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢S2À¢'6ÇVr#¢'&F6†WB×vÂ"À¢'F—FÆR#¢$†÷r&F6†WB†öÆG2—G2Æ6R"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢SBÀ¢'6ÇVr#¢&&ÆÂÖ&V&–ær"À¢'F—FÆR#¢$†÷r&ÆÂ&V&–æw27W÷'B6†gB"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢SRÀ¢'6ÇVr#¢&÷VâÖF–ffW&VçF–Â"À¢'F—FÆR#¢$†÷râ÷VâF–ffW&VçF–ÂGW&ç26÷&æW'2"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢SbÀ¢'6ÇVr#¢&g&–7F–öâÖ6ÇWF6‚"À¢'F—FÆR#¢$†÷r6ÇWF6‚6öææV7G2&÷FF–öâ"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢SrÀ¢'6ÇVr#¢&6VçG&–gVvÂ×V×"À¢'F—FÆR#¢$†÷r6VçG&–gVvÂV×Ö÷fW2vFW""À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢S‚À¢'6ÇVr#¢&6†V6²×fÇfR"À¢'F—FÆR#¢$†÷r6†V6²fÇfR&WfVçG2&6¶fÆ÷r"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢S’À¢'6ÇVr#¢'¦—W""À¢'F—FÆR#¢$†÷r¦—W"¦ö–ç2GvòVFvW2"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢cÀ¢'6ÇVr#¢'6Wv–ærÖÆö6·7F—F6‚"À¢'F—FÆR#¢$†÷r6Wv–ærÖ6†–æRÖ¶W2Æö6·7F—F6‚"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢cÀ¢'6ÇVr#¢&2×G&ç6f÷&ÖW""À¢'F—FÆR#¢$†÷rG&ç6f÷&ÖW"6†ævW22föÇFvR"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢c"À¢'6ÇVr#¢&'&–FvR×&V7F–f–W""À¢'F—FÆR#¢$†÷r'&–FvR&V7F–f–W"Ö¶W2öæRÕv’7W'&VçB"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢c2À¢'6ÇVr#¢&66—F÷"ÖVæW&w’"À¢'F—FÆR#¢$†÷r66—F÷"7F÷&W2VæW&w’"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢cBÀ¢'6ÇVr#¢&–æGV7F–öâÖ6öö¶–ær"À¢'F—FÆR#¢$†÷r–æGV7F–öâ6öö¶–ær†VG2â"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢cRÀ¢'6ÇVr#¢&Ö–7&÷vfRÖ†VF–ær"À¢'F—FÆR#¢$†÷rÖ–7&÷vfR÷fVâG&ç6fW'2VæW&w’"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢cbÀ¢'6ÇVr#¢&†VB×V×Ö†VF–ær"À¢'F—FÆR#¢$†÷r†VBV×v&×2†öÖR"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢crÀ¢'6ÇVr#¢&–ç7VÆF–öâÖ†VBÖfÆ÷r"À¢'F—FÆR#¢$†÷r–ç7VÆF–öâ6Æ÷w2†VBfÆ÷r"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢c‚À¢'6ÇVr#¢'f7WVÒÖfÆ6²"À¢'F—FÆR#¢$†÷rf7WVÒfÆ6²¶VW2G&–æ·2v&Ò"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢c’À¢'6ÇVr#¢&Æ÷VG7V¶W""À¢'F—FÆR#¢$†÷rÆ÷VG7V¶W"Ö¶W26÷VæB"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢sÀ¢'6ÇVr#¢&G–æÖ–2ÖÖ–7&÷†öæR"À¢'F—FÆR#¢$†÷rG–æÖ–2Ö–7&÷†öæRFWFV7G26÷VæB"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢sÀ¢'6ÇVr#¢&&–æ'’ÖçVÖ&W'2"À¢'F—FÆR#¢$†÷r&–æ'’çVÖ&W'2&W&W6VçB6÷VçB"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢s"À¢'6ÇVr#¢&Æöv–2ÖvFW2"À¢'F—FÆR#¢$†÷rÆöv–2vFW26öÖ&–æRFV6—6–öç2"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢s2À¢'6ÇVr#¢'G&ç6—7F÷"×7v—F6‚"À¢'F—FÆR#¢$†÷rG&ç6—7F÷"7G227v—F6‚"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢sBÀ¢'6ÇVr#¢&66†R×&WW6R"À¢'F—FÆR#¢$†÷r66†R&WW6W2âV&Æ–W"&W7VÇB"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢sRÀ¢'6ÇVr#¢&FF&6RÖ–æFW‚"À¢'F—FÆR#¢$†÷rFF&6R–æFW‚f–æG2&V6÷&B"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢sbÀ¢'6ÇVr#¢&&–æ'’×6V&6‚"À¢'F—FÆR#¢$†÷r&–æ'’6V&6‚æ'&÷w2Æ—7B"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢srÀ¢'6ÇVr#¢'V&Æ–2Ö¶W’ÖVæ7'—F–öâ"À¢'F—FÆR#¢$†÷rV&Æ–2Ô¶W’Væ7'—F–öâ6W&FW2¶W—2"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢s‚À¢'6ÇVr#¢'77v÷&BÖ†6†–ær"À¢'F—FÆR#¢$†÷r77v÷&B†6†–ær6†V6·2Æöv–â"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢s’À¢'6ÇVr#¢'&—G’Ö&—B"À¢'F—FÆR#¢$†÷r&—G’&—BFWFV7G26öÖRW'&÷'2"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢ƒÀ¢'6ÇVr#¢'&v"×—†VÇ2"À¢'F—FÆR#¢$†÷r$t"—†VÇ2Ö¶R6öÆ÷"–ÖvR"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢ƒÀ¢'6ÇVr#¢&–ç7VÆ–âÖfVVF&6²"À¢'F—FÆR#¢$†÷r–ç7VÆ–â†VÇ2&VwVÆFR&ÆööBvÇV6÷6R"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢ƒ"À¢'6ÇVr#¢&&ÆööBÖ6Æ÷GF–ær"À¢'F—FÆR#¢$†÷r&ÆööBf÷&×26Æ÷B"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢ƒ2À¢'6ÇVr#¢&&öæR×&W—""À¢'F—FÆR#¢$†÷r'&ö¶Vâ&öæR&W—'2"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢ƒBÀ¢'6ÇVr#¢'fW7F–'VÆ"Ö&Ææ6R"À¢'F—FÆR#¢$†÷rF†R–ææW"V"6Vç6W2Ö÷F–öâ"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢ƒRÀ¢'6ÇVr#¢'6Vç6RÖöb×6ÖVÆÂ"À¢'F—FÆR#¢$†÷r6ÖVÆÂ&Vv–ç2–âF†Ræ÷6R"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢ƒbÀ¢'6ÇVr#¢'6Vç6RÖöb×F7FR"À¢'F—FÆR#¢$†÷rF7FR&V6WF÷'27F'B6–væÂ"À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢'6÷W&6Uö6öÖÖ—B#¢çVÆÂÀ¢&ÖW&vVEö6öÖÖ—B#¢çVÆÂÀ¢'&Wf–WuöFWÆ÷–ÖVçB#¢çVÆÂÀ¢'&öGV7F–öåöFWÆ÷–ÖVçB#¢çVÆÀ¢ÒÀ¢&÷Våöf–æF–æw2#¢µĞ¢ÒÀ¢°¢&–B#¢ƒrÀ¢'6ÇVr#¢'6¶–âÖ&'&–W""À¢'F—FÆR#¢$†÷r6¶–âf÷&×2Æ—f–ær&'&–W""À¢'7FGW2#¢'VæF–æu÷f—7VÅ÷&Wv÷&²"À¢&Wf–FVæ6R#¢°¢'67&VVç6†÷G2#¢µÒÀ¢'FW7G2#¢µÒÀ¢9¶‰ËkºwµçHKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆˆœÛYÈˆ˜š[KY˜]YYÙ\İ[Ûˆ‹ˆ]Hˆ’İÈš[H[ÈYÙ\İ˜]‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆKˆœÛYÈˆš[[ÙÛØš[‹[ŞYÙ[ˆ‹ˆ]Hˆ’İÈ[[ÙÛØš[ˆØ\œšY\ÈŞYÙ[ˆ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLˆœÛYÈˆ˜Ú\˜ØYX[‹XÛØÚÈ‹ˆ]Hˆ’İÈYÚ[ÈÙ]H›ÙHÛØÚÈ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLKˆœÛYÈˆ™X\\ÙX\ÛÛœÈ‹ˆ]Hˆ’İÈX\8 &\È[Ü™X]\ÈÙX\ÛÛœÈ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆL‹ˆœÛYÈˆ›[ÛÛ‹\\Ù\È‹ˆ]Hˆ’İÈH[ÛÛ¸ &\È\Ù\ÈÚ[™ÙH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLËˆœÛYÈˆœÛÛ\‹YXÛ\ÙK\ÚYİÈ‹ˆ]Hˆ’İÈHÛÛ\ˆXÛ\ÙHØ\İÈHÚYİÈ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMˆœÛYÈˆY\È‹ˆ]Hˆ’İÈH[ÛÛˆ[™İ[ˆš]™HY\È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMKˆœÛYÈˆœš]™\‹[YX[™\œÈ‹ˆ]Hˆ’İÈš]™\ˆYX[™\œÈ[İ™H‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆM‹ˆœÛYÈˆ™Ü›İ[™Ø]\‹X\]ZY™\ˆ‹ˆ]Hˆ’İÈÜ›İ[™Ø]\ˆ[İ™\È›İYÚ[ˆ\]ZY™\ˆ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMËˆœÛYÈˆœ]KX›İ[™\šY\È‹ˆ]Hˆ’İÈXİÛšXÈ]\ÈYY]‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNˆœÛYÈˆœ›ØÚËXŞXÛH‹ˆ]Hˆ’İÈ›ØÚÜÈÚ[™ÙH›İYÚH›ØÚÈŞXÛH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNKˆœÛYÈˆ˜ÛÛ\Üİ[™È‹ˆ]Hˆ’İÈÛÛ\Üİ[™È™XŞXÛ\ÈÜ™Ø[šXÈX]\ˆ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLˆœÛYÈˆ™›İÙ\‹\Û[˜][Ûˆ‹ˆ]Hˆ’İÈÛ[˜][Ûˆ™YÚ[œÈÙYY›Ü›X][Ûˆ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLKˆœÛYÈˆœ˜XÚË\[š[Û‹\İY\š[™È‹ˆ]Hˆ’İÈ˜XÚËX[™T[š[ÛˆİY\š[™È\›œÈÚY[È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆL‹ˆœÛYÈˆ˜Ø[KY›ÛİÙ\‹]˜[™H‹ˆ]Hˆ’İÈHØ[HÜ[œÈH˜[™H‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLËˆœÛYÈˆ™›]ÚY[Y[™\™ŞH‹ˆ]Hˆ’İÈH›]ÚY[İÜ™\È›İ][Û˜[[™\™ŞH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLˆœÛYÈˆ˜™[Yš]™H‹ˆ]Hˆ’İÈH™[š]™H˜[œÙ™\œÈ›İ][Ûˆ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLKˆœÛYÈˆÛÜ›KYÙX\ˆ‹ˆ]Hˆ’İÈHÛÜ›HÙX\ˆ™YXÙ\ÈÜYY‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆL‹ˆœÛYÈˆ™İX›KXXİ[™ËXŞ[[™\ˆ‹ˆ]Hˆ’İÈHY˜][XÈŞ[[™\ˆ^[™È[™™]˜XİÈ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLËˆœÛYÈˆœ™][X]XËXŞ[[™\ˆ‹ˆ]Hˆ’İÈH™][X]XÈŞ[[™\ˆ\Ù\ÈÛÛ\™\ÜÙYZ\ˆ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLˆœÛYÈˆ™\ØËXœ˜ZÙKYœšXİ[Ûˆ‹ˆ]Hˆ’İÈH\ØÈœ˜ZÙH\›œÈ[İ[Ûˆ[ÈX]‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLKˆœÛYÈˆœÜš[™ËY[\İXËY[™\™ŞH‹ˆ]Hˆ’İÈHÜš[™ÈİÜ™\È[\İXÈ[™\™ŞH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLLˆœÛYÈˆœÚ\Û‹[\]ZY‹ˆ]Hˆ’İÈHÚ\Ûˆ˜[œÙ™\œÈ\]ZY‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLLKˆœÛYÈˆšY›ÙÙ[‹YY[XÙ[‹ˆ]Hˆ’İÈHY[Ù[›ÙXÙ\È[XİšXÚ]H‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLL‹ˆœÛYÈˆØ]\‹Y[Xİ›Û\Ú\È‹ˆ]Hˆ’İÈ[Xİ›Û\Ú\ÈÜ]ÈØ]\ˆ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLLËˆœÛYÈˆœ™YÙ[™\˜]]™KXœ˜ZÚ[™È‹ˆ]Hˆ’İÈ™YÙ[™\˜]]™Hœ˜ZÚ[™È™XÛİ™\œÈ[™\™ŞH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLMˆœÛYÈˆœÛÛ\‹]Ø]\‹ZX][™È‹ˆ]Hˆ’İÈHÛÛ\ˆØ]\ˆX]\ˆÛÛXİÈX]‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLMKˆœÛYÈˆ™\İšXİZX][™È‹ˆ]Hˆ’İÈ\İšXİX][™ÈÚ\™\È\›X[[™\™ŞH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLM‹ˆœÛYÈˆ™Ü›İ[™\Ûİ\˜ÙKZX]\[\‹ˆ]Hˆ’İÈHÜ›İ[™TÛİ\˜ÙHX][\^Ú[™Ù\ÈX]‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLMËˆœÛYÈˆ\›[Ù[XİšXËXÛÛÛ[™È‹ˆ]Hˆ’İÈH\›[Ù[XİšXÈ[Ù[H[İ™\ÈX]‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLNˆœÛYÈˆœ\ÙKXÚ[™ÙK\İÜ˜YÙH‹ˆ]Hˆ’İÈ\ÙKPÚ[™ÙHX]\šX[İÜ™\ÈX]‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLNKˆœÛYÈˆšY›Ù[XİšXË\İÙ\ˆ‹ˆ]Hˆ’İÈHY›Ù[XİšXÈ[Ù[™\˜]\ÈİÙ\ˆ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLŒˆœÛYÈˆœİÙ\‹Z[™\\ˆ‹ˆ]Hˆ’İÈ[ˆ[™\\ˆXZÙ\È[\›˜][™Èİ\œ™[‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLŒKˆœÛYÈˆ™œË\™\ÛÛ][Ûˆ‹ˆ]Hˆ’İÈ”È™\ÛÛ™\ÈH˜[YH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLŒ‹ˆœÛYÈˆš\\›İ][™È‹ˆ]Hˆ’İÈH›İ]\ˆÙ[XİÈH™]ÛÜšÈ]‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLŒËˆœÛYÈˆÜ[Ü™\™Y\İ™X[H‹ˆ]Hˆ’İÈÔ™X\ÜÙ[X›\È[ˆÜ™\™Yİ™X[H‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLˆœÛYÈˆ\ÚË\ØÚY[[™È‹ˆ]Hˆ’İÈ[ˆÜ\˜][™ÈŞ\İ[HØÚY[\È\ÚÜÈ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLKˆœÛYÈˆš\X[[Y[[ÜH‹ˆ]Hˆ’İÈš\X[Y[[ÜHX\ÈY™\ÜÙ\È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆL‹ˆœÛYÈˆ™]X˜\ÙK]˜[œØXİ[Ûˆ‹ˆ]Hˆ’İÈH]X˜\ÙH˜[œØXİ[ÛˆÛÛ[Z]È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLËˆœÛYÈˆ™\œÚ[Û‹XÛÛ›Û[Y\™ÙH‹ˆ]Hˆ’İÈ™\œÚ[ÛˆÛÛ›ÛY\™Ù\ÈÚ[™Ù\È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLˆœÛYÈˆ™YÚ][\ÚYÛ˜]\™H‹ˆ]Hˆ’İÈHYÚ][ÚYÛ˜]\™H™\šYšY\ÈHY\ÜØYÙH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLKˆœÛYÈˆšY™›X[‹XÛÙ[™È‹ˆ]Hˆ’İÈY™›X[ˆÛÙ[™ÈÚÜ[œÈÛÛ[[ÛˆŞ[X›ÛÈ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLÌˆœÛYÈˆœÙX\˜ÚY[™Ú[™KZ[™^‹ˆ]Hˆ’İÈHÙX\˜Ú[™Ú[™HZ[È[ˆ[™^‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLÌKˆœÛYÈˆ˜Ú[ZXØ[\Ş[˜\ÙH‹ˆ]Hˆ’İÈHŞ[˜\ÙH\ÜÙ\ÈHÚ[ZXØ[ÚYÛ˜[‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLÌ‹ˆœÛYÈˆ˜Xİ[Û‹\İ[X[‹ˆ]Hˆ’İÈ[ˆXİ[Ûˆİ[X[˜]™[È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLÌËˆœÛYÈˆ›[\]XË\™]\›ˆ‹ˆ]Hˆ’İÈ[\™]\›œÈ\ÜİYH›ZY‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLÍˆœÛYÈˆ˜[X›ÙKXš[™[™È‹ˆ]Hˆ’İÈ[X›ÙY\Èš[™ÜXÚYšXÈ\™Ù]È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLÍKˆœÛYÈˆœİ™]Ú\™Y›^‹ˆ]Hˆ’İÈH[™Ûˆ™Y›^™\ÜÛ™ÈÈİ™]Ú‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLÍ‹ˆœÛYÈˆœİÙX]Y]˜\Ü˜][Ûˆ‹ˆ]Hˆ’İÈİÙX]Û[™Èİ\Ü]˜\Ü˜]]™HÛÛÛ[™È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLÍËˆœÛYÈˆÛİ\İXİ\™H‹ˆ]Hˆ’İÈHÛİ]XİÈX][™™\Üİ\™H‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLÎˆœÛYÈˆœXÙ[[Y^Ú[™ÙH‹ˆ]Hˆ’İÈHXÙ[H^Ú[™Ù\ÈX]\šX[È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆLÎKˆœÛYÈˆ™˜K\™\XØ][Ûˆ‹ˆ]Hˆ’İÈH™\XØ][ÛˆÛÜY\ÈHÙ\]Y[˜ÙH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMˆœÛYÈˆ˜Ù[[\‹\™\Ü\˜][Ûˆ‹ˆ]Hˆ’İÈÙ[[\ˆ™\Ü\˜][Ûˆ˜[œÙ™\œÈ[™\™ŞH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMKˆœÛYÈˆ›ØÙX[‹\İ\™˜XÙKXİ\œ™[È‹ˆ]Hˆ’İÈØÙX[ˆİ\™˜XÙHİ\œ™[ÈÚ\˜İ[]H‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆM‹ˆœÛYÈˆ˜ÛØ\İ[]\Ù[[™È‹ˆ]Hˆ’İÈ\Ù[[™Èœš[™ÜÈY\Ø]\ˆ\Ø\™‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMËˆœÛYÈˆœÙXKXœ™Y^™H‹ˆ]Hˆ’İÈHÙXHœ™Y^™H›Ü›\È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMˆœÛYÈˆ›YÚš[™ËXÚ\™ÙH‹ˆ]Hˆ’İÈYÚš[™ÈÙ\\˜]\È[™™[X\Ù\ÈÚ\™ÙH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMKˆœÛYÈˆœ˜Z[˜›İË[ÜXÜÈ‹ˆ]Hˆ’İÈH˜Z[˜›İÈÙ\\˜]\Èİ[›YÚ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆM‹ˆœÛYÈˆ™ÛXÚY\‹Y›İÈ‹ˆ]Hˆ’İÈHÛXÚY\ˆ›İÜÈ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMËˆœÛYÈˆœš]™\‹Y[H‹ˆ]Hˆ’İÈHš]™\ˆ[HZ[È[™‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMˆœÛYÈˆ™›ÛÙ]ÙX‹Y[™\™ŞH‹ˆ]Hˆ’İÈH›ÛÙÙXˆ˜[œÙ™\œÈ[™\™ŞH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMKˆœÛYÈˆ›š]›ÙÙ[‹XŞXÛH‹ˆ]Hˆ’İÈš]›ÙÙ[ˆŞXÛ\È›İYÚ]š[™ÈŞ\İ[\È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMLˆœÛYÈˆ˜ÛØ\İ[Y\›ÜÚ[Ûˆ‹ˆ]Hˆ’İÈØ]™\È™\Ú\HHÛØ\İ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMLKˆœÛYÈˆ™Y™™\™[X[YÙX\œÈ‹ˆ]Hˆ’İÈHY™™\™[X[]ÈÚY[È\›ˆ]Y™™\™[ÜYYÈ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆML‹ˆœÛYÈˆÜœ]YKXÛÛ™\\ˆ‹ˆ]Hˆ’İÈHÜœ]YHÛÛ™\\ˆ˜[œÙ™\œÈ›İ][Ûˆ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMLËˆœÛYÈˆ˜ÛÛ[[İ\ÛK]˜\šXX›K]˜[œÛZ\ÜÚ[Ûˆ‹ˆ]Hˆ’İÈHÕ•Ú[™Ù\Èš]™H˜][È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMMˆœÛYÈˆ[š]™\œØ[Z›Ú[‹ˆ]Hˆ’İÈH[š]™\œØ[›Ú[˜[œÙ™\œÈ›İ][Ûˆ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMMKˆœÛYÈˆ›XY\ØÜ™]È‹ˆ]Hˆ’İÈHXYØÜ™]ÈÛÛ™\È›İ][ÛˆÈ˜]™[‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMM‹ˆœÛYÈˆ˜šXŞXÛKY\˜Z[]\ˆ‹ˆ]Hˆ’İÈHšXŞXÛH\˜Z[]\ˆÚ[™Ù\ÈÙX\œÈ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMMËˆœÛYÈˆœ™\Üİ\™K\™[YY‹]˜[™H‹ˆ]Hˆ’İÈH™[YYˆ˜[™H[Z]È™\Üİ\™H‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMNˆœÛYÈˆØ^]\›[Üİ]‹ˆ]Hˆ’İÈH\›[Üİ]Ü[œÈHÛÛÛ[™È˜[™H‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMNKˆœÛYÈˆœÚØÚËXXœÛÜ˜™\ˆ‹ˆ]Hˆ’İÈHÚØÚÈXœÛÜ˜™\ˆ[\È[İ[Ûˆ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMŒˆœÛYÈˆœ[™]\KYÙX\œÙ]‹ˆ]Hˆ’İÈH[™]\HÙX\ˆÙ]Ú[™Ù\È˜][ÜÈ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMŒKˆœÛYÈˆ˜[œÙ›Ü›Y\‹]›ÛYÙH‹ˆ]Hˆ’İÈH˜[œÙ›Ü›Y\ˆÚ[™Ù\ÈPÈ›ÛYÙH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMŒ‹ˆœÛYÈˆš[™XİÜ‹Xİ\œ™[‹ˆ]Hˆ’İÈ[ˆ[™XİÜˆÜÜÙ\Èİ\œ™[Ú[™Ù\È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMŒËˆœÛYÈˆ˜Ø\XÚ]Ü‹XÚ\™ÙH‹ˆ]Hˆ’İÈHØ\XÚ]ÜˆİÜ™\ÈÚ\™ÙH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMˆœÛYÈˆ™[ÙKZ[˜İ[Ûˆ‹ˆ]Hˆ’İÈH[ÙH\™XİÈİ\œ™[‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMKˆœÛYÈˆ›[ÜÙ™]\İÚ]Ú‹ˆ]Hˆ’İÈHSÔÑ‘UİÚ]Ú\ÈHØY‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆM‹ˆœÛYÈˆœİİ›ÛZXËXÙ[‹ˆ]Hˆ’İÈHİİ›ÛZXÈÙ[›ÙXÙ\Èİ\œ™[‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMËˆœÛYÈˆ˜˜]\KXÙ[X˜[[˜Ú[™È‹ˆ]Hˆ’İÈH˜]\HX[˜YÙ[Y[Ş\İ[H˜[[˜Ù\ÈÙ[È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMˆœÛYÈˆ˜Ú\˜İZ]Xœ™XZÙ\‹]š\‹ˆ]Hˆ’İÈHÚ\˜İZ]œ™XZÙ\ˆš\È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMKˆœÛYÈˆšX]Y^Ú[™Ù\ˆ‹ˆ]Hˆ’İÈHX]^Ú[™Ù\ˆ˜[œÙ™\œÈX]‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMÌˆœÛYÈˆœŞ[˜Ú›Û›İ\ËYÙ[™\˜]Üˆ‹ˆ]Hˆ’İÈHŞ[˜Ú›Û›İ\ÈÙ[™\˜]Üˆ›ÙXÙ\ÈPÈ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMÌKˆœÛYÈˆšËZ[™ÚZÙH‹ˆ]Hˆ’İÈÈ\İX›\Ú\È[ˆ[˜Ü\YÙ\ÜÚ[Ûˆ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMÌ‹ˆœÛYÈˆ˜œ›İÜÙ\‹\™[™\š[™È‹ˆ]Hˆ’İÈHœ›İÜÙ\ˆ™[™\œÈHÙXˆYÙH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMÌËˆœÛYÈˆ˜ØXÚKZ][Z\ÜÈ‹ˆ]Hˆ’İÈHØXÚHÜYYÈ\H™\]Y\İ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMÍˆœÛYÈˆ›ØYX˜[[˜Ù\ˆ‹ˆ]Hˆ’İÈHØY˜[[˜Ù\ˆ›İ]\È™\]Y\İÈ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMÍKˆœÛYÈˆ™\œ›Ü‹XÛÜœ™Xİ[™ËXÛÙH‹ˆ]Hˆ’İÈ\œ›Ü‹PÛÜœ™Xİ[™ÈÛÙ\È™XÛİ™\ˆš]È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMÍ‹ˆœÛYÈˆ›Y\šÛK]™YH‹ˆ]Hˆ’İÈHY\šÛH™YHÚXÚÜÈ]H[YÜš]H‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMÍËˆœÛYÈˆœ\‹Y\œ›Ü‹XÛÜœ™Xİ[Ûˆ‹ˆ]Hˆ’İÈHTˆÛÙHİ\š]™\È[XYÙH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMÎˆœÛYÈˆ˜ÜK\\[[™H‹ˆ]Hˆ’İÈH›ØÙ\ÜÛÜˆ\[[™H[™\È[œİXİ[ÛœÈ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆMÎKˆœÛYÈˆ™›\Ú[Y[[ÜH‹ˆ]Hˆ’İÈHÛÛYTİ]Hš]™HİÜ™\È]H‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNˆœÛYÈˆœ™XÛÛ[Y[™][Û‹\˜[šÚ[™È‹ˆ]Hˆ’İÈH™XÛÛ[Y[™][ÛˆŞ\İ[H˜[šÜÈ][\È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNKˆœÛYÈˆš[\İ[˜[XXœÛÜœ[Ûˆ‹ˆ]Hˆ’İÈHÛX[[\İ[™HXœÛÜ˜œÈ]šY[È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆN‹ˆœÛYÈˆ›]™\‹[]šY[È‹ˆ]Hˆ’İÈH]™\ˆ›ØÙ\ÜÙ\È]šY[È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNËˆœÛYÈˆš[œİ[[‹YÛXÛÜÙH‹ˆ]Hˆ’İÈ[œİ[[ˆ[ÈÙ[È\ÙHÛXÛÜÙH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNˆœÛYÈˆ›]\ØÛKXÛÛ˜Xİ[Ûˆ‹ˆ]Hˆ’İÈH]\ØÛHšX™\ˆÛÛ˜XİÈ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNKˆœÛYÈˆ˜ÛØÚX\‹Yœ™\]Y[˜ŞH‹ˆ]Hˆ’İÈHÛØÚXHÙ\\˜]\ÈÛİ[™œ™\]Y[˜ÚY\È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆN‹ˆœÛYÈˆœÚÚ[‹]Ûİ[™ZX[[™È‹ˆ]Hˆ’İÈÚÚ[ˆ™\Z\œÈHÛX[İ]‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNËˆœÛYÈˆš[[][™K[Y[[ÜH‹ˆ]Hˆ’İÈH[[][™HŞ\İ[H™[Y[X™\œÈ[ˆ[™™Xİ[Ûˆ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNˆœÛYÈˆ™^YKXXØÛÛ[[Ù][Ûˆ‹ˆ]Hˆ’İÈH^YH›Øİ\Ù\È™X\ˆ[™˜\ˆ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNKˆœÛYÈˆ˜[™[Û\‹YØ\ËY^Ú[™ÙH‹ˆ]Hˆ’İÈœ™X][™È^Ú[™Ù\ÈØ\Ù\È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNLˆœÛYÈˆ™X\˜YÛKXœ™X][™È‹ˆ]Hˆ’İÈHX\˜YÛHÚ[™Ù\È[™È›Û[YH‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNLKˆœÛYÈˆ›ØÙX[‹]Y\È‹ˆ]Hˆ’İÈY\Èš\ÙH[™˜[‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNL‹ˆœÛYÈˆ›ÛØ[šXËY\\[Ûˆ‹ˆ]Hˆ’İÈH›ÛØ[›È\\È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNLËˆœÛYÈˆœÙZ\ÛZXË]Ø]™\È‹ˆ]Hˆ’İÈ[ˆX\]XZÙHÙ[™ÈØ]™\È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNMˆœÛYÈˆœÛÚ[ZÜš^›ÛœÈ‹ˆ]Hˆ’İÈÛÚ[›Ü›\È[ˆ^Y\œÈ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNMKˆœÛYÈˆœÚ[šÚÛKY›Ü›X][Ûˆ‹ˆ]Hˆ’İÈHÚ[šÚÛH]™[ÜÈ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNM‹ˆœÛYÈˆ˜ÛÜ˜[\™YY‹YÜ›İİ‹ˆ]Hˆ’İÈHÛÜ˜[™YYˆZ[ÈİXİ\™H‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNMËˆœÛYÈˆœÙYYYÙ\›Z[˜][Ûˆ‹ˆ]Hˆ’İÈHÙYYÙ\›Z[˜]\È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNNˆœÛYÈˆ›^XÛÜœš^˜[[™]ÛÜšÈ‹ˆ]Hˆ’İÈ^XÛÜœš^˜[[™ÚH[[È‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆNNKˆœÛYÈˆÜ›˜YËY›Ü›X][Ûˆ‹ˆ]Hˆ’İÈHÜ›˜YÈØ[ˆ›Ü›H‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆKˆÂˆšYˆŒˆœÛYÈˆ˜Ø\˜›Û‹XŞXÛH‹ˆ]Hˆ’İÈHØ\˜›ÛˆŞXÛH[İ™\ÈX]\ˆ‹ˆœİ]\Èˆœ[™[™×İš\İX[Ü™]ÛÜšÈ‹ˆ™]šY[˜ÙHˆÂˆœØÜ™Y[œÚİÈˆ×Kˆ\İÈˆ×KˆœÛİ\˜ÙWØÛÛ[Z]ˆ[ˆ›Y\™ÙYØÛÛ[Z]ˆ[ˆœ™]šY]×Ù\Ş[Y[ˆ[ˆœ›ÙXİ[Û—Ù\Ş[Y[ˆ[ˆKˆ›Ü[—Ùš[™[™ÜÈˆ×BˆBˆBŸB

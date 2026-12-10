@@ -6,8 +6,12 @@ const root='C:\\Users\\crawf\\Downloads\\hiw-bicycle-20261210-src\\how-it-works-
 const python='C:\\Users\\crawf\\Downloads\\hiw-python-embed\\python.exe';
 const edge='C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe';
 const out=path.join(root,'docs','visual-review','windows-20261210');
+const hostedBase=process.env.HIW_ID2_BASE||process.argv[2]||'';
+const prefixValue=process.env.HIW_ID2_PREFIX||process.argv[3]||'';
+const evidencePrefix=prefixValue?prefixValue+'-':'';
+const reportName=process.env.HIW_ID2_REPORT||process.argv[4]||'edge-id2-review.json';
 fs.mkdirSync(out,{recursive:true});
-const server=spawn(python,['-m','http.server','8766','--directory',path.join(root,'dist')],{stdio:'ignore',windowsHide:true});
+const server=hostedBase?null:spawn(python,['-m','http.server','8766','--directory',path.join(root,'dist')],{stdio:'ignore',windowsHide:true});
 const browser=spawn(edge,['--headless=new','--disable-gpu','--remote-debugging-port=9239','--user-data-dir='+path.join(root,'.edge-id2-profile'),'about:blank'],{stdio:'ignore',windowsHide:true});
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
 async function waitFor(url){for(let i=0;i<100;i++){try{const r=await fetch(url);if(r.ok)return}catch{}await pause(200)}throw Error('Timed out: '+url)}
@@ -32,7 +36,7 @@ async function shot(s,file){
   return {path:file,sha256:crypto.createHash('sha256').update(bytes).digest('hex'),bytes:bytes.length};
 }
 async function inspect(width,height,reduced){
-  const s=await session('http://127.0.0.1:8766/bicycle-gears/',width,height,reduced),mode=width<600?'phone':'desktop';
+  const s=await session((hostedBase||'http://127.0.0.1:8766')+'/bicycle-gears/',width,height,reduced),mode=width<600?'phone':'desktop';
   const baseline=await s.evalv(`(()=>{const svg=document.querySelector('#diagram svg'),ids=[...document.querySelectorAll('[id]')].map(x=>x.id);const unlabeled=[...document.querySelectorAll('button,select,input')].filter(x=>!x.textContent.trim()&&!x.getAttribute('aria-label')&&!document.querySelector('label[for="'+x.id+'"]')).map(x=>x.id||x.tagName);return {title:document.title,innerWidth,scrollWidth:document.documentElement.scrollWidth,viewBox:svg.getAttribute('viewBox'),svgTitle:svg.querySelector('title')?.textContent||'',paused:svg.animationsPaused(),duplicateIds:[...new Set(ids.filter((x,i)=>ids.indexOf(x)!==i))],unlabeled}})()`);
   await s.evalv("document.querySelector('[data-mode=try]').click()");
   const count=await s.evalv("document.querySelector('#activity').options.length"),states=[];
@@ -40,7 +44,7 @@ async function inspect(width,height,reduced){
     await s.evalv(`(()=>{const e=document.querySelector('#activity');e.value='${n}';e.dispatchEvent(new Event('change',{bubbles:true}))})()`);await pause(120);
     states.push(await s.evalv("(()=>({option:document.querySelector('#activity').selectedOptions[0].textContent,result:document.querySelector('#result').textContent,viewBox:document.querySelector('#diagram svg').getAttribute('viewBox'),paused:document.querySelector('#diagram svg').animationsPaused(),text:[...document.querySelectorAll('#diagram svg text')].map(x=>x.textContent).join(' | ')}))()"));
   }
-  const screenshot=await shot(s,path.join(out,`hiw-002-${mode}-state-${count-1}.png`));
+  const screenshot=await shot(s,path.join(out,`${evidencePrefix}hiw-002-${mode}-state-${count-1}.png`));
   await s.evalv("document.querySelector('[data-mode=show]').click();document.querySelector('#next').focus()");
   const before=await s.evalv("document.querySelector('#stage-label').textContent");
   await s.send('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13,nativeVirtualKeyCode:13,text:'\r',unmodifiedText:'\r'});
@@ -56,12 +60,12 @@ async function reference(width,height){
   s.ws.close();return {summary,screenshot,exceptions:s.exceptions};
 }
 (async()=>{
-  await waitFor('http://127.0.0.1:9239/json/version');await waitFor('http://127.0.0.1:8766/bicycle-gears/');
+  await waitFor('http://127.0.0.1:9239/json/version');await waitFor((hostedBase||'http://127.0.0.1:8766')+'/bicycle-gears/');
   const results=[await inspect(1400,1000,false),await inspect(393,900,true)];
   const references=[await reference(1400,1000),await reference(393,900)];
   const passed=results.every(x=>x.baseline.scrollWidth<=x.baseline.innerWidth+1&&!x.baseline.duplicateIds.length&&!x.baseline.unlabeled.length&&!x.exceptions.length&&x.keyboard.advanced&&(x.reduced?x.motion.paused:x.motion.b>x.motion.a));
   const report={created:'2026-12-10',source:'b5f5335cf2817a744ca9771819dc4d320a757c7d',comparison:'What If engine-overheating',results,references,passed};
-  fs.writeFileSync(path.join(out,'edge-id2-review.json'),JSON.stringify(report,null,2));
+  fs.writeFileSync(path.join(out,reportName),JSON.stringify(report,null,2));
   console.log(JSON.stringify({passed,results:results.map(x=>({mode:x.mode,overflow:x.baseline.scrollWidth-x.baseline.innerWidth,viewBox:x.baseline.viewBox,keyboard:x.keyboard.advanced,motion:x.motion,exceptions:x.exceptions,states:x.states,shot:x.screenshot})),references:references.map(x=>x.screenshot)}));
   if(!passed)process.exitCode=1;
-})().catch(e=>{console.error(e.stack||e);process.exitCode=1}).finally(()=>{server.kill();browser.kill()});
+})().catch(e=>{console.error(e.stack||e);process.exitCode=1}).finally(()=>{if(server)server.kill();browser.kill()});
