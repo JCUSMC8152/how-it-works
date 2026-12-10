@@ -1,0 +1,924 @@
+{
+  "created": "2026-12-10T16:26:28.797Z",
+  "source": "ab0fc4fbf0ce80392ddb9f69a54488674659fed0",
+  "base": "https://00ffa9b0.cgh-how-it-works.pages.dev",
+  "comparison": "What If engine-overheating",
+  "ids": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "results": [
+    {
+      "id": 6,
+      "slug": "washing-machine",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Washing Machine Works | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Water enters the outer tub.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Fill",
+          "result": "Water enters the outer tub.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "WASHING MACHINE | Fill | Inlet valve | Drain pump | Water enters the outer tub",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-006-desktop-state-0.png",
+            "sha256": "5e55de448f709d6901b6ce08ecc03578403b03d4ca2e11a74929cea1197b6f71",
+            "bytes": 68253
+          }
+        },
+        {
+          "option": "Wash",
+          "result": "Drum tumbles clothes through water.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "WASHING MACHINE | Tumble | Inlet valve | Drain pump | Drum alternates to move fabric",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-006-desktop-state-1.png",
+            "sha256": "9ad5942f8db959dc5c10a2ab8d9bd21f47ec042548b9132afaf5a2a9e73903ab",
+            "bytes": 67782
+          }
+        },
+        {
+          "option": "Drain",
+          "result": "Pump removes used water.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "WASHING MACHINE | Drain | Inlet valve | Drain pump | Pump removes water",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-006-desktop-state-2.png",
+            "sha256": "78d812d3b31d985e0c2a5db15fac430574ac851284cfa0b4c6d37d565cd6817e",
+            "bytes": 67756
+          }
+        },
+        {
+          "option": "Spin",
+          "result": "Drum spins; water moves through holes into the tub and drain.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 14,
+          "text": "WASHING MACHINE | Spin | Inlet valve | Drain pump | Fast drum rotation extracts liquid water",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-006-desktop-state-3.png",
+            "sha256": "46d062654f13859dfa53e0fcead22d8022fd69eb669cc3196569e05800b0c787",
+            "bytes": 70180
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Machine",
+        "after": "2 / 5 · Fill",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166680574417114,
+        "paused": false,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 6,
+      "slug": "washing-machine",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Washing Machine Works | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Water enters the outer tub.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Fill",
+          "result": "Water enters the outer tub.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "FRONT-LOAD WASHER | FILL | Valve opens → water enters outer tub | Drum stays inside the water-holding tub | Inner drum holds clothes; | outer tub holds water.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-006-phone-state-0.png",
+            "sha256": "b0695be30b90be4b4704ba8db144057682bcc70d9a6d960544d1eda689078285",
+            "bytes": 48957
+          }
+        },
+        {
+          "option": "Wash",
+          "result": "Drum tumbles clothes through water.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "FRONT-LOAD WASHER | WASH | Slow reversing drum → fabric moves through water | Detergent helps keep soil suspended | Inner drum holds clothes; | outer tub holds water.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-006-phone-state-1.png",
+            "sha256": "339b0ca05b7332430915369d4e4738dd15fea75ed5eb1af0e7723140fdbff905",
+            "bytes": 50233
+          }
+        },
+        {
+          "option": "Drain",
+          "result": "Pump removes used water.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "FRONT-LOAD WASHER | DRAIN | Pump turns → used water leaves tub | Drum can pause while the pump drains | Inner drum holds clothes; | outer tub holds water.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-006-phone-state-2.png",
+            "sha256": "00b27b7ce00b2e39d64c48d9836b8e187bdab610e2c0a6f656306708de93aa21",
+            "bytes": 48565
+          }
+        },
+        {
+          "option": "Spin",
+          "result": "Drum spins; water moves through holes into the tub and drain.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 14,
+          "text": "FRONT-LOAD WASHER | SPIN | Fast drum → liquid crosses perforations | Pump carries extracted water to the drain | Mechanical spin removes liquid. | It does not heat-dry clothes.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-006-phone-state-3.png",
+            "sha256": "eeb455db49540ff666246c60067088bb7bca6c286cbde3fd5868a045da68e554",
+            "bytes": 51891
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Machine",
+        "after": "2 / 5 · Fill",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 7,
+      "slug": "traction-elevator",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How an Elevator Works | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Car at floor 1; counterweight moves in the opposite direction. Doors open only at a stopped landing in this model.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "1",
+          "result": "Car at floor 1; counterweight moves in the opposite direction. Doors open only at a stopped landing in this model.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 5,
+          "text": "TRACTION ELEVATOR | Floor 1 | Floor 1 | Floor 2 | Floor 3 | Floor 4 | Car rises as counterweight descends",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-007-desktop-state-0.png",
+            "sha256": "60c0577f8879781446611a7e00f2307fd993cdaaefd64b0194f2ee9fbc5d27d0",
+            "bytes": 52962
+          }
+        },
+        {
+          "option": "2",
+          "result": "Car at floor 2; counterweight moves in the opposite direction. Doors open only at a stopped landing in this model.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "TRACTION ELEVATOR | Floor 2 | Floor 1 | Floor 2 | Floor 3 | Floor 4 | Car rises as counterweight descends",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-007-desktop-state-1.png",
+            "sha256": "d5d1987ec7b03c3e52b0c49d5bb10891310938d27d40002333cf6953da0d3e81",
+            "bytes": 53667
+          }
+        },
+        {
+          "option": "3",
+          "result": "Car at floor 3; counterweight moves in the opposite direction. Doors open only at a stopped landing in this model.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "TRACTION ELEVATOR | Floor 3 | Floor 1 | Floor 2 | Floor 3 | Floor 4 | Car rises as counterweight descends",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-007-desktop-state-2.png",
+            "sha256": "fa9df63e625212c918659143d2386f214a274e7932fb2236ca09be2d6f200366",
+            "bytes": 53713
+          }
+        },
+        {
+          "option": "4",
+          "result": "Car at floor 4; counterweight moves in the opposite direction. Doors open only at a stopped landing in this model.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "TRACTION ELEVATOR | Floor 4 | Floor 1 | Floor 2 | Floor 3 | Floor 4 | Car rises as counterweight descends",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-007-desktop-state-3.png",
+            "sha256": "ee20c100e73565624e4b3f0c2fc7e1695ee08e6ad228e971e8bbc8e17093087c",
+            "bytes": 51615
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Traction system",
+        "after": "2 / 5 · Request",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.90010404586792,
+        "paused": false,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 7,
+      "slug": "traction-elevator",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How an Elevator Works | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Car at floor 1; counterweight moves in the opposite direction. Doors open only at a stopped landing in this model.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "1",
+          "result": "Car at floor 1; counterweight moves in the opposite direction. Doors open only at a stopped landing in this model.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "TRACTION ELEVATOR | FLOOR 1 | Floor 1 | Floor 2 | Floor 3 | Floor 4 | Car and counterweight move opposite ways | Counterweight balances part of the load; | motor handles the difference.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-007-phone-state-0.png",
+            "sha256": "bd282ac43ed24b1c48ffc43af3e32c9437a24d59d5446eeceb08005735b4f373",
+            "bytes": 39224
+          }
+        },
+        {
+          "option": "2",
+          "result": "Car at floor 2; counterweight moves in the opposite direction. Doors open only at a stopped landing in this model.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "TRACTION ELEVATOR | FLOOR 2 | Floor 1 | Floor 2 | Floor 3 | Floor 4 | Car and counterweight move opposite ways | Counterweight balances part of the load; | motor handles the difference.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-007-phone-state-1.png",
+            "sha256": "ba1e182734ace24338a13bc64d7a937bb80f26a535b39eba9c1ef28e8ef6dea0",
+            "bytes": 39468
+          }
+        },
+        {
+          "option": "3",
+          "result": "Car at floor 3; counterweight moves in the opposite direction. Doors open only at a stopped landing in this model.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "TRACTION ELEVATOR | FLOOR 3 | Floor 1 | Floor 2 | Floor 3 | Floor 4 | Car and counterweight move opposite ways | Counterweight balances part of the load; | motor handles the difference.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-007-phone-state-2.png",
+            "sha256": "9399a14ac787128e80000f281cd9db4d104529cf056d0d57bd129194cfad77cc",
+            "bytes": 39482
+          }
+        },
+        {
+          "option": "4",
+          "result": "Car at floor 4; counterweight moves in the opposite direction. Doors open only at a stopped landing in this model.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "TRACTION ELEVATOR | FLOOR 4 | Floor 1 | Floor 2 | Floor 3 | Floor 4 | Car and counterweight move opposite ways | Counterweight balances part of the load; | motor handles the difference.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-007-phone-state-3.png",
+            "sha256": "dfda63f81b6b1899f11bfde5ff3cf2879a1845801561e8b2b77345163ee4f506",
+            "bytes": 39428
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Traction system",
+        "after": "2 / 5 · Request",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 8,
+      "slug": "lock-and-key",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Lock and Key Work | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Pins cross the shear line: plug cannot turn.",
+        "paused": false,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "No key",
+          "result": "Pins cross the shear line: plug cannot turn.",
+          "viewBox": "0 0 600 350",
+          "paused": false,
+          "currentTime": 0.16669799387454987,
+          "animationCount": 0,
+          "text": "PIN-TUMBLER LOCK | Locked | Pin stacks cross the shear line",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-008-desktop-state-0.png",
+            "sha256": "890f04db228739f548555380ced6b4e032f8aa4a320e990fae2620fd77ba7bcb",
+            "bytes": 45856
+          }
+        },
+        {
+          "option": "Matching key",
+          "result": "All pin boundaries align with the shear line: plug can turn.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "PIN-TUMBLER LOCK | Matching key | Aligned pins let the plug rotate",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-008-desktop-state-1.png",
+            "sha256": "2f1df63ecf7dbad3c1f090ceb98829933e7a9aad809bd18e58a50d76649bf389",
+            "bytes": 50053
+          }
+        },
+        {
+          "option": "Different key",
+          "result": "Some pins cross the shear line: plug cannot turn.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "PIN-TUMBLER LOCK | Wrong key | Wrong cuts leave pins crossing the shear line",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-008-desktop-state-2.png",
+            "sha256": "1db2572c0738a416f9e2643dbb17f4a48a374bb8f7bf2da1801b5f1095a84b1e",
+            "bytes": 48578
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Lock",
+        "after": "2 / 4 · Key enters",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9000680446624756,
+        "paused": false,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 8,
+      "slug": "lock-and-key",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Lock and Key Work | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Pins cross the shear line: plug cannot turn.",
+        "paused": false,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "No key",
+          "result": "Pins cross the shear line: plug cannot turn.",
+          "viewBox": "0 0 400 520",
+          "paused": false,
+          "currentTime": 0.16662800312042236,
+          "animationCount": 0,
+          "text": "PIN-TUMBLER LOCK | NO KEY | SHEAR LINE | Pins cross boundary → plug is blocked | The fixed shell holds driver pins above the rotating plug. | Normal operation only. | No bypass or picking instruction.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-008-phone-state-0.png",
+            "sha256": "e5bedb2f63775c0e55f648482569ca2f6430d35c08e784e47278ee23b6cda7ba",
+            "bytes": 35759
+          }
+        },
+        {
+          "option": "Matching key",
+          "result": "All pin boundaries align with the shear line: plug can turn.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "PIN-TUMBLER LOCK | MATCH | SHEAR LINE | All boundaries align → plug can rotate | Key lifts every stack by its designed amount. | Normal operation only. | No bypass or picking instruction.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-008-phone-state-1.png",
+            "sha256": "e9e5050a9d760f32b78f76bc41b02b04cba37659c4c4540ab41d81bdb84da11c",
+            "bytes": 38646
+          }
+        },
+        {
+          "option": "Different key",
+          "result": "Some pins cross the shear line: plug cannot turn.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "PIN-TUMBLER LOCK | DIFFERENT | SHEAR LINE | Wrong cuts leave some pins across boundary | The fixed shell holds driver pins above the rotating plug. | Normal operation only. | No bypass or picking instruction.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-008-phone-state-2.png",
+            "sha256": "0ae510c0432c425b8f423186e6ff24741dbf136aae043c88127ee80814104f24",
+            "bytes": 38465
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Lock",
+        "after": "2 / 4 · Key enters",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 9,
+      "slug": "levers-and-pulleys",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Levers and Pulleys Help Us Lift | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Ideal advantage 1: input 100 N over 0.2 m lifts 100 N over 0.2 m. Both works are 20 J.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Equal-arm lever",
+          "result": "Ideal advantage 1: input 100 N over 0.2 m lifts 100 N over 0.2 m. Both works are 20 J.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "1:1 LEVER | 100 N input | 100 N | Push 0.2 m | Longer effort arm trades input force for input travel | 100 N × 0.2 m = 100 N × 0.2 m = 20 J",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-009-desktop-state-0.png",
+            "sha256": "633f67f47c81a5581e0686f64906d05ab069511e781aad8642e0d07129684969",
+            "bytes": 51837
+          }
+        },
+        {
+          "option": "4:1 lever",
+          "result": "Ideal advantage 4: input 25 N over 0.8 m lifts 100 N over 0.2 m. Both works are 20 J.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "4:1 LEVER | 25 N input | 100 N | Push 0.8 m | Longer effort arm trades input force for input travel | 25 N × 0.8 m = 100 N × 0.2 m = 20 J",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-009-desktop-state-1.png",
+            "sha256": "ed645572f50a828bb655ef3a938c2b2b72dfd2104e1a597763fb8cbb1289f006",
+            "bytes": 52282
+          }
+        },
+        {
+          "option": "2-strand pulley",
+          "result": "Ideal advantage 2: input 50 N over 0.4 m lifts 100 N over 0.2 m. Both works are 20 J.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "2-STRAND PULLEY | 50 N input | 100 N load | Pull 0.4 m | 2 supporting segments · 50 N × 0.4 m = 20 J",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-009-desktop-state-2.png",
+            "sha256": "56ebff2c1bbc846170be7fde9a7393c8705df3a03a447a52103383cdbc28efca",
+            "bytes": 52869
+          }
+        },
+        {
+          "option": "4-strand pulley",
+          "result": "Ideal advantage 4: input 25 N over 0.8 m lifts 100 N over 0.2 m. Both works are 20 J.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "4-STRAND PULLEY | 25 N input | 100 N load | Pull 0.8 m | 4 supporting segments · 25 N × 0.8 m = 20 J",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-009-desktop-state-3.png",
+            "sha256": "3f127c037f1a6c11a3490dda5a440da9c82224b0cdb88e7f5420572b51da9db8",
+            "bytes": 57435
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Simple machines",
+        "after": "2 / 4 · Lever",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9000380039215088,
+        "paused": false,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 9,
+      "slug": "levers-and-pulleys",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Levers and Pulleys Help Us Lift | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Ideal advantage 1: input 100 N over 0.2 m lifts 100 N over 0.2 m. Both works are 20 J.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Equal-arm lever",
+          "result": "Ideal advantage 1: input 100 N over 0.2 m lifts 100 N over 0.2 m. Both works are 20 J.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "1:1 LEVER | 100 N INPUT | 100 N | Push 0.2 m | Longer effort arm → less input force | 100 N × 0.2 m = 100 N × 0.2 m = 20 J | Less force requires 1× input travel; no free energy.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-009-phone-state-0.png",
+            "sha256": "cebf144832516ba497087d8bf02b6499e5d364ead7e58c8ce50dc3f23c594a27",
+            "bytes": 36968
+          }
+        },
+        {
+          "option": "4:1 lever",
+          "result": "Ideal advantage 4: input 25 N over 0.8 m lifts 100 N over 0.2 m. Both works are 20 J.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "4:1 LEVER | 25 N INPUT | 100 N | Push 0.8 m | Longer effort arm → less input force | 25 N × 0.8 m = 100 N × 0.2 m = 20 J | Less force requires 4× input travel; no free energy.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-009-phone-state-1.png",
+            "sha256": "47c78111b72d8d2ff4cdac575cb9f6299e4578f380c24e0505efc97d3663d06f",
+            "bytes": 36665
+          }
+        },
+        {
+          "option": "2-strand pulley",
+          "result": "Ideal advantage 2: input 50 N over 0.4 m lifts 100 N over 0.2 m. Both works are 20 J.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "2-STRAND PULLEY | 50 N INPUT | 100 N load | 2 supporting segments share the load | 50 N × 0.4 m = 100 N × 0.2 m = 20 J | Pull 2× farther to raise the load 0.2 m.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-009-phone-state-2.png",
+            "sha256": "6ff909b286e16ef8967bc8170c19a37ccde25ce046092d4dacbd6599482fb986",
+            "bytes": 37812
+          }
+        },
+        {
+          "option": "4-strand pulley",
+          "result": "Ideal advantage 4: input 25 N over 0.8 m lifts 100 N over 0.2 m. Both works are 20 J.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "4-STRAND PULLEY | 25 N INPUT | 100 N load | 4 supporting segments share the load | 25 N × 0.8 m = 100 N × 0.2 m = 20 J | Pull 4× farther to raise the load 0.2 m.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-009-phone-state-3.png",
+            "sha256": "4a16b07f0c33d2b5533f3aa90ba0a28ebf85d934ffe1fd63de828558ccdc7a0c",
+            "bytes": 43047
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Simple machines",
+        "after": "2 / 4 · Lever",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 10,
+      "slug": "jet-engine",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Jet Engine Produces Thrust | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Air enters the engine.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Air intake",
+          "result": "Air enters the engine.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "TURBOJET ENGINE | Intake | INTAKE | COMPRESSOR | COMBUSTOR | TURBINE | NOZZLE | Intake guides air smoothly into the core",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-010-desktop-state-0.png",
+            "sha256": "eed403f049fd2d76a66510b1bf56e8f9bf3f242d2ff36591aa5bff576b569d1c",
+            "bytes": 84946
+          }
+        },
+        {
+          "option": "Compressor",
+          "result": "Compressor raises pressure using shaft work.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "TURBOJET ENGINE | Compress | INTAKE | COMPRESSOR | COMBUSTOR | TURBINE | NOZZLE | Compressor rotors add pressure using shaft work",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-010-desktop-state-1.png",
+            "sha256": "45efed1d8d6258d7a782f144ac4bc2fb2d2855475d6db0d2c88765259b6c4684",
+            "bytes": 88318
+          }
+        },
+        {
+          "option": "Combustor",
+          "result": "Fuel adds energy to compressed airflow.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "TURBOJET ENGINE | Combust | INTAKE | COMPRESSOR | COMBUSTOR | TURBINE | NOZZLE | Fuel adds energy to compressed air",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-010-desktop-state-2.png",
+            "sha256": "cea28fe52a4ca27bc6063955bb87f15d3bf997fb27777c6235749625bd5fc660",
+            "bytes": 88155
+          }
+        },
+        {
+          "option": "Turbine",
+          "result": "Turbine extracts shaft power for the compressor.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "TURBOJET ENGINE | Turbine | INTAKE | COMPRESSOR | COMBUSTOR | TURBINE | NOZZLE | Hot gas drives turbine and compressor shaft",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-010-desktop-state-3.png",
+            "sha256": "7bcf1f86ba1cadeb63f4a6a3387ba83a2b3cddd0c2f8eb1990c3beca30628b2d",
+            "bytes": 86410
+          }
+        },
+        {
+          "option": "Nozzle",
+          "result": "Rearward exhaust momentum change gives forward thrust.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 5,
+          "text": "TURBOJET ENGINE | Nozzle | INTAKE | COMPRESSOR | COMBUSTOR | TURBINE | NOZZLE | Nozzle accelerates exhaust rearward → thrust forward",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-010-desktop-state-4.png",
+            "sha256": "ac5cbbd5a5aa6d609efd1c830e107928d263fee26c3909e7b036baa246f4f34c",
+            "bytes": 91387
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Turbojet",
+        "after": "2 / 5 · Compress",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9165380001068115,
+        "paused": false,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 10,
+      "slug": "jet-engine",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Jet Engine Produces Thrust | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Air enters the engine.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Air intake",
+          "result": "Air enters the engine.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "TURBOJET CUTAWAY | INTAKE | Intake guides air into the engine | with low turbulence. | Flow continues through each | component in order. | Forward thrust",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-010-phone-state-0.png",
+            "sha256": "1f6e8c24ed486bab315ca6717c53379bcdad9dcb542721f098dcca6279129d1e",
+            "bytes": 43244
+          }
+        },
+        {
+          "option": "Compressor",
+          "result": "Compressor raises pressure using shaft work.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "TURBOJET CUTAWAY | COMPRESSOR | Compressor rotors add pressure | using shaft work. | Flow continues through each | component in order. | Forward thrust",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-010-phone-state-1.png",
+            "sha256": "3269c3a1827c4cd8b2313b875a4c667df2a7cf85cfe24da7ca89165c722a092e",
+            "bytes": 45033
+          }
+        },
+        {
+          "option": "Combustor",
+          "result": "Fuel adds energy to compressed airflow.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "TURBOJET CUTAWAY | COMBUSTOR | Fuel adds energy to | the compressed air. | Flow continues through each | component in order. | Forward thrust",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-010-phone-state-2.png",
+            "sha256": "c800cad58d6874ea693445a8de07ad7b31a4332a5b7e86481519bc8fa551f825",
+            "bytes": 44017
+          }
+        },
+        {
+          "option": "Turbine",
+          "result": "Turbine extracts shaft power for the compressor.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "TURBOJET CUTAWAY | TURBINE | Hot gas drives the turbine | and compressor shaft. | Turbine extracts shaft power; | it is not the thrust-producing fan. | Forward thrust",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-010-phone-state-3.png",
+            "sha256": "5078458f46b55fa30f412c2503a08ef78180d9d5865eb639ab0a9e301ebe17e8",
+            "bytes": 45109
+          }
+        },
+        {
+          "option": "Nozzle",
+          "result": "Rearward exhaust momentum change gives forward thrust.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 5,
+          "text": "TURBOJET CUTAWAY | NOZZLE | Nozzle accelerates gas rearward | → thrust forward. | Exhaust momentum change | produces forward force. | Forward thrust",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-006-010-hiw-010-phone-state-4.png",
+            "sha256": "911fea9c1366603215895c35be20cbe3dd04d3a23e6a75bdc78a4bdee66146c9",
+            "bytes": 45878
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Turbojet",
+        "after": "2 / 5 · Compress",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "mode": "desktop",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 1400,
+        "scrollWidth": 1400,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/preview-006-010-whatif-engine-reference-desktop.png",
+        "sha256": "cbb81b67819ab1a3a8f8a989ccdada320230239eac2a144dd9d4d14078b93818",
+        "bytes": 187143
+      },
+      "exceptions": []
+    },
+    {
+      "mode": "phone",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/preview-006-010-whatif-engine-reference-phone.png",
+        "sha256": "1939bb7cbe62a7a4c281384a00d0948af7bd7d4704fd8d055becd84701ebe9ba",
+        "bytes": 98167
+      },
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}

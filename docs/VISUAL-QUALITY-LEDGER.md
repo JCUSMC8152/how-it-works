@@ -5,15 +5,15 @@ An experience passes after the rendered scene is compared with [What If engine o
 | ID | Experience | Status | Rendered review notes |
 | --- | --- | --- | --- |
 | 001 | Inside a Four-Stroke Engine | Passed and published | Live compression shows both valves closed and the connected piston and crank. |
-| 002 | How Bicycle Gears Work | Published; visual gate open | Live ratio and linked motion work. The 393 px screenshot shows labels too small for the requested mobile hierarchy. |
-| 003 | How Hydraulic Brakes Work | Pending visual rework | Caliper area changes the reading with virtually identical pad geometry. |
-| 004 | How a Refrigerator Moves Heat | Pending visual rework | Show heat crossing each coil when the compressor runs. |
-| 005 | How an Air Conditioner Works | Pending visual rework | Show indoor and outdoor air paths with clear operating modes. |
-| 006 | How a Washing Machine Works | Pending visual rework | Keep the water level independent of the rotating drum and show discharge. |
-| 007 | How an Elevator Works | Pending visual rework | Link car, counterweight, ropes and sheave to the same travel. |
-| 008 | How a Lock and Key Work | Pending visual rework | Show the key lift the pins and align the shear line before the plug turns. |
-| 009 | How Levers and Pulleys Help Us Lift | Pending visual rework | Animate the lever pivot or rope and load together for each rig. |
-| 010 | How a Jet Engine Produces Thrust | Pending visual rework | Show the gas stream through compressor, combustor, turbine and nozzle. |
+| 002 | How Bicycle Gears Work | Passed and published | Live desktop and 393 px reduced-motion review passed after the responsive drivetrain redesign. |
+| 003 | How Hydraulic Brakes Work | Passed and published | Master cylinder, hydraulic line, caliper, pads and disc show linked force/travel states. |
+| 004 | How a Refrigerator Moves Heat | Passed and published | Evaporator, compressor, condenser and expansion device show running and stopped heat flow. |
+| 005 | How an Air Conditioner Works | Passed and published | Indoor/outdoor coils, airflow and refrigerant loop show demand and stopped states. |
+| 006 | How a Washing Machine Works | Passed preview; production pending | Fill, wash, drain and spin states link the valve, tub, drum, pump and water path. |
+| 007 | How an Elevator Works | Passed preview; production pending | Car and counterweight move oppositely through a recognizable rope-and-sheave system. |
+| 008 | How a Lock and Key Work | Passed preview; production pending | Pin stacks align at the shear line before the plug turns; no bypass instruction is included. |
+| 009 | How Levers and Pulleys Help Us Lift | Passed preview; production pending | Lever and pulley parts move with their loads while force, distance and work remain consistent. |
+| 010 | How a Jet Engine Produces Thrust | Passed preview; production pending | Intake, compressor, combustor, turbine and nozzle show state-specific flow and rearward exhaust. |
 | 011 | How Electricity Reaches Your Home | Pending visual rework | Make changes in current and line heating visible at equal delivered power. |
 | 012 | How a Battery Stores and Supplies Energy | Pending visual rework | Show distinguishable external charge transfer and internal ion migration. |
 | 013 | How Solar Panels Generate Electricity | Pending visual rework | Connect light reaching the cells to DC output and inverter action. |
@@ -24,6 +24,17 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 018 | How Circuit Breakers and GFCIs Protect People | Pending visual rework | Show the appropriate protection contacts open and the load de-energize. |
 | 019 | How LEDs Produce Light | Pending visual rework | Show the emitting junction in the lit state and distinguish missing current control. |
 | 020 | How an EV Charges | Pending visual rework | Show charging hardware and the rate change during tapering. |
+
+## Batch 006–010 preview evidence
+
+- Source commit: `ab0fc4fbf0ce80392ddb9f69a54488674659fed0`
+- Preview deployment: `00ffa9b0-fb56-4baa-9b80-0fd289f99a48`
+- Tests: 211/211 model tests; 200 lessons and 206 indexed pages built.
+- Render review: all 40 hosted states passed at 1400×1000 desktop and 393×900 reduced-motion phone widths.
+- Interaction review: Enter advances the lesson control; desktop SVG motion advances; reduced-motion SVGs remain paused in equivalent representative states.
+- Accessibility/runtime review: zero horizontal overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.
+- Visual comparison: representative hosted desktop and phone screenshots for every ID were inspected against the live What If engine-overheating reference.
+- Durable report: `docs/visual-review/windows-20261210/edge-preview-006-010-review.json`
 
 | 021 | What Happens When You Open an App | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 022 | How the Internet Delivers a Message | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
