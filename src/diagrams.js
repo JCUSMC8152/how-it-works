@@ -110,6 +110,30 @@ function featuredScene(id,n,mobile=false){
       <path d="M0 0v${-radius*.75}" stroke="#fbe4c8" stroke-width="3"/>
       ${pedal?'<path d="M0 0l29 13h12" fill="none" stroke="#f3eee7" stroke-width="6" stroke-linecap="round"/>':''}
       ${spin(rate)}</g></g>`;
+    if(mobile){
+      const my=188, frontX=142, backX=310, driveY=338, mf=front*.8, mr=rear*1.1;
+      const mt=(mf-mr)/(backX-frontX), mu=Math.sqrt(1-mt*mt);
+      const mobileChain=`M${frontX+mf*mt} ${driveY-mf*mu}L${backX+mr*mt} ${driveY-mr*mu}A${mr} ${mr} 0 0 1 ${backX+mr*mt} ${driveY+mr*mu}L${frontX+mf*mt} ${driveY+mf*mu}A${mf} ${mf} 0 1 1 ${frontX+mf*mt} ${driveY-mf*mu}Z`;
+      const mobileWheel=(cx)=>`<g transform="translate(${cx} ${my})"><circle r="62" fill="#152e38" stroke="#37616c" stroke-width="9"/><circle r="56" fill="none" stroke="${cyan}" stroke-width="3"/><g>${Array.from({length:10},(_,i)=>`<path d="M0 0V-53" stroke="#648d97" stroke-width="2" transform="rotate(${i*36})"/>`).join('')}<path d="M0-55v-8" stroke="#ffcf99" stroke-width="6"/>${spin(ratio)}</g><circle r="6" fill="#d5e8e6"/></g>`;
+      const mobileSprocket=(cx,radius,teeth,rate,pedal)=>`<g transform="translate(${cx} ${driveY})"><g><circle r="${radius}" fill="#243d47" stroke="${amber}" stroke-width="4"/>${Array.from({length:Math.max(10,Math.min(teeth,24))},(_,i)=>`<path d="M0 -${radius-2}v-5" stroke="${amber}" stroke-width="2" transform="rotate(${i*360/Math.max(10,Math.min(teeth,24))})"/>`).join('')}<path d="M0 0v${-radius*.72}" stroke="#fbe4c8" stroke-width="3"/>${pedal?'<path d="M0 0l27 12h14" fill="none" stroke="#f3eee7" stroke-width="6" stroke-linecap="round"/>':''}${spin(rate)}</g></g>`;
+      const effect=ratio===1?'Balanced: one wheel turn per pedal turn':ratio===2?'Twice the wheel turns; half ideal wheel torque':'Five wheel turns; one-fifth ideal wheel torque';
+      return `<rect width="400" height="480" rx="18" fill="#132a32"/>
+        <text x="22" y="35" fill="${white}" font-size="21" font-weight="700">BICYCLE DRIVETRAIN</text>
+        <text x="22" y="64" fill="#b5dce2" font-size="17">Front ${front} teeth · rear ${rear} teeth</text>
+        <text x="309" y="35" fill="#d8ff74" font-size="18" font-weight="700">${ratio}:1</text>
+        <path d="M18 247H382" stroke="#46636a" stroke-width="3"/>
+        ${mobileWheel(80)}${mobileWheel(310)}
+        <path d="M80 188L143 112L226 188L80 188L143 112L263 112L310 188H226L263 112" fill="none" stroke="#bcd0d1" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M143 112l-18-28h-22m33 29h35m92-1-5-25h31" stroke="#d5e8e6" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <text x="22" y="278" fill="${white}" font-size="18" font-weight="700">One pedal turn → ${ratio} wheel ${ratio===1?'turn':'turns'}</text>
+        <path d="${mobileChain}" fill="none" stroke="#8f684c" stroke-width="6"/>
+        <path d="${mobileChain}" fill="none" stroke="#ffd28b" stroke-width="3" stroke-dasharray="7 7"><animate attributeName="stroke-dashoffset" from="0" to="14" dur="${8*3/(2*Math.PI*mf)}s" repeatCount="indefinite"/></path>
+        ${mobileSprocket(frontX,mf,front,1,true)}${mobileSprocket(backX,mr,rear,ratio,false)}
+        <text x="22" y="406" fill="#ffd0ac" font-size="17">Front chainring: ${front} teeth</text>
+        <text x="216" y="406" fill="#bce7ef" font-size="17">Rear: ${rear} teeth</text>
+        <text x="22" y="439" fill="${white}" font-size="17" font-weight="700">${effect}</text>
+        <text x="22" y="467" fill="#b5dce2" font-size="16">Ideal travel: ${(2.1*ratio).toFixed(1)} m per pedal turn</text>`;
+    }
     return `${bg}<text x="30" y="34" fill="${white}" font-size="18" font-weight="700">BICYCLE DRIVETRAIN</text>
     <text x="448" y="34" fill="#b5dce2" font-size="15">${ratio} : 1 ratio</text>
     <path d="M39 290H560" stroke="#46636a" stroke-width="3"/>
@@ -275,7 +299,7 @@ function mechanismDetail(id,n){
 }
 export function diagram(id,n,caption){if(id>=151)return newDiagram(id,n,caption);if(id>=101)return expansionDiagram(id,n,caption);if(id>=51)return extendedDiagram(id,n,caption);let s='';
 switch(id){
-case 1:case 2:case 3:case 6:case 7:case 8:case 9:case 10:case 11:case 12:case 13:case 14:case 15:case 16:case 17:case 18:case 19:case 20:{const mobile=id===3&&typeof window!=='undefined'&&window.matchMedia('(max-width: 500px)').matches;return `<svg viewBox="0 0 ${mobile?'400 480':'600 350'}" role="img" aria-label="${caption.replaceAll('&','&amp;').replaceAll('"','&quot;')}"><title>${caption.replaceAll('&','&amp;').replaceAll('<','&lt;')}</title>${featuredScene(id,n,mobile)}</svg>`;}
+case 1:case 2:case 3:case 6:case 7:case 8:case 9:case 10:case 11:case 12:case 13:case 14:case 15:case 16:case 17:case 18:case 19:case 20:{const mobile=[2,3].includes(id)&&typeof window!=='undefined'&&window.matchMedia('(max-width: 500px)').matches;return `<svg viewBox="0 0 ${mobile?'400 480':'600 350'}" role="img" aria-label="${caption.replaceAll('&','&amp;').replaceAll('"','&quot;')}"><title>${caption.replaceAll('&','&amp;').replaceAll('<','&lt;')}</title>${featuredScene(id,n,mobile)}</svg>`;}
 case 4:case 5:{const mobile=typeof window!=='undefined'&&window.matchMedia('(max-width: 500px)').matches;return `<svg viewBox="0 0 ${mobile?'400 490':'600 350'}" role="img" aria-label="${caption.replaceAll('&','&amp;').replaceAll('"','&quot;')}"><title>${caption.replaceAll('&','&amp;').replaceAll('<','&lt;')}</title>${mobile?refrigerationMobileScene(id,n):refrigerationScene(id,n)}</svg>`;}
 case 6:{s=rect(150,30,300,270)+c(300,160,105)+c(300,160,83,n===0?'#acdce9':'#fff')+Array.from({length:16},(_,i)=>{let a=i*Math.PI/8;return c(300+92*Math.cos(a),160+92*Math.sin(a),2,ink)}).join('')+path(`M250 150Q300 ${n===3?100:220} 350 160`,gold,16)+box(30,70,95,45,'Inlet',n===0)+arrow(125,95,190,95)+box(475,235,95,45,'Pump',n>1)+arrow(400,260,475,260)+t(235,45,'Outer tub')+t(240,280,n===3?'Fast spin':'Inner drum')+t(40,320,['Fill water','Tumble fabric','Drain water','Extract liquid water'][n]);break;}
 case 7:{let y=230-n*55;s=line(180,25,180,295)+line(420,25,420,295)+c(300,40,28)+path(`M272 40V${y}M328 40V${285-y}`,ink,5)+rect(225,y,95,60,gold)+rect(325,285-y,45,80,'#b8c7cc')+t(30,55,'Motor + sheave')+t(380,160,'Counterweight')+t(235,y+35,'Car')+Array.from({length:4},(_,i)=>t(100,260-i*55,`Floor ${i+1}`)+line(180,260-i*55,215,260-i*55)).join('')+t(30,320,'Ropes move car and counterweight in opposite directions',15);break;}
