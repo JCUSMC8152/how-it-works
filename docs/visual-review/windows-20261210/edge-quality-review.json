@@ -1,0 +1,614 @@
+{
+  "created": "2026-12-10",
+  "source": "0a5f69a330ade2a01c57d7e1dcee0be3dc507679",
+  "results": [
+    {
+      "id": 2,
+      "slug": "bicycle-gears",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Bicycle Gears Work | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "diagramWidth": 1078,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "1 wheel turns per pedal turn; 2.1 m per turn; 60 wheel rpm at 60 pedal rpm. Required pedal torque is 1× wheel torque ideally.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": [],
+        "main": true,
+        "buttons": [
+          {
+            "text": "Show me",
+            "pressed": "true"
+          },
+          {
+            "text": "Let me try",
+            "pressed": "false"
+          },
+          {
+            "text": "Explain more",
+            "pressed": "false"
+          }
+        ]
+      },
+      "states": [
+        {
+          "option": "30 / 30",
+          "result": "1 wheel turns per pedal turn; 2.1 m per turn; 60 wheel rpm at 60 pedal rpm. Required pedal torque is 1× wheel torque ideally.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "BICYCLE DRIVETRAIN | 1 : 1 ratio | Front · 30 teeth | Rear · 30 teeth | One pedal turn → 1 wheel turn · 2.1 m of travel"
+        },
+        {
+          "option": "40 / 20",
+          "result": "2 wheel turns per pedal turn; 4.2 m per turn; 120 wheel rpm at 60 pedal rpm. Required pedal torque is 2× wheel torque ideally.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "BICYCLE DRIVETRAIN | 2 : 1 ratio | Front · 40 teeth | Rear · 20 teeth | One pedal turn → 2 wheel turns · 4.2 m of travel"
+        },
+        {
+          "option": "50 / 10",
+          "result": "5 wheel turns per pedal turn; 10.5 m per turn; 300 wheel rpm at 60 pedal rpm. Required pedal torque is 5× wheel torque ideally.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "BICYCLE DRIVETRAIN | 5 : 1 ratio | Front · 50 teeth | Rear · 10 teeth | One pedal turn → 5 wheel turns · 10.5 m of travel"
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Drivetrain",
+        "after": "1 / 4 · Drivetrain",
+        "advanced": false
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.8667360544204712,
+        "paused": false,
+        "pressed": "true"
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-quality-20261210\\docs\\visual-review\\windows-20261210\\hiw-002-desktop-state-2.png",
+        "sha256": "87f1725c1789a2c1795f9d50a62efd2ca45640c184d20979b7fb5fca95b4f706",
+        "bytes": 192148
+      },
+      "exceptions": []
+    },
+    {
+      "id": 2,
+      "slug": "bicycle-gears",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Bicycle Gears Work | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "diagramWidth": 351,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "1 wheel turns per pedal turn; 2.1 m per turn; 60 wheel rpm at 60 pedal rpm. Required pedal torque is 1× wheel torque ideally.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": [],
+        "main": true,
+        "buttons": [
+          {
+            "text": "Show me",
+            "pressed": "true"
+          },
+          {
+            "text": "Let me try",
+            "pressed": "false"
+          },
+          {
+            "text": "Explain more",
+            "pressed": "false"
+          }
+        ]
+      },
+      "states": [
+        {
+          "option": "30 / 30",
+          "result": "1 wheel turns per pedal turn; 2.1 m per turn; 60 wheel rpm at 60 pedal rpm. Required pedal torque is 1× wheel torque ideally.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "BICYCLE DRIVETRAIN | 1 : 1 ratio | Front · 30 teeth | Rear · 30 teeth | One pedal turn → 1 wheel turn · 2.1 m of travel"
+        },
+        {
+          "option": "40 / 20",
+          "result": "2 wheel turns per pedal turn; 4.2 m per turn; 120 wheel rpm at 60 pedal rpm. Required pedal torque is 2× wheel torque ideally.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "BICYCLE DRIVETRAIN | 2 : 1 ratio | Front · 40 teeth | Rear · 20 teeth | One pedal turn → 2 wheel turns · 4.2 m of travel"
+        },
+        {
+          "option": "50 / 10",
+          "result": "5 wheel turns per pedal turn; 10.5 m per turn; 300 wheel rpm at 60 pedal rpm. Required pedal torque is 5× wheel torque ideally.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "BICYCLE DRIVETRAIN | 5 : 1 ratio | Front · 50 teeth | Rear · 10 teeth | One pedal turn → 5 wheel turns · 10.5 m of travel"
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Drivetrain",
+        "after": "1 / 4 · Drivetrain",
+        "advanced": false
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-quality-20261210\\docs\\visual-review\\windows-20261210\\hiw-002-phone-state-2.png",
+        "sha256": "96c376e7c019cb46539da97c59422730ccb589cebc3c3292515a50d4f8a5bac5",
+        "bytes": 109658
+      },
+      "exceptions": []
+    },
+    {
+      "id": 3,
+      "slug": "hydraulic-brakes",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Hydraulic Brakes Work | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "diagramWidth": 1078,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Pressure stays 1 MPa. Caliper force = 100 N; output travel = 10.0 mm for 10 mm input travel. Work stays 1 J.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": [],
+        "main": true,
+        "buttons": [
+          {
+            "text": "Show me",
+            "pressed": "true"
+          },
+          {
+            "text": "Let me try",
+            "pressed": "false"
+          },
+          {
+            "text": "Explain more",
+            "pressed": "false"
+          }
+        ]
+      },
+      "states": [
+        {
+          "option": "1",
+          "result": "Pressure stays 1 MPa. Caliper force = 100 N; output travel = 10.0 mm for 10 mm input travel. Work stays 1 J.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "HYDRAULIC DISC BRAKE | Pressure transmitted | Pedal / force | Master piston · 1 cm² | Pads clamp disc | 100 N input → 100 N piston force | Same pressure · larger caliper area multiplies force, not energy"
+        },
+        {
+          "option": "2",
+          "result": "Pressure stays 1 MPa. Caliper force = 200 N; output travel = 5.0 mm for 10 mm input travel. Work stays 1 J.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "HYDRAULIC DISC BRAKE | Pressure transmitted | Pedal / force | Master piston · 1 cm² | Pads clamp disc | 100 N input → 200 N piston force | Same pressure · larger caliper area multiplies force, not energy"
+        },
+        {
+          "option": "4",
+          "result": "Pressure stays 1 MPa. Caliper force = 400 N; output travel = 2.5 mm for 10 mm input travel. Work stays 1 J.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "HYDRAULIC DISC BRAKE | Pressure transmitted | Pedal / force | Master piston · 1 cm² | Pads clamp disc | 100 N input → 400 N piston force | Same pressure · larger caliper area multiplies force, not energy"
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Brake system",
+        "after": "1 / 4 · Brake system",
+        "advanced": false
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.866603970527649,
+        "paused": false,
+        "pressed": "true"
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-quality-20261210\\docs\\visual-review\\windows-20261210\\hiw-003-desktop-state-2.png",
+        "sha256": "213da3adcfba7a1c8bd7ed8724b117779b6753329995db5015b5da1551780818",
+        "bytes": 156826
+      },
+      "exceptions": []
+    },
+    {
+      "id": 3,
+      "slug": "hydraulic-brakes",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Hydraulic Brakes Work | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "diagramWidth": 351,
+        "viewBox": "0 0 400 480",
+        "svgTitle": "Pressure stays 1 MPa. Caliper force = 100 N; output travel = 10.0 mm for 10 mm input travel. Work stays 1 J.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": [],
+        "main": true,
+        "buttons": [
+          {
+            "text": "Show me",
+            "pressed": "true"
+          },
+          {
+            "text": "Let me try",
+            "pressed": "false"
+          },
+          {
+            "text": "Explain more",
+            "pressed": "false"
+          }
+        ]
+      },
+      "states": [
+        {
+          "option": "1",
+          "result": "Pressure stays 1 MPa. Caliper force = 100 N; output travel = 10.0 mm for 10 mm input travel. Work stays 1 J.",
+          "viewBox": "0 0 400 480",
+          "paused": true,
+          "text": "HYDRAULIC BRAKE | Caliper area · 1× master area | 100 N input | Master · 1 cm² | Same pressure through fluid | 100 N at caliper piston | 1× force · 1/1 travel | Pads clamp disc; friction makes heat"
+        },
+        {
+          "option": "2",
+          "result": "Pressure stays 1 MPa. Caliper force = 200 N; output travel = 5.0 mm for 10 mm input travel. Work stays 1 J.",
+          "viewBox": "0 0 400 480",
+          "paused": true,
+          "text": "HYDRAULIC BRAKE | Caliper area · 2× master area | 100 N input | Master · 1 cm² | Same pressure through fluid | 200 N at caliper piston | 2× force · 1/2 travel | Pads clamp disc; friction makes heat"
+        },
+        {
+          "option": "4",
+          "result": "Pressure stays 1 MPa. Caliper force = 400 N; output travel = 2.5 mm for 10 mm input travel. Work stays 1 J.",
+          "viewBox": "0 0 400 480",
+          "paused": true,
+          "text": "HYDRAULIC BRAKE | Caliper area · 4× master area | 100 N input | Master · 1 cm² | Same pressure through fluid | 400 N at caliper piston | 4× force · 1/4 travel | Pads clamp disc; friction makes heat"
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Brake system",
+        "after": "1 / 4 · Brake system",
+        "advanced": false
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-quality-20261210\\docs\\visual-review\\windows-20261210\\hiw-003-phone-state-2.png",
+        "sha256": "6f431a6d0263426b477e96c5cd9308568de0584a266d0d18c4d53d3971bbe667",
+        "bytes": 97630
+      },
+      "exceptions": []
+    },
+    {
+      "id": 4,
+      "slug": "refrigerator-heat",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Refrigerator Moves Heat | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "diagramWidth": 1078,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Compressor running: cabinet heat enters the evaporator. Room heat output = cabinet heat removed + compressor work.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": [],
+        "main": true,
+        "buttons": [
+          {
+            "text": "Show me",
+            "pressed": "true"
+          },
+          {
+            "text": "Let me try",
+            "pressed": "false"
+          },
+          {
+            "text": "Explain more",
+            "pressed": "false"
+          }
+        ]
+      },
+      "states": [
+        {
+          "option": "Off",
+          "result": "Compressor off: no driven refrigerant circulation. Heat can still leak into the cabinet.",
+          "viewBox": "0 0 600 350",
+          "paused": false,
+          "text": "COLD CABINET | ROOM AIR | EVAPORATOR | Absorbs heat here | CONDENSER | Releases heat here | COMPRESSOR | EXPANSION DEVICE | Circulation stopped in this state"
+        },
+        {
+          "option": "Running",
+          "result": "Compressor running: cabinet heat enters the evaporator. Room heat output = cabinet heat removed + compressor work.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "COLD CABINET | ROOM AIR | EVAPORATOR | Absorbs heat here | CONDENSER | Releases heat here | COMPRESSOR | EXPANSION DEVICE | Heat moves from cabinet to room with electrical work"
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Closed loop",
+        "after": "1 / 5 · Closed loop",
+        "advanced": false
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.866610050201416,
+        "paused": false,
+        "pressed": "true"
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-quality-20261210\\docs\\visual-review\\windows-20261210\\hiw-004-desktop-state-1.png",
+        "sha256": "e531059ab3e7c9afab7846322bb72ede4febed92f7fafccede345aaf28415c27",
+        "bytes": 158110
+      },
+      "exceptions": []
+    },
+    {
+      "id": 4,
+      "slug": "refrigerator-heat",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Refrigerator Moves Heat | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "diagramWidth": 351,
+        "viewBox": "0 0 400 490",
+        "svgTitle": "Compressor running: cabinet heat enters the evaporator. Room heat output = cabinet heat removed + compressor work.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": [],
+        "main": true,
+        "buttons": [
+          {
+            "text": "Show me",
+            "pressed": "true"
+          },
+          {
+            "text": "Let me try",
+            "pressed": "false"
+          },
+          {
+            "text": "Explain more",
+            "pressed": "false"
+          }
+        ]
+      },
+      "states": [
+        {
+          "option": "Off",
+          "result": "Compressor off: no driven refrigerant circulation. Heat can still leak into the cabinet.",
+          "viewBox": "0 0 400 490",
+          "paused": false,
+          "text": "REFRIGERATOR | Cooling cycle stopped | EVAPORATOR | Absorbs heat | CONDENSER | Releases heat | Expansion device → | COMPRESSOR | No driven circulation in this state | No active heat pumping"
+        },
+        {
+          "option": "Running",
+          "result": "Compressor running: cabinet heat enters the evaporator. Room heat output = cabinet heat removed + compressor work.",
+          "viewBox": "0 0 400 490",
+          "paused": true,
+          "text": "REFRIGERATOR | Cooling cycle running | EVAPORATOR | Absorbs heat | CONDENSER | Releases heat | Expansion device → | COMPRESSOR | Room heat = cabinet heat + work | Heat leaves cabinet → room air"
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Closed loop",
+        "after": "1 / 5 · Closed loop",
+        "advanced": false
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-quality-20261210\\docs\\visual-review\\windows-20261210\\hiw-004-phone-state-1.png",
+        "sha256": "d6d37226b869c4884d89304a026c56964e6c3c2c126935bb1052c3831869620a",
+        "bytes": 97338
+      },
+      "exceptions": []
+    },
+    {
+      "id": 5,
+      "slug": "air-conditioner",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How an Air Conditioner Works | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "diagramWidth": 1078,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Cooling on: 26 °C is above 24 °C.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": [],
+        "main": true,
+        "buttons": [
+          {
+            "text": "Show me",
+            "pressed": "true"
+          },
+          {
+            "text": "Let me try",
+            "pressed": "false"
+          },
+          {
+            "text": "Explain more",
+            "pressed": "false"
+          }
+        ]
+      },
+      "states": [
+        {
+          "option": "20 °C",
+          "result": "Cooling on: 26 °C is above 20 °C.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "INDOOR AIR | OUTDOOR AIR | EVAPORATOR | Absorbs heat here | CONDENSER | Releases heat here | COMPRESSOR | EXPANSION DEVICE | Heat moves from indoors to outdoors with electrical work"
+        },
+        {
+          "option": "24 °C",
+          "result": "Cooling on: 26 °C is above 24 °C.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "INDOOR AIR | OUTDOOR AIR | EVAPORATOR | Absorbs heat here | CONDENSER | Releases heat here | COMPRESSOR | EXPANSION DEVICE | Heat moves from indoors to outdoors with electrical work"
+        },
+        {
+          "option": "28 °C",
+          "result": "Cooling off: 26 °C is below 28 °C.",
+          "viewBox": "0 0 600 350",
+          "paused": false,
+          "text": "INDOOR AIR | OUTDOOR AIR | EVAPORATOR | Absorbs heat here | CONDENSER | Releases heat here | COMPRESSOR | EXPANSION DEVICE | Circulation stopped in this state"
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Two spaces",
+        "after": "1 / 5 · Two spaces",
+        "advanced": false
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.866637945175171,
+        "paused": false,
+        "pressed": "true"
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-quality-20261210\\docs\\visual-review\\windows-20261210\\hiw-005-desktop-state-2.png",
+        "sha256": "84e5d448a9b7fcb0237e3b27c9db9f0b3ed36a04da328b30b2e78326641946ce",
+        "bytes": 157892
+      },
+      "exceptions": []
+    },
+    {
+      "id": 5,
+      "slug": "air-conditioner",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How an Air Conditioner Works | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "diagramWidth": 351,
+        "viewBox": "0 0 400 490",
+        "svgTitle": "Cooling on: 26 °C is above 24 °C.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": [],
+        "main": true,
+        "buttons": [
+          {
+            "text": "Show me",
+            "pressed": "true"
+          },
+          {
+            "text": "Let me try",
+            "pressed": "false"
+          },
+          {
+            "text": "Explain more",
+            "pressed": "false"
+          }
+        ]
+      },
+      "states": [
+        {
+          "option": "20 °C",
+          "result": "Cooling on: 26 °C is above 20 °C.",
+          "viewBox": "0 0 400 490",
+          "paused": true,
+          "text": "AIR CONDITIONER | 26 °C room · 20 °C set · on | EVAPORATOR | Absorbs heat | CONDENSER | Releases heat | Expansion device → | COMPRESSOR | Outside heat = indoor heat + work | Heat leaves indoor air → outdoors"
+        },
+        {
+          "option": "24 °C",
+          "result": "Cooling on: 26 °C is above 24 °C.",
+          "viewBox": "0 0 400 490",
+          "paused": true,
+          "text": "AIR CONDITIONER | 26 °C room · 24 °C set · on | EVAPORATOR | Absorbs heat | CONDENSER | Releases heat | Expansion device → | COMPRESSOR | Outside heat = indoor heat + work | Heat leaves indoor air → outdoors"
+        },
+        {
+          "option": "28 °C",
+          "result": "Cooling off: 26 °C is below 28 °C.",
+          "viewBox": "0 0 400 490",
+          "paused": false,
+          "text": "AIR CONDITIONER | 26 °C room · 28 °C set · off | EVAPORATOR | Absorbs heat | CONDENSER | Releases heat | Expansion device → | COMPRESSOR | No driven circulation in this state | No active heat pumping"
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Two spaces",
+        "after": "1 / 5 · Two spaces",
+        "advanced": false
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-quality-20261210\\docs\\visual-review\\windows-20261210\\hiw-005-phone-state-2.png",
+        "sha256": "af3d68a38569c1ceadc37b9d4044d40be92bd2469ab13bc6f4cf1475b22bc4c5",
+        "bytes": 97054
+      },
+      "exceptions": []
+    }
+  ],
+  "reference": [
+    {
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 1400,
+        "scrollWidth": 1400,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-quality-20261210\\docs\\visual-review\\windows-20261210\\whatif-engine-reference-desktop.png",
+        "sha256": "cbb81b67819ab1a3a8f8a989ccdada320230239eac2a144dd9d4d14078b93818",
+        "bytes": 187143
+      },
+      "exceptions": []
+    },
+    {
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-quality-20261210\\docs\\visual-review\\windows-20261210\\whatif-engine-reference-phone.png",
+        "sha256": "1939bb7cbe62a7a4c281384a00d0948af7bd7d4704fd8d055becd84701ebe9ba",
+        "bytes": 98167
+      },
+      "exceptions": []
+    }
+  ]
+}

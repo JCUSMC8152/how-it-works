@@ -1,0 +1,61 @@
+{
+  "created": "2026-12-10",
+  "source": "0a5f69a330ade2a01c57d7e1dcee0be3dc507679",
+  "results": [
+    {
+      "id": 3,
+      "mode": "desktop",
+      "focused": true,
+      "before": "1 / 4 · Brake system",
+      "after": "2 / 4 · Master cylinder",
+      "advanced": true,
+      "exceptions": []
+    },
+    {
+      "id": 3,
+      "mode": "phone",
+      "focused": true,
+      "before": "1 / 4 · Brake system",
+      "after": "2 / 4 · Master cylinder",
+      "advanced": true,
+      "exceptions": []
+    },
+    {
+      "id": 4,
+      "mode": "desktop",
+      "focused": true,
+      "before": "1 / 5 · Closed loop",
+      "after": "2 / 5 · Evaporator",
+      "advanced": true,
+      "exceptions": []
+    },
+    {
+      "id": 4,
+      "mode": "phone",
+      "focused": true,
+      "before": "1 / 5 · Closed loop",
+      "after": "2 / 5 · Evaporator",
+      "advanced": true,
+      "exceptions": []
+    },
+    {
+      "id": 5,
+      "mode": "desktop",
+      "focused": true,
+      "before": "1 / 5 · Two spaces",
+      "after": "2 / 5 · Demand",
+      "advanced": true,
+      "exceptions": []
+    },
+    {
+      "id": 5,
+      "mode": "phone",
+      "focused": true,
+      "before": "1 / 5 · Two spaces",
+      "after": "2 / 5 · Demand",
+      "advanced": true,
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}

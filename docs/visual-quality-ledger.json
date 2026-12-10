@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -38,12 +38,14 @@
           "docs/visual-review/hiw-002-desktop-0.png",
           "docs/visual-review/hiw-002-desktop-2.png",
           "docs/visual-review/hiw-002-phone-0.png",
-          "docs/visual-review/hiw-002-phone-2.png"
+          "docs/visual-review/hiw-002-phone-2.png",
+          "docs/visual-review/windows-20261210/hiw-002-phone-state-2.png"
         ],
         "tests": [
           "npm test: 211/211",
           "python3 build.py: 200 lessons, 206 indexed pages",
-          "Chromium desktop and 393px reduced-motion render, controls, and model checks recorded in VISUAL-QUALITY-LEDGER.md"
+          "Chromium desktop and 393px reduced-motion render, controls, and model checks recorded in VISUAL-QUALITY-LEDGER.md",
+          "2026-12-10 Windows Edge rendered review reconfirmed zero phone overflow and no script/accessibility scan errors, but the unchanged 600×350 phone viewBox leaves the tooth-count labels below the quality gate."
         ],
         "source_commit": "91dd900dfe2994b9903c616acb9a29deb4c468b1",
         "merged_commit": "39e38a2b89ce1a73cd500c755adf340318f5c85a",
@@ -58,78 +60,90 @@
       "id": 3,
       "slug": "hydraulic-brakes",
       "title": "How Hydraulic Brakes Work",
-      "status": "reviewing",
+      "status": "browser_reviewed_gate_open",
       "evidence": {
         "screenshots": [
           "docs/visual-review/hydraulic-phone-0.png",
           "docs/visual-review/hydraulic-phone-1.png",
           "docs/visual-review/hydraulic-phone-2.png",
-          "docs/visual-review/hydraulic-desktop-2.png"
+          "docs/visual-review/hydraulic-desktop-2.png",
+          "docs/visual-review/windows-20261210/hiw-003-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/hiw-003-phone-state-2.png"
         ],
         "tests": [
           "2026-12-09: 211 baseline model tests passed on local candidate; build generated 200 lessons and 206 pages.",
           "2026-12-09: Current-main-based diagram module passed syntax check and generated all three hydraulic force states at both 400×480 phone and 600×350 desktop viewports; published bicycle scene remained unchanged.",
           "2026-12-09: Six hydraulic SVG states rendered to PNG with Inkscape; phone 4:1 and desktop 4:1 illustrations inspected.",
-          "2026-12-09: Static SVG renders committed as review images; these are not browser screenshots."
+          "2026-12-09: Static SVG renders committed as review images; these are not browser screenshots.",
+          "2026-12-10: Windows Edge rendered the integrated built page at 1400×1000 and 393×900. Review confirmed recognizable master cylinder, line, caliper, pads and disc; state-specific force/travel output; zero phone overflow; no duplicate IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-10: Desktop SVG time advanced while playing; at 393px with prefers-reduced-motion the SVG remained paused. Enter on the focused Next step control advanced from Brake system to Master cylinder in desktop and phone Edge.",
+          "2026-12-10: Rendered result compared side-by-side with the live What If engine-overheating reference; evidence and SHA-256 hashes are in edge-quality-review.json and edge-keyboard-review.json."
         ],
-        "source_commit": "f32fd21ce257cb44489890ffe205ed09d110703e",
+        "source_commit": "0a5f69a330ade2a01c57d7e1dcee0be3dc507679",
         "merged_commit": null,
         "preview_deployment": null,
         "production_deployment": null
       },
       "open_findings": [
-        "Integrated browser interaction, reduced-motion, mobile overflow and accessibility checks remain.",
-        "Hosted preview, production deployment and live review remain."
+        "Hosted preview, production deployment and post-deployment live review remain."
       ]
     },
     {
       "id": 4,
       "slug": "refrigerator-heat",
       "title": "How a Refrigerator Moves Heat",
-      "status": "reviewing",
+      "status": "browser_reviewed_gate_open",
       "evidence": {
         "screenshots": [
-          "docs/visual-review/cooling-4-1.png"
+          "docs/visual-review/cooling-4-1.png",
+          "docs/visual-review/windows-20261210/hiw-004-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/hiw-004-phone-state-1.png"
         ],
         "tests": [
           "2026-12-09: 211 local model tests passed and 200 lessons / 206 pages built.",
           "2026-12-09: Current-main-based module passed syntax and rendered all phone/desktop refrigeration states with matching heat-flow or stopped captions.",
           "2026-12-09: Phone SVGs rendered with Inkscape; running refrigerator and stopped air-conditioner states inspected.",
-          "2026-12-09: Static SVG renders committed as review images; these are not browser screenshots."
+          "2026-12-09: Static SVG renders committed as review images; these are not browser screenshots.",
+          "2026-12-10: Windows Edge rendered the integrated built page at 1400×1000 and 393×900. Review confirmed recognizable evaporator, condenser, compressor, expansion device and heat-transfer boundaries; state-specific running output; zero phone overflow; no duplicate IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-10: Desktop SVG time advanced while playing; at 393px with prefers-reduced-motion the SVG remained paused. Enter on the focused Next step control advanced from Closed loop to Evaporator in desktop and phone Edge.",
+          "2026-12-10: Rendered result compared side-by-side with the live What If engine-overheating reference; evidence and SHA-256 hashes are in edge-quality-review.json and edge-keyboard-review.json."
         ],
-        "source_commit": "e498a4edce010c1e4f789a1a9eb3fcea8fb0d013",
+        "source_commit": "0a5f69a330ade2a01c57d7e1dcee0be3dc507679",
         "merged_commit": null,
         "preview_deployment": null,
         "production_deployment": null
       },
       "open_findings": [
-        "Integrated desktop/phone browser, interaction, reduced-motion and accessibility checks remain.",
-        "Hosted preview, production deployment and live review remain."
+        "Hosted preview, production deployment and post-deployment live review remain."
       ]
     },
     {
       "id": 5,
       "slug": "air-conditioner",
       "title": "How an Air Conditioner Works",
-      "status": "reviewing",
+      "status": "browser_reviewed_gate_open",
       "evidence": {
         "screenshots": [
-          "docs/visual-review/cooling-5-2.png"
+          "docs/visual-review/cooling-5-2.png",
+          "docs/visual-review/windows-20261210/hiw-005-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/hiw-005-phone-state-2.png"
         ],
         "tests": [
           "2026-12-09: 211 local model tests passed and 200 lessons / 206 pages built.",
           "2026-12-09: Current-main-based module passed syntax and rendered all phone/desktop refrigeration states with matching heat-flow or stopped captions.",
           "2026-12-09: Phone SVGs rendered with Inkscape; running refrigerator and stopped air-conditioner states inspected.",
-          "2026-12-09: Static SVG renders committed as review images; these are not browser screenshots."
+          "2026-12-09: Static SVG renders committed as review images; these are not browser screenshots.",
+          "2026-12-10: Windows Edge rendered the integrated built page at 1400×1000 and 393×900. Review confirmed recognizable indoor evaporator, outdoor condenser, compressor, expansion device and airflow fan; state-specific thermostat demand and stopped-circulation output; zero phone overflow; no duplicate IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-10: Desktop SVG time advanced while playing; at 393px with prefers-reduced-motion the SVG remained paused. Enter on the focused Next step control advanced from Two spaces to Demand in desktop and phone Edge.",
+          "2026-12-10: Rendered result compared side-by-side with the live What If engine-overheating reference; evidence and SHA-256 hashes are in edge-quality-review.json and edge-keyboard-review.json."
         ],
-        "source_commit": "e498a4edce010c1e4f789a1a9eb3fcea8fb0d013",
+        "source_commit": "0a5f69a330ade2a01c57d7e1dcee0be3dc507679",
         "merged_commit": null,
         "preview_deployment": null,
         "production_deployment": null
       },
       "open_findings": [
-        "Integrated desktop/phone browser, interaction, reduced-motion and accessibility checks remain.",
-        "Hosted preview, production deployment and live review remain."
+        "Hosted preview, production deployment and post-deployment live review remain."
       ]
     },
     {
