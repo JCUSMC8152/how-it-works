@@ -32,28 +32,34 @@
       "id": 2,
       "slug": "bicycle-gears",
       "title": "How Bicycle Gears Work",
-      "status": "published_gate_open",
+      "status": "reviewed_preview_pending",
       "evidence": {
         "screenshots": [
           "docs/visual-review/hiw-002-desktop-0.png",
           "docs/visual-review/hiw-002-desktop-2.png",
           "docs/visual-review/hiw-002-phone-0.png",
           "docs/visual-review/hiw-002-phone-2.png",
-          "docs/visual-review/windows-20261210/hiw-002-phone-state-2.png"
+          "docs/visual-review/windows-20261210/hiw-002-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/hiw-002-phone-state-2.png",
+          "docs/visual-review/windows-20261210/whatif-engine-reference-desktop.png",
+          "docs/visual-review/windows-20261210/whatif-engine-reference-phone.png"
         ],
         "tests": [
           "npm test: 211/211",
           "python3 build.py: 200 lessons, 206 indexed pages",
           "Chromium desktop and 393px reduced-motion render, controls, and model checks recorded in VISUAL-QUALITY-LEDGER.md",
-          "2026-12-10 Windows Edge rendered review reconfirmed zero phone overflow and no script/accessibility scan errors, but the unchanged 600×350 phone viewBox leaves the tooth-count labels below the quality gate."
+          "2026-12-10 Windows Edge rendered review reconfirmed zero phone overflow and no script/accessibility scan errors, but the unchanged 600×350 phone viewBox leaves the tooth-count labels below the quality gate.",
+          "2026-12-10: Dedicated 400×480 phone composition rendered in Edge with a recognizable bicycle and separated chainring/cog close-up, 17px tooth-count labels, ratio, wheel-turn effect, torque tradeoff and travel result for all three activities.",
+          "2026-12-10: Edge desktop SVG time advanced while playing; the 393px prefers-reduced-motion render remained paused. Enter on the focused Next step control advanced the stage in both modes; no overflow, duplicate IDs, unlabeled controls or JavaScript exceptions were detected.",
+          "2026-12-10: Desktop and phone renders were visually inspected against the live What If engine-overheating reference. Screenshot hashes and complete state outputs are recorded in edge-id2-review.json."
         ],
-        "source_commit": "91dd900dfe2994b9903c616acb9a29deb4c468b1",
+        "source_commit": "b5f5335cf2817a744ca9771819dc4d320a757c7d",
         "merged_commit": "39e38a2b89ce1a73cd500c755adf340318f5c85a",
         "preview_deployment": "0b9c3280-932a-4366-b571-0d76b2e5e24d",
         "production_deployment": "539ce532-d035-43d6-a7c5-c09b6043575f"
       },
       "open_findings": [
-        "393px stored render: tooth-count labels inside diagram are too small; responsive visual hierarchy needs redesign and new render review."
+        "Preview deployment and hosted Edge review are required before merge; production deployment and custom-domain review are required before passed_published."
       ]
     },
     {

@@ -1,0 +1,166 @@
+{
+  "created": "2026-12-10",
+  "source": "b5f5335cf2817a744ca9771819dc4d320a757c7d",
+  "comparison": "What If engine-overheating",
+  "results": [
+    {
+      "id": 2,
+      "slug": "bicycle-gears",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Bicycle Gears Work | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "1 wheel turns per pedal turn; 2.1 m per turn; 60 wheel rpm at 60 pedal rpm. Required pedal torque is 1× wheel torque ideally.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "30 / 30",
+          "result": "1 wheel turns per pedal turn; 2.1 m per turn; 60 wheel rpm at 60 pedal rpm. Required pedal torque is 1× wheel torque ideally.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "BICYCLE DRIVETRAIN | 1 : 1 ratio | Front · 30 teeth | Rear · 30 teeth | One pedal turn → 1 wheel turn · 2.1 m of travel"
+        },
+        {
+          "option": "40 / 20",
+          "result": "2 wheel turns per pedal turn; 4.2 m per turn; 120 wheel rpm at 60 pedal rpm. Required pedal torque is 2× wheel torque ideally.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "BICYCLE DRIVETRAIN | 2 : 1 ratio | Front · 40 teeth | Rear · 20 teeth | One pedal turn → 2 wheel turns · 4.2 m of travel"
+        },
+        {
+          "option": "50 / 10",
+          "result": "5 wheel turns per pedal turn; 10.5 m per turn; 300 wheel rpm at 60 pedal rpm. Required pedal torque is 5× wheel torque ideally.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "text": "BICYCLE DRIVETRAIN | 5 : 1 ratio | Front · 50 teeth | Rear · 10 teeth | One pedal turn → 5 wheel turns · 10.5 m of travel"
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Drivetrain",
+        "after": "2 / 4 · Pedal input",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.866636037826538,
+        "paused": false,
+        "pressed": "true"
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-bicycle-20261210-src\\how-it-works-visual-bicycle-phone-002-20261210\\docs\\visual-review\\windows-20261210\\hiw-002-desktop-state-2.png",
+        "sha256": "87f1725c1789a2c1795f9d50a62efd2ca45640c184d20979b7fb5fca95b4f706",
+        "bytes": 192148
+      },
+      "exceptions": []
+    },
+    {
+      "id": 2,
+      "slug": "bicycle-gears",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Bicycle Gears Work | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 480",
+        "svgTitle": "1 wheel turns per pedal turn; 2.1 m per turn; 60 wheel rpm at 60 pedal rpm. Required pedal torque is 1× wheel torque ideally.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "30 / 30",
+          "result": "1 wheel turns per pedal turn; 2.1 m per turn; 60 wheel rpm at 60 pedal rpm. Required pedal torque is 1× wheel torque ideally.",
+          "viewBox": "0 0 400 480",
+          "paused": true,
+          "text": "BICYCLE DRIVETRAIN | Front 30 teeth · rear 30 teeth | 1:1 | One pedal turn → 1 wheel turn | Front chainring: 30 teeth | Rear: 30 teeth | Balanced: one wheel turn per pedal turn | Ideal travel: 2.1 m per pedal turn"
+        },
+        {
+          "option": "40 / 20",
+          "result": "2 wheel turns per pedal turn; 4.2 m per turn; 120 wheel rpm at 60 pedal rpm. Required pedal torque is 2× wheel torque ideally.",
+          "viewBox": "0 0 400 480",
+          "paused": true,
+          "text": "BICYCLE DRIVETRAIN | Front 40 teeth · rear 20 teeth | 2:1 | One pedal turn → 2 wheel turns | Front chainring: 40 teeth | Rear: 20 teeth | Twice the wheel turns; half ideal wheel torque | Ideal travel: 4.2 m per pedal turn"
+        },
+        {
+          "option": "50 / 10",
+          "result": "5 wheel turns per pedal turn; 10.5 m per turn; 300 wheel rpm at 60 pedal rpm. Required pedal torque is 5× wheel torque ideally.",
+          "viewBox": "0 0 400 480",
+          "paused": true,
+          "text": "BICYCLE DRIVETRAIN | Front 50 teeth · rear 10 teeth | 5:1 | One pedal turn → 5 wheel turns | Front chainring: 50 teeth | Rear: 10 teeth | Five wheel turns; one-fifth ideal wheel torque | Ideal travel: 10.5 m per pedal turn"
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Drivetrain",
+        "after": "2 / 4 · Pedal input",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-bicycle-20261210-src\\how-it-works-visual-bicycle-phone-002-20261210\\docs\\visual-review\\windows-20261210\\hiw-002-phone-state-2.png",
+        "sha256": "462fd4bddf25de11dee1e09db131dc375a146a60809ecb6b2e5297599d6bafbe",
+        "bytes": 113229
+      },
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 1400,
+        "scrollWidth": 1400,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-bicycle-20261210-src\\how-it-works-visual-bicycle-phone-002-20261210\\docs\\visual-review\\windows-20261210\\whatif-engine-reference-desktop.png",
+        "sha256": "cbb81b67819ab1a3a8f8a989ccdada320230239eac2a144dd9d4d14078b93818",
+        "bytes": 187143
+      },
+      "exceptions": []
+    },
+    {
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "C:\\Users\\crawf\\Downloads\\hiw-bicycle-20261210-src\\how-it-works-visual-bicycle-phone-002-20261210\\docs\\visual-review\\windows-20261210\\whatif-engine-reference-phone.png",
+        "sha256": "1939bb7cbe62a7a4c281384a00d0948af7bd7d4704fd8d055becd84701ebe9ba",
+        "bytes": 98167
+      },
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}
