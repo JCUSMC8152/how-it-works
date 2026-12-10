@@ -60,7 +60,7 @@
       "id": 3,
       "slug": "hydraulic-brakes",
       "title": "How Hydraulic Brakes Work",
-      "status": "preview_verified",
+      "status": "passed_published",
       "evidence": {
         "screenshots": [
           "docs/visual-review/hydraulic-phone-0.png",
@@ -70,7 +70,9 @@
           "docs/visual-review/windows-20261210/hiw-003-desktop-state-2.png",
           "docs/visual-review/windows-20261210/hiw-003-phone-state-2.png",
           "docs/visual-review/windows-20261210/preview-hiw-003-desktop-state-2.png",
-          "docs/visual-review/windows-20261210/preview-hiw-003-phone-state-2.png"
+          "docs/visual-review/windows-20261210/preview-hiw-003-phone-state-2.png",
+          "docs/visual-review/windows-20261210/live-hiw-003-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-hiw-003-phone-state-2.png"
         ],
         "tests": [
           "2026-12-09: 211 baseline model tests passed on local candidate; build generated 200 lessons and 206 pages.",
@@ -80,29 +82,30 @@
           "2026-12-10: Windows Edge rendered the integrated built page at 1400×1000 and 393×900. Review confirmed recognizable master cylinder, line, caliper, pads and disc; state-specific force/travel output; zero phone overflow; no duplicate IDs, unlabeled controls or JavaScript exceptions.",
           "2026-12-10: Desktop SVG time advanced while playing; at 393px with prefers-reduced-motion the SVG remained paused. Enter on the focused Next step control advanced from Brake system to Master cylinder in desktop and phone Edge.",
           "2026-12-10: Rendered result compared side-by-side with the live What If engine-overheating reference; evidence and SHA-256 hashes are in edge-quality-review.json and edge-keyboard-review.json.",
-          "2026-12-10: Cloudflare preview f7cec61a-3891-4d19-be50-ecf4cc60a24d passed the same Windows Edge desktop/phone state, keyboard, overflow, exception, motion and reduced-motion checks. Hosted screenshots were inspected; results are in edge-preview-review.json."
+          "2026-12-10: Cloudflare preview f7cec61a-3891-4d19-be50-ecf4cc60a24d passed the same Windows Edge desktop/phone state, keyboard, overflow, exception, motion and reduced-motion checks. Hosted screenshots were inspected; results are in edge-preview-review.json.",
+          "2026-12-10: Production deployment fc06ae2a-c5dd-47bc-9e62-d9e9a48164d5 passed the targeted Windows Edge desktop/phone review on the custom domain. Live screenshots were inspected against the What If reference; results are in edge-live-review.json."
         ],
         "source_commit": "0a5f69a330ade2a01c57d7e1dcee0be3dc507679",
-        "merged_commit": null,
+        "merged_commit": "a461ab0bf4cc4602648ea18933ea75b1dd337f13",
         "preview_deployment": "f7cec61a-3891-4d19-be50-ecf4cc60a24d",
-        "production_deployment": null
+        "production_deployment": "fc06ae2a-c5dd-47bc-9e62-d9e9a48164d5"
       },
-      "open_findings": [
-        "Production deployment and post-deployment live review remain."
-      ]
+      "open_findings": []
     },
     {
       "id": 4,
       "slug": "refrigerator-heat",
       "title": "How a Refrigerator Moves Heat",
-      "status": "preview_verified",
+      "status": "passed_published",
       "evidence": {
         "screenshots": [
           "docs/visual-review/cooling-4-1.png",
           "docs/visual-review/windows-20261210/hiw-004-desktop-state-1.png",
           "docs/visual-review/windows-20261210/hiw-004-phone-state-1.png",
           "docs/visual-review/windows-20261210/preview-hiw-004-desktop-state-1.png",
-          "docs/visual-review/windows-20261210/preview-hiw-004-phone-state-1.png"
+          "docs/visual-review/windows-20261210/preview-hiw-004-phone-state-1.png",
+          "docs/visual-review/windows-20261210/live-hiw-004-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/live-hiw-004-phone-state-1.png"
         ],
         "tests": [
           "2026-12-09: 211 local model tests passed and 200 lessons / 206 pages built.",
@@ -112,29 +115,30 @@
           "2026-12-10: Windows Edge rendered the integrated built page at 1400×1000 and 393×900. Review confirmed recognizable evaporator, condenser, compressor, expansion device and heat-transfer boundaries; state-specific running output; zero phone overflow; no duplicate IDs, unlabeled controls or JavaScript exceptions.",
           "2026-12-10: Desktop SVG time advanced while playing; at 393px with prefers-reduced-motion the SVG remained paused. Enter on the focused Next step control advanced from Closed loop to Evaporator in desktop and phone Edge.",
           "2026-12-10: Rendered result compared side-by-side with the live What If engine-overheating reference; evidence and SHA-256 hashes are in edge-quality-review.json and edge-keyboard-review.json.",
-          "2026-12-10: Cloudflare preview f7cec61a-3891-4d19-be50-ecf4cc60a24d passed the same Windows Edge desktop/phone state, keyboard, overflow, exception, motion and reduced-motion checks. Hosted screenshots were inspected; results are in edge-preview-review.json."
+          "2026-12-10: Cloudflare preview f7cec61a-3891-4d19-be50-ecf4cc60a24d passed the same Windows Edge desktop/phone state, keyboard, overflow, exception, motion and reduced-motion checks. Hosted screenshots were inspected; results are in edge-preview-review.json.",
+          "2026-12-10: Production deployment fc06ae2a-c5dd-47bc-9e62-d9e9a48164d5 passed the targeted Windows Edge desktop/phone review on the custom domain. Live screenshots were inspected against the What If reference; results are in edge-live-review.json."
         ],
         "source_commit": "0a5f69a330ade2a01c57d7e1dcee0be3dc507679",
-        "merged_commit": null,
+        "merged_commit": "a461ab0bf4cc4602648ea18933ea75b1dd337f13",
         "preview_deployment": "f7cec61a-3891-4d19-be50-ecf4cc60a24d",
-        "production_deployment": null
+        "production_deployment": "fc06ae2a-c5dd-47bc-9e62-d9e9a48164d5"
       },
-      "open_findings": [
-        "Production deployment and post-deployment live review remain."
-      ]
+      "open_findings": []
     },
     {
       "id": 5,
       "slug": "air-conditioner",
       "title": "How an Air Conditioner Works",
-      "status": "preview_verified",
+      "status": "passed_published",
       "evidence": {
         "screenshots": [
           "docs/visual-review/cooling-5-2.png",
           "docs/visual-review/windows-20261210/hiw-005-desktop-state-2.png",
           "docs/visual-review/windows-20261210/hiw-005-phone-state-2.png",
           "docs/visual-review/windows-20261210/preview-hiw-005-desktop-state-2.png",
-          "docs/visual-review/windows-20261210/preview-hiw-005-phone-state-2.png"
+          "docs/visual-review/windows-20261210/preview-hiw-005-phone-state-2.png",
+          "docs/visual-review/windows-20261210/live-hiw-005-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-hiw-005-phone-state-2.png"
         ],
         "tests": [
           "2026-12-09: 211 local model tests passed and 200 lessons / 206 pages built.",
@@ -144,16 +148,15 @@
           "2026-12-10: Windows Edge rendered the integrated built page at 1400×1000 and 393×900. Review confirmed recognizable indoor evaporator, outdoor condenser, compressor, expansion device and airflow fan; state-specific thermostat demand and stopped-circulation output; zero phone overflow; no duplicate IDs, unlabeled controls or JavaScript exceptions.",
           "2026-12-10: Desktop SVG time advanced while playing; at 393px with prefers-reduced-motion the SVG remained paused. Enter on the focused Next step control advanced from Two spaces to Demand in desktop and phone Edge.",
           "2026-12-10: Rendered result compared side-by-side with the live What If engine-overheating reference; evidence and SHA-256 hashes are in edge-quality-review.json and edge-keyboard-review.json.",
-          "2026-12-10: Cloudflare preview f7cec61a-3891-4d19-be50-ecf4cc60a24d passed the same Windows Edge desktop/phone state, keyboard, overflow, exception, motion and reduced-motion checks. Hosted screenshots were inspected; results are in edge-preview-review.json."
+          "2026-12-10: Cloudflare preview f7cec61a-3891-4d19-be50-ecf4cc60a24d passed the same Windows Edge desktop/phone state, keyboard, overflow, exception, motion and reduced-motion checks. Hosted screenshots were inspected; results are in edge-preview-review.json.",
+          "2026-12-10: Production deployment fc06ae2a-c5dd-47bc-9e62-d9e9a48164d5 passed the targeted Windows Edge desktop/phone review on the custom domain. Live screenshots were inspected against the What If reference; results are in edge-live-review.json."
         ],
         "source_commit": "0a5f69a330ade2a01c57d7e1dcee0be3dc507679",
-        "merged_commit": null,
+        "merged_commit": "a461ab0bf4cc4602648ea18933ea75b1dd337f13",
         "preview_deployment": "f7cec61a-3891-4d19-be50-ecf4cc60a24d",
-        "production_deployment": null
+        "production_deployment": "fc06ae2a-c5dd-47bc-9e62-d9e9a48164d5"
       },
-      "open_findings": [
-        "Production deployment and post-deployment live review remain."
-      ]
+      "open_findings": []
     },
     {
       "id": 6,
