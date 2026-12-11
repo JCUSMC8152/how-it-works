@@ -14,16 +14,29 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 008 | How a Lock and Key Work | Passed and published | Pin stacks align at the shear line before the plug turns; no bypass instruction is included. |
 | 009 | How Levers and Pulleys Help Us Lift | Passed and published | Lever and pulley parts move with their loads while force, distance and work remain consistent. |
 | 010 | How a Jet Engine Produces Thrust | Passed and published | Intake, compressor, combustor, turbine and nozzle show state-specific flow and rearward exhaust. |
-| 011 | How Electricity Reaches Your Home | Pending visual rework | Make changes in current and line heating visible at equal delivered power. |
-| 012 | How a Battery Stores and Supplies Energy | Pending visual rework | Show distinguishable external charge transfer and internal ion migration. |
-| 013 | How Solar Panels Generate Electricity | Pending visual rework | Connect light reaching the cells to DC output and inverter action. |
-| 014 | How a Wind Turbine Generates Electricity | Pending visual rework | Distinguish low wind from protective cut-out and check active rotor states. |
-| 015 | How an Electric Motor Turns | Pending visual rework | Connect the supplied electrical state to rotor torque. |
+| 011 | How Electricity Reaches Your Home | Passed preview; production pending | Generator, step-up/down transformers, transmission towers and home panel show equal-power voltage/current changes and I²R line heating. |
+| 012 | How a Battery Stores and Supplies Energy | Passed preview; production pending | Electrodes, electrolyte, separator, external electron flow and internal ion migration reverse visibly between charge and discharge. |
+| 013 | How Solar Panels Generate Electricity | Passed preview; production pending | Sunlight, photovoltaic cells, DC output, inverter, optional battery and AC home respond coherently across night, partial and full sunlight. |
+| 014 | How a Wind Turbine Generates Electricity | Passed preview; production pending | Rotor, nacelle generator, tower and grid distinguish below-cut-in, generating, rated and protective cut-out states. |
+| 015 | How an Electric Motor Turns | Passed preview; production pending | Stator poles, energized coil, split-ring commutator and brushes show supply reversal and corresponding torque reversal. |
 | 016 | How a Generator Makes Electricity | Pending visual rework | Connect coil angle to a signed AC output trace. |
 | 017 | How a Household Circuit Works | Pending visual rework | Show switches and loads as recognizable components with visible branch response. |
 | 018 | How Circuit Breakers and GFCIs Protect People | Pending visual rework | Show the appropriate protection contacts open and the load de-energize. |
 | 019 | How LEDs Produce Light | Pending visual rework | Show the emitting junction in the lit state and distinguish missing current control. |
 | 020 | How an EV Charges | Pending visual rework | Show charging hardware and the rate change during tapering. |
+
+## Batch 011–015 preview evidence
+
+- Source commit: `5b34ccf9a62b7c92cb1303143c7b3a015162e487`
+- Preview deployment: `2ad5ec39-e34d-49e3-a09a-7e246a7ba424`
+- Tests: 211/211 model tests; 200 lessons and 206 indexed pages built.
+- Render review: all 32 hosted states passed at 1400×1000 desktop and 393×900 reduced-motion phone widths.
+- Interaction review: keyboard controls advanced; desktop SVG motion advanced; reduced-motion SVGs remained paused in equivalent representative states.
+- Accessibility/runtime review: zero horizontal overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.
+- Visual comparison: representative hosted desktop and phone screenshots for every ID were inspected against the live What If engine-overheating reference.
+- Comparison contact sheet: `docs/visual-review/windows-20261210/preview-011-015-visual-comparison-contact-sheet.jpg`
+- Preview report: `docs/visual-review/windows-20261210/edge-preview-011-015-review.json`
+- Production verification: pending; IDs 011–015 are not counted as published passes until the live custom-domain review succeeds.
 
 ## Batch 006–010 publication evidence
 
