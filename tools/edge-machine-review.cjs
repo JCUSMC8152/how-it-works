@@ -8,9 +8,11 @@ const python=process.env.HIW_PYTHON||'C:\\Users\\crawf\\Downloads\\hiw-python-em
 const edge=process.env.HIW_EDGE||'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe';
 const hostedBase=(process.env.HIW_BASE||process.argv[2]||'').replace(/\/$/,'');
 const evidencePrefix=(process.env.HIW_PREFIX||process.argv[3]||'local').replace(/[^a-z0-9-]/gi,'-');
-const reportName=process.env.HIW_REPORT||process.argv[4]||`edge-${evidencePrefix}-006-010-review.json`;
+const minId=Number(process.env.HIW_MIN||6),maxId=Number(process.env.HIW_MAX||10);
+const idRange=`${String(minId).padStart(3,'0')}-${String(maxId).padStart(3,'0')}`;
+const reportName=process.env.HIW_REPORT||process.argv[4]||`edge-${evidencePrefix}-${idRange}-review.json`;
 const out=path.join(root,'docs','visual-review','windows-20261210');
-const lessons=JSON.parse(fs.readFileSync(path.join(root,'src','lessons.json'),'utf8')).filter(x=>x.id>=6&&x.id<=10);
+const lessons=JSON.parse(fs.readFileSync(path.join(root,'src','lessons.json'),'utf8')).filter(x=>x.id>=minId&&x.id<=maxId);
 fs.mkdirSync(out,{recursive:true});
 
 const server=hostedBase?null:spawn(python,['-m','http.server','8767','--directory',path.join(root,'dist')],{stdio:'ignore',windowsHide:true});

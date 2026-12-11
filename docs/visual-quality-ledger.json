@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -287,76 +287,106 @@
       "id": 11,
       "slug": "electricity-to-home",
       "title": "How Electricity Reaches Your Home",
-      "status": "pending_visual_rework",
+      "status": "passed_preview",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-011-015-visual-comparison-contact-sheet.jpg"
+        ],
+        "tests": [
+          "2026-12-11: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-11: Preview deployment 2ad5ec39-e34d-49e3-a09a-7e246a7ba424 passed all 32 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-11: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion phone SVG remained paused in an equivalent representative state. Rendered output was inspected against the live What If engine-overheating reference."
+        ],
+        "source_commit": "5b34ccf9a62b7c92cb1303143c7b3a015162e487",
         "merged_commit": null,
-        "preview_deployment": null,
+        "preview_deployment": "2ad5ec39-e34d-49e3-a09a-7e246a7ba424",
         "production_deployment": null
       },
-      "open_findings": []
+      "open_findings": ["Live production verification pending."]
     },
     {
       "id": 12,
       "slug": "battery-energy",
       "title": "How a Battery Stores and Supplies Energy",
-      "status": "pending_visual_rework",
+      "status": "passed_preview",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-011-015-visual-comparison-contact-sheet.jpg"
+        ],
+        "tests": [
+          "2026-12-11: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-11: Preview deployment 2ad5ec39-e34d-49e3-a09a-7e246a7ba424 passed all 32 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-11: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion phone SVG remained paused in an equivalent representative state. Rendered output was inspected against the live What If engine-overheating reference."
+        ],
+        "source_commit": "5b34ccf9a62b7c92cb1303143c7b3a015162e487",
         "merged_commit": null,
-        "preview_deployment": null,
+        "preview_deployment": "2ad5ec39-e34d-49e3-a09a-7e246a7ba424",
         "production_deployment": null
       },
-      "open_findings": []
+      "open_findings": ["Live production verification pending."]
     },
     {
       "id": 13,
       "slug": "solar-panels",
       "title": "How Solar Panels Generate Electricity",
-      "status": "pending_visual_rework",
+      "status": "passed_preview",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-011-015-visual-comparison-contact-sheet.jpg"
+        ],
+        "tests": [
+          "2026-12-11: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-11: Preview deployment 2ad5ec39-e34d-49e3-a09a-7e246a7ba424 passed all 32 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-11: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion phone SVG remained paused in an equivalent representative state. Rendered output was inspected against the live What If engine-overheating reference."
+        ],
+        "source_commit": "5b34ccf9a62b7c92cb1303143c7b3a015162e487",
         "merged_commit": null,
-        "preview_deployment": null,
+        "preview_deployment": "2ad5ec39-e34d-49e3-a09a-7e246a7ba424",
         "production_deployment": null
       },
-      "open_findings": []
+      "open_findings": ["Live production verification pending."]
     },
     {
       "id": 14,
       "slug": "wind-turbine",
       "title": "How a Wind Turbine Generates Electricity",
-      "status": "pending_visual_rework",
+      "status": "passed_preview",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-011-015-visual-comparison-contact-sheet.jpg"
+        ],
+        "tests": [
+          "2026-12-11: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-11: Preview deployment 2ad5ec39-e34d-49e3-a09a-7e246a7ba424 passed all 32 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-11: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion phone SVG remained paused in an equivalent representative state. Rendered output was inspected against the live What If engine-overheating reference."
+        ],
+        "source_commit": "5b34ccf9a62b7c92cb1303143c7b3a015162e487",
         "merged_commit": null,
-        "preview_deployment": null,
+        "preview_deployment": "2ad5ec39-e34d-49e3-a09a-7e246a7ba424",
         "production_deployment": null
       },
-      "open_findings": []
+      "open_findings": ["Live production verification pending."]
     },
     {
       "id": 15,
       "slug": "electric-motor",
       "title": "How an Electric Motor Turns",
-      "status": "pending_visual_rework",
+      "status": "passed_preview",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-011-015-visual-comparison-contact-sheet.jpg"
+        ],
+        "tests": [
+          "2026-12-11: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-11: Preview deployment 2ad5ec39-e34d-49e3-a09a-7e246a7ba424 passed all 32 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-11: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion phone SVG remained paused in an equivalent representative state. Rendered output was inspected against the live What If engine-overheating reference."
+        ],
+        "source_commit": "5b34ccf9a62b7c92cb1303143c7b3a015162e487",
         "merged_commit": null,
-        "preview_deployment": null,
+        "preview_deployment": "2ad5ec39-e34d-49e3-a09a-7e246a7ba424",
         "production_deployment": null
       },
-      "open_findings": []
+      "open_findings": ["Live production verification pending."]
     },
     {
       "id": 16,
