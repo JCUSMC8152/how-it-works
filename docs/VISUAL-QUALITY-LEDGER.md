@@ -14,11 +14,11 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 008 | How a Lock and Key Work | Passed and published | Pin stacks align at the shear line before the plug turns; no bypass instruction is included. |
 | 009 | How Levers and Pulleys Help Us Lift | Passed and published | Lever and pulley parts move with their loads while force, distance and work remain consistent. |
 | 010 | How a Jet Engine Produces Thrust | Passed and published | Intake, compressor, combustor, turbine and nozzle show state-specific flow and rearward exhaust. |
-| 011 | How Electricity Reaches Your Home | Passed preview; production pending | Generator, step-up/down transformers, transmission towers and home panel show equal-power voltage/current changes and I²R line heating. |
-| 012 | How a Battery Stores and Supplies Energy | Passed preview; production pending | Electrodes, electrolyte, separator, external electron flow and internal ion migration reverse visibly between charge and discharge. |
-| 013 | How Solar Panels Generate Electricity | Passed preview; production pending | Sunlight, photovoltaic cells, DC output, inverter, optional battery and AC home respond coherently across night, partial and full sunlight. |
-| 014 | How a Wind Turbine Generates Electricity | Passed preview; production pending | Rotor, nacelle generator, tower and grid distinguish below-cut-in, generating, rated and protective cut-out states. |
-| 015 | How an Electric Motor Turns | Passed preview; production pending | Stator poles, energized coil, split-ring commutator and brushes show supply reversal and corresponding torque reversal. |
+| 011 | How Electricity Reaches Your Home | Passed and published | Generator, step-up/down transformers, transmission towers and home panel show equal-power voltage/current changes and I²R line heating. |
+| 012 | How a Battery Stores and Supplies Energy | Passed and published | Electrodes, electrolyte, separator, external electron flow and internal ion migration reverse visibly between charge and discharge. |
+| 013 | How Solar Panels Generate Electricity | Passed and published | Sunlight, photovoltaic cells, DC output, inverter, optional battery and AC home respond coherently across night, partial and full sunlight. |
+| 014 | How a Wind Turbine Generates Electricity | Passed and published | Rotor, nacelle generator, tower and grid distinguish below-cut-in, generating, rated and protective cut-out states. |
+| 015 | How an Electric Motor Turns | Passed and published | Stator poles, energized coil, split-ring commutator and brushes show supply reversal and corresponding torque reversal. |
 | 016 | How a Generator Makes Electricity | Pending visual rework | Connect coil angle to a signed AC output trace. |
 | 017 | How a Household Circuit Works | Pending visual rework | Show switches and loads as recognizable components with visible branch response. |
 | 018 | How Circuit Breakers and GFCIs Protect People | Pending visual rework | Show the appropriate protection contacts open and the load de-energize. |
@@ -36,7 +36,12 @@ An experience passes after the rendered scene is compared with [What If engine o
 - Visual comparison: representative hosted desktop and phone screenshots for every ID were inspected against the live What If engine-overheating reference.
 - Comparison contact sheet: `docs/visual-review/windows-20261210/preview-011-015-visual-comparison-contact-sheet.jpg`
 - Preview report: `docs/visual-review/windows-20261210/edge-preview-011-015-review.json`
-- Production verification: pending; IDs 011–015 are not counted as published passes until the live custom-domain review succeeds.
+- Merged commit: `5065ac4dac6d841212ddfc8ea3e600a3471e1c1a`
+- Production deployment: `def6f7b9-b314-4adc-8681-8971fab873de`
+- Live custom-domain review: all 32 states passed the same desktop, phone, interaction, accessibility, runtime, motion and reduced-motion checks.
+- Live visual comparison: representative renders for IDs 011–015 were inspected against the What If engine-overheating reference.
+- Live contact sheet: `docs/visual-review/windows-20261210/live-011-015-visual-comparison-contact-sheet.jpg`
+- Live report: `docs/visual-review/windows-20261210/edge-live-011-015-review.json`
 
 ## Batch 006–010 publication evidence
 

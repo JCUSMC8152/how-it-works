@@ -1,0 +1,812 @@
+{
+  "created": "2026-12-11T14:46:56.451Z",
+  "source": "5065ac4dac6d841212ddfc8ea3e600a3471e1c1a",
+  "base": "https://howitworks.crawfordgroupholdings.com",
+  "comparison": "What If engine-overheating",
+  "ids": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "results": [
+    {
+      "id": 11,
+      "slug": "electricity-to-home",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Electricity Reaches Your Home | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "10 kW / 100 V = 100 A. In a 1 Ω line, I²R loss is 10000 W. This fixed-power comparison excludes voltage drop from delivered power.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "100 V",
+          "result": "10 kW / 100 V = 100 A. In a 1 Ω line, I²R loss is 10000 W. This fixed-power comparison excludes voltage drop from delivered power.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "ELECTRICITY TO YOUR HOME | 100 V · 100 A | Generator | Step up | Step down | Home panel | 10 kW at 100 V → 100 A → 10,000 W line heat (1 Ω) | Higher voltage lowers current; resistive heating falls with current squared.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-011-desktop-state-0.png",
+            "sha256": "36eb27dc7442d9a0773ad2c55fdce21d17cc3d62807a072ec80ee9e20ce04010",
+            "bytes": 79763
+          }
+        },
+        {
+          "option": "1000 V",
+          "result": "10 kW / 1000 V = 10 A. In a 1 Ω line, I²R loss is 100 W. This fixed-power comparison excludes voltage drop from delivered power.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "ELECTRICITY TO YOUR HOME | 1,000 V · 10 A | Generator | Step up | Step down | Home panel | 10 kW at 1,000 V → 10 A → 100 W line heat (1 Ω) | Higher voltage lowers current; resistive heating falls with current squared.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-011-desktop-state-1.png",
+            "sha256": "b3f8ae0fcee65cb420ba9e3164e079fd5a4cfaa62123ff198e1c6868c11d9371",
+            "bytes": 80563
+          }
+        },
+        {
+          "option": "10000 V",
+          "result": "10 kW / 10000 V = 1 A. In a 1 Ω line, I²R loss is 1 W. This fixed-power comparison excludes voltage drop from delivered power.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "ELECTRICITY TO YOUR HOME | 10,000 V · 1 A | Generator | Step up | Step down | Home panel | 10 kW at 10,000 V → 1 A → 1 W line heat (1 Ω) | Higher voltage lowers current; resistive heating falls with current squared.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-011-desktop-state-2.png",
+            "sha256": "efe524a3daca87913b788448170e10ecd528447d166c33d172e10448b5366a04",
+            "bytes": 81243
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Grid",
+        "after": "2 / 5 · Step up",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166040420532227,
+        "paused": false,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 11,
+      "slug": "electricity-to-home",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Electricity Reaches Your Home | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "10 kW / 100 V = 100 A. In a 1 Ω line, I²R loss is 10000 W. This fixed-power comparison excludes voltage drop from delivered power.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "100 V",
+          "result": "10 kW / 100 V = 100 A. In a 1 Ω line, I²R loss is 10000 W. This fixed-power comparison excludes voltage drop from delivered power.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "POWER GRID | 100 V | GENERATOR | STEP UP | STEP DOWN | METER + PANEL | 10 kW delivered at 100 V | Current: 100 A | Line heat: 10,000 W | Higher voltage → lower current → less I²R heat",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-011-phone-state-0.png",
+            "sha256": "0e392cf32a8696a580001b3b1eeaef2466a943c08ff3245baa5422030e76e3b6",
+            "bytes": 51872
+          }
+        },
+        {
+          "option": "1000 V",
+          "result": "10 kW / 1000 V = 10 A. In a 1 Ω line, I²R loss is 100 W. This fixed-power comparison excludes voltage drop from delivered power.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "POWER GRID | 1,000 V | GENERATOR | STEP UP | STEP DOWN | METER + PANEL | 10 kW delivered at 1,000 V | Current: 10 A | Line heat: 100 W | Higher voltage → lower current → less I²R heat",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-011-phone-state-1.png",
+            "sha256": "2df4e9c216c28c1d76e4394cbcce49047c2bf4ea4416986144771bfa5955462c",
+            "bytes": 51836
+          }
+        },
+        {
+          "option": "10000 V",
+          "result": "10 kW / 10000 V = 1 A. In a 1 Ω line, I²R loss is 1 W. This fixed-power comparison excludes voltage drop from delivered power.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "POWER GRID | 10,000 V | GENERATOR | STEP UP | STEP DOWN | METER + PANEL | 10 kW delivered at 10,000 V | Current: 1 A | Line heat: 1 W | Higher voltage → lower current → less I²R heat",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-011-phone-state-2.png",
+            "sha256": "881e70e15bbfe9b180688456f5d686980fd747f3fc863791e41af5bd1b6882a3",
+            "bytes": 51970
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Grid",
+        "after": "2 / 5 · Step up",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 12,
+      "slug": "battery-energy",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Battery Stores and Supplies Energy | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "No external current path in the idle illustration.",
+        "paused": false,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Idle",
+          "result": "No external current path in the idle illustration.",
+          "viewBox": "0 0 600 350",
+          "paused": false,
+          "currentTime": 0.16666199266910553,
+          "animationCount": 0,
+          "text": "RECHARGEABLE BATTERY | At rest | Load | Negative electrode | Positive electrode | Separator | Stored chemical energy; no sustained external or internal charge flow",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-012-desktop-state-0.png",
+            "sha256": "b2323d0d8aadbf3640719ed0ca562b8571356866244420a226a3fc9e0f933e2e",
+            "bytes": 51146
+          }
+        },
+        {
+          "option": "Discharging",
+          "result": "Electrons flow through the load from negative to positive terminal; ions move inside the electrolyte.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "RECHARGEABLE BATTERY | Discharge | Load | e⁻ outside | ions inside | Negative electrode | Positive electrode | Separator | Chemical reaction drives the load; electrons and ions take different paths",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-012-desktop-state-1.png",
+            "sha256": "f33f2d74d778801b06170c4af9ee1919100df3bf24949cf9c8bd9c856ea03b0b",
+            "bytes": 58298
+          }
+        },
+        {
+          "option": "Charging",
+          "result": "Charger drives the reverse external electron flow and reverses the rechargeable reactions.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "RECHARGEABLE BATTERY | Charge | Charger | e⁻ outside | ions inside | Negative electrode | Positive electrode | Separator | Charger reverses the rechargeable reaction and both charge paths",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-012-desktop-state-2.png",
+            "sha256": "213f32616a05bdc791054fa61b8efee9a0bec41cdf566ec2936c53da9e352068",
+            "bytes": 56643
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Cell",
+        "after": "2 / 4 · Discharge",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166380167007446,
+        "paused": false,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 12,
+      "slug": "battery-energy",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Battery Stores and Supplies Energy | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "No external current path in the idle illustration.",
+        "paused": false,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Idle",
+          "result": "No external current path in the idle illustration.",
+          "viewBox": "0 0 400 520",
+          "paused": false,
+          "currentTime": 0.1666640043258667,
+          "animationCount": 0,
+          "text": "BATTERY CUTAWAY | IDLE | LOAD | − | + | SEPARATOR | Stored chemical energy; circuit is open | No sustained electron or ion flow. | Electrolyte and separator remain inside.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-012-phone-state-0.png",
+            "sha256": "3f2be3ea5b777b885b26cea9f4ec8625ed46140d34644630f42ab60d66658709",
+            "bytes": 33498
+          }
+        },
+        {
+          "option": "Discharging",
+          "result": "Electrons flow through the load from negative to positive terminal; ions move inside the electrolyte.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "BATTERY CUTAWAY | DISCHARGE | LOAD | − | + | SEPARATOR | Chemical reaction drives the external load | Electrons move outside the cell. | Ions move through electrolyte inside the cell.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-012-phone-state-1.png",
+            "sha256": "4227dbb818e1bbaa49a6d5e80822f8fadaf21b4498954d69789916c172a77cf6",
+            "bytes": 37636
+          }
+        },
+        {
+          "option": "Charging",
+          "result": "Charger drives the reverse external electron flow and reverses the rechargeable reactions.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "BATTERY CUTAWAY | CHARGE | CHARGER | − | + | SEPARATOR | Charger reverses the rechargeable reaction | Electrons move outside the cell. | Ions move through electrolyte inside the cell.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-012-phone-state-2.png",
+            "sha256": "b1919d0ca67f3931ebdf6b35484d2749d8121d8951bfa340c88da2ec2bed7593",
+            "bytes": 37515
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Cell",
+        "after": "2 / 4 · Discharge",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 13,
+      "slug": "solar-panels",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Solar Panels Generate Electricity | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Full sunlight: 1000 W DC at the model reference condition.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Night",
+          "result": "Night: 0 W in the light-only teaching model.",
+          "viewBox": "0 0 600 350",
+          "paused": false,
+          "currentTime": 0.16666199266910553,
+          "animationCount": 0,
+          "text": "SOLAR ELECTRIC SYSTEM | 0 W DC | Inverter | AC home | Optional battery | No sunlight → no panel output in this teaching state",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-013-desktop-state-0.png",
+            "sha256": "3125482d2ba49db86bdbd8721938838f26343fd2d34bd64babd51f801918080a",
+            "bytes": 69356
+          }
+        },
+        {
+          "option": "Half sunlight",
+          "result": "Half sunlight: 500 W DC before omitted losses.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "SOLAR ELECTRIC SYSTEM | 500 W DC | Inverter | AC home | Optional battery | Photovoltaic cells supply DC; inverter makes grid-compatible AC",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-013-desktop-state-1.png",
+            "sha256": "a0dc7136aae15bb52208f8114f6ca6c574f8525d2cfca948de1fef8b845801e6",
+            "bytes": 73779
+          }
+        },
+        {
+          "option": "Full sunlight",
+          "result": "Full sunlight: 1000 W DC at the model reference condition.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "SOLAR ELECTRIC SYSTEM | 1000 W DC | Inverter | AC home | Optional battery | Photovoltaic cells supply DC; inverter makes grid-compatible AC",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-013-desktop-state-2.png",
+            "sha256": "34186632807bd0d5d047dea84d61c0368e5d9fd0c4470a161be73e049629dfe6",
+            "bytes": 75445
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · System",
+        "after": "2 / 5 · Cell",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166380167007446,
+        "paused": false,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 13,
+      "slug": "solar-panels",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Solar Panels Generate Electricity | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Full sunlight: 1000 W DC at the model reference condition.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Night",
+          "result": "Night: 0 W in the light-only teaching model.",
+          "viewBox": "0 0 400 520",
+          "paused": false,
+          "currentTime": 0.1499979943037033,
+          "animationCount": 0,
+          "text": "SOLAR ELECTRIC SYSTEM | 0 W | INVERTER | OPTIONAL BATTERY | No light → no photovoltaic output | The battery is optional, not required for PV.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-013-phone-state-0.png",
+            "sha256": "f50abf67436f7268c8edd3cfccf7af3d29676197ed2a6bf9c47d7b6f48347738",
+            "bytes": 43590
+          }
+        },
+        {
+          "option": "Half sunlight",
+          "result": "Half sunlight: 500 W DC before omitted losses.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "SOLAR ELECTRIC SYSTEM | 500 W | INVERTER | OPTIONAL BATTERY | Light frees carriers → panel supplies DC | Inverter changes DC into household AC.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-013-phone-state-1.png",
+            "sha256": "466caa3866160d8a0ddba7a03ac260fc13ac03884f5ff19aac29e78c629c7528",
+            "bytes": 48287
+          }
+        },
+        {
+          "option": "Full sunlight",
+          "result": "Full sunlight: 1000 W DC at the model reference condition.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "SOLAR ELECTRIC SYSTEM | 1000 W | INVERTER | OPTIONAL BATTERY | Light frees carriers → panel supplies DC | Inverter changes DC into household AC.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-013-phone-state-2.png",
+            "sha256": "2af3a391d8b25ce7a0c112cf965567005652815a56f134d61e721f7cb0b6b03f",
+            "bytes": 48320
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · System",
+        "after": "2 / 5 · Cell",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 14,
+      "slug": "wind-turbine",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Wind Turbine Generates Electricity | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Below illustrative cut-in: stopped, 0% output.",
+        "paused": false,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "2 m/s",
+          "result": "Below illustrative cut-in: stopped, 0% output.",
+          "viewBox": "0 0 600 350",
+          "paused": false,
+          "currentTime": 0.16662800312042236,
+          "animationCount": 0,
+          "text": "WIND TURBINE | Below cut-in | GRID | 2 m/s · 0% rated teaching output | Below cut-in: rotor cannot sustain useful generation",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-014-desktop-state-0.png",
+            "sha256": "2cf7f5e6edf15c1e6a62a60e239f1cd5dabf9123b1f29793ba637ad5aa78410c",
+            "bytes": 66643
+          }
+        },
+        {
+          "option": "6 m/s",
+          "result": "Turning: 11% normalized output on the invented cubic curve.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "WIND TURBINE | Generating | GRID | 6 m/s · 13% rated teaching output | Wind lift turns rotor → shaft → generator",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-014-desktop-state-1.png",
+            "sha256": "f21493e9c74efb11471e43ba5b57a17b56f8ee2b19a9221d6d57e40b7eebb987",
+            "bytes": 68260
+          }
+        },
+        {
+          "option": "12 m/s",
+          "result": "At illustrative rated speed: 100% normalized output.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "WIND TURBINE | Rated limit | GRID | 12 m/s · 100% rated teaching output | Pitch/control caps output near rated power",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-014-desktop-state-2.png",
+            "sha256": "4449df380fc7cffc81ea2488dd178a7d3aa8dc3e4329d187b9c7b69fde6e5a3e",
+            "bytes": 69048
+          }
+        },
+        {
+          "option": "28 m/s",
+          "result": "Above illustrative cut-out: stopped for protection, 0% output.",
+          "viewBox": "0 0 600 350",
+          "paused": false,
+          "currentTime": 0.16662999987602234,
+          "animationCount": 0,
+          "text": "WIND TURBINE | Cut-out stop | GRID | protective stop | 28 m/s · 0% rated teaching output | High wind feathers blades and stops the rotor",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-014-desktop-state-3.png",
+            "sha256": "2ffcb11f295d732e467a06c60cb52aa5a3e63b9c0563361c89a8129d299d0cf1",
+            "bytes": 71615
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Wind system",
+        "after": "2 / 4 · Lift",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166719913482666,
+        "paused": false,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 14,
+      "slug": "wind-turbine",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Wind Turbine Generates Electricity | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Below illustrative cut-in: stopped, 0% output.",
+        "paused": false,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "2 m/s",
+          "result": "Below illustrative cut-in: stopped, 0% output.",
+          "viewBox": "0 0 400 520",
+          "paused": false,
+          "currentTime": 0.16669799387454987,
+          "animationCount": 0,
+          "text": "WIND TURBINE CUTAWAY | BELOW CUT-IN | GENERATOR | GRID | Rotor stopped by operating limits | Wind: 2 m/s · teaching output: 0% rated | Below cut-in: no useful generation.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-014-phone-state-0.png",
+            "sha256": "ea02145ba0dae5bebae1b294330918fa22baecb306675b5e0fd6602214a17e26",
+            "bytes": 46978
+          }
+        },
+        {
+          "option": "6 m/s",
+          "result": "Turning: 11% normalized output on the invented cubic curve.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "WIND TURBINE CUTAWAY | GENERATING | GENERATOR | GRID | Wind lift turns rotor, shaft and generator | Wind: 6 m/s · teaching output: 13% rated | Electrical output follows shaft rotation.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-014-phone-state-1.png",
+            "sha256": "d162c222a6f5ee4901a7199a6299700288de0e4e259df59bb6fd7d66639bd4f9",
+            "bytes": 47333
+          }
+        },
+        {
+          "option": "12 m/s",
+          "result": "At illustrative rated speed: 100% normalized output.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "WIND TURBINE CUTAWAY | RATED | GENERATOR | GRID | Wind lift turns rotor, shaft and generator | Wind: 12 m/s · teaching output: 100% rated | Controls cap power near the rated limit.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-014-phone-state-2.png",
+            "sha256": "40451ccfcedab6b41dc925c9616f64719d07c659e0973fb8afb4a39f2ab04637",
+            "bytes": 47425
+          }
+        },
+        {
+          "option": "28 m/s",
+          "result": "Above illustrative cut-out: stopped for protection, 0% output.",
+          "viewBox": "0 0 400 520",
+          "paused": false,
+          "currentTime": 0.1665620058774948,
+          "animationCount": 0,
+          "text": "WIND TURBINE CUTAWAY | CUT-OUT | GENERATOR | GRID | BRAKE / FEATHER | Rotor stopped by operating limits | Wind: 28 m/s · teaching output: 0% rated | High wind triggers protective shutdown.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-014-phone-state-3.png",
+            "sha256": "efbdc45c2e369a6d7c7cdeef4f8054dd74a187974347158191205f61098e8476",
+            "bytes": 49038
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Wind system",
+        "after": "2 / 4 · Lift",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 15,
+      "slug": "electric-motor",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How an Electric Motor Turns | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Supply off: no driven turning force.",
+        "paused": false,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Off",
+          "result": "Supply off: no driven turning force.",
+          "viewBox": "0 0 600 350",
+          "paused": false,
+          "currentTime": 0.16662999987602234,
+          "animationCount": 0,
+          "text": "ELECTRIC MOTOR | SUPPLY OFF | N | S | DC supply | Supply off: magnets alone do not provide continuous work",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-015-desktop-state-0.png",
+            "sha256": "7d4d771a68acba1ef5b159a77c624b043e993647665e14a1ba845d76567eeaba",
+            "bytes": 57748
+          }
+        },
+        {
+          "option": "Forward",
+          "result": "Commutation maintains forward torque.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "ELECTRIC MOTOR | FORWARD TORQUE | N | S | DC supply | opposite forces | Coil current and magnetic field create torque; commutator sustains it",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-015-desktop-state-1.png",
+            "sha256": "776c868b17242789752717abcceff56cf6c1a271f51e32d42b5502d6ad295927",
+            "bytes": 66109
+          }
+        },
+        {
+          "option": "Reverse",
+          "result": "Reversing supply reverses the torque direction.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "ELECTRIC MOTOR | REVERSE TORQUE | N | S | DC supply | opposite forces | Reversing supply reverses coil current and torque",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-015-desktop-state-2.png",
+            "sha256": "2d15881c5c36eade63dad194f5432b7a893172ac6282ac8b3aab53d014a1e0d7",
+            "bytes": 64564
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · DC motor",
+        "after": "2 / 4 · Force",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166040420532227,
+        "paused": false,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 15,
+      "slug": "electric-motor",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How an Electric Motor Turns | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Supply off: no driven turning force.",
+        "paused": false,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Off",
+          "result": "Supply off: no driven turning force.",
+          "viewBox": "0 0 400 520",
+          "paused": false,
+          "currentTime": 0.1666640043258667,
+          "animationCount": 0,
+          "text": "BRUSHED DC MOTOR | OFF | N | S | BRUSHES + SPLIT RING | DC SUPPLY | Supply off → no sustained torque | Magnets alone do not supply continuous work. | Rotor remains in a representative stopped position.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-015-phone-state-0.png",
+            "sha256": "92c2d388950898d8a439f528d8793bce4530a0d581d749c094beb828865a3dd8",
+            "bytes": 37370
+          }
+        },
+        {
+          "option": "Forward",
+          "result": "Commutation maintains forward torque.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "BRUSHED DC MOTOR | FORWARD | N | S | BRUSHES + SPLIT RING | DC SUPPLY | Coil current + magnetic field → torque | Split ring reverses coil current each half-turn. | Opposite forces keep the rotor turning.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-015-phone-state-1.png",
+            "sha256": "bdc5f9c2c95386e97fcf21e2e13326df2e3f1c0ba420560104c73a8875bf8a1a",
+            "bytes": 47482
+          }
+        },
+        {
+          "option": "Reverse",
+          "result": "Reversing supply reverses the torque direction.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "BRUSHED DC MOTOR | REVERSE | N | S | BRUSHES + SPLIT RING | DC SUPPLY | Reversed supply → reversed torque | Split ring reverses coil current each half-turn. | Opposite forces keep the rotor turning.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-011-015-hiw-015-phone-state-2.png",
+            "sha256": "db7a640c34346b2a442e382b2591fd6e819d83f2cbf258d54c0444c9d60af5be",
+            "bytes": 47402
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · DC motor",
+        "after": "2 / 4 · Force",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "pressed": "true"
+      },
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "mode": "desktop",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 1400,
+        "scrollWidth": 1400,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-011-015-whatif-engine-reference-desktop.png",
+        "sha256": "cbb81b67819ab1a3a8f8a989ccdada320230239eac2a144dd9d4d14078b93818",
+        "bytes": 187143
+      },
+      "exceptions": []
+    },
+    {
+      "mode": "phone",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-011-015-whatif-engine-reference-phone.png",
+        "sha256": "1939bb7cbe62a7a4c281384a00d0948af7bd7d4704fd8d055becd84701ebe9ba",
+        "bytes": 98167
+      },
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}

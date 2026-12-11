@@ -287,106 +287,116 @@
       "id": 11,
       "slug": "electricity-to-home",
       "title": "How Electricity Reaches Your Home",
-      "status": "passed_preview",
+      "status": "passed_published",
       "evidence": {
         "screenshots": [
-          "docs/visual-review/windows-20261210/preview-011-015-visual-comparison-contact-sheet.jpg"
+          "docs/visual-review/windows-20261210/preview-011-015-visual-comparison-contact-sheet.jpg",
+          "docs/visual-review/windows-20261210/live-011-015-visual-comparison-contact-sheet.jpg"
         ],
         "tests": [
           "2026-12-11: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
           "2026-12-11: Preview deployment 2ad5ec39-e34d-49e3-a09a-7e246a7ba424 passed all 32 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
-          "2026-12-11: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion phone SVG remained paused in an equivalent representative state. Rendered output was inspected against the live What If engine-overheating reference."
+          "2026-12-11: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion phone SVG remained paused in an equivalent representative state. Rendered output was inspected against the live What If engine-overheating reference.",
+          "2026-12-11: Production deployment def6f7b9-b314-4adc-8681-8971fab873de passed the same 32-state custom-domain Edge review; live representative renders were inspected against the What If reference."
         ],
         "source_commit": "5b34ccf9a62b7c92cb1303143c7b3a015162e487",
-        "merged_commit": null,
+        "merged_commit": "5065ac4dac6d841212ddfc8ea3e600a3471e1c1a",
         "preview_deployment": "2ad5ec39-e34d-49e3-a09a-7e246a7ba424",
-        "production_deployment": null
+        "production_deployment": "def6f7b9-b314-4adc-8681-8971fab873de"
       },
-      "open_findings": ["Live production verification pending."]
+      "open_findings": []
     },
     {
       "id": 12,
       "slug": "battery-energy",
       "title": "How a Battery Stores and Supplies Energy",
-      "status": "passed_preview",
+      "status": "passed_published",
       "evidence": {
         "screenshots": [
-          "docs/visual-review/windows-20261210/preview-011-015-visual-comparison-contact-sheet.jpg"
+          "docs/visual-review/windows-20261210/preview-011-015-visual-comparison-contact-sheet.jpg",
+          "docs/visual-review/windows-20261210/live-011-015-visual-comparison-contact-sheet.jpg"
         ],
         "tests": [
           "2026-12-11: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
           "2026-12-11: Preview deployment 2ad5ec39-e34d-49e3-a09a-7e246a7ba424 passed all 32 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
-          "2026-12-11: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion phone SVG remained paused in an equivalent representative state. Rendered output was inspected against the live What If engine-overheating reference."
+          "2026-12-11: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion phone SVG remained paused in an equivalent representative state. Rendered output was inspected against the live What If engine-overheating reference.",
+          "2026-12-11: Production deployment def6f7b9-b314-4adc-8681-8971fab873de passed the same 32-state custom-domain Edge review; live representative renders were inspected against the What If reference."
         ],
         "source_commit": "5b34ccf9a62b7c92cb1303143c7b3a015162e487",
-        "merged_commit": null,
+        "merged_commit": "5065ac4dac6d841212ddfc8ea3e600a3471e1c1a",
         "preview_deployment": "2ad5ec39-e34d-49e3-a09a-7e246a7ba424",
-        "production_deployment": null
+        "production_deployment": "def6f7b9-b314-4adc-8681-8971fab873de"
       },
-      "open_findings": ["Live production verification pending."]
+      "open_findings": []
     },
     {
       "id": 13,
       "slug": "solar-panels",
       "title": "How Solar Panels Generate Electricity",
-      "status": "passed_preview",
+      "status": "passed_published",
       "evidence": {
         "screenshots": [
-          "docs/visual-review/windows-20261210/preview-011-015-visual-comparison-contact-sheet.jpg"
+          "docs/visual-review/windows-20261210/preview-011-015-visual-comparison-contact-sheet.jpg",
+          "docs/visual-review/windows-20261210/live-011-015-visual-comparison-contact-sheet.jpg"
         ],
         "tests": [
           "2026-12-11: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
           "2026-12-11: Preview deployment 2ad5ec39-e34d-49e3-a09a-7e246a7ba424 passed all 32 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
-          "2026-12-11: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion phone SVG remained paused in an equivalent representative state. Rendered output was inspected against the live What If engine-overheating reference."
+          "2026-12-11: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion phone SVG remained paused in an equivalent representative state. Rendered output was inspected against the live What If engine-overheating reference.",
+          "2026-12-11: Production deployment def6f7b9-b314-4adc-8681-8971fab873de passed the same 32-state custom-domain Edge review; live representative renders were inspected against the What If reference."
         ],
         "source_commit": "5b34ccf9a62b7c92cb1303143c7b3a015162e487",
-        "merged_commit": null,
+        "merged_commit": "5065ac4dac6d841212ddfc8ea3e600a3471e1c1a",
         "preview_deployment": "2ad5ec39-e34d-49e3-a09a-7e246a7ba424",
-        "production_deployment": null
+        "production_deployment": "def6f7b9-b314-4adc-8681-8971fab873de"
       },
-      "open_findings": ["Live production verification pending."]
+      "open_findings": []
     },
     {
       "id": 14,
       "slug": "wind-turbine",
       "title": "How a Wind Turbine Generates Electricity",
-      "status": "passed_preview",
+      "status": "passed_published",
       "evidence": {
         "screenshots": [
-          "docs/visual-review/windows-20261210/preview-011-015-visual-comparison-contact-sheet.jpg"
+          "docs/visual-review/windows-20261210/preview-011-015-visual-comparison-contact-sheet.jpg",
+          "docs/visual-review/windows-20261210/live-011-015-visual-comparison-contact-sheet.jpg"
         ],
         "tests": [
           "2026-12-11: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
           "2026-12-11: Preview deployment 2ad5ec39-e34d-49e3-a09a-7e246a7ba424 passed all 32 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
-          "2026-12-11: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion phone SVG remained paused in an equivalent representative state. Rendered output was inspected against the live What If engine-overheating reference."
+          "2026-12-11: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion phone SVG remained paused in an equivalent representative state. Rendered output was inspected against the live What If engine-overheating reference.",
+          "2026-12-11: Production deployment def6f7b9-b314-4adc-8681-8971fab873de passed the same 32-state custom-domain Edge review; live representative renders were inspected against the What If reference."
         ],
         "source_commit": "5b34ccf9a62b7c92cb1303143c7b3a015162e487",
-        "merged_commit": null,
+        "merged_commit": "5065ac4dac6d841212ddfc8ea3e600a3471e1c1a",
         "preview_deployment": "2ad5ec39-e34d-49e3-a09a-7e246a7ba424",
-        "production_deployment": null
+        "production_deployment": "def6f7b9-b314-4adc-8681-8971fab873de"
       },
-      "open_findings": ["Live production verification pending."]
+      "open_findings": []
     },
     {
       "id": 15,
       "slug": "electric-motor",
       "title": "How an Electric Motor Turns",
-      "status": "passed_preview",
+      "status": "passed_published",
       "evidence": {
         "screenshots": [
-          "docs/visual-review/windows-20261210/preview-011-015-visual-comparison-contact-sheet.jpg"
+          "docs/visual-review/windows-20261210/preview-011-015-visual-comparison-contact-sheet.jpg",
+          "docs/visual-review/windows-20261210/live-011-015-visual-comparison-contact-sheet.jpg"
         ],
         "tests": [
           "2026-12-11: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
           "2026-12-11: Preview deployment 2ad5ec39-e34d-49e3-a09a-7e246a7ba424 passed all 32 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
-          "2026-12-11: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion phone SVG remained paused in an equivalent representative state. Rendered output was inspected against the live What If engine-overheating reference."
+          "2026-12-11: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion phone SVG remained paused in an equivalent representative state. Rendered output was inspected against the live What If engine-overheating reference.",
+          "2026-12-11: Production deployment def6f7b9-b314-4adc-8681-8971fab873de passed the same 32-state custom-domain Edge review; live representative renders were inspected against the What If reference."
         ],
         "source_commit": "5b34ccf9a62b7c92cb1303143c7b3a015162e487",
-        "merged_commit": null,
+        "merged_commit": "5065ac4dac6d841212ddfc8ea3e600a3471e1c1a",
         "preview_deployment": "2ad5ec39-e34d-49e3-a09a-7e246a7ba424",
-        "production_deployment": null
+        "production_deployment": "def6f7b9-b314-4adc-8681-8971fab873de"
       },
-      "open_findings": ["Live production verification pending."]
+      "open_findings": []
     },
     {
       "id": 16,
