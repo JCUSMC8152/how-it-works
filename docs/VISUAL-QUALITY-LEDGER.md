@@ -19,11 +19,24 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 013 | How Solar Panels Generate Electricity | Passed and published | Sunlight, photovoltaic cells, DC output, inverter, optional battery and AC home respond coherently across night, partial and full sunlight. |
 | 014 | How a Wind Turbine Generates Electricity | Passed and published | Rotor, nacelle generator, tower and grid distinguish below-cut-in, generating, rated and protective cut-out states. |
 | 015 | How an Electric Motor Turns | Passed and published | Stator poles, energized coil, split-ring commutator and brushes show supply reversal and corresponding torque reversal. |
-| 016 | How a Generator Makes Electricity | Pending visual rework | Connect coil angle to a signed AC output trace. |
-| 017 | How a Household Circuit Works | Pending visual rework | Show switches and loads as recognizable components with visible branch response. |
-| 018 | How Circuit Breakers and GFCIs Protect People | Pending visual rework | Show the appropriate protection contacts open and the load de-energize. |
-| 019 | How LEDs Produce Light | Pending visual rework | Show the emitting junction in the lit state and distinguish missing current control. |
-| 020 | How an EV Charges | Pending visual rework | Show charging hardware and the rate change during tapering. |
+| 016 | How a Generator Makes Electricity | Preview passed; publication pending | Magnet poles, rotating coil, shaft, slip rings, brushes and signed AC trace respond to speed and direction. |
+| 017 | How a Household Circuit Works | Preview passed; publication pending | Recognizable supply, switch and lamps distinguish open, one-load, series and parallel current paths. |
+| 018 | How Circuit Breakers and GFCIs Protect People | Preview passed; publication pending | Thermal breaker, differential toroid, contacts, load and leakage path show distinct overload and imbalance trips. |
+| 019 | How LEDs Produce Light | Preview passed; publication pending | Source, limiter, N/P junction, carriers and photons distinguish off, forward, reverse and missing-limiter states. |
+| 020 | How an EV Charges | Preview passed; publication pending | Grid, EVSE/DC cabinet, connector, onboard charger, BMS/contactors and cells distinguish AC, DC fast and high-SOC taper. |
+
+## Batch 016–020 preview evidence
+
+- Source commit: `deb838b32e3a1c8cb7f19576a7a60580ca633263`
+- Preview deployment: `f0b1888c-b7c1-4640-a345-a102a630cdb3`
+- Tests: 211/211 model tests; 200 lessons and 206 indexed pages built.
+- Render review: all 36 hosted states passed at 1400×1000 desktop and 393×900 reduced-motion phone widths in Windows Edge.
+- Interaction review: keyboard controls advanced; desktop SVG motion advanced; reduced-motion scenes removed continuous SVG animation while retaining the complete state-specific mechanism.
+- Accessibility/runtime review: zero horizontal overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.
+- Visual comparison: the hosted desktop and phone contact sheet for every ID was inspected against the live What If engine-overheating reference; component recognition, hierarchy and responsive clarity passed.
+- Comparison contact sheet: `docs/visual-review/windows-20261210/preview-016-020-contact-sheet.jpg`
+- Preview report: `docs/visual-review/windows-20261210/edge-preview-016-020-review.json`
+- Production merge, deployment and live custom-domain review remain required before IDs 016–020 are marked published.
 
 ## Batch 011–015 preview evidence
 

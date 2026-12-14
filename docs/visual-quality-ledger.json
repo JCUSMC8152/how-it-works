@@ -402,76 +402,121 @@
       "id": 16,
       "slug": "electric-generator",
       "title": "How a Generator Makes Electricity",
-      "status": "pending_visual_rework",
+      "status": "passed_preview_review",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-016-020-contact-sheet.jpg"
+        ],
+        "tests": [
+          "2026-12-14: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-14: Preview deployment f0b1888c-b7c1-4640-a345-a102a630cdb3 passed all 36 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-14: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-14: Hosted desktop and phone renders were inspected against the live What If engine-overheating reference."
+        ],
+        "source_commit": "deb838b32e3a1c8cb7f19576a7a60580ca633263",
         "merged_commit": null,
-        "preview_deployment": null,
+        "preview_deployment": "f0b1888c-b7c1-4640-a345-a102a630cdb3",
         "production_deployment": null
       },
-      "open_findings": []
+      "open_findings": [
+        "Production merge, deployment and custom-domain review pending."
+      ]
     },
     {
       "id": 17,
       "slug": "household-circuit",
       "title": "How a Household Circuit Works",
-      "status": "pending_visual_rework",
+      "status": "passed_preview_review",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-016-020-contact-sheet.jpg"
+        ],
+        "tests": [
+          "2026-12-14: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-14: Preview deployment f0b1888c-b7c1-4640-a345-a102a630cdb3 passed all 36 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-14: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-14: Hosted desktop and phone renders were inspected against the live What If engine-overheating reference."
+        ],
+        "source_commit": "deb838b32e3a1c8cb7f19576a7a60580ca633263",
         "merged_commit": null,
-        "preview_deployment": null,
+        "preview_deployment": "f0b1888c-b7c1-4640-a345-a102a630cdb3",
         "production_deployment": null
       },
-      "open_findings": []
+      "open_findings": [
+        "Production merge, deployment and custom-domain review pending."
+      ]
     },
     {
       "id": 18,
       "slug": "breakers-and-gfcis",
       "title": "How Circuit Breakers and GFCIs Protect People",
-      "status": "pending_visual_rework",
+      "status": "passed_preview_review",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-016-020-contact-sheet.jpg"
+        ],
+        "tests": [
+          "2026-12-14: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-14: Preview deployment f0b1888c-b7c1-4640-a345-a102a630cdb3 passed all 36 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-14: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-14: Hosted desktop and phone renders were inspected against the live What If engine-overheating reference."
+        ],
+        "source_commit": "deb838b32e3a1c8cb7f19576a7a60580ca633263",
         "merged_commit": null,
-        "preview_deployment": null,
+        "preview_deployment": "f0b1888c-b7c1-4640-a345-a102a630cdb3",
         "production_deployment": null
       },
-      "open_findings": []
+      "open_findings": [
+        "Production merge, deployment and custom-domain review pending."
+      ]
     },
     {
       "id": 19,
       "slug": "led-light",
       "title": "How LEDs Produce Light",
-      "status": "pending_visual_rework",
+      "status": "passed_preview_review",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-016-020-contact-sheet.jpg"
+        ],
+        "tests": [
+          "2026-12-14: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-14: Preview deployment f0b1888c-b7c1-4640-a345-a102a630cdb3 passed all 36 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-14: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-14: Hosted desktop and phone renders were inspected against the live What If engine-overheating reference."
+        ],
+        "source_commit": "deb838b32e3a1c8cb7f19576a7a60580ca633263",
         "merged_commit": null,
-        "preview_deployment": null,
+        "preview_deployment": "f0b1888c-b7c1-4640-a345-a102a630cdb3",
         "production_deployment": null
       },
-      "open_findings": []
+      "open_findings": [
+        "Production merge, deployment and custom-domain review pending."
+      ]
     },
     {
       "id": 20,
       "slug": "ev-charging",
       "title": "How an EV Charges",
-      "status": "pending_visual_rework",
+      "status": "passed_preview_review",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-016-020-contact-sheet.jpg"
+        ],
+        "tests": [
+          "2026-12-14: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-14: Preview deployment f0b1888c-b7c1-4640-a345-a102a630cdb3 passed all 36 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-14: Keyboard control advanced; meaningful desktop SVG motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-14: Hosted desktop and phone renders were inspected against the live What If engine-overheating reference."
+        ],
+        "source_commit": "deb838b32e3a1c8cb7f19576a7a60580ca633263",
         "merged_commit": null,
-        "preview_deployment": null,
+        "preview_deployment": "f0b1888c-b7c1-4640-a345-a102a630cdb3",
         "production_deployment": null
       },
-      "open_findings": []
+      "open_findings": [
+        "Production merge, deployment and custom-domain review pending."
+      ]
     },
     {
       "id": 21,
