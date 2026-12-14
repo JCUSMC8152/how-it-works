@@ -19,13 +19,13 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 013 | How Solar Panels Generate Electricity | Passed and published | Sunlight, photovoltaic cells, DC output, inverter, optional battery and AC home respond coherently across night, partial and full sunlight. |
 | 014 | How a Wind Turbine Generates Electricity | Passed and published | Rotor, nacelle generator, tower and grid distinguish below-cut-in, generating, rated and protective cut-out states. |
 | 015 | How an Electric Motor Turns | Passed and published | Stator poles, energized coil, split-ring commutator and brushes show supply reversal and corresponding torque reversal. |
-| 016 | How a Generator Makes Electricity | Preview passed; publication pending | Magnet poles, rotating coil, shaft, slip rings, brushes and signed AC trace respond to speed and direction. |
-| 017 | How a Household Circuit Works | Preview passed; publication pending | Recognizable supply, switch and lamps distinguish open, one-load, series and parallel current paths. |
-| 018 | How Circuit Breakers and GFCIs Protect People | Preview passed; publication pending | Thermal breaker, differential toroid, contacts, load and leakage path show distinct overload and imbalance trips. |
-| 019 | How LEDs Produce Light | Preview passed; publication pending | Source, limiter, N/P junction, carriers and photons distinguish off, forward, reverse and missing-limiter states. |
-| 020 | How an EV Charges | Preview passed; publication pending | Grid, EVSE/DC cabinet, connector, onboard charger, BMS/contactors and cells distinguish AC, DC fast and high-SOC taper. |
+| 016 | How a Generator Makes Electricity | Passed and published | Magnet poles, rotating coil, shaft, slip rings, brushes and signed AC trace respond to speed and direction. |
+| 017 | How a Household Circuit Works | Passed and published | Recognizable supply, switch and lamps distinguish open, one-load, series and parallel current paths. |
+| 018 | How Circuit Breakers and GFCIs Protect People | Passed and published | Thermal breaker, differential toroid, contacts, load and leakage path show distinct overload and imbalance trips. |
+| 019 | How LEDs Produce Light | Passed and published | Source, limiter, N/P junction, carriers and photons distinguish off, forward, reverse and missing-limiter states. |
+| 020 | How an EV Charges | Passed and published | Grid, EVSE/DC cabinet, connector, onboard charger, BMS/contactors and cells distinguish AC, DC fast and high-SOC taper. |
 
-## Batch 016–020 preview evidence
+## Batch 016–020 publication evidence
 
 - Source commit: `deb838b32e3a1c8cb7f19576a7a60580ca633263`
 - Preview deployment: `f0b1888c-b7c1-4640-a345-a102a630cdb3`
@@ -36,7 +36,12 @@ An experience passes after the rendered scene is compared with [What If engine o
 - Visual comparison: the hosted desktop and phone contact sheet for every ID was inspected against the live What If engine-overheating reference; component recognition, hierarchy and responsive clarity passed.
 - Comparison contact sheet: `docs/visual-review/windows-20261210/preview-016-020-contact-sheet.jpg`
 - Preview report: `docs/visual-review/windows-20261210/edge-preview-016-020-review.json`
-- Production merge, deployment and live custom-domain review remain required before IDs 016–020 are marked published.
+- Merged commit: `7fc4cc8bd31d383c654ffdafebd02b3d3cf63ab9`
+- Production deployment: `e70c642a-706e-4ad2-aa20-58a528e8f160`
+- Live custom-domain review: all 36 states passed the same desktop, phone, interaction, accessibility, runtime, motion and reduced-motion checks.
+- Live visual comparison: desktop and phone renders for IDs 016–020 were inspected against the live What If engine-overheating reference.
+- Live contact sheet: `docs/visual-review/windows-20261210/live-016-020-contact-sheet.jpg`
+- Live report: `docs/visual-review/windows-20261210/edge-live-016-020-review.json`
 
 ## Batch 011–015 preview evidence
 

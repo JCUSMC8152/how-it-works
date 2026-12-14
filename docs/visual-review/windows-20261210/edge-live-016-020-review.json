@@ -1,0 +1,878 @@
+{
+  "created": "2026-12-14T15:28:56.870Z",
+  "source": "7fc4cc8bd31d383c654ffdafebd02b3d3cf63ab9",
+  "base": "https://howitworks.crawfordgroupholdings.com",
+  "comparison": "What If engine-overheating",
+  "ids": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "results": [
+    {
+      "id": 16,
+      "slug": "electric-generator",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Generator Makes Electricity | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "No changing flux: induced voltage is zero.",
+        "paused": false,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Stopped",
+          "result": "No changing flux: induced voltage is zero.",
+          "viewBox": "0 0 600 350",
+          "paused": false,
+          "currentTime": 0.16662999987602234,
+          "animationCount": 0,
+          "text": "AC GENERATOR CUTAWAY | STOPPED | N | S | Mechanical shaft rotates the coil | SLIP RINGS + BRUSHES | Induced voltage vs time | No changing flux → no sustained induced voltage.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-016-desktop-state-0.png",
+            "sha256": "0a6c4723e72cc27a0db931854a6f52b47f60551dd6bf8c692be1188995fbd3ea",
+            "bytes": 66231
+          }
+        },
+        {
+          "option": "Forward slow",
+          "result": "Slow forward rotation: alternating normalized voltage amplitude 1.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "AC GENERATOR CUTAWAY | SLOW | N | S | Mechanical shaft rotates the coil | SLIP RINGS + BRUSHES | Induced voltage vs time | Changing flux induces alternating voltage.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-016-desktop-state-1.png",
+            "sha256": "19d810f19b146d0d57953c8d6c972ac20fd14e175e9c1701eec0888d1d5c0180",
+            "bytes": 83972
+          }
+        },
+        {
+          "option": "Forward fast",
+          "result": "Fast forward rotation: alternating normalized voltage amplitude 2.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "AC GENERATOR CUTAWAY | FAST | N | S | Mechanical shaft rotates the coil | SLIP RINGS + BRUSHES | Induced voltage vs time | Faster flux change raises frequency and amplitude.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-016-desktop-state-2.png",
+            "sha256": "a10a33d6e5bccab10ba263e196f5c5d45f99ba0558b6876ae1d080e8d51366a2",
+            "bytes": 91511
+          }
+        },
+        {
+          "option": "Reverse fast",
+          "result": "Fast reverse rotation: same amplitude 2, reversed instantaneous polarity.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "AC GENERATOR CUTAWAY | REVERSE | N | S | Mechanical shaft rotates the coil | SLIP RINGS + BRUSHES | Induced voltage vs time | Reverse rotation reverses instantaneous polarity.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-016-desktop-state-3.png",
+            "sha256": "879e2f431e4855335c0818321df511b7c7799e5c89c6ca4bb9f47b3d4cff190b",
+            "bytes": 92688
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Generator",
+        "after": "2 / 4 · Flux",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9165380001068115,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 16,
+      "slug": "electric-generator",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Generator Makes Electricity | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "No changing flux: induced voltage is zero.",
+        "paused": false,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Stopped",
+          "result": "No changing flux: induced voltage is zero.",
+          "viewBox": "0 0 400 520",
+          "paused": false,
+          "currentTime": 0.16669799387454987,
+          "animationCount": 0,
+          "text": "AC GENERATOR | STOPPED | N | S | SLIP RINGS + BRUSHES | Stationary coil → no sustained induced voltage | Mechanical input supplies the generator's energy.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-016-phone-state-0.png",
+            "sha256": "21b118b120d30c2f98b8b8dbf7d5e2f25c66b9c52a39318f9f19ded39aefca0d",
+            "bytes": 38569
+          }
+        },
+        {
+          "option": "Forward slow",
+          "result": "Slow forward rotation: alternating normalized voltage amplitude 1.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "AC GENERATOR | SLOW | N | S | SLIP RINGS + BRUSHES | Changing magnetic flux → alternating voltage | Mechanical input supplies the generator's energy.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-016-phone-state-1.png",
+            "sha256": "f8f35adeafe48010545123db13d4bf7b61f88269232b0a32c8c5a058abd60961",
+            "bytes": 45329
+          }
+        },
+        {
+          "option": "Forward fast",
+          "result": "Fast forward rotation: alternating normalized voltage amplitude 2.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "AC GENERATOR | FAST | N | S | SLIP RINGS + BRUSHES | Faster flux change → larger, faster AC waveform | Mechanical input supplies the generator's energy.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-016-phone-state-2.png",
+            "sha256": "ceb8df947fce6e9dfb433f0d750fa9c3afaa80cd3a0f1c09986e926ea60a52eb",
+            "bytes": 48056
+          }
+        },
+        {
+          "option": "Reverse fast",
+          "result": "Fast reverse rotation: same amplitude 2, reversed instantaneous polarity.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "AC GENERATOR | REVERSE | N | S | SLIP RINGS + BRUSHES | Reverse rotation reverses instantaneous polarity | Mechanical input supplies the generator's energy.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-016-phone-state-3.png",
+            "sha256": "08e7a97c3c8c28fe708dd9af80e85d754c1d29e8d01f176f78d9169cf4aa1c81",
+            "bytes": 47722
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Generator",
+        "after": "2 / 4 · Flux",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 17,
+      "slug": "household-circuit",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Household Circuit Works | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Open loop: current 0 A.",
+        "paused": false,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Open switch",
+          "result": "Open loop: current 0 A.",
+          "viewBox": "0 0 600 350",
+          "paused": false,
+          "currentTime": 0.16666199266910553,
+          "animationCount": 0,
+          "text": "12 V BRANCH-CIRCUIT MODEL | OPEN | 12 V DC | SWITCH | 12 Ω LAMP 1 | Open switch breaks the loop: 0 A",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-017-desktop-state-0.png",
+            "sha256": "c12dc3066a97f68c81526ffec2b83010621a10b9011ae6d84fbc86d2e88641b2",
+            "bytes": 53270
+          }
+        },
+        {
+          "option": "One load",
+          "result": "One 12 Ω load: 1 A and 12 W.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "12 V BRANCH-CIRCUIT MODEL | ONE LOAD | 12 V DC | SWITCH | 12 Ω LAMP 1 | One 12 Ω lamp: 1 A",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-017-desktop-state-1.png",
+            "sha256": "02579c3df4ee39f264f4531212c1c21018d62c685b7b093224b3cfa86cd8bf96",
+            "bytes": 52811
+          }
+        },
+        {
+          "option": "Two series loads",
+          "result": "Two 12 Ω series loads: 0.5 A; 6 V and 3 W at each load.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "12 V BRANCH-CIRCUIT MODEL | SERIES | 12 V DC | SWITCH | 12 Ω LAMP 1 | 12 Ω LAMP 2 | Two series lamps share voltage: 0.5 A",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-017-desktop-state-2.png",
+            "sha256": "16e137d8f83f85a5199c188cca9bc9557b9ab56d7fb8ae5c5bf435a12edfb697",
+            "bytes": 65959
+          }
+        },
+        {
+          "option": "Two parallel loads",
+          "result": "Two 12 Ω parallel loads: 1 A per branch, 2 A total and 24 W total.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "12 V BRANCH-CIRCUIT MODEL | PARALLEL | 12 V DC | SWITCH | 12 Ω LAMP 1 | 12 Ω LAMP 2 | Parallel lamps each receive 12 V: 2 A total",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-017-desktop-state-3.png",
+            "sha256": "953f72555b0d51e53a6f09a3a6616f1459a8e52d56365f19cc0784cbe507b0a5",
+            "bytes": 65394
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Circuit",
+        "after": "2 / 4 · Switch",
+        "advanced": true
+      },
+      "motion": {
+        "a": 0,
+        "b": 0.4000380039215088,
+        "paused": false,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 17,
+      "slug": "household-circuit",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Household Circuit Works | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Open loop: current 0 A.",
+        "paused": false,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Open switch",
+          "result": "Open loop: current 0 A.",
+          "viewBox": "0 0 400 520",
+          "paused": false,
+          "currentTime": 0.1665640026330948,
+          "animationCount": 0,
+          "text": "12 V CIRCUIT | OPEN | 12 V DC | SWITCH | 12 Ω LAMP 1 | Open switch: 0 A",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-017-phone-state-0.png",
+            "sha256": "429faca1c02da092cff70160963e46dbfcb67605d49a0c327b264c78d5084b34",
+            "bytes": 32951
+          }
+        },
+        {
+          "option": "One load",
+          "result": "One 12 Ω load: 1 A and 12 W.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "12 V CIRCUIT | ONE LOAD | 12 V DC | SWITCH | 12 Ω LAMP 1 | One lamp: 1 A",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-017-phone-state-1.png",
+            "sha256": "0fefda3ed0f1480e9f03d0ab46dc5c6373a036309758b7b18857098964c888eb",
+            "bytes": 33032
+          }
+        },
+        {
+          "option": "Two series loads",
+          "result": "Two 12 Ω series loads: 0.5 A; 6 V and 3 W at each load.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "12 V CIRCUIT | SERIES | 12 V DC | SWITCH | 12 Ω LAMP 1 | 12 Ω LAMP 2 | Series: 0.5 A; both dimmer",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-017-phone-state-2.png",
+            "sha256": "0855e1357c76785a9922d60474a5839aafa296da8db13e5eb769036aeb3eb731",
+            "bytes": 38580
+          }
+        },
+        {
+          "option": "Two parallel loads",
+          "result": "Two 12 Ω parallel loads: 1 A per branch, 2 A total and 24 W total.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "12 V CIRCUIT | PARALLEL | 12 V DC | SWITCH | 12 Ω LAMP 1 | 12 Ω LAMP 2 | Parallel: 1 A each; 2 A total",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-017-phone-state-3.png",
+            "sha256": "d4feec592c2d9c610094e64d26d8c8d5f8592cc530bf7dec4a797b999e798389",
+            "bytes": 38885
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Circuit",
+        "after": "2 / 4 · Switch",
+        "advanced": true
+      },
+      "motion": {
+        "a": 0,
+        "b": 0.3999840021133423,
+        "paused": false,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 18,
+      "slug": "breakers-and-gfcis",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Circuit Breakers and GFCIs Protect People | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "5 A out and 5 A back: no illustrated fault detected.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Normal 5 A",
+          "result": "5 A out and 5 A back: no illustrated fault detected.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "BREAKER + GFCI CUTAWAY | NORMAL 5 A | SUPPLY | THERMAL BREAKER | DIFFERENTIAL TOROID | LOAD | Outgoing and returning current cancel in the sensor; contacts stay closed.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-018-desktop-state-0.png",
+            "sha256": "41996a7e9fed55073fde1888a1bf6c7efdf276a9a40a7982b01c87632e1286f8",
+            "bytes": 69068
+          }
+        },
+        {
+          "option": "Overload 25 A",
+          "result": "25 A overload: overcurrent protection responds; timing is not modeled.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "BREAKER + GFCI CUTAWAY | OVERLOAD TRIP | SUPPLY | THERMAL BREAKER | DIFFERENTIAL TOROID | LOAD | 25 A heats the breaker element; contacts open and de-energize load.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-018-desktop-state-1.png",
+            "sha256": "e18faf98292b6e8822208a391d05ea7dede33d9f77879953951b7b6cab294948",
+            "bytes": 70625
+          }
+        },
+        {
+          "option": "5 A out / 4.99 A back",
+          "result": "0.01 A (10 mA) imbalance: GFCI responds in this conceptual example; a standard breaker may not detect it.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BREAKER + GFCI CUTAWAY | IMBALANCE TRIP | SUPPLY | THERMAL BREAKER | DIFFERENTIAL TOROID | LOAD | 0.01 A leakage | 5 A out / 4.99 A back creates sensor flux; GFCI opens contacts.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-018-desktop-state-2.png",
+            "sha256": "e45ba16aa1e71afcfec9e5a1333e5e106810c16f73d3f817d598dc5ceda97bca",
+            "bytes": 76040
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Protection",
+        "after": "2 / 4 · Breaker",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.8999719619750977,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 18,
+      "slug": "breakers-and-gfcis",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Circuit Breakers and GFCIs Protect People | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "5 A out and 5 A back: no illustrated fault detected.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Normal 5 A",
+          "result": "5 A out and 5 A back: no illustrated fault detected.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BREAKER + GFCI | NORMAL | SUPPLY | THERMAL BREAKER | DIFFERENTIAL TOROID | LOAD | 5 A out = 5 A back → sensor cancels | Both protective contacts remain closed.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-018-phone-state-0.png",
+            "sha256": "a411a6ef81c3fb60fea3e56db7fc14420bd85e3d869b0ee2b664439b8f5ace74",
+            "bytes": 44323
+          }
+        },
+        {
+          "option": "Overload 25 A",
+          "result": "25 A overload: overcurrent protection responds; timing is not modeled.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BREAKER + GFCI | OVERLOAD | SUPPLY | THERMAL BREAKER | DIFFERENTIAL TOROID | LOAD | 25 A heats breaker → contacts open | Overcurrent protection is distinct from imbalance sensing.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-018-phone-state-1.png",
+            "sha256": "6e10a3e483ecff594014ad42351624cafbd4963eb78623359e101c02487abc3b",
+            "bytes": 45999
+          }
+        },
+        {
+          "option": "5 A out / 4.99 A back",
+          "result": "0.01 A (10 mA) imbalance: GFCI responds in this conceptual example; a standard breaker may not detect it.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BREAKER + GFCI | IMBALANCE | SUPPLY | THERMAL BREAKER | DIFFERENTIAL TOROID | LOAD | 5 A out / 4.99 A back → GFCI opens | Leakage creates net sensor flux and de-energizes the load.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-018-phone-state-2.png",
+            "sha256": "dfb4ccc923fe7a3e11f01f1562b2bccc0bfe84651b9a8134a83f5b87b8a61713",
+            "bytes": 48415
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Protection",
+        "after": "2 / 4 · Breaker",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 19,
+      "slug": "led-light",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How LEDs Produce Light | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Circuit off: no current or light.",
+        "paused": false,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Off",
+          "result": "Circuit off: no current or light.",
+          "viewBox": "0 0 600 350",
+          "paused": false,
+          "currentTime": 0.16659599542617798,
+          "animationCount": 0,
+          "text": "LED JUNCTION CUTAWAY | OFF | DC SOURCE | CURRENT LIMITER | N | P | JUNCTION | Open/off state: no carrier flow and no light.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-019-desktop-state-0.png",
+            "sha256": "c916184f95bf0af8250d4cc629778a4596b6fabeb0368a906daed38129a56957",
+            "bytes": 53301
+          }
+        },
+        {
+          "option": "Forward + limiter",
+          "result": "Forward current through limiter: controlled light emission.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 8,
+          "text": "LED JUNCTION CUTAWAY | CONTROLLED LIGHT | DC SOURCE | CURRENT LIMITER | N | P | JUNCTION | Forward carriers recombine at the junction and release photons.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-019-desktop-state-1.png",
+            "sha256": "e772e56a2fb4de3c157a666f721ac822032e0cce8330f6e446522046dd6e8569",
+            "bytes": 61953
+          }
+        },
+        {
+          "option": "Reversed",
+          "result": "Reverse connection: no intended light; real reverse-voltage limits still apply.",
+          "viewBox": "0 0 600 350",
+          "paused": false,
+          "currentTime": 0.14996400475502014,
+          "animationCount": 0,
+          "text": "LED JUNCTION CUTAWAY | REVERSED | DC SOURCE | CURRENT LIMITER | N | P | JUNCTION | Reverse bias widens the barrier; this ideal model shows no current.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-019-desktop-state-2.png",
+            "sha256": "210136343e69494fd5a3f2cadaa825c104347a9520ce62e79a2e1340d51b4164",
+            "bytes": 60385
+          }
+        },
+        {
+          "option": "Forward without limiter",
+          "result": "No limiter: unsafe uncontrolled-current condition, shown virtually without a brightness prediction.",
+          "viewBox": "0 0 600 350",
+          "paused": false,
+          "currentTime": 0.1665640026330948,
+          "animationCount": 0,
+          "text": "LED JUNCTION CUTAWAY | NO LIMITER | DC SOURCE | LIMITER BYPASSED | N | P | JUNCTION | Without current control, excessive current and heating are a risk.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-019-desktop-state-3.png",
+            "sha256": "0ed2300fca0ee2f64e1f9e08546ce0614c24cc9a219fcf870b1692aac5ff7984",
+            "bytes": 59563
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · LED circuit",
+        "after": "2 / 4 · Junction",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166719913482666,
+        "paused": false,
+        "animationCount": 8,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 19,
+      "slug": "led-light",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How LEDs Produce Light | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Circuit off: no current or light.",
+        "paused": false,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Off",
+          "result": "Circuit off: no current or light.",
+          "viewBox": "0 0 400 520",
+          "paused": false,
+          "currentTime": 0.16663600504398346,
+          "animationCount": 0,
+          "text": "LED JUNCTION | OFF | CURRENT LIMITER | N | P | No current; LED stays dark | All connection trials remain virtual.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-019-phone-state-0.png",
+            "sha256": "af7b1eaba98b0e75e80f3f7c7372e4a673b2708c45e89ef038ab9caac1f56063",
+            "bytes": 33737
+          }
+        },
+        {
+          "option": "Forward + limiter",
+          "result": "Forward current through limiter: controlled light emission.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "LED JUNCTION | FORWARD | CURRENT LIMITER | N | P | Carrier recombination releases photons | Semiconductor transition—not a heated filament.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-019-phone-state-1.png",
+            "sha256": "2ae89b57f3b4a165b55eb671aa4bd583114acfcd79a3b8f4c65dc84b2a9f033d",
+            "bytes": 39550
+          }
+        },
+        {
+          "option": "Reversed",
+          "result": "Reverse connection: no intended light; real reverse-voltage limits still apply.",
+          "viewBox": "0 0 400 520",
+          "paused": false,
+          "currentTime": 0.14996199309825897,
+          "animationCount": 0,
+          "text": "LED JUNCTION | REVERSED | CURRENT LIMITER | N | P | Reverse bias blocks idealized carrier flow | All connection trials remain virtual.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-019-phone-state-2.png",
+            "sha256": "8ae6e55727ee7cf244accc1d09779515dbcad6859ae90c844fd0bd6872df7283",
+            "bytes": 39330
+          }
+        },
+        {
+          "option": "Forward without limiter",
+          "result": "No limiter: unsafe uncontrolled-current condition, shown virtually without a brightness prediction.",
+          "viewBox": "0 0 400 520",
+          "paused": false,
+          "currentTime": 0.14999599754810333,
+          "animationCount": 0,
+          "text": "LED JUNCTION | NO LIMITER | LIMITER BYPASSED | N | P | Excess current and heating risk | Real LEDs require a suitable resistor or driver.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-019-phone-state-3.png",
+            "sha256": "c9bb88e9adff9e3a21701b169f868f5ecbd77553c3d151c32aab30654fa862c9",
+            "bytes": 37839
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · LED circuit",
+        "after": "2 / 4 · Junction",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 20,
+      "slug": "ev-charging",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How an EV Charges | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "AC → onboard charger → DC → battery.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "AC charging",
+          "result": "AC → onboard charger → DC → battery.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "EV CHARGING ARCHITECTURE | AC CHARGE | GRID AC | AC EVSE + CABLE | CONNECTOR | ONBOARD | AC→DC | BMS CONTACTORS | TRACTION BATTERY · CONTROLLED AC-DERIVED DC | Onboard charger converts EVSE-supplied AC into controlled battery DC.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-020-desktop-state-0.png",
+            "sha256": "33978cba77d4b628d452dc09215b21ab71822366a84e538454b55c7f5f2af745",
+            "bytes": 70199
+          }
+        },
+        {
+          "option": "DC fast charging",
+          "result": "Supply → external DC converter → controlled DC → battery.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "EV CHARGING ARCHITECTURE | DC FAST | GRID AC | DC FAST CABINET | CONNECTOR | ONBOARD | AC→DC | BYPASSED | BMS CONTACTORS | TRACTION BATTERY · ACCEPTING HIGH DC POWER | External power electronics supply controlled DC; onboard charger is bypassed.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-020-desktop-state-1.png",
+            "sha256": "b4c6e232d4c62bbe8b173a3fa83a10e3e50fc2578354a975e5c3969d39bf2640",
+            "bytes": 72525
+          }
+        },
+        {
+          "option": "High state of charge",
+          "result": "BMS reduces accepted power as needed; high state of charge can cause taper.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "EV CHARGING ARCHITECTURE | HIGH SOC TAPER | GRID AC | AC EVSE + CABLE | CONNECTOR | ONBOARD | AC→DC | BMS CONTACTORS | TRACTION BATTERY · HIGH STATE OF CHARGE | BMS limits accepted power as cell voltage and state of charge rise.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-020-desktop-state-2.png",
+            "sha256": "4135058d082b13692a8b2540cb2f66610ef10b7a97fc3601f2ef111f770cff04",
+            "bytes": 72750
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Charging path",
+        "after": "2 / 4 · AC charging",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9165699481964111,
+        "paused": false,
+        "animationCount": 4,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 20,
+      "slug": "ev-charging",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How an EV Charges | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "AC → onboard charger → DC → battery.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "AC charging",
+          "result": "AC → onboard charger → DC → battery.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "EV CHARGING | AC PATH | GRID AC | AC EVSE | PLUG | ONBOARD AC→DC | BMS + | CONTACTORS | Onboard charger converts AC to battery DC | EVSE and vehicle negotiate safe limits.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-020-phone-state-0.png",
+            "sha256": "9c14b880fe4c607e609a279c7dd4c6041121700ee3db6fe8d94bae624f21b3e5",
+            "bytes": 39105
+          }
+        },
+        {
+          "option": "DC fast charging",
+          "result": "Supply → external DC converter → controlled DC → battery.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "EV CHARGING | DC FAST | GRID AC | DC FAST CABINET | PLUG | ONBOARD AC→DC | BYPASSED | BMS + | CONTACTORS | External converter supplies controlled battery DC | The onboard converter is bypassed on the DC path.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-020-phone-state-1.png",
+            "sha256": "6beae8ac3515d3fce2b5578e0e1a225daf5802eea6bee86600d3431bb9d77a2c",
+            "bytes": 41121
+          }
+        },
+        {
+          "option": "High state of charge",
+          "result": "BMS reduces accepted power as needed; high state of charge can cause taper.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "EV CHARGING | HIGH SOC | GRID AC | AC EVSE | PLUG | ONBOARD AC→DC | BMS + | CONTACTORS | BMS reduces accepted power near full charge | Cell conditions—not charger nameplate—set the taper.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-016-020-hiw-020-phone-state-2.png",
+            "sha256": "72df06a79930effcbbf8b9d7b7d2ce4f411d28d3abc7d834b84751c41412f4f8",
+            "bytes": 40724
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Charging path",
+        "after": "2 / 4 · AC charging",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "mode": "desktop",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 1400,
+        "scrollWidth": 1400,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-016-020-whatif-engine-reference-desktop.png",
+        "sha256": "cbb81b67819ab1a3a8f8a989ccdada320230239eac2a144dd9d4d14078b93818",
+        "bytes": 187143
+      },
+      "exceptions": []
+    },
+    {
+      "mode": "phone",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-016-020-whatif-engine-reference-phone.png",
+        "sha256": "1939bb7cbe62a7a4c281384a00d0948af7bd7d4704fd8d055becd84701ebe9ba",
+        "bytes": 98167
+      },
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}
