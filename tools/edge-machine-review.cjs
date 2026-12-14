@@ -93,7 +93,7 @@ async function reviewLesson(lesson,width,height,reduced){
   await s.send('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13,nativeVirtualKeyCode:13,text:'\r',unmodifiedText:'\r'});
   await s.send('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13,nativeVirtualKeyCode:13});await pause(150);
   const after=await s.evaluate("document.querySelector('#stage-label').textContent");
-  const motion=await s.evaluate("(()=>{document.querySelector('#play').click();const svg=document.querySelector('#diagram svg'),a=svg.getCurrentTime();return new Promise(resolve=>setTimeout(()=>resolve({a,b:document.querySelector('#diagram svg').getCurrentTime(),paused:document.querySelector('#diagram svg').animationsPaused(),pressed:document.querySelector('#play').getAttribute('aria-pressed')}),400))})()");
+  const motion=await s.evaluate("(()=>{document.querySelector('#play').click();const svg=document.querySelector('#diagram svg'),a=svg.getCurrentTime();return new Promise(resolve=>setTimeout(()=>{const current=document.querySelector('#diagram svg');resolve({a,b:current.getCurrentTime(),paused:current.animationsPaused(),animationCount:current.querySelectorAll('animate,animateTransform,animateMotion').length,pressed:document.querySelector('#play').getAttribute('aria-pressed')})},400))})()");
   s.ws.close();
   return {id:lesson.id,slug:lesson.slug,mode,reduced,baseline,states,keyboard:{before,after,advanced:before!==after},motion,exceptions:s.exceptions};
 }
@@ -114,7 +114,7 @@ async function reference(width,height){
     results.push(await reviewLesson(lesson,393,900,true));
   }
   const references=[await reference(1400,1000),await reference(393,900)];
-  const passed=results.every(result=>result.baseline.scrollWidth<=result.baseline.innerWidth+1&&!result.baseline.duplicateIds.length&&!result.baseline.unlabeled.length&&!result.exceptions.length&&result.keyboard.advanced&&result.states.some(state=>state.animationCount>0)&&result.states.every(state=>state.viewBox===(result.mode==='phone'?'0 0 400 520':'0 0 600 350')&&(!result.reduced||state.animationCount===0||state.paused))&&(result.reduced?result.motion.paused:result.motion.b>result.motion.a));
+  const passed=results.every(result=>result.baseline.scrollWidth<=result.baseline.innerWidth+1&&!result.baseline.duplicateIds.length&&!result.baseline.unlabeled.length&&!result.exceptions.length&&result.keyboard.advanced&&result.states.some(state=>state.animationCount>0)&&result.states.every(state=>state.viewBox===(result.mode==='phone'?'0 0 400 520':'0 0 600 350')&&(!result.reduced||state.animationCount===0||state.paused))&&(result.reduced?(result.motion.animationCount===0||result.motion.paused):result.motion.b>result.motion.a));
   const report={created:new Date().toISOString(),source:process.env.HIW_SOURCE||'working-tree',base:hostedBase||'local-build',comparison:'What If engine-overheating',ids:lessons.map(x=>x.id),results,references,passed};
   fs.writeFileSync(path.join(out,reportName),JSON.stringify(report,null,2));
   console.log(JSON.stringify({passed,ids:report.ids,cases:results.length,stateScreenshots:results.reduce((sum,x)=>sum+x.states.length,0),report:path.join(out,reportName)}));
