@@ -61,6 +61,8 @@ async function session(url,width,height,reduced){
 }
 
 async function panelShot(session,file){
+  await session.evaluate("window.scrollTo(0,0);document.scrollingElement.scrollTop=0");
+  await pause(50);
   const box=await session.evaluate("(()=>{const r=document.querySelector('#visual-panel').getBoundingClientRect();return{x:r.x,y:r.y,width:r.width,height:r.height}})()");
   const capture=await session.send('Page.captureScreenshot',{format:'png',captureBeyondViewport:true,clip:{x:box.x,y:box.y,width:box.width,height:box.height,scale:1}});
   const bytes=Buffer.from(capture.data,'base64');fs.writeFileSync(file,bytes);
