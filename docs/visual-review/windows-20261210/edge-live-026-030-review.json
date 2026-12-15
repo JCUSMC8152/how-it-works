@@ -1,0 +1,906 @@
+{
+  "created": "2026-12-15T16:30:43.125Z",
+  "source": "46eaccc1b344b01feda379acacaa756096c7e28c",
+  "base": "https://howitworks.crawfordgroupholdings.com",
+  "comparison": "What If engine-overheating",
+  "ids": [
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "results": [
+    {
+      "id": 26,
+      "slug": "touchscreen",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Touchscreen Detects Your Finger | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "No touch-like change: no touch event.",
+        "paused": false,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Top left",
+          "result": "Change strongest near upper-left electrodes.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "TRANSPARENT ELECTRODE SENSING GRID | TOP LEFT | CONTROLLER MEASUREMENT | localized coupling change → position event",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-026-desktop-state-0.png",
+            "sha256": "364d03a643c0fb0fd14a36249d739c2e772af00f7bea95014e11d53bd6d4d005",
+            "bytes": 62081
+          }
+        },
+        {
+          "option": "Center",
+          "result": "Change strongest near center electrodes.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "TRANSPARENT ELECTRODE SENSING GRID | CENTER | CONTROLLER MEASUREMENT | localized coupling change → position event",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-026-desktop-state-1.png",
+            "sha256": "f7dd278866e9e25c55f34f0cd5bcb09f9bcc2efff153a5728adb15677cee42c4",
+            "bytes": 59716
+          }
+        },
+        {
+          "option": "Bottom right",
+          "result": "Change strongest near lower-right electrodes.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "TRANSPARENT ELECTRODE SENSING GRID | BOTTOM RIGHT | CONTROLLER MEASUREMENT | localized coupling change → position event",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-026-desktop-state-2.png",
+            "sha256": "249fe760c2e2d2af7107f5aa559e29fe1373f22be85a7b760d946b857a56518c",
+            "bytes": 62742
+          }
+        },
+        {
+          "option": "No touch",
+          "result": "No touch-like change: no touch event.",
+          "viewBox": "0 0 600 350",
+          "paused": false,
+          "currentTime": 0.15006199479103088,
+          "animationCount": 0,
+          "text": "TRANSPARENT ELECTRODE SENSING GRID | NO TOUCH | CONTROLLER MEASUREMENT | no localized touch-like change",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-026-desktop-state-3.png",
+            "sha256": "08e3a2bc40432ced4ee434e61d13c408f21644499ff9b7d2747f5ed39762d390",
+            "bytes": 50515
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Grid",
+        "after": "2 / 4 · Touch",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9165740013122559,
+        "paused": false,
+        "animationCount": 3,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 26,
+      "slug": "touchscreen",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Touchscreen Detects Your Finger | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "No touch-like change: no touch event.",
+        "paused": false,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Top left",
+          "result": "Change strongest near upper-left electrodes.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "PROJECTED-CAPACITIVE TOUCH | TOP LEFT | TOUCH CONTROLLER | Local capacitance pattern → x, y event | The finger changes coupling; it is not a mechanical switch.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-026-phone-state-0.png",
+            "sha256": "9376132800ea3aa6c1326f86e84f9b99f49bccd72658456fd604f9350afd2102",
+            "bytes": 40580
+          }
+        },
+        {
+          "option": "Center",
+          "result": "Change strongest near center electrodes.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "PROJECTED-CAPACITIVE TOUCH | CENTER | TOUCH CONTROLLER | Local capacitance pattern → x, y event | The finger changes coupling; it is not a mechanical switch.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-026-phone-state-1.png",
+            "sha256": "8f24c4a1ef8b5683e3c3b3ab9bfe1e24e342fd781ae3a474fbc7f9b43a247d47",
+            "bytes": 40055
+          }
+        },
+        {
+          "option": "Bottom right",
+          "result": "Change strongest near lower-right electrodes.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "PROJECTED-CAPACITIVE TOUCH | BOTTOM RIGHT | TOUCH CONTROLLER | Local capacitance pattern → x, y event | The finger changes coupling; it is not a mechanical switch.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-026-phone-state-2.png",
+            "sha256": "001cae5590a52500d9b34ea2da9bd9b4c95f2262b31c5129a5d1db5aac8d0562",
+            "bytes": 41532
+          }
+        },
+        {
+          "option": "No touch",
+          "result": "No touch-like change: no touch event.",
+          "viewBox": "0 0 400 520",
+          "paused": false,
+          "currentTime": 0.16666199266910553,
+          "animationCount": 0,
+          "text": "PROJECTED-CAPACITIVE TOUCH | NO TOUCH | TOUCH CONTROLLER | No localized change → no touch event | The finger changes coupling; it is not a mechanical switch.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-026-phone-state-3.png",
+            "sha256": "bfb8e0b2caff323179421228571d3322f5e43e84dfcf403efbc98e4778872ed1",
+            "bytes": 34210
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Grid",
+        "after": "2 / 4 · Touch",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 27,
+      "slug": "digital-photo",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Digital Photo Becomes an Image | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Lens forms a continuous optical image at the sensor plane.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Optical image",
+          "result": "Lens forms a continuous optical image at the sensor plane.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "OPTICS · SENSOR · IMAGE PROCESSING | OPTICAL IMAGE | LENS | SENSOR | continuous optical field → focused sensor image",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-027-desktop-state-0.png",
+            "sha256": "5853ab184c7620968f733aae46edec9a1a753ad3b1c58858f6187ed44c0bda2b",
+            "bytes": 69984
+          }
+        },
+        {
+          "option": "Sensor samples",
+          "result": "An 8 × 6 grid samples light at discrete locations.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "OPTICS · SENSOR · IMAGE PROCESSING | SENSOR SAMPLES | LENS | SENSOR | filtered photosites → discrete measurements",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-027-desktop-state-1.png",
+            "sha256": "33fbe2904385be089d27ce3609b398fd3994fc0a947dece37a7f2a03418a7aeb",
+            "bytes": 70258
+          }
+        },
+        {
+          "option": "Color reconstruction",
+          "result": "Color processing estimates full-color pixels.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "OPTICS · SENSOR · IMAGE PROCESSING | COLOR RECONSTRUCTION | LENS | SENSOR | neighbor samples → estimated full-color pixels",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-027-desktop-state-2.png",
+            "sha256": "98d30d2fff194066e92fa55eadbbad1b18b0b873068d4d879eaaba46de09341a",
+            "bytes": 71437
+          }
+        },
+        {
+          "option": "Compressed image",
+          "result": "Coarser quantization removes some tonal detail in this invented image.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "OPTICS · SENSOR · IMAGE PROCESSING | COMPRESSED IMAGE | LENS | SENSOR | processed pixels → coarser tonal levels",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-027-desktop-state-3.png",
+            "sha256": "58fdec48f2200ec46858bf30282946f87de41620e5aecc12dabbc00a4c7ef46f",
+            "bytes": 70381
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Camera",
+        "after": "2 / 5 · Sample",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.8999719619750977,
+        "paused": false,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 27,
+      "slug": "digital-photo",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Digital Photo Becomes an Image | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Lens forms a continuous optical image at the sensor plane.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Optical image",
+          "result": "Lens forms a continuous optical image at the sensor plane.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CAMERA-TO-IMAGE PIPELINE | OPTICAL IMAGE | LENS | SENSOR | Lens focuses light at the sensor plane.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-027-phone-state-0.png",
+            "sha256": "662568435e11ec7d9b860b4558ad088411e87ef490b76eb33e53faa3f070b163",
+            "bytes": 39055
+          }
+        },
+        {
+          "option": "Sensor samples",
+          "result": "An 8 × 6 grid samples light at discrete locations.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CAMERA-TO-IMAGE PIPELINE | SENSOR SAMPLES | LENS | SENSOR | Photosites sample light at discrete locations.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-027-phone-state-1.png",
+            "sha256": "5464d2a4a0ad71238da94ce8c5dc6bb4031ee435488d73ebb5070ec351b23b68",
+            "bytes": 39628
+          }
+        },
+        {
+          "option": "Color reconstruction",
+          "result": "Color processing estimates full-color pixels.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CAMERA-TO-IMAGE PIPELINE | COLOR RECONSTRUCTION | LENS | SENSOR | Processing estimates full-color pixels.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-027-phone-state-2.png",
+            "sha256": "e5782cd7b1e36c66f695562494c7c4ed789bb5b6a0c35f2f0d1fcbaee701e970",
+            "bytes": 40777
+          }
+        },
+        {
+          "option": "Compressed image",
+          "result": "Coarser quantization removes some tonal detail in this invented image.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CAMERA-TO-IMAGE PIPELINE | COMPRESSED IMAGE | LENS | SENSOR | Coarse quantization removes some tonal detail.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-027-phone-state-3.png",
+            "sha256": "7b09602f2a3acb51bbf96b56650c9605ac8a4ceca58358591a42ed6128f4cb13",
+            "bytes": 40226
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Camera",
+        "after": "2 / 5 · Sample",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 28,
+      "slug": "qr-information",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How QR Codes Store Information | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Schematic symbol intact; no actual decoding performed.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "None",
+          "result": "Schematic symbol intact; no actual decoding performed.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "QR SYMBOL STRUCTURE + RECOVERY LIMITS | INTACT | DECODER VIEW | 1. locate finders | 2. sample modules | 3. apply redundancy | PREDEFINED PASS",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-028-desktop-state-0.png",
+            "sha256": "51c316e016c4aac055ec7ff36d2b80f398a29e02d4b3939506fa0cb583581538",
+            "bytes": 60517
+          }
+        },
+        {
+          "option": "Small data patch",
+          "result": "Predefined example: redundant data recovers this small data-region patch.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "QR SYMBOL STRUCTURE + RECOVERY LIMITS | SMALL PATCH · RECOVERED | DECODER VIEW | 1. locate finders | 2. sample modules | 3. apply redundancy | PREDEFINED PASS",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-028-desktop-state-1.png",
+            "sha256": "46d841d29570863e62a118edc8dd0c23ec557e9598e822d974255ddc519bf591",
+            "bytes": 63451
+          }
+        },
+        {
+          "option": "Large data patch",
+          "result": "Predefined example: too much data lost; recovery fails.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "QR SYMBOL STRUCTURE + RECOVERY LIMITS | LARGE PATCH · FAIL | DECODER VIEW | 1. locate finders | 2. sample modules | 3. apply redundancy | PREDEFINED FAIL",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-028-desktop-state-2.png",
+            "sha256": "092bbe382350fc6dfe7b83218ad9fd216cc8fca1a8f1a82fa4bf0c571a8a8433",
+            "bytes": 62111
+          }
+        },
+        {
+          "option": "Finder pattern damage",
+          "result": "Predefined example: location markers damaged; symbol cannot be reliably located.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "QR SYMBOL STRUCTURE + RECOVERY LIMITS | FINDER DAMAGE · FAIL | DECODER VIEW | 1. locate finders | 2. sample modules | 3. apply redundancy | PREDEFINED FAIL",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-028-desktop-state-3.png",
+            "sha256": "82f2f2ce283a101ede8459b7475d896263a24c0584e1f8f0675767bc5f10b523",
+            "bytes": 63433
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Code",
+        "after": "2 / 4 · Find",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9000060558319092,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 28,
+      "slug": "qr-information",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How QR Codes Store Information | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Schematic symbol intact; no actual decoding performed.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "None",
+          "result": "Schematic symbol intact; no actual decoding performed.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "QR SYMBOL ANATOMY | INTACT | FINDER PATTERNS · DATA · REDUNDANCY | Teaching symbol intact; no decoding performed.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-028-phone-state-0.png",
+            "sha256": "1bbe9424961191a8354288f50ad6e43c33dd05bff13bb4198cffd0700e964abb",
+            "bytes": 38073
+          }
+        },
+        {
+          "option": "Small data patch",
+          "result": "Predefined example: redundant data recovers this small data-region patch.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "QR SYMBOL ANATOMY | SMALL PATCH · RECOVERED | FINDER PATTERNS · DATA · REDUNDANCY | Redundancy repairs this predefined small patch.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-028-phone-state-1.png",
+            "sha256": "4e120d6882ad2a04811018fedc951b300704c0c3c557c2b43e8bd2bfb3b51998",
+            "bytes": 39604
+          }
+        },
+        {
+          "option": "Large data patch",
+          "result": "Predefined example: too much data lost; recovery fails.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "QR SYMBOL ANATOMY | LARGE PATCH · FAIL | FINDER PATTERNS · DATA · REDUNDANCY | Too much predefined data-region damage.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-028-phone-state-2.png",
+            "sha256": "67652301acb7719cf6f0e9bb39450e922400ebe5361d79387c2875cbb25f2b81",
+            "bytes": 38719
+          }
+        },
+        {
+          "option": "Finder pattern damage",
+          "result": "Predefined example: location markers damaged; symbol cannot be reliably located.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "QR SYMBOL ANATOMY | FINDER DAMAGE · FAIL | FINDER PATTERNS · DATA · REDUNDANCY | Location markers cannot be reliably found.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-028-phone-state-3.png",
+            "sha256": "aef2c5d4bf6b7feea6400bbaabf7c116bcb9f9742c6e861715090ec4e49087ce",
+            "bytes": 39600
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Code",
+        "after": "2 / 4 · Find",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 29,
+      "slug": "file-compression",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Files Get Compressed | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Original: AAAABBBCC (9 symbols).",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Original AAAABBBCC",
+          "result": "Original: AAAABBBCC (9 symbols).",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FILE REPRESENTATION + CODEC | ORIGINAL | A | A | A | A | B | B | B | C | C | A | A | A | A | B | B | B | C | C | Original stream contains nine symbols | Lossless coding preserves every symbol in this teaching example.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-029-desktop-state-0.png",
+            "sha256": "b97159c871acd28a724f1d634bd01489b7274ad774413919050e2c9ecc723807",
+            "bytes": 63619
+          }
+        },
+        {
+          "option": "Run-length encoding",
+          "result": "Run-length form: 4A3B2C (6 displayed characters, headers excluded).",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "FILE REPRESENTATION + CODEC | RUN-LENGTH ENCODE | A | A | A | A | B | B | B | C | C | 4 × A | 3 × B | 2 × C | AAAABBBCC → 4A 3B 2C · headers omitted | Lossless coding preserves every symbol in this teaching example.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-029-desktop-state-1.png",
+            "sha256": "dcb105c246b921b06386a8305bdb04b6306eae65c8fa38e354b31729e8958a03",
+            "bytes": 65126
+          }
+        },
+        {
+          "option": "Lossless decode",
+          "result": "Decoded: AAAABBBCC. Exact match with original.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FILE REPRESENTATION + CODEC | EXACT DECODE | A | A | A | A | B | B | B | C | C | A | A | A | A | B | B | B | C | C | Decoded sequence exactly matches the original | Lossless coding preserves every symbol in this teaching example.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-029-desktop-state-2.png",
+            "sha256": "db66314faabcef14c127bcd4ff281e729d738d52ba2f8cb52c1a30ce4b09102c",
+            "bytes": 65978
+          }
+        },
+        {
+          "option": "Lossy quantization",
+          "result": "Samples 21, 24, 28 → 20, 20, 30. Many originals share this rounded result; exact recovery fails.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "FILE REPRESENTATION + CODEC | LOSSY QUANTIZE | 21 | 20 | 24 | 20 | 28 | 30 | QUANTIZER | round to | coarser levels | detail lost | 21, 24, 28 → 20, 20, 30 · exact recovery fails | Many inputs share the rounded result.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-029-desktop-state-3.png",
+            "sha256": "632b2252f16d33b1b8bbd3ca00dbc4830fb16616c67d304675decfe9693afcd8",
+            "bytes": 65348
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Original",
+        "after": "2 / 4 · Lossless",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9000359773635864,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 29,
+      "slug": "file-compression",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Files Get Compressed | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Original: AAAABBBCC (9 symbols).",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Original AAAABBBCC",
+          "result": "Original: AAAABBBCC (9 symbols).",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "COMPRESSION + RECONSTRUCTION | ORIGINAL | A | A | A | A | B | B | B | C | C | ORIGINAL SYMBOL STREAM | A | A | A | A | B | B | B | C | C | Every symbol is retained in this lossless example. | Compression need not shrink every possible file. | Lossless representation is exactly reversible.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-029-phone-state-0.png",
+            "sha256": "e469350ae0c70673e48ca613b3848c319a25d83a944d34cb9fb23a79035833a4",
+            "bytes": 41500
+          }
+        },
+        {
+          "option": "Run-length encoding",
+          "result": "Run-length form: 4A3B2C (6 displayed characters, headers excluded).",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "COMPRESSION + RECONSTRUCTION | RUN-LENGTH ENCODE | A | A | A | A | B | B | B | C | C | RUN CARDS | 4 × A | 3 × B | 2 × C | AAAABBBCC → 4A 3B 2C | 6 shown characters vs 9; headers omitted. | Lossless representation is exactly reversible.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-029-phone-state-1.png",
+            "sha256": "488d101ad6d7383e811160207e96021a8bf22b4fd20a52dfb911fd60fcd38219",
+            "bytes": 40888
+          }
+        },
+        {
+          "option": "Lossless decode",
+          "result": "Decoded: AAAABBBCC. Exact match with original.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "COMPRESSION + RECONSTRUCTION | EXACT DECODE | A | A | A | A | B | B | B | C | C | DECODED SYMBOL STREAM | A | A | A | A | B | B | B | C | C | 4A 3B 2C → AAAABBBCC | Exact match with the original sequence. | Lossless representation is exactly reversible.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-029-phone-state-2.png",
+            "sha256": "059202802ce8bded01475f20c0469904b1a39d47ae69e79788efbe29ed621564",
+            "bytes": 41252
+          }
+        },
+        {
+          "option": "Lossy quantization",
+          "result": "Samples 21, 24, 28 → 20, 20, 30. Many originals share this rounded result; exact recovery fails.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "COMPRESSION + RECONSTRUCTION | LOSSY QUANTIZE | 21 | 24 | 28 | 20 | 20 | 30 | ROUNDING DISCARDS DETAIL | Many originals can map to 20, 20, 30. | Every symbol is retained in this lossless example. | Compression need not shrink every possible file. | Lossy result is not exactly reversible.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-029-phone-state-3.png",
+            "sha256": "783a44fdc15910dbf30aa9dcca4b1abea5909067ede6b3f6d23c6e056d8659ae",
+            "bytes": 40863
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Original",
+        "after": "2 / 4 · Lossless",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 30,
+      "slug": "ai-text-generation",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How an AI Language Model Generates Text | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Toy choice “mat”: conventional continuation, not verified truth.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "The cat sat on the → mat",
+          "result": "Toy choice “mat”: conventional continuation, not verified truth.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 5,
+          "text": "LANGUAGE-MODEL INFERENCE · TOY VIEW | CONVENTIONAL | CONTEXT TOKENS | The · cat · sat · on · the | LEARNED PARAMETERS | inference → next-token scores | TOY SCORES · NOT MEASURED | mat | chair | moon | SELECT → “mat” | Chosen token rejoins context; plausible wording still needs verification.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-030-desktop-state-0.png",
+            "sha256": "48fb36472e53756bf36c703c32a445b6c3a96547a2a47511713f24ef86a6232a",
+            "bytes": 74938
+          }
+        },
+        {
+          "option": "The cat sat on the → chair",
+          "result": "Toy choice “chair”: another plausible continuation.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 5,
+          "text": "LANGUAGE-MODEL INFERENCE · TOY VIEW | PLAUSIBLE | CONTEXT TOKENS | The · cat · sat · on · the | LEARNED PARAMETERS | inference → next-token scores | TOY SCORES · NOT MEASURED | mat | chair | moon | SELECT → “chair” | Chosen token rejoins context; plausible wording still needs verification.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-030-desktop-state-1.png",
+            "sha256": "6263f4ec1b2ed17543a6cc03ad54ecfa08a492bbc0a26d99138f714b35980524",
+            "bytes": 73960
+          }
+        },
+        {
+          "option": "The cat sat on the → moon",
+          "result": "Toy choice “moon”: grammatical words can form an implausible claim.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 5,
+          "text": "LANGUAGE-MODEL INFERENCE · TOY VIEW | IMPLAUSIBLE | CONTEXT TOKENS | The · cat · sat · on · the | LEARNED PARAMETERS | inference → next-token scores | TOY SCORES · NOT MEASURED | mat | chair | moon | SELECT → “moon” | Chosen token rejoins context; plausible wording still needs verification.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-030-desktop-state-2.png",
+            "sha256": "2ac86f251dd67eaa22fa356fecc35a54fce9b985e0ec5518345683ef638fbad6",
+            "bytes": 74619
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Model",
+        "after": "2 / 5 · Context",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9000060558319092,
+        "paused": false,
+        "animationCount": 5,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 30,
+      "slug": "ai-text-generation",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How an AI Language Model Generates Text | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Toy choice “mat”: conventional continuation, not verified truth.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "The cat sat on the → mat",
+          "result": "Toy choice “mat”: conventional continuation, not verified truth.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "TOY NEXT-TOKEN GENERATION | CONVENTIONAL · VERIFY OUTPUT | CONTEXT TOKENS | The · cat · sat · on · the | LEARNED PARAMETERS | inference produces toy scores | TOY SCORES · MANUALLY ASSIGNED | mat | chair | moon | OUTPUT TOKEN → “mat” | Fluent continuation is not proof of truth or understanding.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-030-phone-state-0.png",
+            "sha256": "41742002a34d1086f23ad75e5c1bd43f5a8692932f7b63ae81e093061922168c",
+            "bytes": 41538
+          }
+        },
+        {
+          "option": "The cat sat on the → chair",
+          "result": "Toy choice “chair”: another plausible continuation.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "TOY NEXT-TOKEN GENERATION | PLAUSIBLE · VERIFY OUTPUT | CONTEXT TOKENS | The · cat · sat · on · the | LEARNED PARAMETERS | inference produces toy scores | TOY SCORES · MANUALLY ASSIGNED | mat | chair | moon | OUTPUT TOKEN → “chair” | Fluent continuation is not proof of truth or understanding.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-030-phone-state-1.png",
+            "sha256": "16f94a506772e1e882ba215b7c13a9e995110e5d252e38bb4c87699477c40fe9",
+            "bytes": 41135
+          }
+        },
+        {
+          "option": "The cat sat on the → moon",
+          "result": "Toy choice “moon”: grammatical words can form an implausible claim.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "TOY NEXT-TOKEN GENERATION | IMPLAUSIBLE · VERIFY OUTPUT | CONTEXT TOKENS | The · cat · sat · on · the | LEARNED PARAMETERS | inference produces toy scores | TOY SCORES · MANUALLY ASSIGNED | mat | chair | moon | OUTPUT TOKEN → “moon” | Fluent continuation is not proof of truth or understanding.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-026-030-hiw-030-phone-state-2.png",
+            "sha256": "2acdf429dfc1d94c3ac5b68570ad99588f73776adaa4a54f8a319cdc10a74e7f",
+            "bytes": 41902
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Model",
+        "after": "2 / 5 · Context",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "mode": "desktop",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 1400,
+        "scrollWidth": 1400,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-026-030-whatif-engine-reference-desktop.png",
+        "sha256": "cbb81b67819ab1a3a8f8a989ccdada320230239eac2a144dd9d4d14078b93818",
+        "bytes": 187143
+      },
+      "exceptions": []
+    },
+    {
+      "mode": "phone",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-026-030-whatif-engine-reference-phone.png",
+        "sha256": "1939bb7cbe62a7a4c281384a00d0948af7bd7d4704fd8d055becd84701ebe9ba",
+        "bytes": 98167
+      },
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}

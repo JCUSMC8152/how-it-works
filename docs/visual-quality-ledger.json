@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-15T16:39:57.939Z",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -647,14 +647,24 @@
       "id": 26,
       "slug": "touchscreen",
       "title": "How a Touchscreen Detects Your Finger",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-026-030-hiw-026-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/live-026-030-hiw-026-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/live-026-030-hiw-026-phone-state-1.png"
+        ],
+        "tests": [
+          "2026-12-15: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-15: Preview deployment 358ebefe-bf8c-4f3c-9f18-72dfef882b49 passed 10 desktop/phone cases and 38 state screenshots at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-15: Keyboard control advanced; meaningful component/media motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-15: Hosted desktop and phone renders were inspected against the live What If engine-overheating reference.",
+          "2026-12-15: Production deployment af94cb9f-62dc-4c93-b847-baaedf019119 passed the same 10-case, 38-state Windows Edge review on the custom domain after the harness disabled its persistent browser cache; live screenshots and hashes are recorded in edge-live-026-030-review.json."
+        ],
+        "source_commit": "f644bdf030f5c9b89373212c23c01978bba1ff7c",
+        "merged_commit": "46eaccc1b344b01feda379acacaa756096c7e28c",
+        "preview_deployment": "358ebefe-bf8c-4f3c-9f18-72dfef882b49",
+        "production_deployment": "af94cb9f-62dc-4c93-b847-baaedf019119"
       },
       "open_findings": []
     },
@@ -662,14 +672,24 @@
       "id": 27,
       "slug": "digital-photo",
       "title": "How a Digital Photo Becomes an Image",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-026-030-hiw-027-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-026-030-hiw-027-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-026-030-hiw-027-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-15: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-15: Preview deployment 358ebefe-bf8c-4f3c-9f18-72dfef882b49 passed 10 desktop/phone cases and 38 state screenshots at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-15: Keyboard control advanced; meaningful component/media motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-15: Hosted desktop and phone renders were inspected against the live What If engine-overheating reference.",
+          "2026-12-15: Production deployment af94cb9f-62dc-4c93-b847-baaedf019119 passed the same 10-case, 38-state Windows Edge review on the custom domain after the harness disabled its persistent browser cache; live screenshots and hashes are recorded in edge-live-026-030-review.json."
+        ],
+        "source_commit": "f644bdf030f5c9b89373212c23c01978bba1ff7c",
+        "merged_commit": "46eaccc1b344b01feda379acacaa756096c7e28c",
+        "preview_deployment": "358ebefe-bf8c-4f3c-9f18-72dfef882b49",
+        "production_deployment": "af94cb9f-62dc-4c93-b847-baaedf019119"
       },
       "open_findings": []
     },
@@ -677,14 +697,24 @@
       "id": 28,
       "slug": "qr-information",
       "title": "How QR Codes Store Information",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-026-030-hiw-028-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-026-030-hiw-028-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-026-030-hiw-028-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-15: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-15: Preview deployment 358ebefe-bf8c-4f3c-9f18-72dfef882b49 passed 10 desktop/phone cases and 38 state screenshots at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-15: Keyboard control advanced; meaningful component/media motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-15: Hosted desktop and phone renders were inspected against the live What If engine-overheating reference.",
+          "2026-12-15: Production deployment af94cb9f-62dc-4c93-b847-baaedf019119 passed the same 10-case, 38-state Windows Edge review on the custom domain after the harness disabled its persistent browser cache; live screenshots and hashes are recorded in edge-live-026-030-review.json."
+        ],
+        "source_commit": "f644bdf030f5c9b89373212c23c01978bba1ff7c",
+        "merged_commit": "46eaccc1b344b01feda379acacaa756096c7e28c",
+        "preview_deployment": "358ebefe-bf8c-4f3c-9f18-72dfef882b49",
+        "production_deployment": "af94cb9f-62dc-4c93-b847-baaedf019119"
       },
       "open_findings": []
     },
@@ -692,14 +722,24 @@
       "id": 29,
       "slug": "file-compression",
       "title": "How Files Get Compressed",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-026-030-hiw-029-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/live-026-030-hiw-029-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/live-026-030-hiw-029-phone-state-1.png"
+        ],
+        "tests": [
+          "2026-12-15: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-15: Preview deployment 358ebefe-bf8c-4f3c-9f18-72dfef882b49 passed 10 desktop/phone cases and 38 state screenshots at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-15: Keyboard control advanced; meaningful component/media motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-15: Hosted desktop and phone renders were inspected against the live What If engine-overheating reference.",
+          "2026-12-15: Production deployment af94cb9f-62dc-4c93-b847-baaedf019119 passed the same 10-case, 38-state Windows Edge review on the custom domain after the harness disabled its persistent browser cache; live screenshots and hashes are recorded in edge-live-026-030-review.json."
+        ],
+        "source_commit": "f644bdf030f5c9b89373212c23c01978bba1ff7c",
+        "merged_commit": "46eaccc1b344b01feda379acacaa756096c7e28c",
+        "preview_deployment": "358ebefe-bf8c-4f3c-9f18-72dfef882b49",
+        "production_deployment": "af94cb9f-62dc-4c93-b847-baaedf019119"
       },
       "open_findings": []
     },
@@ -707,14 +747,24 @@
       "id": 30,
       "slug": "ai-text-generation",
       "title": "How an AI Language Model Generates Text",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-026-030-hiw-030-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-026-030-hiw-030-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-026-030-hiw-030-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-15: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-15: Preview deployment 358ebefe-bf8c-4f3c-9f18-72dfef882b49 passed 10 desktop/phone cases and 38 state screenshots at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-15: Keyboard control advanced; meaningful component/media motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-15: Hosted desktop and phone renders were inspected against the live What If engine-overheating reference.",
+          "2026-12-15: Production deployment af94cb9f-62dc-4c93-b847-baaedf019119 passed the same 10-case, 38-state Windows Edge review on the custom domain after the harness disabled its persistent browser cache; live screenshots and hashes are recorded in edge-live-026-030-review.json."
+        ],
+        "source_commit": "f644bdf030f5c9b89373212c23c01978bba1ff7c",
+        "merged_commit": "46eaccc1b344b01feda379acacaa756096c7e28c",
+        "preview_deployment": "358ebefe-bf8c-4f3c-9f18-72dfef882b49",
+        "production_deployment": "af94cb9f-62dc-4c93-b847-baaedf019119"
       },
       "open_findings": []
     },

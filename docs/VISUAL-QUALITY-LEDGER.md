@@ -25,6 +25,22 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 019 | How LEDs Produce Light | Passed and published | Source, limiter, N/P junction, carriers and photons distinguish off, forward, reverse and missing-limiter states. |
 | 020 | How an EV Charges | Passed and published | Grid, EVSE/DC cabinet, connector, onboard charger, BMS/contactors and cells distinguish AC, DC fast and high-SOC taper. |
 
+## Batch 026–030 publication evidence
+
+- Source commit: `f644bdf030f5c9b89373212c23c01978bba1ff7c`
+- Preview deployment: `358ebefe-bf8c-4f3c-9f18-72dfef882b49`
+- Tests: 211/211 model tests; 200 lessons and 206 indexed pages built.
+- Render review: 10 hosted desktop/phone cases and 38 state screenshots passed at 1400×1000 desktop and 393×900 reduced-motion phone widths in Windows Edge.
+- Interaction review: keyboard controls advanced; component/media motion advanced; reduced-motion scenes removed continuous animation while preserving the complete state-specific mechanism.
+- Accessibility/runtime review: zero horizontal overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.
+- Visual comparison: representative hosted desktop and phone screenshots for every ID were inspected against the live What If engine-overheating reference; component recognition, hierarchy and responsive clarity passed.
+- Preview report: `docs/visual-review/windows-20261210/edge-preview-026-030-review.json`
+- Merged commit: `46eaccc1b344b01feda379acacaa756096c7e28c`
+- Production deployment: `af94cb9f-62dc-4c93-b847-baaedf019119`
+- Live custom-domain review: the first check caught a persistent browser-cache copy; the cache was purged and the harness was hardened to disable cache. The final live run passed all 10 cases and 38 state screenshots against current production assets.
+- Live screenshots: `docs/visual-review/windows-20261210/live-026-030-hiw-*-state-*.png`
+- Live report: `docs/visual-review/windows-20261210/edge-live-026-030-review.json`
+
 ## Batch 021–025 publication evidence
 
 - Source commit: `07cce5858f523427a1f8ea3ccf8f75d8f60e18c2`
@@ -98,11 +114,11 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 023 | How Wi-Fi Connects Devices | Passed and published | Wireless device, access point, shared airtime, gateway and internet distinguish local radio quality, contention and upstream availability. |
 | 024 | How a Web Browser Loads a Page | Passed and published | Browser chrome and page frame follow DNS, TLS, HTML, asset and render stages through layout and paint. |
 | 025 | How GPS Finds Your Location | Passed and published | Four recognizable satellites, timing signals, receiver clock unknowns and the position solution show why a fourth measurement is needed. |
-| 026 | How a Touchscreen Detects Your Finger | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 027 | How a Digital Photo Becomes an Image | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 028 | How QR Codes Store Information | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 029 | How Files Get Compressed | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 030 | How an AI Language Model Generates Text | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 026 | How a Touchscreen Detects Your Finger | Passed and published | Projected-capacitive row/column electrodes, a finger-coupling field and controller output show localized touch detection without implying a mechanical switch. |
+| 027 | How a Digital Photo Becomes an Image | Passed and published | Lens, sensor, photosite samples, color reconstruction and quantization show the camera-to-image pipeline with state-specific processing. |
+| 028 | How QR Codes Store Information | Passed and published | Finder patterns, data modules, placed damage and decoder steps show predefined recovery and failure cases without presenting the teaching symbol as a scannable QR code. |
+| 029 | How Files Get Compressed | Passed and published | A symbol stream, run cards, exact decode and lossy quantization distinguish reversible representation from discarded detail. |
+| 030 | How an AI Language Model Generates Text | Passed and published | Context tokens, learned parameters, manually assigned toy scores and the selected token show next-token generation while explicitly requiring verification. |
 | 031 | How Your Heart Circulates Blood | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 032 | How Your Lungs Exchange Gases | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 033 | How Your Ear Hears Sound | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
