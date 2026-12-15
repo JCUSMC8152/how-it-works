@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -522,14 +522,24 @@
       "id": 21,
       "slug": "opening-an-app",
       "title": "What Happens When You Open an App",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-021-025-hiw-021-desktop-state-0.png",
+          "docs/visual-review/windows-20261210/live-021-025-hiw-021-desktop-state-0.png",
+          "docs/visual-review/windows-20261210/live-021-025-hiw-021-phone-state-0.png"
+        ],
+        "tests": [
+          "2026-12-15: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-15: Preview deployment 76ee1cb2-c71b-4702-972c-c1a4352feef0 passed all 42 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-15: Keyboard control advanced; meaningful desktop component/media motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-15: Hosted desktop and phone renders were inspected against the live What If engine-overheating reference.",
+          "2026-12-15: Production deployment 1501eca4-ef9c-4f13-add2-e2488a19f21d passed the same 42-state Windows Edge review on the custom domain; live screenshots and hashes are recorded in edge-live-021-025-review.json."
+        ],
+        "source_commit": "07cce5858f523427a1f8ea3ccf8f75d8f60e18c2",
+        "merged_commit": "b61cdc7926857de3c295a0f371c7f640d7ce6623",
+        "preview_deployment": "76ee1cb2-c71b-4702-972c-c1a4352feef0",
+        "production_deployment": "1501eca4-ef9c-4f13-add2-e2488a19f21d"
       },
       "open_findings": []
     },
@@ -537,14 +547,24 @@
       "id": 22,
       "slug": "internet-message",
       "title": "How the Internet Delivers a Message",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-021-025-hiw-022-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-021-025-hiw-022-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-021-025-hiw-022-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-15: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-15: Preview deployment 76ee1cb2-c71b-4702-972c-c1a4352feef0 passed all 42 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-15: Keyboard control advanced; meaningful desktop component/media motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-15: Hosted desktop and phone renders were inspected against the live What If engine-overheating reference.",
+          "2026-12-15: Production deployment 1501eca4-ef9c-4f13-add2-e2488a19f21d passed the same 42-state Windows Edge review on the custom domain; live screenshots and hashes are recorded in edge-live-021-025-review.json."
+        ],
+        "source_commit": "07cce5858f523427a1f8ea3ccf8f75d8f60e18c2",
+        "merged_commit": "b61cdc7926857de3c295a0f371c7f640d7ce6623",
+        "preview_deployment": "76ee1cb2-c71b-4702-972c-c1a4352feef0",
+        "production_deployment": "1501eca4-ef9c-4f13-add2-e2488a19f21d"
       },
       "open_findings": []
     },
@@ -552,14 +572,24 @@
       "id": 23,
       "slug": "wifi-connection",
       "title": "How Wi-Fi Connects Devices",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-021-025-hiw-023-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-021-025-hiw-023-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-021-025-hiw-023-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-15: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-15: Preview deployment 76ee1cb2-c71b-4702-972c-c1a4352feef0 passed all 42 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-15: Keyboard control advanced; meaningful desktop component/media motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-15: Hosted desktop and phone renders were inspected against the live What If engine-overheating reference.",
+          "2026-12-15: Production deployment 1501eca4-ef9c-4f13-add2-e2488a19f21d passed the same 42-state Windows Edge review on the custom domain; live screenshots and hashes are recorded in edge-live-021-025-review.json."
+        ],
+        "source_commit": "07cce5858f523427a1f8ea3ccf8f75d8f60e18c2",
+        "merged_commit": "b61cdc7926857de3c295a0f371c7f640d7ce6623",
+        "preview_deployment": "76ee1cb2-c71b-4702-972c-c1a4352feef0",
+        "production_deployment": "1501eca4-ef9c-4f13-add2-e2488a19f21d"
       },
       "open_findings": []
     },
@@ -567,14 +597,24 @@
       "id": 24,
       "slug": "browser-page",
       "title": "How a Web Browser Loads a Page",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-021-025-hiw-024-desktop-state-4.png",
+          "docs/visual-review/windows-20261210/live-021-025-hiw-024-desktop-state-4.png",
+          "docs/visual-review/windows-20261210/live-021-025-hiw-024-phone-state-4.png"
+        ],
+        "tests": [
+          "2026-12-15: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-15: Preview deployment 76ee1cb2-c71b-4702-972c-c1a4352feef0 passed all 42 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-15: Keyboard control advanced; meaningful desktop component/media motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-15: Hosted desktop and phone renders were inspected against the live What If engine-overheating reference.",
+          "2026-12-15: Production deployment 1501eca4-ef9c-4f13-add2-e2488a19f21d passed the same 42-state Windows Edge review on the custom domain; live screenshots and hashes are recorded in edge-live-021-025-review.json."
+        ],
+        "source_commit": "07cce5858f523427a1f8ea3ccf8f75d8f60e18c2",
+        "merged_commit": "b61cdc7926857de3c295a0f371c7f640d7ce6623",
+        "preview_deployment": "76ee1cb2-c71b-4702-972c-c1a4352feef0",
+        "production_deployment": "1501eca4-ef9c-4f13-add2-e2488a19f21d"
       },
       "open_findings": []
     },
@@ -582,14 +622,24 @@
       "id": 25,
       "slug": "gps-location",
       "title": "How GPS Finds Your Location",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/preview-021-025-hiw-025-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-021-025-hiw-025-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-021-025-hiw-025-phone-state-3.png"
+        ],
+        "tests": [
+          "2026-12-15: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-15: Preview deployment 76ee1cb2-c71b-4702-972c-c1a4352feef0 passed all 42 lesson states at 1400×1000 and 393×900 in Windows Edge with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.",
+          "2026-12-15: Keyboard control advanced; meaningful desktop component/media motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-15: Hosted desktop and phone renders were inspected against the live What If engine-overheating reference.",
+          "2026-12-15: Production deployment 1501eca4-ef9c-4f13-add2-e2488a19f21d passed the same 42-state Windows Edge review on the custom domain; live screenshots and hashes are recorded in edge-live-021-025-review.json."
+        ],
+        "source_commit": "07cce5858f523427a1f8ea3ccf8f75d8f60e18c2",
+        "merged_commit": "b61cdc7926857de3c295a0f371c7f640d7ce6623",
+        "preview_deployment": "76ee1cb2-c71b-4702-972c-c1a4352feef0",
+        "production_deployment": "1501eca4-ef9c-4f13-add2-e2488a19f21d"
       },
       "open_findings": []
     },

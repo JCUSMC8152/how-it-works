@@ -25,6 +25,23 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 019 | How LEDs Produce Light | Passed and published | Source, limiter, N/P junction, carriers and photons distinguish off, forward, reverse and missing-limiter states. |
 | 020 | How an EV Charges | Passed and published | Grid, EVSE/DC cabinet, connector, onboard charger, BMS/contactors and cells distinguish AC, DC fast and high-SOC taper. |
 
+## Batch 021–025 publication evidence
+
+- Source commit: `07cce5858f523427a1f8ea3ccf8f75d8f60e18c2`
+- Preview deployment: `76ee1cb2-c71b-4702-972c-c1a4352feef0`
+- Tests: 211/211 model tests; 200 lessons and 206 indexed pages built.
+- Render review: all 42 hosted states passed at 1400×1000 desktop and 393×900 reduced-motion phone widths in Windows Edge.
+- Interaction review: keyboard controls advanced; desktop component/media motion advanced; reduced-motion scenes removed continuous animation while preserving the complete state-specific mechanism.
+- Accessibility/runtime review: zero horizontal overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.
+- Visual comparison: representative hosted desktop and phone screenshots for every ID were inspected against the live What If engine-overheating reference; component recognition, hierarchy and responsive clarity passed.
+- Preview report: `docs/visual-review/windows-20261210/edge-preview-021-025-review.json`
+- Merged commit: `b61cdc7926857de3c295a0f371c7f640d7ce6623`
+- Production deployment: `1501eca4-ef9c-4f13-add2-e2488a19f21d`
+- Live custom-domain review: all 42 states passed the same desktop, phone, interaction, accessibility, runtime, motion and reduced-motion checks.
+- Live visual comparison: desktop and reduced-motion phone renders for IDs 021–025 were inspected against the live What If engine-overheating reference.
+- Live screenshots: `docs/visual-review/windows-20261210/live-021-025-hiw-*-state-*.png`
+- Live report: `docs/visual-review/windows-20261210/edge-live-021-025-review.json`
+
 ## Batch 016–020 publication evidence
 
 - Source commit: `deb838b32e3a1c8cb7f19576a7a60580ca633263`
@@ -76,11 +93,11 @@ An experience passes after the rendered scene is compared with [What If engine o
 - Live custom-domain review: all 40 states passed, and representative desktop and reduced-motion phone screenshots for IDs 006–010 were inspected against the live What If reference.
 - Live report: `docs/visual-review/windows-20261210/edge-live-006-010-review.json`
 
-| 021 | What Happens When You Open an App | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 022 | How the Internet Delivers a Message | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 023 | How Wi-Fi Connects Devices | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 024 | How a Web Browser Loads a Page | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 025 | How GPS Finds Your Location | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 021 | What Happens When You Open an App | Passed and published | SSD, operating-system loader, RAM process pages, CPU cores and display frame show launch, edit, save and close cause-and-effect states. |
+| 022 | How the Internet Delivers a Message | Passed and published | Sender, routed packet paths, receiver buffer and sequence gap show delay, loss detection and retransmission without implying routers guarantee delivery. |
+| 023 | How Wi-Fi Connects Devices | Passed and published | Wireless device, access point, shared airtime, gateway and internet distinguish local radio quality, contention and upstream availability. |
+| 024 | How a Web Browser Loads a Page | Passed and published | Browser chrome and page frame follow DNS, TLS, HTML, asset and render stages through layout and paint. |
+| 025 | How GPS Finds Your Location | Passed and published | Four recognizable satellites, timing signals, receiver clock unknowns and the position solution show why a fourth measurement is needed. |
 | 026 | How a Touchscreen Detects Your Finger | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 027 | How a Digital Photo Becomes an Image | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 028 | How QR Codes Store Information | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |

@@ -1,0 +1,962 @@
+{
+  "created": "2026-12-15T15:14:05.377Z",
+  "source": "b61cdc7926857de3c295a0f371c7f640d7ce6623",
+  "base": "https://howitworks.crawfordgroupholdings.com",
+  "comparison": "What If engine-overheating",
+  "ids": [
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "results": [
+    {
+      "id": 21,
+      "slug": "opening-an-app",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "What Happens When You Open an App | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Storage → RAM → CPU: operating system starts a process.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Launch app",
+          "result": "Storage → RAM → CPU: operating system starts a process.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "APPLICATION PROCESS ARCHITECTURE | LAUNCH | SSD · persistent files | RAM · PROCESS PAGES | CPU | OPERATING SYSTEM | loader maps code + data | Launch: storage → RAM → CPU → display",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-021-desktop-state-0.png",
+            "sha256": "2cc10b631caaf151d93feb6a8454e987834044b16f3f30649981a72354a785aa",
+            "bytes": 69929
+          }
+        },
+        {
+          "option": "Edit a value",
+          "result": "CPU changes working data in RAM; the screen is updated.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "APPLICATION PROCESS ARCHITECTURE | EDIT | SSD · persistent files | RAM · PROCESS PAGES | CPU | OPERATING SYSTEM | input, memory and graphics services | Edit: CPU changes RAM; graphics produce a new frame",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-021-desktop-state-1.png",
+            "sha256": "3e7c706e75f04f80bfe2ab0a2d05aacf438cd1de0e68f69db49436f86752abd4",
+            "bytes": 72304
+          }
+        },
+        {
+          "option": "Save a file",
+          "result": "Operating system writes requested data to persistent storage.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "APPLICATION PROCESS ARCHITECTURE | SAVE | SSD · persistent files | RAM · PROCESS PAGES | CPU | OPERATING SYSTEM | file system writes requested data | Save: OS writes requested data back to persistent storage",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-021-desktop-state-2.png",
+            "sha256": "da8a8103228754eaabe7ca13457b0ba37aee20db34c81b92bf1af5c4e98d0d84",
+            "bytes": 74240
+          }
+        },
+        {
+          "option": "Close app",
+          "result": "Process resources are released; saved files remain in storage.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "APPLICATION PROCESS ARCHITECTURE | CLOSE | SSD · persistent files | RAM · PROCESS PAGES | process pages released | CPU | OPERATING SYSTEM | process resources released | saved file persists | Close: active resources end; saved storage remains",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-021-desktop-state-3.png",
+            "sha256": "1e33f2d72e728e490f8939132c051776bbdef86b418790df04fbcef908c27e0c",
+            "bytes": 72537
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Computer",
+        "after": "2 / 5 · Load",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166380167007446,
+        "paused": false,
+        "animationCount": 3,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 21,
+      "slug": "opening-an-app",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "What Happens When You Open an App | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Storage → RAM → CPU: operating system starts a process.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Launch app",
+          "result": "Storage → RAM → CPU: operating system starts a process.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "APP PROCESS CUTAWAY | LAUNCH | SSD / STORAGE | RAM · PROCESS | CPU | DISPLAY FRAME | OPERATING SYSTEM · process + services | Maps code and data into working memory | Storage → RAM → CPU → first frame | Storage persists · RAM holds active working state",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-021-phone-state-0.png",
+            "sha256": "71f7f28eb4ea669bc9edf08f7043bce9f9365882008612387d74cd95ff006f12",
+            "bytes": 45389
+          }
+        },
+        {
+          "option": "Edit a value",
+          "result": "CPU changes working data in RAM; the screen is updated.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "APP PROCESS CUTAWAY | EDIT | SSD / STORAGE | RAM · PROCESS | CPU | DISPLAY FRAME | OPERATING SYSTEM · process + services | Routes input; CPU changes RAM; screen redraws | Input changes working data; display updates | Storage persists · RAM holds active working state",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-021-phone-state-1.png",
+            "sha256": "35ad9f2ca8d88533a31ed5dadddc1b834f56e0b4cc0b58853ecc430272be21b4",
+            "bytes": 45388
+          }
+        },
+        {
+          "option": "Save a file",
+          "result": "Operating system writes requested data to persistent storage.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "APP PROCESS CUTAWAY | SAVE | SSD / STORAGE | RAM · PROCESS | CPU | DISPLAY FRAME | OPERATING SYSTEM · process + services | Flushes requested data to persistent storage | Save request → OS → persistent file | Storage persists · RAM holds active working state",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-021-phone-state-2.png",
+            "sha256": "82bcb754bbbff01e4d3c01a0a422a0dcafb7119c0637608be2211d9cbb31af50",
+            "bytes": 46914
+          }
+        },
+        {
+          "option": "Close app",
+          "result": "Process resources are released; saved files remain in storage.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "APP PROCESS CUTAWAY | CLOSE | SSD / STORAGE | RAM · PROCESS | pages released | CPU | DISPLAY FRAME | OPERATING SYSTEM · process + services | Releases process resources; saved file remains | RAM is freed; storage is not erased | Storage persists · RAM holds active working state",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-021-phone-state-3.png",
+            "sha256": "f3e4a6f5a330956eeeee9df119a57f5c4b1b2260062b939ea5cbad8440207435",
+            "bytes": 44307
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Computer",
+        "after": "2 / 5 · Load",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 22,
+      "slug": "internet-message",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How the Internet Delivers a Message | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Packets 1, 2, 3 arrive and are reassembled.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Normal delivery",
+          "result": "Packets 1, 2, 3 arrive and are reassembled.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "ROUTED PACKETS + RELIABLE TRANSPORT | IN ORDER | SENDER | 1 · 2 · 3 | R1 | R2 | R3 | RECEIVER | reassemble | 1 | 2 | 3 | RECEIVE BUFFER | 1 | 2 | 3 | Packets arrive and application data is reconstructed in order.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-022-desktop-state-0.png",
+            "sha256": "5b6e4d53b3c5e1eca6f8744541e573dd9126e6579a810a46c4da9c2d0f70a662",
+            "bytes": 84709
+          }
+        },
+        {
+          "option": "Packet 2 delayed",
+          "result": "Packets 1 and 3 arrive first; receiver waits for packet 2.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "ROUTED PACKETS + RELIABLE TRANSPORT | PACKET 2 DELAYED | SENDER | 1 · 2 · 3 | R1 | R2 | R3 | RECEIVER | reassemble | 1 | 2 | 3 | RECEIVE BUFFER | 1 | — | 3 | Packets 1 and 3 wait while packet 2 takes a slower route.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-022-desktop-state-1.png",
+            "sha256": "37ee4937f163b2efe732bea1698bb98a2372b3e79ea2b47bf36273e8ddb6cf20",
+            "bytes": 83606
+          }
+        },
+        {
+          "option": "Packet 2 lost",
+          "result": "Packet 2 is missing; reliable transport detects the gap.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "ROUTED PACKETS + RELIABLE TRANSPORT | PACKET 2 LOST | SENDER | 1 · 2 · 3 | R1 | R2 | R3 | RECEIVER | reassemble | 1 | 3 | missing sequence → retransmit request | RECEIVE BUFFER | 1 | — | 3 | The receiver sees a sequence gap; routers did not guarantee delivery.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-022-desktop-state-2.png",
+            "sha256": "bb066767c41f8c0249d810caa9d605dd81f78a8fb8666084f6babedf827bbec9",
+            "bytes": 92498
+          }
+        },
+        {
+          "option": "Retransmit packet 2",
+          "result": "Packet 2 is resent by the sender; receiver can reconstruct 1, 2, 3.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "ROUTED PACKETS + RELIABLE TRANSPORT | RETRANSMIT 2 | SENDER | 1 · 2 · 3 | R1 | R2 | R3 | RECEIVER | reassemble | 1 | 2 | 3 | RECEIVE BUFFER | 1 | 2 | 3 | The sender retransmits packet 2; the receive buffer becomes complete.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-022-desktop-state-3.png",
+            "sha256": "a5e9ac34bf885a2cad08a8296e2924629dc07006ca97d81f96597a677a627254",
+            "bytes": 93482
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Network",
+        "after": "2 / 5 · Route",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166380167007446,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 22,
+      "slug": "internet-message",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How the Internet Delivers a Message | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Packets 1, 2, 3 arrive and are reassembled.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Normal delivery",
+          "result": "Packets 1, 2, 3 arrive and are reassembled.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "PACKET DELIVERY | IN ORDER | SENDER | 1 · 2 · 3 | RECEIVER | reassemble | R1 | R2 | R3 | 1 | 2 | 3 | RECEIVE BUFFER | 1 | 2 | 3 | Packets arrive in order; application data | is delivered. | Routers forward; transport restores order and reliability.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-022-phone-state-0.png",
+            "sha256": "ac29d38e89f06266cfa5c4b54ecee31b13dd6c9149a8e2dcca5d82c3d7ac9752",
+            "bytes": 46761
+          }
+        },
+        {
+          "option": "Packet 2 delayed",
+          "result": "Packets 1 and 3 arrive first; receiver waits for packet 2.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "PACKET DELIVERY | PACKET 2 DELAYED | SENDER | 1 · 2 · 3 | RECEIVER | reassemble | R1 | R2 | R3 | 1 | 2 | 3 | RECEIVE BUFFER | 1 | — | 3 | Packets 1 and 3 wait while packet 2 | takes the slower route. | Routers forward; transport restores order and reliability.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-022-phone-state-1.png",
+            "sha256": "e8ccb8fefafcbba15f7620139c586540294936b1f4ecb7e73b0fed3daff63ae3",
+            "bytes": 48845
+          }
+        },
+        {
+          "option": "Packet 2 lost",
+          "result": "Packet 2 is missing; reliable transport detects the gap.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "PACKET DELIVERY | PACKET 2 LOST | SENDER | 1 · 2 · 3 | RECEIVER | reassemble | R1 | R2 | R3 | 1 | 3 | gap / retransmission request | RECEIVE BUFFER | 1 | — | 3 | Reliable transport detects the missing | sequence number. | Routers forward; transport restores order and reliability.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-022-phone-state-2.png",
+            "sha256": "49203515cf8979b47b5ef4e9a919bfc63d949fdace33ffc360d9734c4816b757",
+            "bytes": 50142
+          }
+        },
+        {
+          "option": "Retransmit packet 2",
+          "result": "Packet 2 is resent by the sender; receiver can reconstruct 1, 2, 3.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "PACKET DELIVERY | RETRANSMIT 2 | SENDER | 1 · 2 · 3 | RECEIVER | reassemble | R1 | R2 | R3 | 1 | 2 | 3 | RECEIVE BUFFER | 1 | 2 | 3 | Resent packet 2 fills the gap; | ordered data 1–2–3 completes. | Routers forward; transport restores order and reliability.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-022-phone-state-3.png",
+            "sha256": "2a50117cc0172a2de941421c2dd5c47470267cb3a0308bc3d9595a4851610bf8",
+            "bytes": 48826
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Network",
+        "after": "2 / 5 · Route",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 23,
+      "slug": "wifi-connection",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Wi-Fi Connects Devices | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Strong local link; upstream connected.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Near access point",
+          "result": "Strong local link; upstream connected.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 5,
+          "text": "WI-FI RADIO, AIRTIME + UPSTREAM | NEAR AP | DEVICE | ACCESS POINT | GATEWAY | internet uplink | INTERNET | Strong local radio link and working upstream path.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-023-desktop-state-0.png",
+            "sha256": "63a074d08bc359eed2a18aa31ff8b8a5cafdb7101a23bdc1c87b876f5e7c2da9",
+            "bytes": 74027
+          }
+        },
+        {
+          "option": "Farther away",
+          "result": "Weaker local signal may require more robust transmission and retries.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "WI-FI RADIO, AIRTIME + UPSTREAM | FARTHER | DEVICE | ACCESS POINT | GATEWAY | internet uplink | INTERNET | Lower signal margin can require robust transmission and retries.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-023-desktop-state-1.png",
+            "sha256": "bdc4efdeac4d8c86b7c8ef31a20798e19f1924a06c66d2b9dafbf7c665254d7b",
+            "bytes": 71463
+          }
+        },
+        {
+          "option": "Busy channel",
+          "result": "Other traffic consumes shared airtime; useful throughput may drop.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "WI-FI RADIO, AIRTIME + UPSTREAM | BUSY CHANNEL | DEVICE | ACCESS POINT | GATEWAY | internet uplink | INTERNET | SHARED AIRTIME | YOU | TV | PHONE | YOU | LAPTOP | Multiple devices contend for the same channel and take turns.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-023-desktop-state-2.png",
+            "sha256": "307f7989060866cd99a591e97683821e3e1478fb512d581d6160100c50e3e0d1",
+            "bytes": 81843
+          }
+        },
+        {
+          "option": "Upstream disconnected",
+          "result": "Local Wi-Fi remains connected, but wider internet access is unavailable.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "WI-FI RADIO, AIRTIME + UPSTREAM | NO UPSTREAM | DEVICE | ACCESS POINT | GATEWAY | internet uplink | INTERNET | Association and local radio remain; the wider-network path is broken.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-023-desktop-state-3.png",
+            "sha256": "a5d0b4cc6614466cdc216e159059d383ba3abf011f1d850401acccce21634442",
+            "bytes": 79297
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Local link",
+        "after": "2 / 4 · Association",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.8999719619750977,
+        "paused": false,
+        "animationCount": 5,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 23,
+      "slug": "wifi-connection",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Wi-Fi Connects Devices | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Strong local link; upstream connected.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Near access point",
+          "result": "Strong local link; upstream connected.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "WI-FI LOCAL LINK | NEAR AP | WIRELESS DEVICE | ACCESS POINT | GATEWAY | upstream link | INTERNET | Strong radio link; | upstream connected. | Radio signal does not prove internet availability.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-023-phone-state-0.png",
+            "sha256": "4272a19d85fd646dd377ec6940efb574b416183c8da8595396c4c08318fed7da",
+            "bytes": 43820
+          }
+        },
+        {
+          "option": "Farther away",
+          "result": "Weaker local signal may require more robust transmission and retries.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "WI-FI LOCAL LINK | FARTHER | WIRELESS DEVICE | ACCESS POINT | GATEWAY | upstream link | INTERNET | Weaker signal may need robust | rates and retries. | Radio signal does not prove internet availability.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-023-phone-state-1.png",
+            "sha256": "2c638f106ca8f326e9585302465536c831af2c9c31a726340047fe3b9f9772e3",
+            "bytes": 43357
+          }
+        },
+        {
+          "option": "Busy channel",
+          "result": "Other traffic consumes shared airtime; useful throughput may drop.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "WI-FI LOCAL LINK | BUSY CHANNEL | WIRELESS DEVICE | ACCESS POINT | GATEWAY | upstream link | INTERNET | SHARED AIRTIME | YOU | TV | PHONE | YOU | Devices take turns; useful | throughput can fall. | Radio signal does not prove internet availability.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-023-phone-state-2.png",
+            "sha256": "36cfc2df35fa700af89a0cd19a3d9712793cebdd64d82c22956855050a7a17c3",
+            "bytes": 48141
+          }
+        },
+        {
+          "option": "Upstream disconnected",
+          "result": "Local Wi-Fi remains connected, but wider internet access is unavailable.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "WI-FI LOCAL LINK | NO UPSTREAM | WIRELESS DEVICE | ACCESS POINT | GATEWAY | upstream link | INTERNET | Local Wi-Fi stays associated; | the internet path fails. | Radio signal does not prove internet availability.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-023-phone-state-3.png",
+            "sha256": "d9e6838eb735808760ee2a95b1483fa53875a307ad79d48711d2800a6e5f526f",
+            "bytes": 46363
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Local link",
+        "after": "2 / 4 · Association",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 24,
+      "slug": "browser-page",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Web Browser Loads a Page | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Hostname lookup supplies an address.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "DNS lookup",
+          "result": "Hostname lookup supplies an address.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SECURE BROWSER PAGE LOAD | DNS LOOKUP | https://learn.example/ | NETWORK + RENDER PIPELINE | DNS | TLS | HTML | ASSETS | RENDER | Resolver supplies the host address.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-024-desktop-state-0.png",
+            "sha256": "f0699c4cf120f20f306a2a0c9ac0762e0022df76bc1bb1a945c4ba744f3f4c1f",
+            "bytes": 59827
+          }
+        },
+        {
+          "option": "TLS connection",
+          "result": "TLS establishes an authenticated encrypted channel.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SECURE BROWSER PAGE LOAD | TLS CONNECTION | https://learn.example/ | NETWORK + RENDER PIPELINE | DNS | TLS | HTML | ASSETS | RENDER | TLS creates an authenticated, encrypted connection.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-024-desktop-state-1.png",
+            "sha256": "b669a95b5c548286e38a6cbfb02e834cfd2152c112b759566faf7600c9e294aa",
+            "bytes": 61760
+          }
+        },
+        {
+          "option": "Download HTML",
+          "result": "HTML supplies document structure and resource references.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SECURE BROWSER PAGE LOAD | HTML | https://learn.example/ | NETWORK + RENDER PIPELINE | DNS | TLS | HTML | ASSETS | RENDER | HTML supplies document structure and resource references.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-024-desktop-state-2.png",
+            "sha256": "86a534fb8614657a52e4efcc71b2e2f7ddda5cd6a0437155ad39a63ab6f1a45d",
+            "bytes": 61210
+          }
+        },
+        {
+          "option": "Load CSS and images",
+          "result": "CSS and images add presentation and content.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SECURE BROWSER PAGE LOAD | CSS + IMAGES | https://learn.example/ | NETWORK + RENDER PIPELINE | DNS | TLS | HTML | ASSETS | RENDER | CSS and images add presentation and content.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-024-desktop-state-3.png",
+            "sha256": "64545547694752286fd76ed430169209bf2fc0194121fab2c7551ccc17d584bb",
+            "bytes": 61124
+          }
+        },
+        {
+          "option": "Layout and paint",
+          "result": "Layout determines geometry; painting produces pixels.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "SECURE BROWSER PAGE LOAD | LAYOUT + PAINT | https://learn.example/ | NETWORK + RENDER PIPELINE | DNS | TLS | HTML | ASSETS | RENDER | Layout computes sizes and positions; painting produces pixels.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-024-desktop-state-4.png",
+            "sha256": "def5528832dc1319660dc3948b61ce4a0c7b4f2a303016ec53fbe1cdc065912f",
+            "bytes": 63864
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Navigate",
+        "after": "2 / 5 · DNS",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9000040292739868,
+        "paused": false,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 24,
+      "slug": "browser-page",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Web Browser Loads a Page | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Hostname lookup supplies an address.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "DNS lookup",
+          "result": "Hostname lookup supplies an address.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BROWSER PAGE PIPELINE | DNS LOOKUP | https://learn.example/ | REQUEST / RESPONSE PIPELINE | DNS | TLS | HTML | ASSETS | RENDER | Resolver returns an address | for the hostname. | HTTPS protects transport—not every page claim.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-024-phone-state-0.png",
+            "sha256": "86a78d2b980dff023f70376b2fad66820e7cdc7e4a180875ee4182f16f84e62f",
+            "bytes": 39059
+          }
+        },
+        {
+          "option": "TLS connection",
+          "result": "TLS establishes an authenticated encrypted channel.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BROWSER PAGE PIPELINE | TLS CONNECTION | https://learn.example/ | REQUEST / RESPONSE PIPELINE | DNS | TLS | HTML | ASSETS | RENDER | TLS authenticates the server | and encrypts transport. | HTTPS protects transport—not every page claim.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-024-phone-state-1.png",
+            "sha256": "cf3e4e71775de20a51a3e4825a6755b1d61bbcd3e42526afb0e5cecd119a6251",
+            "bytes": 39721
+          }
+        },
+        {
+          "option": "Download HTML",
+          "result": "HTML supplies document structure and resource references.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BROWSER PAGE PIPELINE | HTML | https://learn.example/ | REQUEST / RESPONSE PIPELINE | DNS | TLS | HTML | ASSETS | RENDER | HTML creates document structure | and resource references. | HTTPS protects transport—not every page claim.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-024-phone-state-2.png",
+            "sha256": "33645141c8155c6f5d1e4cbe206d6685ee586b62806a5d00ce8581dc37b7115e",
+            "bytes": 39977
+          }
+        },
+        {
+          "option": "Load CSS and images",
+          "result": "CSS and images add presentation and content.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BROWSER PAGE PIPELINE | CSS + IMAGES | https://learn.example/ | REQUEST / RESPONSE PIPELINE | DNS | TLS | HTML | ASSETS | RENDER | Styles and images add | presentation and content. | HTTPS protects transport—not every page claim.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-024-phone-state-3.png",
+            "sha256": "a0949c5afd9f64f745b4c4764f8137abb52cdff6801a5ed606ad34df3fcf6208",
+            "bytes": 40908
+          }
+        },
+        {
+          "option": "Layout and paint",
+          "result": "Layout determines geometry; painting produces pixels.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BROWSER PAGE PIPELINE | LAYOUT + PAINT | https://learn.example/ | REQUEST / RESPONSE PIPELINE | DNS | TLS | HTML | ASSETS | RENDER | Layout computes geometry; | paint produces pixels. | HTTPS protects transport—not every page claim.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-024-phone-state-4.png",
+            "sha256": "9fc43e4d532be14c904b0979877df1a935bfb6097b622b4f8349be25c979bae5",
+            "bytes": 40326
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Navigate",
+        "after": "2 / 5 · DNS",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 25,
+      "slug": "gps-location",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How GPS Finds Your Location | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "One range leaves many possible positions.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "1",
+          "result": "One range leaves many possible positions.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "SATELLITE TIMING + RECEIVER CLOCK | 1 SAT | SAT 1 | SAT 2 | SAT 3 | SAT 4 | UNKNOWN RECEIVER STATE | x · y · z · receiver clock offset | One travel-time measurement leaves many possible positions.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-025-desktop-state-0.png",
+            "sha256": "f9598012e5e4be13b01fb23f459057212e5a220c70f07cccf3d1eb26ff7772f1",
+            "bytes": 74283
+          }
+        },
+        {
+          "option": "2",
+          "result": "Two ranges further constrain possible positions.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "SATELLITE TIMING + RECEIVER CLOCK | 2 SAT | SAT 1 | SAT 2 | SAT 3 | SAT 4 | UNKNOWN RECEIVER STATE | x · y · z · receiver clock offset | Two pseudoranges further constrain the receiver.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-025-desktop-state-1.png",
+            "sha256": "084029c43a68fc16888bde4749ae7b4cd3c2746db9678a417b48b033343455b8",
+            "bytes": 74533
+          }
+        },
+        {
+          "option": "3",
+          "result": "Three measurements are generally insufficient for 3D position plus unknown receiver clock offset.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "SATELLITE TIMING + RECEIVER CLOCK | 3 SAT | SAT 1 | SAT 2 | SAT 3 | SAT 4 | UNKNOWN RECEIVER STATE | x · y · z · receiver clock offset | Three are generally insufficient for 3D position plus receiver clock.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-025-desktop-state-2.png",
+            "sha256": "14f3867119d33bb9a623259aec5d21e31cd8cac635ba6587ceb5a8857747d93f",
+            "bytes": 78358
+          }
+        },
+        {
+          "option": "4",
+          "result": "Four measurements can solve x, y, z and clock offset with suitable geometry.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "SATELLITE TIMING + RECEIVER CLOCK | 4 SAT | SAT 1 | SAT 2 | SAT 3 | SAT 4 | UNKNOWN RECEIVER STATE | x · y · z · receiver clock offset | Four can solve position and clock offset when geometry is suitable.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-025-desktop-state-3.png",
+            "sha256": "f0550eb66b8f4a70699955e2a732ca663b7af17238d688848ba1add9afe914d5",
+            "bytes": 80288
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Signals",
+        "after": "2 / 4 · Range",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166419506072998,
+        "paused": false,
+        "animationCount": 2,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 25,
+      "slug": "gps-location",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How GPS Finds Your Location | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "One range leaves many possible positions.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "1",
+          "result": "One range leaves many possible positions.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "GPS PSEUDORANGES | 1 SAT | SAT 1 | SAT 2 | SAT 3 | SAT 4 | One pseudorange leaves many | possible positions. | Unknowns: x · y · z · receiver clock | MORE INDEPENDENT TIMING DATA NEEDED",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-025-phone-state-0.png",
+            "sha256": "014ef0ad8edb47335b1bd0efc3de95c3714eac2df980fe75e89e80c8e027edb3",
+            "bytes": 47829
+          }
+        },
+        {
+          "option": "2",
+          "result": "Two ranges further constrain possible positions.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "GPS PSEUDORANGES | 2 SAT | SAT 1 | SAT 2 | SAT 3 | SAT 4 | Two pseudoranges make | intersecting constraints. | Unknowns: x · y · z · receiver clock | MORE INDEPENDENT TIMING DATA NEEDED",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-025-phone-state-1.png",
+            "sha256": "a50556c0e6b4c2e793f97ed40ed3dcba846d9417a05b618d666270dec87ed7c6",
+            "bytes": 48252
+          }
+        },
+        {
+          "option": "3",
+          "result": "Three measurements are generally insufficient for 3D position plus unknown receiver clock offset.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "GPS PSEUDORANGES | 3 SAT | SAT 1 | SAT 2 | SAT 3 | SAT 4 | Three generally cannot solve | 3D position plus clock offset. | Unknowns: x · y · z · receiver clock | MORE INDEPENDENT TIMING DATA NEEDED",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-025-phone-state-2.png",
+            "sha256": "4111068e1eb97599d5eddad00764b2287bf2834403b93df9c4c0e2e74a960b81",
+            "bytes": 50301
+          }
+        },
+        {
+          "option": "4",
+          "result": "Four measurements can solve x, y, z and clock offset with suitable geometry.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "GPS PSEUDORANGES | 4 SAT | SAT 1 | SAT 2 | SAT 3 | SAT 4 | Four can solve position + clock | when geometry is suitable. | Unknowns: x · y · z · receiver clock | CLOCK OFFSET SOLVED WITH POSITION",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-021-025-hiw-025-phone-state-3.png",
+            "sha256": "e3eb98150385efbaece8a3d642bb8285fd1acded8a5178c00a3d8bb29f1abac8",
+            "bytes": 51470
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Signals",
+        "after": "2 / 4 · Range",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "mode": "desktop",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 1400,
+        "scrollWidth": 1400,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-021-025-whatif-engine-reference-desktop.png",
+        "sha256": "cbb81b67819ab1a3a8f8a989ccdada320230239eac2a144dd9d4d14078b93818",
+        "bytes": 187143
+      },
+      "exceptions": []
+    },
+    {
+      "mode": "phone",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-021-025-whatif-engine-reference-phone.png",
+        "sha256": "1939bb7cbe62a7a4c281384a00d0948af7bd7d4704fd8d055becd84701ebe9ba",
+        "bytes": 98167
+      },
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}
