@@ -1,0 +1,878 @@
+{
+  "created": "2026-12-16T15:13:31.445Z",
+  "source": "bb84d24fdaee9d613e49b4e58944c7e41b10adc7",
+  "base": "https://howitworks.crawfordgroupholdings.com",
+  "comparison": "What If engine-overheating",
+  "ids": [
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "results": [
+    {
+      "id": 31,
+      "slug": "heart-circulation",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Your Heart Circulates Blood | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Body → venae cavae → right atrium: oxygen-poor return.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Body → right atrium",
+          "result": "Body → venae cavae → right atrium: oxygen-poor return.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "HEART: TWO LINKED CIRCUITS | BODY → RIGHT ATRIUM | LUNGS | RA | RV | LA | LV | BODY | Blue: oxygen-poor · coral: oxygen-rich · valves support one-way flow",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-031-desktop-state-0.png",
+            "sha256": "c0ac50094e8555563bb6cab4a55dbf81287d95b539f54aff5f3c0bbdd203fe94",
+            "bytes": 83199
+          }
+        },
+        {
+          "option": "Right ventricle → lungs",
+          "result": "Right ventricle → pulmonary artery → lungs: oxygen-poor blood travels away from heart.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "HEART: TWO LINKED CIRCUITS | RIGHT VENTRICLE → LUNGS | LUNGS | RA | RV | LA | LV | BODY | Blue: oxygen-poor · coral: oxygen-rich · valves support one-way flow",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-031-desktop-state-1.png",
+            "sha256": "9878fdfacb4559762dde222236483ab815cffdbb56ba3db5df982f256419cf7b",
+            "bytes": 85051
+          }
+        },
+        {
+          "option": "Lungs → left atrium",
+          "result": "Lungs → pulmonary veins → left atrium: oxygen-rich return.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "HEART: TWO LINKED CIRCUITS | LUNGS → LEFT ATRIUM | LUNGS | RA | RV | LA | LV | BODY | Blue: oxygen-poor · coral: oxygen-rich · valves support one-way flow",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-031-desktop-state-2.png",
+            "sha256": "a6d94d4b3d342e9308c622a5c89f7f5c379f595046615117a55c6085acc6117c",
+            "bytes": 82116
+          }
+        },
+        {
+          "option": "Left ventricle → body",
+          "result": "Left ventricle → aorta → body: oxygen-rich delivery.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "HEART: TWO LINKED CIRCUITS | LEFT VENTRICLE → BODY | LUNGS | RA | RV | LA | LV | BODY | Blue: oxygen-poor · coral: oxygen-rich · valves support one-way flow",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-031-desktop-state-3.png",
+            "sha256": "61095560949a0a68e6904fbc2423e6015a4bed35f9d0434db6d8d7a8f2f9f00e",
+            "bytes": 83223
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Double circuit",
+        "after": "2 / 5 · Right heart",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166719913482666,
+        "paused": false,
+        "animationCount": 2,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 31,
+      "slug": "heart-circulation",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Your Heart Circulates Blood | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Body → venae cavae → right atrium: oxygen-poor return.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Body → right atrium",
+          "result": "Body → venae cavae → right atrium: oxygen-poor return.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "DOUBLE CIRCULATION | BODY → RIGHT ATRIUM | LUNGS | RA | RV | LA | LV | BODY | Arteries leave the heart · veins return",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-031-phone-state-0.png",
+            "sha256": "82833a97a8c3d4f21ec5b6fe5ed60c80f00ba4b8b2c1f2c6584c28c52132e48d",
+            "bytes": 49025
+          }
+        },
+        {
+          "option": "Right ventricle → lungs",
+          "result": "Right ventricle → pulmonary artery → lungs: oxygen-poor blood travels away from heart.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "DOUBLE CIRCULATION | RIGHT VENTRICLE → LUNGS | LUNGS | RA | RV | LA | LV | BODY | Arteries leave the heart · veins return",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-031-phone-state-1.png",
+            "sha256": "43df71ab0ed5d221ecd4d9b8325d847365dd9a0fbbf53740381cfc50e7632c3d",
+            "bytes": 50520
+          }
+        },
+        {
+          "option": "Lungs → left atrium",
+          "result": "Lungs → pulmonary veins → left atrium: oxygen-rich return.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "DOUBLE CIRCULATION | LUNGS → LEFT ATRIUM | LUNGS | RA | RV | LA | LV | BODY | Arteries leave the heart · veins return",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-031-phone-state-2.png",
+            "sha256": "cdc0da11f0c624148c3c4abbbe0129ffafbf5452aa5d4027e2b9b7657ffd7156",
+            "bytes": 48810
+          }
+        },
+        {
+          "option": "Left ventricle → body",
+          "result": "Left ventricle → aorta → body: oxygen-rich delivery.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "DOUBLE CIRCULATION | LEFT VENTRICLE → BODY | LUNGS | RA | RV | LA | LV | BODY | Arteries leave the heart · veins return",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-031-phone-state-3.png",
+            "sha256": "163515c10a5c65a583c1ce43c063fc71ae9f78bfa38068ea4a961914d9986997",
+            "bytes": 48537
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Double circuit",
+        "after": "2 / 5 · Right heart",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 32,
+      "slug": "lung-gas-exchange",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Your Lungs Exchange Gases | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Diaphragm contracts downward; chest volume increases and air enters.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Inhale",
+          "result": "Diaphragm contracts downward; chest volume increases and air enters.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "LUNGS, DIAPHRAGM + ALVEOLUS | INHALE · CHEST EXPANDS | ALVEOLUS | O₂ → blood | CO₂ → air | Quiet exhalation uses relaxation and elastic recoil.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-032-desktop-state-0.png",
+            "sha256": "bc0f00764a0ee6623dc6196687229dd9b471947370544ed97f509f944f10eacc",
+            "bytes": 81509
+          }
+        },
+        {
+          "option": "Exchange",
+          "result": "O₂ moves from alveolus to blood; CO₂ moves from blood to alveolus.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "LUNGS, DIAPHRAGM + ALVEOLUS | EXCHANGE · DIFFUSION | ALVEOLUS | O₂ → blood | CO₂ → air | Quiet exhalation uses relaxation and elastic recoil.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-032-desktop-state-1.png",
+            "sha256": "745a5d370f5c62fbe2b1ba450119b8f1b77da29060db4ba8527b32a614541b97",
+            "bytes": 79214
+          }
+        },
+        {
+          "option": "Exhale",
+          "result": "Diaphragm relaxes; elastic recoil helps air leave.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "LUNGS, DIAPHRAGM + ALVEOLUS | EXHALE · ELASTIC RECOIL | ALVEOLUS | O₂ → blood | CO₂ → air | Quiet exhalation uses relaxation and elastic recoil.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-032-desktop-state-2.png",
+            "sha256": "acced9f2b38383ae6d1c1df8e8e0a5ef33f222b2c9bb143718f885f6188b767c",
+            "bytes": 78342
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Respiration",
+        "after": "2 / 4 · Inhale",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166359901428223,
+        "paused": false,
+        "animationCount": 2,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 32,
+      "slug": "lung-gas-exchange",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Your Lungs Exchange Gases | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Diaphragm contracts downward; chest volume increases and air enters.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Inhale",
+          "result": "Diaphragm contracts downward; chest volume increases and air enters.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BREATHING + ALVEOLAR EXCHANGE | INHALE · CHEST EXPANDS | ALVEOLUS + CAPILLARY | O₂ → blood | CO₂ → alveolar air | Gas exchange follows partial-pressure gradients.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-032-phone-state-0.png",
+            "sha256": "0288ffb066c45fc20f8221645af0166fdccdc8ccae214c62906624929b429155",
+            "bytes": 50882
+          }
+        },
+        {
+          "option": "Exchange",
+          "result": "O₂ moves from alveolus to blood; CO₂ moves from blood to alveolus.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BREATHING + ALVEOLAR EXCHANGE | EXCHANGE · DIFFUSION | ALVEOLUS + CAPILLARY | O₂ → blood | CO₂ → alveolar air | Gas exchange follows partial-pressure gradients.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-032-phone-state-1.png",
+            "sha256": "d203c67f946dc2f8650629fdd5708aeac4df64203d8897933832f84537daa75c",
+            "bytes": 50083
+          }
+        },
+        {
+          "option": "Exhale",
+          "result": "Diaphragm relaxes; elastic recoil helps air leave.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BREATHING + ALVEOLAR EXCHANGE | EXHALE · ELASTIC RECOIL | ALVEOLUS + CAPILLARY | O₂ → blood | CO₂ → alveolar air | Gas exchange follows partial-pressure gradients.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-032-phone-state-2.png",
+            "sha256": "bcac8e04e927ec33151a324c61981983c4cca3de390bfcdb455bbe2ee1bf33d3",
+            "bytes": 49487
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Respiration",
+        "after": "2 / 4 · Inhale",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 33,
+      "slug": "ear-hearing",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Your Ear Hears Sound | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Low frequency: fewer wave cycles. Small amplitude: smaller pressure variation.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Low frequency / small amplitude",
+          "result": "Low frequency: fewer wave cycles. Small amplitude: smaller pressure variation.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "EAR TRANSDUCTION: SOUND TO NERVE | LOW FREQUENCY · SMALLER AMPLITUDE | OUTER EAR | EARDRUM + BONES | LOW PITCH · FARTHER ALONG | Amplitude changes vibration size; frequency changes cochlear response location.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-033-desktop-state-0.png",
+            "sha256": "32342e48dd596a95bfff64a0e3d4a2b9b81dc9e57b81730bcb616aa27341a461",
+            "bytes": 84589
+          }
+        },
+        {
+          "option": "High frequency / small amplitude",
+          "result": "Higher frequency: more cycles in the same time. Amplitude is unchanged.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "EAR TRANSDUCTION: SOUND TO NERVE | HIGH FREQUENCY · SMALLER AMPLITUDE | OUTER EAR | EARDRUM + BONES | HIGH PITCH · BASE | Amplitude changes vibration size; frequency changes cochlear response location.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-033-desktop-state-1.png",
+            "sha256": "fa19231ed7c3981ea7f3f571a812f4bfe90466b43b161c94ab8beb9206348f74",
+            "bytes": 85257
+          }
+        },
+        {
+          "option": "Low frequency / large amplitude",
+          "result": "Same low frequency, larger pressure variation. No audio is played.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "EAR TRANSDUCTION: SOUND TO NERVE | LOW FREQUENCY · LARGER AMPLITUDE | OUTER EAR | EARDRUM + BONES | LOW PITCH · FARTHER ALONG | Amplitude changes vibration size; frequency changes cochlear response location.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-033-desktop-state-2.png",
+            "sha256": "9274818f5b65a0bf62cf2784c9bfdc0ad59f477f5e2283b3ff6adf73359c3b29",
+            "bytes": 86276
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Hearing path",
+        "after": "2 / 4 · Eardrum",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9167040586471558,
+        "paused": false,
+        "animationCount": 3,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 33,
+      "slug": "ear-hearing",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Your Ear Hears Sound | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Low frequency: fewer wave cycles. Small amplitude: smaller pressure variation.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Low frequency / small amplitude",
+          "result": "Low frequency: fewer wave cycles. Small amplitude: smaller pressure variation.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "OUTER · MIDDLE · INNER EAR | LOW FREQUENCY · SMALLER AMPLITUDE | PRESSURE WAVE | COCHLEA | Low pitch: farther along spiral | AUDITORY NERVE OUTPUT | Hair-bundle motion initiates neural signals. | The nerve carries signals—not a tiny sound wave.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-033-phone-state-0.png",
+            "sha256": "c599017e2b94d28f575e9f03646f80e6173e2fa861355b1adf0691bfa9a82013",
+            "bytes": 48870
+          }
+        },
+        {
+          "option": "High frequency / small amplitude",
+          "result": "Higher frequency: more cycles in the same time. Amplitude is unchanged.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "OUTER · MIDDLE · INNER EAR | HIGH FREQUENCY · SMALLER AMPLITUDE | PRESSURE WAVE | COCHLEA | High pitch: base region | AUDITORY NERVE OUTPUT | Hair-bundle motion initiates neural signals. | The nerve carries signals—not a tiny sound wave.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-033-phone-state-1.png",
+            "sha256": "3fabf3ea7852b33217185093e1636ab8f8d90c0ab8b535946ed87e8dfac5a7c6",
+            "bytes": 48909
+          }
+        },
+        {
+          "option": "Low frequency / large amplitude",
+          "result": "Same low frequency, larger pressure variation. No audio is played.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "OUTER · MIDDLE · INNER EAR | LOW FREQUENCY · LARGER AMPLITUDE | PRESSURE WAVE | COCHLEA | Low pitch: farther along spiral | AUDITORY NERVE OUTPUT | Hair-bundle motion initiates neural signals. | The nerve carries signals—not a tiny sound wave.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-033-phone-state-2.png",
+            "sha256": "dc0c04f044eabb7d234df7b49d814c8c0897495d4d38d1e16629dbe878fcf044",
+            "bytes": 49943
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Hearing path",
+        "after": "2 / 4 · Eardrum",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 34,
+      "slug": "eye-image",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Your Eyes Form an Image | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Distant rays focus on the retina in this schematic.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Distant object / focused",
+          "result": "Distant rays focus on the retina in this schematic.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "EYE OPTICS: CORNEA TO RETINA | DISTANT · FOCUSED | CORNEA | IRIS / PUPIL | LENS | RETINA | Cornea and lens focus distant rays on the retina.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-034-desktop-state-0.png",
+            "sha256": "1165dc3ff2316ada55c465ae1e95ba94a9bbdd8b1b28beca619deed9ecc037cc",
+            "bytes": 77429
+          }
+        },
+        {
+          "option": "Near object / unadjusted",
+          "result": "Without accommodation, near-object focus falls behind the retina in the simplified example.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "EYE OPTICS: CORNEA TO RETINA | NEAR · UNADJUSTED | CORNEA | IRIS / PUPIL | LENS | RETINA | Near rays would meet behind the retina.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-034-desktop-state-1.png",
+            "sha256": "d82f0b588fd362ae5762bfef53947b9bd5e9b9e8bdd4c26fe58b3e9390096e3d",
+            "bytes": 81130
+          }
+        },
+        {
+          "option": "Near object / accommodated",
+          "result": "Lens shape changes to focus the near object on the retina.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "EYE OPTICS: CORNEA TO RETINA | NEAR · ACCOMMODATED | CORNEA | IRIS / PUPIL | LENS | RETINA | A rounder lens brings near rays to the retina.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-034-desktop-state-2.png",
+            "sha256": "ec39733209591b0274b8a928a41832f2dcdc55a96f75a9397640c215018a640c",
+            "bytes": 80132
+          }
+        },
+        {
+          "option": "Bright light",
+          "result": "Pupil narrows to reduce entering light; focusing and light control are different functions.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "EYE OPTICS: CORNEA TO RETINA | BRIGHT · SMALLER PUPIL | CORNEA | IRIS / PUPIL | LENS | RETINA | A smaller pupil reduces entering light.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-034-desktop-state-3.png",
+            "sha256": "1fdef1097b83997821d31b85adcbaadd5d6085d0d75f8b3ba296f32c6213aee5",
+            "bytes": 78851
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Eye",
+        "after": "2 / 4 · Light control",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.916640043258667,
+        "paused": false,
+        "animationCount": 2,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 34,
+      "slug": "eye-image",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Your Eyes Form an Image | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Distant rays focus on the retina in this schematic.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Distant object / focused",
+          "result": "Distant rays focus on the retina in this schematic.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CORNEA · IRIS · LENS · RETINA | DISTANT · FOCUSED | RETINA | Focused image reaches retina | CORNEA + LENS BEND LIGHT | Distant rays converge on the retina. | Retinal cells begin neural signaling. | Schematic optics · not an eye examination.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-034-phone-state-0.png",
+            "sha256": "920a6472201cae6fe25526cd191c8384ef2d0186704cd7f40c8f1333c70d547b",
+            "bytes": 48418
+          }
+        },
+        {
+          "option": "Near object / unadjusted",
+          "result": "Without accommodation, near-object focus falls behind the retina in the simplified example.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CORNEA · IRIS · LENS · RETINA | NEAR · UNADJUSTED | RETINA | Focus would fall behind retina | FOCUS HAS NOT ADJUSTED | Near rays meet behind the retina. | Retinal cells begin neural signaling. | Schematic optics · not an eye examination.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-034-phone-state-1.png",
+            "sha256": "9bfad6f63aa8f98fce4cd9e67ebc842f5e3fa9d4d767726be65dce4a7f0ce550",
+            "bytes": 50079
+          }
+        },
+        {
+          "option": "Near object / accommodated",
+          "result": "Lens shape changes to focus the near object on the retina.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CORNEA · IRIS · LENS · RETINA | NEAR · ACCOMMODATED | RETINA | Focused image reaches retina | LENS BECOMES MORE CURVED | Accommodation brings near rays to retina. | Retinal cells begin neural signaling. | Schematic optics · not an eye examination.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-034-phone-state-2.png",
+            "sha256": "9ed84958c781291d1ea95d7cafa5d7756cf62047870984d1d64c8aea86d1ca67",
+            "bytes": 50087
+          }
+        },
+        {
+          "option": "Bright light",
+          "result": "Pupil narrows to reduce entering light; focusing and light control are different functions.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CORNEA · IRIS · LENS · RETINA | BRIGHT · SMALLER PUPIL | RETINA | Focused image reaches retina | IRIS REDUCES THE OPENING | Less light enters in this bright example. | Retinal cells begin neural signaling. | Schematic optics · not an eye examination.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-034-phone-state-3.png",
+            "sha256": "8097bf9f55bbfc28bc3cb6ca9e130ae5ba1ee2bb07105e8228e93444a686a9e7",
+            "bytes": 49181
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Eye",
+        "after": "2 / 4 · Light control",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 35,
+      "slug": "digestion",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Digestion Breaks Down Food | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Teeth break food mechanically; saliva begins chemical processing.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Mouth",
+          "result": "Teeth break food mechanically; saliva begins chemical processing.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "DIGESTION + ABSORPTION | MOUTH · MECHANICAL BREAKDOWN | MOUTH | ESOPHAGUS | STOMACH | SMALL INTESTINE | LARGE INTESTINE | CHEW + SALIVA | Physical breakdown | Mechanical and chemical digestion are different processes.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-035-desktop-state-0.png",
+            "sha256": "634bdc3f66b57622f7926b16837045f23e5894b756cf3f056ea9b61a183e263d",
+            "bytes": 66643
+          }
+        },
+        {
+          "option": "Stomach",
+          "result": "Stomach muscles mix food with acidic secretions and enzymes.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "DIGESTION + ABSORPTION | STOMACH · MIXING + DIGESTION | MOUTH | ESOPHAGUS | STOMACH | SMALL INTESTINE | LARGE INTESTINE | CHURN + ENZYMES | Chemical + physical | Mechanical and chemical digestion are different processes.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-035-desktop-state-1.png",
+            "sha256": "e47956164c584ba712f1a042d81bb080e3d7c3827268a9425117c605ea057401",
+            "bytes": 69153
+          }
+        },
+        {
+          "option": "Small intestine",
+          "result": "Enzymes complete much digestion; most nutrient absorption occurs here.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "DIGESTION + ABSORPTION | SMALL INTESTINE · NUTRIENT ABSORPTION | MOUTH | ESOPHAGUS | STOMACH | SMALL INTESTINE | LARGE INTESTINE | NUTRIENTS ABSORB | Mostly into circulation | Most nutrient absorption occurs in the small intestine.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-035-desktop-state-2.png",
+            "sha256": "3bd895ed96e26b273203d5f0551cb84e9b099127a7014f9f126c045bd60815f4",
+            "bytes": 72243
+          }
+        },
+        {
+          "option": "Large intestine",
+          "result": "Water absorption and microbial processing contribute to forming stool.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "DIGESTION + ABSORPTION | LARGE INTESTINE · WATER ABSORPTION | MOUTH | ESOPHAGUS | STOMACH | SMALL INTESTINE | LARGE INTESTINE | WATER ABSORBS | Stool forms | The large intestine absorbs water and forms stool.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-035-desktop-state-3.png",
+            "sha256": "b39cb4d100a6b574fd91f542ad3dd0d7b28307681893a226b8d48eafd0565855",
+            "bytes": 73203
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Digestive tract",
+        "after": "2 / 5 · Break down",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9167020320892334,
+        "paused": false,
+        "animationCount": 2,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 35,
+      "slug": "digestion",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Digestion Breaks Down Food | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Teeth break food mechanically; saliva begins chemical processing.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Mouth",
+          "result": "Teeth break food mechanically; saliva begins chemical processing.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FOLLOW A MEAL THROUGH THE TRACT | MOUTH · MECHANICAL BREAKDOWN | MOUTH | CHEW + SALIVA | Pieces become smaller and easier to swallow. | Representative meal · transit time not modeled.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-035-phone-state-0.png",
+            "sha256": "2049865f876faca61e7359c6ced095b0951fd1326a03d201f80276d11fd051cc",
+            "bytes": 38176
+          }
+        },
+        {
+          "option": "Stomach",
+          "result": "Stomach muscles mix food with acidic secretions and enzymes.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FOLLOW A MEAL THROUGH THE TRACT | STOMACH · MIXING + DIGESTION | MOUTH | CHURN + SECRETIONS | Muscular mixing and enzymes continue breakdown. | Representative meal · transit time not modeled.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-035-phone-state-1.png",
+            "sha256": "ed95d9ea62f1f6739d3a99790a052e01408f7da098bc2affeef95f71a8d7d8fa",
+            "bytes": 39259
+          }
+        },
+        {
+          "option": "Small intestine",
+          "result": "Enzymes complete much digestion; most nutrient absorption occurs here.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FOLLOW A MEAL THROUGH THE TRACT | SMALL INTESTINE · NUTRIENT ABSORPTION | MOUTH | VILLI → BLOOD / LYMPH | Most nutrients enter circulation here. | Representative meal · transit time not modeled.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-035-phone-state-2.png",
+            "sha256": "38087c89cec806f70d34692b76f1b38fe7bed6caa296021ef4c8487571111354",
+            "bytes": 40833
+          }
+        },
+        {
+          "option": "Large intestine",
+          "result": "Water absorption and microbial processing contribute to forming stool.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FOLLOW A MEAL THROUGH THE TRACT | LARGE INTESTINE · WATER ABSORPTION | MOUTH | WATER ABSORBED · STOOL FORMED | Remaining material moves toward elimination. | Representative meal · transit time not modeled.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-031-035-hiw-035-phone-state-3.png",
+            "sha256": "e9cd03425318feb33fb4cf865c63d6420982b126116ba037e40d79d836ae6723",
+            "bytes": 41888
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Digestive tract",
+        "after": "2 / 5 · Break down",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "mode": "desktop",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 1400,
+        "scrollWidth": 1400,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-031-035-whatif-engine-reference-desktop.png",
+        "sha256": "cbb81b67819ab1a3a8f8a989ccdada320230239eac2a144dd9d4d14078b93818",
+        "bytes": 187143
+      },
+      "exceptions": []
+    },
+    {
+      "mode": "phone",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-031-035-whatif-engine-reference-phone.png",
+        "sha256": "1939bb7cbe62a7a4c281384a00d0948af7bd7d4704fd8d055becd84701ebe9ba",
+        "bytes": 98167
+      },
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}

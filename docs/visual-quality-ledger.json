@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T16:39:57.939Z",
+  "updated": "2026-12-16T15:13:31.445Z",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -772,14 +772,23 @@
       "id": 31,
       "slug": "heart-circulation",
       "title": "How Your Heart Circulates Blood",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-031-035-hiw-031-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-031-035-hiw-031-phone-state-3.png"
+        ],
+        "tests": [
+          "2026-12-16: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-16: Preview deployment 13517821-bbe8-4de6-bed5-c661cafe7215 passed 10 desktop/phone cases and 36 state screenshots at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-16: Keyboard control advanced; meaningful component/media motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-16: Preview and live desktop plus reduced-motion phone renders for every ID were visually inspected against the What If engine-overheating reference; an initial desktop heading collision was corrected before publication.",
+          "2026-12-16: Production deployment 2427d7f5-1a06-40bf-8ce9-ee5ea9f0f16d passed the same 10-case, 36-state uncached Windows Edge review on the custom domain with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions; details and hashes are in edge-live-031-035-review.json."
+        ],
+        "source_commit": "3d184e905f84931920600dd0b796a51554a9a88b",
+        "merged_commit": "bb84d24fdaee9d613e49b4e58944c7e41b10adc7",
+        "preview_deployment": "13517821-bbe8-4de6-bed5-c661cafe7215",
+        "production_deployment": "2427d7f5-1a06-40bf-8ce9-ee5ea9f0f16d"
       },
       "open_findings": []
     },
@@ -787,14 +796,23 @@
       "id": 32,
       "slug": "lung-gas-exchange",
       "title": "How Your Lungs Exchange Gases",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-031-035-hiw-032-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/live-031-035-hiw-032-phone-state-1.png"
+        ],
+        "tests": [
+          "2026-12-16: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-16: Preview deployment 13517821-bbe8-4de6-bed5-c661cafe7215 passed 10 desktop/phone cases and 36 state screenshots at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-16: Keyboard control advanced; meaningful component/media motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-16: Preview and live desktop plus reduced-motion phone renders for every ID were visually inspected against the What If engine-overheating reference; an initial desktop heading collision was corrected before publication.",
+          "2026-12-16: Production deployment 2427d7f5-1a06-40bf-8ce9-ee5ea9f0f16d passed the same 10-case, 36-state uncached Windows Edge review on the custom domain with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions; details and hashes are in edge-live-031-035-review.json."
+        ],
+        "source_commit": "3d184e905f84931920600dd0b796a51554a9a88b",
+        "merged_commit": "bb84d24fdaee9d613e49b4e58944c7e41b10adc7",
+        "preview_deployment": "13517821-bbe8-4de6-bed5-c661cafe7215",
+        "production_deployment": "2427d7f5-1a06-40bf-8ce9-ee5ea9f0f16d"
       },
       "open_findings": []
     },
@@ -802,14 +820,23 @@
       "id": 33,
       "slug": "ear-hearing",
       "title": "How Your Ear Hears Sound",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-031-035-hiw-033-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/live-031-035-hiw-033-phone-state-1.png"
+        ],
+        "tests": [
+          "2026-12-16: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-16: Preview deployment 13517821-bbe8-4de6-bed5-c661cafe7215 passed 10 desktop/phone cases and 36 state screenshots at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-16: Keyboard control advanced; meaningful component/media motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-16: Preview and live desktop plus reduced-motion phone renders for every ID were visually inspected against the What If engine-overheating reference; an initial desktop heading collision was corrected before publication.",
+          "2026-12-16: Production deployment 2427d7f5-1a06-40bf-8ce9-ee5ea9f0f16d passed the same 10-case, 36-state uncached Windows Edge review on the custom domain with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions; details and hashes are in edge-live-031-035-review.json."
+        ],
+        "source_commit": "3d184e905f84931920600dd0b796a51554a9a88b",
+        "merged_commit": "bb84d24fdaee9d613e49b4e58944c7e41b10adc7",
+        "preview_deployment": "13517821-bbe8-4de6-bed5-c661cafe7215",
+        "production_deployment": "2427d7f5-1a06-40bf-8ce9-ee5ea9f0f16d"
       },
       "open_findings": []
     },
@@ -817,14 +844,23 @@
       "id": 34,
       "slug": "eye-image",
       "title": "How Your Eyes Form an Image",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-031-035-hiw-034-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-031-035-hiw-034-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-16: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-16: Preview deployment 13517821-bbe8-4de6-bed5-c661cafe7215 passed 10 desktop/phone cases and 36 state screenshots at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-16: Keyboard control advanced; meaningful component/media motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-16: Preview and live desktop plus reduced-motion phone renders for every ID were visually inspected against the What If engine-overheating reference; an initial desktop heading collision was corrected before publication.",
+          "2026-12-16: Production deployment 2427d7f5-1a06-40bf-8ce9-ee5ea9f0f16d passed the same 10-case, 36-state uncached Windows Edge review on the custom domain with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions; details and hashes are in edge-live-031-035-review.json."
+        ],
+        "source_commit": "3d184e905f84931920600dd0b796a51554a9a88b",
+        "merged_commit": "bb84d24fdaee9d613e49b4e58944c7e41b10adc7",
+        "preview_deployment": "13517821-bbe8-4de6-bed5-c661cafe7215",
+        "production_deployment": "2427d7f5-1a06-40bf-8ce9-ee5ea9f0f16d"
       },
       "open_findings": []
     },
@@ -832,14 +868,23 @@
       "id": 35,
       "slug": "digestion",
       "title": "How Digestion Breaks Down Food",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-031-035-hiw-035-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-031-035-hiw-035-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-16: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-16: Preview deployment 13517821-bbe8-4de6-bed5-c661cafe7215 passed 10 desktop/phone cases and 36 state screenshots at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-16: Keyboard control advanced; meaningful component/media motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-16: Preview and live desktop plus reduced-motion phone renders for every ID were visually inspected against the What If engine-overheating reference; an initial desktop heading collision was corrected before publication.",
+          "2026-12-16: Production deployment 2427d7f5-1a06-40bf-8ce9-ee5ea9f0f16d passed the same 10-case, 36-state uncached Windows Edge review on the custom domain with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions; details and hashes are in edge-live-031-035-review.json."
+        ],
+        "source_commit": "3d184e905f84931920600dd0b796a51554a9a88b",
+        "merged_commit": "bb84d24fdaee9d613e49b4e58944c7e41b10adc7",
+        "preview_deployment": "13517821-bbe8-4de6-bed5-c661cafe7215",
+        "production_deployment": "2427d7f5-1a06-40bf-8ce9-ee5ea9f0f16d"
       },
       "open_findings": []
     },

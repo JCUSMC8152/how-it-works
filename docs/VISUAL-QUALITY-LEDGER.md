@@ -1,5 +1,4 @@
-# Visual review ledger
-
+| 031 | How Your Heart Circulates Blood | Passed and published | Four chambers, lungs and body show the oxygen-poor and oxygen-rich routes through the two lin| 032 | How Your Lungs Exchange Gases | Passed and published | Airway, expanding lungs, diaphragm and alveolus/capillary inset distinguish ventilation from O₂/CO₂ diffusion| 033 | How Your Ear Hears Sound | Passed and published | Pressure waveform, outer ear, eardrum, ossicles, cochlea and auditory nerve show frequency- an| 034 | How Your Eyes Form an Image | Passed and published | Cornea, iris, pupil, lens, retina and light rays show distant focus, failed near focus, accommodation and bright-light respon| 035 | How Digestion Breaks Down Food | Passed and published | Mouth, esophagus, stomach, small intestine and large intestine show stage-specific breakdown and absorption. |
 An experience passes after the rendered scene is compared with [What If engine overheating](https://whatif.crawfordgroupholdings.com/engine-overheats/) on desktop and phone widths. Check recognizable components, meaningful motion, distinct causal states, controls, a reduced-motion equivalent and model accuracy. Record screenshots, tests, the source commit and verified production deployment for each pass.
 
 | ID | Experience | Status | Rendered review notes |
@@ -24,6 +23,23 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 018 | How Circuit Breakers and GFCIs Protect People | Passed and published | Thermal breaker, differential toroid, contacts, load and leakage path show distinct overload and imbalance trips. |
 | 019 | How LEDs Produce Light | Passed and published | Source, limiter, N/P junction, carriers and photons distinguish off, forward, reverse and missing-limiter states. |
 | 020 | How an EV Charges | Passed and published | Grid, EVSE/DC cabinet, connector, onboard charger, BMS/contactors and cells distinguish AC, DC fast and high-SOC taper. |
+
+## Batch 031–035 publication evidence
+
+- Exact IDs passed and published: 031, 032, 033, 034 and 035.
+- Source commit: `3d184e905f84931920600dd0b796a51554a9a88b`
+- Pull request: [#24](https://github.com/JCUSMC8152/how-it-works/pull/24)
+- Preview deployment: `13517821-bbe8-4de6-bed5-c661cafe7215`
+- Tests: 211/211 model tests; 200 lessons and 206 indexed pages built.
+- Render review: 10 hosted desktop/phone cases and all 36 selectable states passed at 1400×1000 desktop and 393×900 reduced-motion phone widths in Windows Edge.
+- Interaction review: keyboard controls advanced; component/media motion advanced; reduced-motion scenes removed continuous animation while preserving the complete state-specific mechanism.
+- Accessibility/runtime review: zero horizontal overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.
+- Visual comparison: preview and live desktop/phone renders for each ID were inspected against the live What If engine-overheating reference. The first local inspection found overlapping desktop headings; those were corrected and the complete gate was rerun before publication.
+- Live screenshots: `docs/visual-review/windows-20261210/live-031-035-hiw-*-state-*.png`
+- Live report: `docs/visual-review/windows-20261210/edge-live-031-035-review.json`
+- Merged commit: `bb84d24fdaee9d613e49b4e58944c7e41b10adc7`
+- Production deployment: `2427d7f5-1a06-40bf-8ce9-ee5ea9f0f16d`
+- Custom-domain result: all 10 desktop/phone cases and 36 state screenshots passed against current uncached production assets.
 
 ## Batch 026–030 publication evidence
 
