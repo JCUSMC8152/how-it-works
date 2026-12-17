@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-16T15:13:31.445Z",
+  "updated": "2026-12-17T14:52:36Z",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -892,14 +892,23 @@
       "id": 36,
       "slug": "muscles-and-joints",
       "title": "How Muscles Move a Joint",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-036-040-hiw-036-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/live-036-040-hiw-036-phone-state-1.png"
+        ],
+        "tests": [
+          "2026-12-17: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-17: Preview deployment cf06cf3a-f671-49b2-81ee-340d52a0c562 passed 10 desktop/phone cases and 40 state screenshots at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-17: Keyboard control advanced; meaningful joint, muscle, fluid, thermoregulatory, neural and immune motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-17: Preview and live desktop plus reduced-motion phone renders for every ID were visually inspected against the What If engine-overheating reference; desktop heading collisions found in the first local render were corrected before publication.",
+          "2026-12-17: Production deployment 987a9468-08c7-4003-b53e-fdf08d638afb passed the same 10-case, 40-state uncached Windows Edge review on the custom domain with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions; details and hashes are in edge-live-036-040-review.json."
+        ],
+        "source_commit": "9841256dd3565ff57b6a1ebad8d377dbf5248931",
+        "merged_commit": "85e5b847c14142f3b2b888610d8ff068595c2cb8",
+        "preview_deployment": "cf06cf3a-f671-49b2-81ee-340d52a0c562",
+        "production_deployment": "987a9468-08c7-4003-b53e-fdf08d638afb"
       },
       "open_findings": []
     },
@@ -907,14 +916,23 @@
       "id": 37,
       "slug": "kidney-filtration",
       "title": "How Your Kidneys Filter Blood",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-036-040-hiw-037-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/live-036-040-hiw-037-phone-state-1.png"
+        ],
+        "tests": [
+          "2026-12-17: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-17: Preview deployment cf06cf3a-f671-49b2-81ee-340d52a0c562 passed 10 desktop/phone cases and 40 state screenshots at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-17: Keyboard control advanced; meaningful joint, muscle, fluid, thermoregulatory, neural and immune motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-17: Preview and live desktop plus reduced-motion phone renders for every ID were visually inspected against the What If engine-overheating reference; desktop heading collisions found in the first local render were corrected before publication.",
+          "2026-12-17: Production deployment 987a9468-08c7-4003-b53e-fdf08d638afb passed the same 10-case, 40-state uncached Windows Edge review on the custom domain with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions; details and hashes are in edge-live-036-040-review.json."
+        ],
+        "source_commit": "9841256dd3565ff57b6a1ebad8d377dbf5248931",
+        "merged_commit": "85e5b847c14142f3b2b888610d8ff068595c2cb8",
+        "preview_deployment": "cf06cf3a-f671-49b2-81ee-340d52a0c562",
+        "production_deployment": "987a9468-08c7-4003-b53e-fdf08d638afb"
       },
       "open_findings": []
     },
@@ -922,14 +940,23 @@
       "id": 38,
       "slug": "body-temperature",
       "title": "How Your Body Controls Temperature",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-036-040-hiw-038-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/live-036-040-hiw-038-phone-state-1.png"
+        ],
+        "tests": [
+          "2026-12-17: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-17: Preview deployment cf06cf3a-f671-49b2-81ee-340d52a0c562 passed 10 desktop/phone cases and 40 state screenshots at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-17: Keyboard control advanced; meaningful joint, muscle, fluid, thermoregulatory, neural and immune motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-17: Preview and live desktop plus reduced-motion phone renders for every ID were visually inspected against the What If engine-overheating reference; desktop heading collisions found in the first local render were corrected before publication.",
+          "2026-12-17: Production deployment 987a9468-08c7-4003-b53e-fdf08d638afb passed the same 10-case, 40-state uncached Windows Edge review on the custom domain with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions; details and hashes are in edge-live-036-040-review.json."
+        ],
+        "source_commit": "9841256dd3565ff57b6a1ebad8d377dbf5248931",
+        "merged_commit": "85e5b847c14142f3b2b888610d8ff068595c2cb8",
+        "preview_deployment": "cf06cf3a-f671-49b2-81ee-340d52a0c562",
+        "production_deployment": "987a9468-08c7-4003-b53e-fdf08d638afb"
       },
       "open_findings": []
     },
@@ -937,14 +964,23 @@
       "id": 39,
       "slug": "reflex-arc",
       "title": "How a Reflex Works",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-036-040-hiw-039-desktop-state-4.png",
+          "docs/visual-review/windows-20261210/live-036-040-hiw-039-phone-state-4.png"
+        ],
+        "tests": [
+          "2026-12-17: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-17: Preview deployment cf06cf3a-f671-49b2-81ee-340d52a0c562 passed 10 desktop/phone cases and 40 state screenshots at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-17: Keyboard control advanced; meaningful joint, muscle, fluid, thermoregulatory, neural and immune motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-17: Preview and live desktop plus reduced-motion phone renders for every ID were visually inspected against the What If engine-overheating reference; desktop heading collisions found in the first local render were corrected before publication.",
+          "2026-12-17: Production deployment 987a9468-08c7-4003-b53e-fdf08d638afb passed the same 10-case, 40-state uncached Windows Edge review on the custom domain with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions; details and hashes are in edge-live-036-040-review.json."
+        ],
+        "source_commit": "9841256dd3565ff57b6a1ebad8d377dbf5248931",
+        "merged_commit": "85e5b847c14142f3b2b888610d8ff068595c2cb8",
+        "preview_deployment": "cf06cf3a-f671-49b2-81ee-340d52a0c562",
+        "production_deployment": "987a9468-08c7-4003-b53e-fdf08d638afb"
       },
       "open_findings": []
     },
@@ -952,14 +988,23 @@
       "id": 40,
       "slug": "vaccines-and-memory",
       "title": "How Vaccines Prepare the Immune System",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-036-040-hiw-040-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-036-040-hiw-040-phone-state-3.png"
+        ],
+        "tests": [
+          "2026-12-17: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-17: Preview deployment cf06cf3a-f671-49b2-81ee-340d52a0c562 passed 10 desktop/phone cases and 40 state screenshots at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-17: Keyboard control advanced; meaningful joint, muscle, fluid, thermoregulatory, neural and immune motion advanced; reduced-motion scenes retained the complete state-specific mechanism without continuous animation.",
+          "2026-12-17: Preview and live desktop plus reduced-motion phone renders for every ID were visually inspected against the What If engine-overheating reference; desktop heading collisions found in the first local render were corrected before publication.",
+          "2026-12-17: Production deployment 987a9468-08c7-4003-b53e-fdf08d638afb passed the same 10-case, 40-state uncached Windows Edge review on the custom domain with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions; details and hashes are in edge-live-036-040-review.json."
+        ],
+        "source_commit": "9841256dd3565ff57b6a1ebad8d377dbf5248931",
+        "merged_commit": "85e5b847c14142f3b2b888610d8ff068595c2cb8",
+        "preview_deployment": "cf06cf3a-f671-49b2-81ee-340d52a0c562",
+        "production_deployment": "987a9468-08c7-4003-b53e-fdf08d638afb"
       },
       "open_findings": []
     },

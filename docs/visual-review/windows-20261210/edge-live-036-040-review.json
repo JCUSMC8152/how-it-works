@@ -1,0 +1,934 @@
+{
+  "created": "2026-12-17T14:52:10.201Z",
+  "source": "85e5b847c14142f3b2b888610d8ff068595c2cb8",
+  "base": "https://howitworks.crawfordgroupholdings.com",
+  "comparison": "What If engine-overheating",
+  "ids": [
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "results": [
+    {
+      "id": 36,
+      "slug": "muscles-and-joints",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Muscles Move a Joint | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "No selected active movement in this simplified pair.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Relaxed",
+          "result": "No selected active movement in this simplified pair.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "ANTAGONISTIC MUSCLE PAIR | RESTING PAIR | BICEPS / FLEXOR | TRICEPS / EXTENSOR | ELBOW | No selected active movement; antagonistic muscles remain attached. | Muscles create tension only; the opposing geometry changes joint direction. | Schematic anatomy · joint limits and loads are not modeled.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-036-desktop-state-0.png",
+            "sha256": "7be4824f65c9cea4fdda6923ae07dbb8d3a6bf79347f8079826a0ef12fce7b4d",
+            "bytes": 72283
+          }
+        },
+        {
+          "option": "Flexor",
+          "result": "Flexor shortens and pulls the forearm toward the upper arm.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "ANTAGONISTIC MUSCLE PAIR | FLEXOR SHORTENS | BICEPS / FLEXOR | TRICEPS / EXTENSOR | ELBOW | Flexor shortens → tendon pulls → elbow flexes. | Muscles create tension only; the opposing geometry changes joint direction. | Schematic anatomy · joint limits and loads are not modeled.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-036-desktop-state-1.png",
+            "sha256": "ddee419044a1347bd44ce61ab9626e44960d90fd9c83d16c1448dd7023a97e8e",
+            "bytes": 74743
+          }
+        },
+        {
+          "option": "Extensor",
+          "result": "Extensor shortens and pulls the forearm toward a straighter position.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "ANTAGONISTIC MUSCLE PAIR | EXTENSOR SHORTENS | BICEPS / FLEXOR | TRICEPS / EXTENSOR | ELBOW | Extensor shortens → tendon pulls → elbow extends. | Muscles create tension only; the opposing geometry changes joint direction. | Schematic anatomy · joint limits and loads are not modeled.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-036-desktop-state-2.png",
+            "sha256": "afead322fd982338e00570cdca8a139c96c257ffebc41890b5e879e016902da9",
+            "bytes": 76076
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Elbow",
+        "after": "2 / 4 · Flex",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.89997398853302,
+        "paused": false,
+        "animationCount": 3,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 36,
+      "slug": "muscles-and-joints",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Muscles Move a Joint | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "No selected active movement in this simplified pair.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Relaxed",
+          "result": "No selected active movement in this simplified pair.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "ANTAGONISTIC MUSCLE PAIR | RESTING PAIR | SHOULDER | BICEPS / FLEXOR | TRICEPS / EXTENSOR | ELBOW HINGE | NO SELECTED MOVEMENT | Both muscles keep baseline tone in this model. | Tendons transmit muscle force to bone. | Muscles pull; they do not push bones.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-036-phone-state-0.png",
+            "sha256": "46473ba0daec7f7d0f69735738d42b7fc7cad96c00ba0e3c46d23dc5c940fe14",
+            "bytes": 42501
+          }
+        },
+        {
+          "option": "Flexor",
+          "result": "Flexor shortens and pulls the forearm toward the upper arm.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "ANTAGONISTIC MUSCLE PAIR | FLEXOR SHORTENS | SHOULDER | BICEPS / FLEXOR | TRICEPS / EXTENSOR | ELBOW HINGE | FLEXION | Biceps tension pulls the forearm upward. | Tendons transmit muscle force to bone. | Muscles pull; they do not push bones.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-036-phone-state-1.png",
+            "sha256": "2baa7a9948bdf8f7605c0548b5d4b9b3ee9af199878130c572dd2754e04e68e2",
+            "bytes": 42926
+          }
+        },
+        {
+          "option": "Extensor",
+          "result": "Extensor shortens and pulls the forearm toward a straighter position.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "ANTAGONISTIC MUSCLE PAIR | EXTENSOR SHORTENS | SHOULDER | BICEPS / FLEXOR | TRICEPS / EXTENSOR | ELBOW HINGE | EXTENSION | Triceps tension pulls toward a straighter joint. | Tendons transmit muscle force to bone. | Muscles pull; they do not push bones.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-036-phone-state-2.png",
+            "sha256": "d95956a4d493bbec89ccf85054b0da04ae05929767a71a8796c7b266fa899c74",
+            "bytes": 43444
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Elbow",
+        "after": "2 / 4 · Flex",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 37,
+      "slug": "kidney-filtration",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Your Kidneys Filter Blood | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Blood cell remains in the blood path at the filter.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Blood cell",
+          "result": "Blood cell remains in the blood path at the filter.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "NEPHRON: FILTER · RECLAIM · EXCRETE | CELL STAYS IN BLOOD | GLOMERULUS | LOOP | COLLECTING DUCT | WHAT MOVES? | Blood cell | stays in blood | Filter retains cells. | Filtration occurs at the renal corpuscle; tubules reabsorb useful material and secrete selected wastes.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-037-desktop-state-0.png",
+            "sha256": "57a6c49450229ca8254b70fadeeadf77be144889c6f344058b3e5096b88baff8",
+            "bytes": 86484
+          }
+        },
+        {
+          "option": "Water",
+          "result": "Water enters filtrate; much is reabsorbed and some remains in urine.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "NEPHRON: FILTER · RECLAIM · EXCRETE | WATER: FILTER + RETURN + URINE | GLOMERULUS | LOOP | COLLECTING DUCT | WHAT MOVES? | Water | filters; much returns | Some water remains in urine. | Filtration occurs at the renal corpuscle; tubules reabsorb useful material and secrete selected wastes.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-037-desktop-state-1.png",
+            "sha256": "4a9039182b9db72e4e900ac5937b1ebfe30c7204b4be6406fc49d5da60e69fee",
+            "bytes": 87053
+          }
+        },
+        {
+          "option": "Glucose",
+          "result": "Glucose enters filtrate and is normally reabsorbed in this healthy simplified model.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "NEPHRON: FILTER · RECLAIM · EXCRETE | GLUCOSE: FILTER + REABSORB | GLOMERULUS | LOOP | COLLECTING DUCT | WHAT MOVES? | Glucose | filters; returns | Healthy model: reclaimed. | Filtration occurs at the renal corpuscle; tubules reabsorb useful material and secrete selected wastes.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-037-desktop-state-2.png",
+            "sha256": "afa9bb42f446a5526dd82b10820dc6c6b5c2218e55d34b1a854de01a20785a4a",
+            "bytes": 86420
+          }
+        },
+        {
+          "option": "Secreted waste",
+          "result": "Selected waste moves from blood into the tubule by secretion.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "NEPHRON: FILTER · RECLAIM · EXCRETE | WASTE: TUBULAR SECRETION | GLOMERULUS | LOOP | COLLECTING DUCT | WHAT MOVES? | Selected waste | blood → tubule | Secretion is not filtration. | Filtration occurs at the renal corpuscle; tubules reabsorb useful material and secrete selected wastes.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-037-desktop-state-3.png",
+            "sha256": "60a15ed323e462ab6b8cc7ba984e29427d7e9156a00d4f83321c6b97b0f704c3",
+            "bytes": 84853
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Nephron",
+        "after": "2 / 5 · Filter",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166380167007446,
+        "paused": false,
+        "animationCount": 2,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 37,
+      "slug": "kidney-filtration",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Your Kidneys Filter Blood | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Blood cell remains in the blood path at the filter.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Blood cell",
+          "result": "Blood cell remains in the blood path at the filter.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "NEPHRON: FILTER · RECLAIM · EXCRETE | CELL STAYS IN BLOOD | GLOMERULUS + CAPSULE | LOOP | COLLECTING DUCT | Cells and most proteins remain in blood. | Filtration, reabsorption and secretion are distinct.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-037-phone-state-0.png",
+            "sha256": "41800c0da5f385ad72236edff935119745d167ef1aa7c508288d8d996ed7be39",
+            "bytes": 45065
+          }
+        },
+        {
+          "option": "Water",
+          "result": "Water enters filtrate; much is reabsorbed and some remains in urine.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "NEPHRON: FILTER · RECLAIM · EXCRETE | WATER: FILTER + RETURN + URINE | GLOMERULUS + CAPSULE | LOOP | COLLECTING DUCT | Water is filtered; much returns to blood. | Filtration, reabsorption and secretion are distinct.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-037-phone-state-1.png",
+            "sha256": "6d1773dd3884ba54bf0b4cb4b78176f2ab72ea64fbdb83ccbee4d12804d4e587",
+            "bytes": 47116
+          }
+        },
+        {
+          "option": "Glucose",
+          "result": "Glucose enters filtrate and is normally reabsorbed in this healthy simplified model.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "NEPHRON: FILTER · RECLAIM · EXCRETE | GLUCOSE: FILTER + REABSORB | GLOMERULUS + CAPSULE | LOOP | COLLECTING DUCT | Filtered glucose normally returns to blood. | Filtration, reabsorption and secretion are distinct.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-037-phone-state-2.png",
+            "sha256": "c3ac0ffbdf9959e8ff2a4500ebe66bad2ba4219bb73330c240f49dfc41305be7",
+            "bytes": 45985
+          }
+        },
+        {
+          "option": "Secreted waste",
+          "result": "Selected waste moves from blood into the tubule by secretion.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "NEPHRON: FILTER · RECLAIM · EXCRETE | WASTE: TUBULAR SECRETION | GLOMERULUS + CAPSULE | LOOP | COLLECTING DUCT | Selected waste moves blood → tubule. | Filtration, reabsorption and secretion are distinct.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-037-phone-state-3.png",
+            "sha256": "b5c8ea2bfdf5bb5a57a983b0d7d388c9df917e0597c2b42cf4454ac6281e1319",
+            "bytes": 45226
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Nephron",
+        "after": "2 / 5 · Filter",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 38,
+      "slug": "body-temperature",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Your Body Controls Temperature | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Heat production and heat transfer are approximately balanced.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Comfortable",
+          "result": "Heat production and heat transfer are approximately balanced.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "THERMOREGULATION FEEDBACK | BALANCED | SKIN CROSS-SECTION | BASELINE SKIN FLOW | Heat production and heat transfer are approximately balanced.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-038-desktop-state-0.png",
+            "sha256": "d988ce57f1eb3b6b8cc19c12af578a7f64fd8808c1e0cc5810ccba298653c8e9",
+            "bytes": 64038
+          }
+        },
+        {
+          "option": "Warm environment",
+          "result": "Sweating and skin blood-flow changes can increase heat loss.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "THERMOREGULATION FEEDBACK | HOT: SWEAT + MORE SKIN FLOW | SKIN CROSS-SECTION | WIDER SKIN VESSEL | Sweat evaporation and increased skin blood flow can raise heat loss.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-038-desktop-state-1.png",
+            "sha256": "69ddd06b668affa78e5efaaf3cfdcb814626f2c075c2e17e2bc9f630b8f9baa7",
+            "bytes": 69206
+          }
+        },
+        {
+          "option": "Cold environment",
+          "result": "Shivering produces heat; reduced skin blood flow limits loss.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "THERMOREGULATION FEEDBACK | COLD: SHIVER + LESS SKIN FLOW | SKIN CROSS-SECTION | NARROWER SKIN VESSEL | Shivering raises heat production; reduced skin flow limits heat loss.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-038-desktop-state-2.png",
+            "sha256": "42ef5dfa96c68901752bfc0cf790624ae10352988573da0db37b0d91e194bd19",
+            "bytes": 70566
+          }
+        },
+        {
+          "option": "Warm and humid",
+          "result": "Sweating may continue, but high humidity can limit evaporation and cooling.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "THERMOREGULATION FEEDBACK | HUMID: EVAPORATION LIMITED | SKIN CROSS-SECTION | WIDER SKIN VESSEL | High humidity reduces the vapor gradient, so sweat cools less effectively.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-038-desktop-state-3.png",
+            "sha256": "00a56d030f5d8411983ffc9eec256dd16aa0f68cb52407a4a07014ee2b136f1f",
+            "bytes": 71263
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Feedback",
+        "after": "2 / 4 · Warm",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9000060558319092,
+        "paused": false,
+        "animationCount": 6,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 38,
+      "slug": "body-temperature",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Your Body Controls Temperature | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Heat production and heat transfer are approximately balanced.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Comfortable",
+          "result": "Heat production and heat transfer are approximately balanced.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "THERMOREGULATION FEEDBACK | BALANCED | BRAIN | HYPOTHALAMUS | Heat production ≈ heat transfer. | Feedback coordinates effectors; it does not hold one exact temperature.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-038-phone-state-0.png",
+            "sha256": "af5833d002c4fb9da509e150fe53d6b1739de508f02e6899601a5afa3e1bba35",
+            "bytes": 40789
+          }
+        },
+        {
+          "option": "Warm environment",
+          "result": "Sweating and skin blood-flow changes can increase heat loss.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "THERMOREGULATION FEEDBACK | HOT: SWEAT + MORE SKIN FLOW | BRAIN | HYPOTHALAMUS | Evaporation removes heat from skin. | Feedback coordinates effectors; it does not hold one exact temperature.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-038-phone-state-1.png",
+            "sha256": "0fd7c29c76a0b5d7cc3075b5836d4f2284628ac879ed127f77d73e019a307301",
+            "bytes": 43100
+          }
+        },
+        {
+          "option": "Cold environment",
+          "result": "Shivering produces heat; reduced skin blood flow limits loss.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "THERMOREGULATION FEEDBACK | COLD: SHIVER + LESS SKIN FLOW | BRAIN | HYPOTHALAMUS | Shivering raises heat production. | Feedback coordinates effectors; it does not hold one exact temperature.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-038-phone-state-2.png",
+            "sha256": "6780c3e13ba703f015d0ab35977c72459e0a502b30e2ec3e1daf2060d797f054",
+            "bytes": 42684
+          }
+        },
+        {
+          "option": "Warm and humid",
+          "result": "Sweating may continue, but high humidity can limit evaporation and cooling.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "THERMOREGULATION FEEDBACK | HUMID: EVAPORATION LIMITED | BRAIN | HYPOTHALAMUS | Sweat remains; humid air slows evaporation. | Feedback coordinates effectors; it does not hold one exact temperature.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-038-phone-state-3.png",
+            "sha256": "4651639acf7720c38a357c8ab4167561295fa3d8dee49941a6043e444cf2c937",
+            "bytes": 43692
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Feedback",
+        "after": "2 / 4 · Warm",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 39,
+      "slug": "reflex-arc",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Reflex Works | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Receptor detects a stimulus.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Receptor",
+          "result": "Receptor detects a stimulus.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "WITHDRAWAL REFLEX ARC | RECEPTOR DETECTS | HOT | CORD | ACTIVE STEP | Receptor transduction | The arc is still in progress. | Brain signaling and | withdrawal can overlap. | A reflex uses neural circuits; the signal is electrical and chemical, not a literal traveling spark.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-039-desktop-state-0.png",
+            "sha256": "77cbf17836abe274d47592e08948a9978b4e4e1df1a182d471de550856042c4b",
+            "bytes": 73258
+          }
+        },
+        {
+          "option": "Sensory neuron",
+          "result": "Sensory neuron carries the signal toward spinal circuitry.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "WITHDRAWAL REFLEX ARC | SENSORY SIGNAL | HOT | CORD | ACTIVE STEP | Sensory conduction | The arc is still in progress. | Brain signaling and | withdrawal can overlap. | A reflex uses neural circuits; the signal is electrical and chemical, not a literal traveling spark.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-039-desktop-state-1.png",
+            "sha256": "34495bf118f510511cf8ea741f6b33b9cb7c98918c114c42f3a7fdef1daa169f",
+            "bytes": 77470
+          }
+        },
+        {
+          "option": "Spinal circuitry",
+          "result": "Interneurons link sensory input to a motor response.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "WITHDRAWAL REFLEX ARC | SPINAL INTERNEURON | HOT | CORD | ACTIVE STEP | Spinal integration | The arc is still in progress. | Brain signaling and | withdrawal can overlap. | A reflex uses neural circuits; the signal is electrical and chemical, not a literal traveling spark.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-039-desktop-state-2.png",
+            "sha256": "1d338d0de4fe09a68f0cbf445f2d28583369246e85b20b349c000b72cc850787",
+            "bytes": 74438
+          }
+        },
+        {
+          "option": "Motor neuron",
+          "result": "Motor neuron carries the output toward muscle.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "WITHDRAWAL REFLEX ARC | MOTOR SIGNAL | HOT | CORD | ACTIVE STEP | Motor conduction | The arc is still in progress. | Brain signaling and | withdrawal can overlap. | A reflex uses neural circuits; the signal is electrical and chemical, not a literal traveling spark.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-039-desktop-state-3.png",
+            "sha256": "8d34987495c1a39a95bf9c6c87b013cdade739f067c65f477bef1e988129dcaa",
+            "bytes": 75402
+          }
+        },
+        {
+          "option": "Muscle and awareness",
+          "result": "Muscle responds; ascending signals also support conscious awareness.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "WITHDRAWAL REFLEX ARC | MUSCLE WITHDRAWS | HOT | CORD | ACTIVE STEP | Muscle contraction | Awareness can follow. | Brain signaling and | withdrawal can overlap. | A reflex uses neural circuits; the signal is electrical and chemical, not a literal traveling spark.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-039-desktop-state-4.png",
+            "sha256": "42fcf92949648d773f080d74d390f6bfea70f2442d2a3e312b5364f7f1b8aee5",
+            "bytes": 76866
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Reflex system",
+        "after": "2 / 4 · Sense",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9167059659957886,
+        "paused": false,
+        "animationCount": 4,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 39,
+      "slug": "reflex-arc",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Reflex Works | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Receptor detects a stimulus.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Receptor",
+          "result": "Receptor detects a stimulus.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "WITHDRAWAL REFLEX ARC | RECEPTOR DETECTS | HEAT | CORD | BRAIN | Ascending signals | also reach brain | Skin receptor transduces the stimulus. | Protective reflexes are rapid—not instantaneous.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-039-phone-state-0.png",
+            "sha256": "7f73d90c31c0bbf6261d66f2730753f434fedb2dedd63c0185659ddc16766296",
+            "bytes": 40442
+          }
+        },
+        {
+          "option": "Sensory neuron",
+          "result": "Sensory neuron carries the signal toward spinal circuitry.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "WITHDRAWAL REFLEX ARC | SENSORY SIGNAL | HEAT | CORD | BRAIN | Ascending signals | also reach brain | Sensory neuron carries input to cord. | Protective reflexes are rapid—not instantaneous.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-039-phone-state-1.png",
+            "sha256": "8b0323e55dcc1896611a2044ee9f61866acdae45865bb13a6a47258f684c3a58",
+            "bytes": 43784
+          }
+        },
+        {
+          "option": "Spinal circuitry",
+          "result": "Interneurons link sensory input to a motor response.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "WITHDRAWAL REFLEX ARC | SPINAL INTERNEURON | HEAT | CORD | BRAIN | Ascending signals | also reach brain | Spinal circuitry links input to output. | Protective reflexes are rapid—not instantaneous.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-039-phone-state-2.png",
+            "sha256": "7374f854858074b72ecf2f7309b3970d330b3350248d3e4f681b132712464637",
+            "bytes": 41891
+          }
+        },
+        {
+          "option": "Motor neuron",
+          "result": "Motor neuron carries the output toward muscle.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "WITHDRAWAL REFLEX ARC | MOTOR SIGNAL | HEAT | CORD | BRAIN | Ascending signals | also reach brain | Motor neuron activates flexor muscle. | Protective reflexes are rapid—not instantaneous.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-039-phone-state-3.png",
+            "sha256": "0230642c95e2ca8e41ab63391fe53b6cae6408603cdf4d390712a9e1db65c431",
+            "bytes": 42992
+          }
+        },
+        {
+          "option": "Muscle and awareness",
+          "result": "Muscle responds; ascending signals also support conscious awareness.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "WITHDRAWAL REFLEX ARC | MUSCLE WITHDRAWS | HEAT | CORD | BRAIN | Ascending signals | also reach brain | Withdrawal begins before full awareness. | Protective reflexes are rapid—not instantaneous.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-039-phone-state-4.png",
+            "sha256": "e25c5e06e9c29f8853a4e49d75bfbc34d0666ceb36f58a61a7b667bb84381ee9",
+            "bytes": 43721
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Reflex system",
+        "after": "2 / 4 · Sense",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 40,
+      "slug": "vaccines-and-memory",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Vaccines Prepare the Immune System | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "No vaccine-induced memory is shown yet.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Before vaccination",
+          "result": "No vaccine-induced memory is shown yet.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "VACCINATION BUILDS ADAPTIVE MEMORY | NO VACCINE MEMORY SHOWN | APC | LYMPH NODE | ADAPTIVE RESPONSE | Not established yet. | No vaccine-induced memory is shown in this baseline. | Vaccination reduces risk; it does not promise an instant or absolute shield. | Representative adaptive immunity · innate responses and many cell interactions are omitted.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-040-desktop-state-0.png",
+            "sha256": "68d575117019e9bc4867244ad9e7320a78581a8d9ce718edb5013c93839a3e64",
+            "bytes": 76798
+          }
+        },
+        {
+          "option": "Learning response",
+          "result": "Recognition and cell expansion take time.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 8,
+          "text": "VACCINATION BUILDS ADAPTIVE MEMORY | RECOGNITION + EXPANSION | APC | LYMPH NODE | ADAPTIVE RESPONSE | Selected cells divide. | Antigen-specific lymphocytes expand over time. | Vaccination reduces risk; it does not promise an instant or absolute shield. | Representative adaptive immunity · innate responses and many cell interactions are omitted.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-040-desktop-state-1.png",
+            "sha256": "ba86e3bd166999d8640a17073ee57eb13063fdad37b06954d717198d4c94cb42",
+            "bytes": 81346
+          }
+        },
+        {
+          "option": "Memory established",
+          "result": "Some antigen-specific memory cells persist.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 5,
+          "text": "VACCINATION BUILDS ADAPTIVE MEMORY | MEMORY CELLS PERSIST | APC | LYMPH NODE | MEMORY CELLS | Some antigen-specific memory cells persist. | Vaccination reduces risk; it does not promise an instant or absolute shield. | Representative adaptive immunity · innate responses and many cell interactions are omitted.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-040-desktop-state-2.png",
+            "sha256": "c93aac536bb24ba9b1c5e2554d2e9ac5a0b3a4a2200c76d6a66017d13fa1e873",
+            "bytes": 78178
+          }
+        },
+        {
+          "option": "Later exposure",
+          "result": "Memory can support a faster response, but infection and illness remain possible.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "VACCINATION BUILDS ADAPTIVE MEMORY | LATER RESPONSE CAN BE FASTER | APC | LYMPH NODE | LATER ENCOUNTER | Memory can support a faster response after later exposure. | Vaccination reduces risk; it does not promise an instant or absolute shield. | Representative adaptive immunity · innate responses and many cell interactions are omitted.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-040-desktop-state-3.png",
+            "sha256": "6ca32d478f415f9ade08c9c0136cb57ed483980f67ff63944b812ebee6c00c11",
+            "bytes": 86518
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Preparation",
+        "after": "2 / 5 · Recognize",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166059494018555,
+        "paused": false,
+        "animationCount": 8,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 40,
+      "slug": "vaccines-and-memory",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Vaccines Prepare the Immune System | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "No vaccine-induced memory is shown yet.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Before vaccination",
+          "result": "No vaccine-induced memory is shown yet.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "VACCINATION BUILDS ADAPTIVE MEMORY | NO VACCINE MEMORY SHOWN | APC | LYMPH | NODE | ANTIGEN-SPECIFIC RESPONSE | Baseline: no vaccine-induced memory displayed. | No preparation is illustrated yet. | Protection varies; infection and illness remain possible. | Teaching model: innate immunity and many cell types omitted.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-040-phone-state-0.png",
+            "sha256": "f251c59eb29fdc892a3e08dd998fa3491bed53531b492a97afa414c1a1b1b613",
+            "bytes": 45407
+          }
+        },
+        {
+          "option": "Learning response",
+          "result": "Recognition and cell expansion take time.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "VACCINATION BUILDS ADAPTIVE MEMORY | RECOGNITION + EXPANSION | APC | LYMPH | NODE | ANTIGEN-SPECIFIC RESPONSE | Selected lymphocytes divide over time. | Recognition and expansion are not instant. | Protection varies; infection and illness remain possible. | Teaching model: innate immunity and many cell types omitted.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-040-phone-state-1.png",
+            "sha256": "32ac12f980104df02e903b031652031faaee3775daba162e4f2a085d85880160",
+            "bytes": 47352
+          }
+        },
+        {
+          "option": "Memory established",
+          "result": "Some antigen-specific memory cells persist.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "VACCINATION BUILDS ADAPTIVE MEMORY | MEMORY CELLS PERSIST | APC | LYMPH | NODE | MEMORY B + T CELLS | A smaller population remains long-term. | Protection varies; infection and illness remain possible. | Teaching model: innate immunity and many cell types omitted.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-040-phone-state-2.png",
+            "sha256": "1628fcdd30527f3e91d7d1b005c5e9a1f15635f3e123f9798f1cf19889397bb2",
+            "bytes": 46484
+          }
+        },
+        {
+          "option": "Later exposure",
+          "result": "Memory can support a faster response, but infection and illness remain possible.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "VACCINATION BUILDS ADAPTIVE MEMORY | LATER RESPONSE CAN BE FASTER | APC | LYMPH | NODE | LATER PATHOGEN ENCOUNTER | Memory supports a quicker adaptive response. | Protection varies; infection and illness remain possible. | Teaching model: innate immunity and many cell types omitted.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-036-040-hiw-040-phone-state-3.png",
+            "sha256": "09888112d7d4c6bfb8d5401b5f244af8371c1ce569bb9aef36806229e1f383e1",
+            "bytes": 49698
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Preparation",
+        "after": "2 / 5 · Recognize",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "mode": "desktop",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 1400,
+        "scrollWidth": 1400,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-036-040-whatif-engine-reference-desktop.png",
+        "sha256": "cbb81b67819ab1a3a8f8a989ccdada320230239eac2a144dd9d4d14078b93818",
+        "bytes": 187143
+      },
+      "exceptions": []
+    },
+    {
+      "mode": "phone",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-036-040-whatif-engine-reference-phone.png",
+        "sha256": "1939bb7cbe62a7a4c281384a00d0948af7bd7d4704fd8d055becd84701ebe9ba",
+        "bytes": 98167
+      },
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}

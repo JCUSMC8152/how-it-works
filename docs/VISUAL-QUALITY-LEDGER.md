@@ -1,4 +1,4 @@
-| 031 | How Your Heart Circulates Blood | Passed and published | Four chambers, lungs and body show the oxygen-poor and oxygen-rich routes through the two lin| 032 | How Your Lungs Exchange Gases | Passed and published | Airway, expanding lungs, diaphragm and alveolus/capillary inset distinguish ventilation from O₂/CO₂ diffusion| 033 | How Your Ear Hears Sound | Passed and published | Pressure waveform, outer ear, eardrum, ossicles, cochlea and auditory nerve show frequency- an| 034 | How Your Eyes Form an Image | Passed and published | Cornea, iris, pupil, lens, retina and light rays show distant focus, failed near focus, accommodation and bright-light respon| 035 | How Digestion Breaks Down Food | Passed and published | Mouth, esophagus, stomach, small intestine and large intestine show stage-specific breakdown and absorption. |
+| 031 | How Your Heart Circulates Blood | Passed and published | Four chambers, lungs and body show the oxygen-poor and oxygen-rich routes through the two lin| 032 | How Your Lungs Exchange Gases | Passed and published | Airway, expanding lungs, diaphragm and alveolus/capillary inset distinguish ventilation from O₂/CO₂ diffusion| 033 | How Your Ear Hears Sound | Passed and published | Pressure waveform, outer ear, eardrum, ossicles, cochlea and auditory nerve show frequency- an| 034 | How Your Eyes Form an Image | Passed and published | Cornea, iris, pupil, lens, retina and light rays show distant focus, failed near focus, accommodation and bright-light respon| 035 | How Digestion Breaks Down Food | Passed and published | Mouth, esophagus, stomach, small intestine and large intestine show stage-specific breakdown and absorption| 036 | How Muscles Move a Joint | Passed and published | Recognizable bones, elbow hinge, flexor, extensor and tendons show opposing muscle shortening and forearm motion| 037 | How Your Kidneys Filter Blood | Passed and published | Glomerulus, capsule, blood path, tubule loop and collecting duct distinguish filtration, reabsorption and secretion| 038 | How Your Body Controls Temperature | Passed and published | Hypothalamic feedback coordinates sweat glands, skin blood flow and shivering across hot, cold an| 039 | How a Reflex Works | Passed and published | Receptor, sensory neuron, spinal interneuron, motor neuron, muscle and ascending brain sign| 040 | How Vaccines Prepare the Immune System | Passed and published | Vaccine antigen, presenting cell, lymph-node expansion, persistent memory cells and later response show adaptive preparation without promising absolute protection. |
 An experience passes after the rendered scene is compared with [What If engine overheating](https://whatif.crawfordgroupholdings.com/engine-overheats/) on desktop and phone widths. Check recognizable components, meaningful motion, distinct causal states, controls, a reduced-motion equivalent and model accuracy. Record screenshots, tests, the source commit and verified production deployment for each pass.
 
 | ID | Experience | Status | Rendered review notes |
@@ -23,6 +23,23 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 018 | How Circuit Breakers and GFCIs Protect People | Passed and published | Thermal breaker, differential toroid, contacts, load and leakage path show distinct overload and imbalance trips. |
 | 019 | How LEDs Produce Light | Passed and published | Source, limiter, N/P junction, carriers and photons distinguish off, forward, reverse and missing-limiter states. |
 | 020 | How an EV Charges | Passed and published | Grid, EVSE/DC cabinet, connector, onboard charger, BMS/contactors and cells distinguish AC, DC fast and high-SOC taper. |
+
+## Batch 036–040 publication evidence
+
+- Exact IDs passed and published: 036, 037, 038, 039 and 040.
+- Source commit: `9841256dd3565ff57b6a1ebad8d377dbf5248931`
+- Pull request: [#25](https://github.com/JCUSMC8152/how-it-works/pull/25)
+- Preview deployment: `cf06cf3a-f671-49b2-81ee-340d52a0c562`
+- Tests: 211/211 model tests; 200 lessons and 206 indexed pages built.
+- Render review: 10 hosted desktop/phone cases and all 40 selectable states passed at 1400×1000 desktop and 393×900 reduced-motion phone widths in Windows Edge.
+- Interaction review: keyboard controls advanced; joint, muscle, fluid, thermoregulatory, neural and immune-system motion advanced; reduced-motion scenes removed continuous animation while preserving the complete selected mechanism.
+- Accessibility/runtime review: zero horizontal overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.
+- Visual comparison: preview and live desktop/phone renders for each ID were inspected against the live What If engine-overheating reference. The first local inspection found overlapping desktop headings; those were corrected and the complete local and hosted gates were rerun before publication.
+- Live screenshots: `docs/visual-review/windows-20261210/live-036-040-hiw-*-state-*.png`
+- Live report: `docs/visual-review/windows-20261210/edge-live-036-040-review.json`
+- Merged commit: `85e5b847c14142f3b2b888610d8ff068595c2cb8`
+- Production deployment: `987a9468-08c7-4003-b53e-fdf08d638afb`
+- Custom-domain result: all 10 desktop/phone cases and 40 state screenshots passed against current uncached production assets.
 
 ## Batch 031–035 publication evidence
 
