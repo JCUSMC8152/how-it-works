@@ -1,0 +1,934 @@
+{
+  "created": "2026-12-18T15:41:11.109Z",
+  "source": "dd3bdb02265fb3fb2931cbd2e999efee8fe91a58",
+  "base": "https://howitworks.crawfordgroupholdings.com",
+  "comparison": "What If engine-overheating",
+  "ids": [
+    41,
+    42,
+    43,
+    44,
+    45
+  ],
+  "results": [
+    {
+      "id": 41,
+      "slug": "tap-water",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "Where Tap Water Comes From | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Source water enters the treatment system.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Source",
+          "result": "Source water enters the treatment system.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "FROM SOURCE TO TAP | SOURCE | Raw water enters the utility | SOURCE | MIX + SETTLE | FILTER | DISINFECT | STORAGE | Clear-looking water is not necessarily safe · treatment is controlled and tested",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-041-hiw-041-desktop-state-0.png",
+            "sha256": "08240fa1dd28e23f8fac1faec88c54671b398868d15ff0a5448a7bb29c9f3333",
+            "bytes": 70521
+          }
+        },
+        {
+          "option": "Coagulation and settling",
+          "result": "Particles join into floc and settle in this representative process.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 9,
+          "text": "FROM SOURCE TO TAP | CLARIFY | Particles join, form floc, and settle | SOURCE | MIX + SETTLE | FILTER | DISINFECT | STORAGE | Clear-looking water is not necessarily safe · treatment is controlled and tested",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-041-hiw-041-desktop-state-1.png",
+            "sha256": "c41373d8053129b5d913ff641882ed67722c7b6372d37027b09012e25dae9696",
+            "bytes": 75337
+          }
+        },
+        {
+          "option": "Filtration",
+          "result": "Filter removes additional suspended material.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "FROM SOURCE TO TAP | FILTER | Water passes through filter media | SOURCE | MIX + SETTLE | FILTER | DISINFECT | STORAGE | Clear-looking water is not necessarily safe · treatment is controlled and tested",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-041-hiw-041-desktop-state-2.png",
+            "sha256": "4adf101d686c2d6aff74245237559e9a504cd67b7bab73ca8d668ce98a7ddd92",
+            "bytes": 76147
+          }
+        },
+        {
+          "option": "Disinfection",
+          "result": "Disinfection reduces harmful microorganisms.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 5,
+          "text": "FROM SOURCE TO TAP | DISINFECT | Dose and contact reduce harmful microbes | SOURCE | MIX + SETTLE | FILTER | DISINFECT | STORAGE | Clear-looking water is not necessarily safe · treatment is controlled and tested",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-041-hiw-041-desktop-state-3.png",
+            "sha256": "008b808b9db189ce1bde852d3187b429f9d252678f827d2d668f4703e7ffec6a",
+            "bytes": 75201
+          }
+        },
+        {
+          "option": "Storage and tap",
+          "result": "Treated water enters storage and pressurized distribution.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "FROM SOURCE TO TAP | DELIVER | Storage supports pressurized distribution | SOURCE | MIX + SETTLE | FILTER | DISINFECT | STORAGE | Clear-looking water is not necessarily safe · treatment is controlled and tested",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-041-hiw-041-desktop-state-4.png",
+            "sha256": "275bb7ac17faa175b02f24f2811b48788a55ae15cbc329e85f2262bf0fc04968",
+            "bytes": 77160
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Source",
+        "after": "2 / 5 · Clarify",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9165719747543335,
+        "paused": false,
+        "animationCount": 9,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 41,
+      "slug": "tap-water",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "Where Tap Water Comes From | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Source water enters the treatment system.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Source",
+          "result": "Source water enters the treatment system.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "TAP WATER PATH | SOURCE | Raw water enters the utility | SOURCE INTAKE | River / lake / groundwater | MIX + SETTLE | Floc settles to the basin floor | FILTER BED | Granular media · not a sieve alone | CONTACT BASIN | Dose + time are controlled | TOWER → HOME | Elevated storage supplies a tap | Representative surface-water process · local systems vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-041-hiw-041-phone-state-0.png",
+            "sha256": "4be740d1085bc0491bade5abb637e9f21d24652860a9b8ff1f426b60c0cc36dc",
+            "bytes": 48781
+          }
+        },
+        {
+          "option": "Coagulation and settling",
+          "result": "Particles join into floc and settle in this representative process.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "TAP WATER PATH | CLARIFY | Coagulant helps particles form floc | SOURCE INTAKE | River / lake / groundwater | MIX + SETTLE | Floc settles to the basin floor | FILTER BED | Granular media · not a sieve alone | CONTACT BASIN | Dose + time are controlled | TOWER → HOME | Elevated storage supplies a tap | Representative surface-water process · local systems vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-041-hiw-041-phone-state-1.png",
+            "sha256": "fe041493af0ce9dcbdae76ee99d479c2c3f51da5761c26bf377af087ae562775",
+            "bytes": 51575
+          }
+        },
+        {
+          "option": "Filtration",
+          "result": "Filter removes additional suspended material.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "TAP WATER PATH | FILTER | Layers trap additional material | SOURCE INTAKE | River / lake / groundwater | MIX + SETTLE | Floc settles to the basin floor | FILTER BED | Granular media · not a sieve alone | CONTACT BASIN | Dose + time are controlled | TOWER → HOME | Elevated storage supplies a tap | Representative surface-water process · local systems vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-041-hiw-041-phone-state-2.png",
+            "sha256": "4e357b2c356a7e04f464c79dc8da6cbaccd2729d2a050b573441f6d0962b6bd4",
+            "bytes": 48811
+          }
+        },
+        {
+          "option": "Disinfection",
+          "result": "Disinfection reduces harmful microorganisms.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "TAP WATER PATH | DISINFECT | Controlled dose reduces microbes | SOURCE INTAKE | River / lake / groundwater | MIX + SETTLE | Floc settles to the basin floor | FILTER BED | Granular media · not a sieve alone | CONTACT BASIN | Dose + time are controlled | TOWER → HOME | Elevated storage supplies a tap | Representative surface-water process · local systems vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-041-hiw-041-phone-state-3.png",
+            "sha256": "d95bf8046d980676885ca389355a051b1ed2771637dd030c460fb085d45d9e98",
+            "bytes": 49996
+          }
+        },
+        {
+          "option": "Storage and tap",
+          "result": "Treated water enters storage and pressurized distribution.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "TAP WATER PATH | DELIVER | Stored water moves under pressure | SOURCE INTAKE | River / lake / groundwater | MIX + SETTLE | Floc settles to the basin floor | FILTER BED | Granular media · not a sieve alone | CONTACT BASIN | Dose + time are controlled | TOWER → HOME | Elevated storage supplies a tap | Representative surface-water process · local systems vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-041-hiw-041-phone-state-4.png",
+            "sha256": "2559aebb762026b4e5c35102f1b63ba554333a601f92c067a8a982265df81a61",
+            "bytes": 50202
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Source",
+        "after": "2 / 5 · Clarify",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 42,
+      "slug": "wastewater",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "What Happens After You Flush | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Wastewater enters the collection and treatment path.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Wastewater",
+          "result": "Wastewater enters the collection and treatment path.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "WASTEWATER: TWO OUTPUT PATHS | COLLECT | Collection brings wastewater to treatment | HEADWORKS | AERATION | CLARIFIER | LIQUID | SOLIDS | Treated liquid still needs required finishing before discharge or reuse",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-042-hiw-042-desktop-state-0.png",
+            "sha256": "9e83f9bc9fd93bcd424d250e8eb47a23ea0918d0230873f7ade4d2f56014ede6",
+            "bytes": 62273
+          }
+        },
+        {
+          "option": "Screened debris",
+          "result": "Screened debris is removed for appropriate disposal.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "WASTEWATER: TWO OUTPUT PATHS | SCREEN | Screens remove debris for disposal | HEADWORKS | AERATION | CLARIFIER | LIQUID | SOLIDS | Treated liquid still needs required finishing before discharge or reuse",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-042-hiw-042-desktop-state-1.png",
+            "sha256": "2b6530e84bb96fccf97ef61a1eabe1688e9754f8be1ddbcd20ff03987049135f",
+            "bytes": 75796
+          }
+        },
+        {
+          "option": "Biological treatment",
+          "result": "Microorganisms consume organic material; aeration can support them.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 13,
+          "text": "WASTEWATER: TWO OUTPUT PATHS | BIOLOGY | Managed microorganisms consume organic material | HEADWORKS | AERATION | CLARIFIER | LIQUID | SOLIDS | Treated liquid still needs required finishing before discharge or reuse",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-042-hiw-042-desktop-state-2.png",
+            "sha256": "eafb81b3c3a14b12466d78fa7cf70594b86610b62b781de177604bbc8ad9538c",
+            "bytes": 68216
+          }
+        },
+        {
+          "option": "Treated liquid",
+          "result": "Treated liquid continues to required finishing and permitted discharge or reuse.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "WASTEWATER: TWO OUTPUT PATHS | LIQUID PATH | Liquid continues to required finishing | HEADWORKS | AERATION | CLARIFIER | LIQUID | SOLIDS | Treated liquid still needs required finishing before discharge or reuse",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-042-hiw-042-desktop-state-3.png",
+            "sha256": "40286fd6aeada582fb5f6d6255ee73cead64bcc19bf720c9001bb904e8fafc9d",
+            "bytes": 74274
+          }
+        },
+        {
+          "option": "Separated solids",
+          "result": "Separated solids go to further treatment and managed disposal or beneficial use.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "WASTEWATER: TWO OUTPUT PATHS | SOLIDS PATH | Sludge receives separate treatment | HEADWORKS | AERATION | CLARIFIER | LIQUID | SOLIDS | Separated solids do not disappear: they require managed treatment",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-042-hiw-042-desktop-state-4.png",
+            "sha256": "55aab1cc12f72c0dd74500efa0355ca270e840902eb3726e756c193287241241",
+            "bytes": 77434
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Collection",
+        "after": "2 / 5 · Screen",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166719913482666,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 42,
+      "slug": "wastewater",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "What Happens After You Flush | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Wastewater enters the collection and treatment path.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Wastewater",
+          "result": "Wastewater enters the collection and treatment path.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "AFTER THE FLUSH | COLLECT | Sewers carry flow to a plant | SEWER + SCREEN | AERATION BASIN | SECONDARY CLARIFIER | FINISH / SOLIDS | → required finishing → permitted discharge or reuse | Municipal pathway shown · septic systems follow a different process",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-042-hiw-042-phone-state-0.png",
+            "sha256": "c70cc9382e68e4fd4859cd8968665d32b0601729111a2de230b3f68c0d111d29",
+            "bytes": 47442
+          }
+        },
+        {
+          "option": "Screened debris",
+          "result": "Screened debris is removed for appropriate disposal.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "AFTER THE FLUSH | SCREEN | Debris is removed early | SEWER + SCREEN | AERATION BASIN | SECONDARY CLARIFIER | FINISH / SOLIDS | → required finishing → permitted discharge or reuse | Municipal pathway shown · septic systems follow a different process",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-042-hiw-042-phone-state-1.png",
+            "sha256": "22b8d5f3ebcdb30d1dccad9585e359c91d54ccd51efe64d843dc3e3482c24241",
+            "bytes": 46255
+          }
+        },
+        {
+          "option": "Biological treatment",
+          "result": "Microorganisms consume organic material; aeration can support them.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "AFTER THE FLUSH | BIOLOGY | Air supports managed microorganisms | SEWER + SCREEN | AERATION BASIN | SECONDARY CLARIFIER | FINISH / SOLIDS | → required finishing → permitted discharge or reuse | Municipal pathway shown · septic systems follow a different process",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-042-hiw-042-phone-state-2.png",
+            "sha256": "b142cf19c1929b7c3169985b1d26205623e290425bf6178b4733b55aced68936",
+            "bytes": 48210
+          }
+        },
+        {
+          "option": "Treated liquid",
+          "result": "Treated liquid continues to required finishing and permitted discharge or reuse.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "AFTER THE FLUSH | LIQUID PATH | Clarified liquid continues to finishing | SEWER + SCREEN | AERATION BASIN | SECONDARY CLARIFIER | FINISH / SOLIDS | → required finishing → permitted discharge or reuse | Municipal pathway shown · septic systems follow a different process",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-042-hiw-042-phone-state-3.png",
+            "sha256": "306bae391830ea9d6de8014b59047400d464c02b129fda305a99326a007ff434",
+            "bytes": 48071
+          }
+        },
+        {
+          "option": "Separated solids",
+          "result": "Separated solids go to further treatment and managed disposal or beneficial use.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "AFTER THE FLUSH | SOLIDS PATH | Separated solids need more treatment | SEWER + SCREEN | AERATION BASIN | SECONDARY CLARIFIER | FINISH / SOLIDS | → solids treatment / managed use or disposal | Municipal pathway shown · septic systems follow a different process",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-042-hiw-042-phone-state-4.png",
+            "sha256": "e762087ba7e36eafc6ea4edd576d09935d1f02519443d7241b39d5ae87103fc1",
+            "bytes": 48832
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Collection",
+        "after": "2 / 5 · Screen",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 43,
+      "slug": "grocery-supply-chain",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Grocery Store Gets Stocked | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Forecast 20 units + 5 safety stock − 15 on hand = 10 units ordered. Actual demand can still differ.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "20 units",
+          "result": "Forecast 20 units + 5 safety stock − 15 on hand = 10 units ordered. Actual demand can still differ.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "ONE-PRODUCT REPLENISHMENT | 20 UNIT FORECAST | Expected demand changes the purchase order | STORE · 15 ON HAND | ORDER CALCULATION | 20 + 5 − 15 = 10 | SUPPLIER | 10 UNIT PURCHASE ORDER | Safety stock: 5 · New sales feed the next forecast · no lead time modeled",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-043-hiw-043-desktop-state-0.png",
+            "sha256": "5129680cefc89db4f117ff9fd8117582e11e594ce644e1f90b2beccacdd899bb",
+            "bytes": 83597
+          }
+        },
+        {
+          "option": "40 units",
+          "result": "Forecast 40 units + 5 safety stock − 15 on hand = 30 units ordered. Actual demand can still differ.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "ONE-PRODUCT REPLENISHMENT | 40 UNIT FORECAST | Expected demand changes the purchase order | STORE · 15 ON HAND | ORDER CALCULATION | 40 + 5 − 15 = 30 | SUPPLIER | 30 UNIT PURCHASE ORDER | Safety stock: 5 · New sales feed the next forecast · no lead time modeled",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-043-hiw-043-desktop-state-1.png",
+            "sha256": "9bd5c81ffe1716868b5e72f68fbf07db5907035cc26fc0240b9a333d97b33706",
+            "bytes": 83679
+          }
+        },
+        {
+          "option": "60 units",
+          "result": "Forecast 60 units + 5 safety stock − 15 on hand = 50 units ordered. Actual demand can still differ.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 9,
+          "text": "ONE-PRODUCT REPLENISHMENT | 60 UNIT FORECAST | Expected demand changes the purchase order | STORE · 15 ON HAND | ORDER CALCULATION | 60 + 5 − 15 = 50 | SUPPLIER | 50 UNIT PURCHASE ORDER | Safety stock: 5 · New sales feed the next forecast · no lead time modeled",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-043-hiw-043-desktop-state-2.png",
+            "sha256": "f6e4eb12ff5f81a663063054caf74b4fade60214f78d9bbd4a68bbec1006d317",
+            "bytes": 85015
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Demand",
+        "after": "2 / 5 · Order",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.89997398853302,
+        "paused": false,
+        "animationCount": 6,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 43,
+      "slug": "grocery-supply-chain",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Grocery Store Gets Stocked | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Forecast 20 units + 5 safety stock − 15 on hand = 10 units ordered. Actual demand can still differ.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "20 units",
+          "result": "Forecast 20 units + 5 safety stock − 15 on hand = 10 units ordered. Actual demand can still differ.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "GROCERY REPLENISHMENT | 20 FORECAST | 15 on hand + 5 safety stock → order 10 | STORE SHELF | ORDER MATH | 20 + 5 − 15 = 10 | SUPPLIER TRUCK | 10 units ordered | Cartons move supplier → receiving → shelf | Forecasts are estimates · actual sales can differ",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-043-hiw-043-phone-state-0.png",
+            "sha256": "4b99c322068016422774a25f3bf045d3ac2ce01b6c6e8921c49d1728da51452d",
+            "bytes": 47524
+          }
+        },
+        {
+          "option": "40 units",
+          "result": "Forecast 40 units + 5 safety stock − 15 on hand = 30 units ordered. Actual demand can still differ.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "GROCERY REPLENISHMENT | 40 FORECAST | 15 on hand + 5 safety stock → order 30 | STORE SHELF | ORDER MATH | 40 + 5 − 15 = 30 | SUPPLIER TRUCK | 30 units ordered | Cartons move supplier → receiving → shelf | Forecasts are estimates · actual sales can differ",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-043-hiw-043-phone-state-1.png",
+            "sha256": "9e97b5da7857d8953d87dcdd1c3330e780817896df7a5f5a2b639f533267d486",
+            "bytes": 48110
+          }
+        },
+        {
+          "option": "60 units",
+          "result": "Forecast 60 units + 5 safety stock − 15 on hand = 50 units ordered. Actual demand can still differ.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "GROCERY REPLENISHMENT | 60 FORECAST | 15 on hand + 5 safety stock → order 50 | STORE SHELF | ORDER MATH | 60 + 5 − 15 = 50 | SUPPLIER TRUCK | 50 units ordered | Cartons move supplier → receiving → shelf | Forecasts are estimates · actual sales can differ",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-043-hiw-043-phone-state-2.png",
+            "sha256": "54daa91ea356ff74ad3c8c6260b1817c3063c1b83fb15dadbe37dd744913587d",
+            "bytes": 48509
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Demand",
+        "after": "2 / 5 · Order",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 44,
+      "slug": "paycheck",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Paycheck Works | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "$1000 − $150 withholding = $850 net.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Basic",
+          "result": "$1000 − $150 withholding = $850 net.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "GROSS PAY → DEDUCTIONS → NET PAY | BASIC PACKAGE | Fictional values · no tax-rate calculation | GROSS PAY | $1,000 | before deductions | DEDUCTIONS | WITHHOLDING | − $150 | NET PAY | $850 | take-home amount | $1,000 − $150 = $850",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-044-hiw-044-desktop-state-0.png",
+            "sha256": "fc0eb4ce39fea1bb65ea99cf6d88428b730b62a234c0bb37a1fca7988a3de047",
+            "bytes": 75908
+          }
+        },
+        {
+          "option": "With retirement",
+          "result": "$1000 − $150 withholding − $50 retirement = $800 net.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "GROSS PAY → DEDUCTIONS → NET PAY | ADD RETIREMENT | Fictional values · no tax-rate calculation | GROSS PAY | $1,000 | before deductions | DEDUCTIONS | WITHHOLDING | − $150 | RETIREMENT | − $50 | NET PAY | $800 | take-home amount | $1,000 − $150 − $50 = $800",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-044-hiw-044-desktop-state-1.png",
+            "sha256": "b42ca2fdaf1f4e8d13abc6643a4fbb9d8e66c27c22c1e3603387b47b3bc67e32",
+            "bytes": 82957
+          }
+        },
+        {
+          "option": "With retirement and benefit",
+          "result": "$1000 − $150 withholding − $50 retirement − $30 benefit = $770 net.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "GROSS PAY → DEDUCTIONS → NET PAY | ADD BENEFIT | Fictional values · no tax-rate calculation | GROSS PAY | $1,000 | before deductions | DEDUCTIONS | WITHHOLDING | − $150 | RETIREMENT | − $50 | BENEFIT | − $30 | NET PAY | $770 | take-home amount | $1,000 − $150 − $50 − $30 = $770",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-044-hiw-044-desktop-state-2.png",
+            "sha256": "148dee05578b16d429b94fa3a94e3f8892fe1c1d60f981477cf9277a205a2b86",
+            "bytes": 84797
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Gross",
+        "after": "2 / 5 · Benefits",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166059494018555,
+        "paused": false,
+        "animationCount": 3,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 44,
+      "slug": "paycheck",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Paycheck Works | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "$1000 − $150 withholding = $850 net.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Basic",
+          "result": "$1000 − $150 withholding = $850 net.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FICTIONAL PAYCHECK | BASIC | $1,000 gross → $850 net | GROSS PAY | $1,000 | WITHHOLDING | − $150 | NET PAY | $850 | Withholding is a payment toward tax, not final tax liability",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-044-hiw-044-phone-state-0.png",
+            "sha256": "b08a64ad8e5d670cd84acf194a6e2201db341d0004be458730febcd098528dfb",
+            "bytes": 42327
+          }
+        },
+        {
+          "option": "With retirement",
+          "result": "$1000 − $150 withholding − $50 retirement = $800 net.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FICTIONAL PAYCHECK | + RETIREMENT | $1,000 gross → $800 net | GROSS PAY | $1,000 | WITHHOLDING | − $150 | RETIREMENT | − $50 | NET PAY | $800 | Withholding is a payment toward tax, not final tax liability",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-044-hiw-044-phone-state-1.png",
+            "sha256": "5a1a181de1e2c601898329ef724b02ebe03e5496721d0e69a4aec1fb8f80f591",
+            "bytes": 44566
+          }
+        },
+        {
+          "option": "With retirement and benefit",
+          "result": "$1000 − $150 withholding − $50 retirement − $30 benefit = $770 net.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FICTIONAL PAYCHECK | + RETIREMENT + BENEFIT | $1,000 gross → $770 net | GROSS PAY | $1,000 | WITHHOLDING | − $150 | RETIREMENT | − $50 | BENEFIT | − $30 | NET PAY | $770 | Withholding is a payment toward tax, not final tax liability",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-044-hiw-044-phone-state-2.png",
+            "sha256": "072c563b2f10a266a2f3f955567383be51a69a70658c3801663a07cd86ac3a47",
+            "bytes": 46919
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Gross",
+        "after": "2 / 5 · Benefits",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 45,
+      "slug": "card-payment",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Card Payment Reaches a Business | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Issuer approval reserves availability; merchant deposit is not yet shown.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Authorization",
+          "result": "Issuer approval reserves availability; merchant deposit is not yet shown.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "A $100 CARD SALE | AUTHORIZE | Issuer response reserves availability · merchant not funded | CUSTOMER | MERCHANT | ACQUIRER | NETWORK | ISSUER | request → approval | NO DEPOSIT YET | Authorization approves a request; settlement moves funds later",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-045-hiw-045-desktop-state-0.png",
+            "sha256": "501b460b6942d261658edd729cd2c787b855c74e301725b79a8601cad1a496f4",
+            "bytes": 61901
+          }
+        },
+        {
+          "option": "Capture",
+          "result": "Merchant captures the fictional $100 transaction.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "A $100 CARD SALE | CAPTURE | Merchant submits the approved $100 amount | CUSTOMER | MERCHANT | ACQUIRER | NETWORK | ISSUER | capture $100 | CAPTURE | Authorization approves a request; settlement moves funds later",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-045-hiw-045-desktop-state-1.png",
+            "sha256": "78103e16bbed63b9feb36bb7389b7320c996173bdb94f7641170748be3693c65",
+            "bytes": 75014
+          }
+        },
+        {
+          "option": "Clearing",
+          "result": "Transaction records establish obligations among participants.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "A $100 CARD SALE | CLEAR | Records determine obligations among participants | CUSTOMER | MERCHANT | ACQUIRER | NETWORK | ISSUER | clearing records | CLEAR | Authorization approves a request; settlement moves funds later",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-045-hiw-045-desktop-state-2.png",
+            "sha256": "f10ed58e0d896cca2fbcec1df03cf34f38ec291fcb733433c99730abd4f0b9d0",
+            "bytes": 74027
+          }
+        },
+        {
+          "option": "Settlement",
+          "result": "Illustrative merchant funding: $100 − $3 fee = $97. No fixed settlement timing is promised.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "A $100 CARD SALE | SETTLE | $100 − illustrative $3 fee = $97 merchant funding | CUSTOMER | MERCHANT | ACQUIRER | NETWORK | ISSUER | $97 merchant funding | $100 − $3 = $97 | Authorization approves a request; settlement moves funds later",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-045-hiw-045-desktop-state-3.png",
+            "sha256": "a3dad5406f36b94eea126e1c294ec54b44b2804d3134a1512735bd7fb0d5aa58",
+            "bytes": 65126
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Payment system",
+        "after": "2 / 5 · Authorize",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166699647903442,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 45,
+      "slug": "card-payment",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Card Payment Reaches a Business | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Issuer approval reserves availability; merchant deposit is not yet shown.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Authorization",
+          "result": "Issuer approval reserves availability; merchant deposit is not yet shown.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CARD PAYMENT | AUTHORIZE | Issuer response reserves availability · merchant not funded | CUSTOMER + CARD | $100 request | MERCHANT + TERMINAL | APPROVED ≠ DEPOSIT | NETWORK + ISSUER | ISSUER ↔ NETWORK | ACQUIRER + DEPOSIT | NOT YET FUNDED | APPROVED | authorization is not a bank deposit | Actors, fees, and timing vary · no settlement time promised",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-045-hiw-045-phone-state-0.png",
+            "sha256": "1d35117b74a29f66dd5b63e4998857d448aa5c02e415db6e86bb1b81a4d2fef6",
+            "bytes": 49889
+          }
+        },
+        {
+          "option": "Capture",
+          "result": "Merchant captures the fictional $100 transaction.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CARD PAYMENT | CAPTURE | Merchant submits the approved $100 amount | CUSTOMER + CARD | $100 request | MERCHANT + TERMINAL | CAPTURE $100 | NETWORK + ISSUER | ISSUER ↔ NETWORK | ACQUIRER + DEPOSIT | NOT YET FUNDED | $100 | capture stage | Actors, fees, and timing vary · no settlement time promised",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-045-hiw-045-phone-state-1.png",
+            "sha256": "6f72aaf66df3174b78251b6dfe36bcc5002d3b27fa3dc2c47b500e03d6abefa7",
+            "bytes": 46420
+          }
+        },
+        {
+          "option": "Clearing",
+          "result": "Transaction records establish obligations among participants.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CARD PAYMENT | CLEAR | Records determine obligations among participants | CUSTOMER + CARD | $100 request | MERCHANT + TERMINAL | SALE $100 | NETWORK + ISSUER | OBLIGATION RECORDS | ACQUIRER + DEPOSIT | NOT YET FUNDED | $100 | clear stage | Actors, fees, and timing vary · no settlement time promised",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-045-hiw-045-phone-state-2.png",
+            "sha256": "588a711b768a16c142acf6620aae70ff42945a9795f9ad9c1cf0d2488f2a86df",
+            "bytes": 47097
+          }
+        },
+        {
+          "option": "Settlement",
+          "result": "Illustrative merchant funding: $100 − $3 fee = $97. No fixed settlement timing is promised.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CARD PAYMENT | SETTLE | $100 − illustrative $3 fee = $97 merchant funding | CUSTOMER + CARD | $100 request | MERCHANT + TERMINAL | SALE $100 | NETWORK + ISSUER | ISSUER ↔ NETWORK | ACQUIRER + DEPOSIT | $97 FUNDED | $97 | merchant funding under its agreement | Actors, fees, and timing vary · no settlement time promised",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-041-045-045-hiw-045-phone-state-3.png",
+            "sha256": "0f60040ff283608b8430c0faa066239e8855d67819350f166c1ca44441d0d6e3",
+            "bytes": 49272
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Payment system",
+        "after": "2 / 5 · Authorize",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "mode": "desktop",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 1400,
+        "scrollWidth": 1400,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-041-045-041-whatif-engine-reference-desktop.png",
+        "sha256": "cbb81b67819ab1a3a8f8a989ccdada320230239eac2a144dd9d4d14078b93818",
+        "bytes": 187143
+      },
+      "exceptions": []
+    },
+    {
+      "mode": "phone",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-041-045-041-whatif-engine-reference-phone.png",
+        "sha256": "1939bb7cbe62a7a4c281384a00d0948af7bd7d4704fd8d055becd84701ebe9ba",
+        "bytes": 98167
+      },
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}

@@ -23,6 +23,28 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 018 | How Circuit Breakers and GFCIs Protect People | Passed and published | Thermal breaker, differential toroid, contacts, load and leakage path show distinct overload and imbalance trips. |
 | 019 | How LEDs Produce Light | Passed and published | Source, limiter, N/P junction, carriers and photons distinguish off, forward, reverse and missing-limiter states. |
 | 020 | How an EV Charges | Passed and published | Grid, EVSE/DC cabinet, connector, onboard charger, BMS/contactors and cells distinguish AC, DC fast and high-SOC taper. |
+| 041 | Where Tap Water Comes From | Passed and published | Intake, coagulation/settling basin, filter media, disinfectant contact basin, storage tower and home tap expose the complete representative treatment path. |
+| 042 | What Happens After You Flush | Passed and published | Headworks, aeration basin, clarifier and separate treated-liquid and solids paths show that neither debris nor sludge simply disappears. |
+| 043 | How a Grocery Store Gets Stocked | Passed and published | Recognizable shelf stock, order calculation, supplier truck and moving cartons change coherently for 20-, 40- and 60-unit forecasts. |
+| 044 | How a Paycheck Works | Passed and published | Gross pay, withholding, optional retirement and benefit deductions visibly reconcile to $850, $800 or $770 net pay. |
+| 045 | How a Card Payment Reaches a Business | Passed and published | Customer, merchant, acquirer, network and issuer distinguish authorization, capture, clearing and illustrative $97 settlement funding. |
+
+## Batch 041–045 publication evidence
+
+- Exact IDs passed and published: 041, 042, 043, 044 and 045.
+- Source commit: `183487499ddb2a8cd8701f698d7c6b65a4dc34b3`
+- Pull request: [#26](https://github.com/JCUSMC8152/how-it-works/pull/26)
+- Preview deployment: `d26057b4-6dd3-499c-96db-3ee62c15b16c`
+- Tests: 211/211 model tests; 200 lessons and 206 indexed pages built.
+- Render review: 10 hosted desktop/phone cases and all 40 selectable states passed at 1400×1000 desktop and 393×900 reduced-motion phone widths in Windows Edge.
+- Interaction review: keyboard controls advanced; water, solids, stock, deduction and payment media/parts advanced; reduced-motion scenes removed continuous animation while preserving the complete selected mechanism and values.
+- Accessibility/runtime review: zero horizontal overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.
+- Visual comparison: desktop and reduced-motion phone renders for every ID were inspected alongside the What If engine-overheating reference. The first local inspection caught a legacy dashed overlay crossing labels and low-contrast active text; both were corrected, and all local, preview and production gates were rerun.
+- Live screenshots: `docs/visual-review/windows-20261210/live-041-045-*-hiw-*-state-*.png`
+- Live report: `docs/visual-review/windows-20261210/edge-live-041-045-review.json`
+- Merged commit: `dd3bdb02265fb3fb2931cbd2e999efee8fe91a58`
+- Production deployment: `9728aa9a-71f2-4fd1-a9f5-af790565ee95`
+- Custom-domain result: all 10 desktop/phone cases and 40 state screenshots passed against current uncached production assets.
 
 ## Batch 036–040 publication evidence
 

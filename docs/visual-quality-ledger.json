@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T14:52:36Z",
+  "updated": "2026-12-18T15:40:00Z",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -1012,14 +1012,23 @@
       "id": 41,
       "slug": "tap-water",
       "title": "Where Tap Water Comes From",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-041-045-041-hiw-041-desktop-state-4.png",
+          "docs/visual-review/windows-20261210/live-041-045-041-hiw-041-phone-state-4.png"
+        ],
+        "tests": [
+          "2026-12-18: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-18: Preview deployment d26057b4-6dd3-499c-96db-3ee62c15b16c passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-18: Keyboard controls and meaningful component/media motion passed; reduced-motion scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-18: Every ID was inspected beside the What If engine-overheating reference; a legacy dashed overlay and low-contrast active text found locally were corrected before hosted qualification.",
+          "2026-12-18: Production deployment 9728aa9a-71f2-4fd1-a9f5-af790565ee95 passed the 10-case, 40-state uncached custom-domain review with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "183487499ddb2a8cd8701f698d7c6b65a4dc34b3",
+        "merged_commit": "dd3bdb02265fb3fb2931cbd2e999efee8fe91a58",
+        "preview_deployment": "d26057b4-6dd3-499c-96db-3ee62c15b16c",
+        "production_deployment": "9728aa9a-71f2-4fd1-a9f5-af790565ee95"
       },
       "open_findings": []
     },
@@ -1027,14 +1036,23 @@
       "id": 42,
       "slug": "wastewater",
       "title": "What Happens After You Flush",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-041-045-042-hiw-042-desktop-state-4.png",
+          "docs/visual-review/windows-20261210/live-041-045-042-hiw-042-phone-state-4.png"
+        ],
+        "tests": [
+          "2026-12-18: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-18: Preview deployment d26057b4-6dd3-499c-96db-3ee62c15b16c passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-18: Keyboard controls and meaningful component/media motion passed; reduced-motion scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-18: Every ID was inspected beside the What If engine-overheating reference; a legacy dashed overlay and low-contrast active text found locally were corrected before hosted qualification.",
+          "2026-12-18: Production deployment 9728aa9a-71f2-4fd1-a9f5-af790565ee95 passed the 10-case, 40-state uncached custom-domain review with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "183487499ddb2a8cd8701f698d7c6b65a4dc34b3",
+        "merged_commit": "dd3bdb02265fb3fb2931cbd2e999efee8fe91a58",
+        "preview_deployment": "d26057b4-6dd3-499c-96db-3ee62c15b16c",
+        "production_deployment": "9728aa9a-71f2-4fd1-a9f5-af790565ee95"
       },
       "open_findings": []
     },
@@ -1042,14 +1060,23 @@
       "id": 43,
       "slug": "grocery-supply-chain",
       "title": "How a Grocery Store Gets Stocked",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-041-045-043-hiw-043-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-041-045-043-hiw-043-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-18: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-18: Preview deployment d26057b4-6dd3-499c-96db-3ee62c15b16c passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-18: Keyboard controls and meaningful component/media motion passed; reduced-motion scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-18: Every ID was inspected beside the What If engine-overheating reference; a legacy dashed overlay and low-contrast active text found locally were corrected before hosted qualification.",
+          "2026-12-18: Production deployment 9728aa9a-71f2-4fd1-a9f5-af790565ee95 passed the 10-case, 40-state uncached custom-domain review with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "183487499ddb2a8cd8701f698d7c6b65a4dc34b3",
+        "merged_commit": "dd3bdb02265fb3fb2931cbd2e999efee8fe91a58",
+        "preview_deployment": "d26057b4-6dd3-499c-96db-3ee62c15b16c",
+        "production_deployment": "9728aa9a-71f2-4fd1-a9f5-af790565ee95"
       },
       "open_findings": []
     },
@@ -1057,14 +1084,23 @@
       "id": 44,
       "slug": "paycheck",
       "title": "How a Paycheck Works",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-041-045-044-hiw-044-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-041-045-044-hiw-044-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-18: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-18: Preview deployment d26057b4-6dd3-499c-96db-3ee62c15b16c passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-18: Keyboard controls and meaningful component/media motion passed; reduced-motion scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-18: Every ID was inspected beside the What If engine-overheating reference; a legacy dashed overlay and low-contrast active text found locally were corrected before hosted qualification.",
+          "2026-12-18: Production deployment 9728aa9a-71f2-4fd1-a9f5-af790565ee95 passed the 10-case, 40-state uncached custom-domain review with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "183487499ddb2a8cd8701f698d7c6b65a4dc34b3",
+        "merged_commit": "dd3bdb02265fb3fb2931cbd2e999efee8fe91a58",
+        "preview_deployment": "d26057b4-6dd3-499c-96db-3ee62c15b16c",
+        "production_deployment": "9728aa9a-71f2-4fd1-a9f5-af790565ee95"
       },
       "open_findings": []
     },
@@ -1072,14 +1108,23 @@
       "id": 45,
       "slug": "card-payment",
       "title": "How a Card Payment Reaches a Business",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-041-045-045-hiw-045-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-041-045-045-hiw-045-phone-state-3.png"
+        ],
+        "tests": [
+          "2026-12-18: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-18: Preview deployment d26057b4-6dd3-499c-96db-3ee62c15b16c passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-18: Keyboard controls and meaningful component/media motion passed; reduced-motion scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-18: Every ID was inspected beside the What If engine-overheating reference; a legacy dashed overlay and low-contrast active text found locally were corrected before hosted qualification.",
+          "2026-12-18: Production deployment 9728aa9a-71f2-4fd1-a9f5-af790565ee95 passed the 10-case, 40-state uncached custom-domain review with zero overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "183487499ddb2a8cd8701f698d7c6b65a4dc34b3",
+        "merged_commit": "dd3bdb02265fb3fb2931cbd2e999efee8fe91a58",
+        "preview_deployment": "d26057b4-6dd3-499c-96db-3ee62c15b16c",
+        "production_deployment": "9728aa9a-71f2-4fd1-a9f5-af790565ee95"
       },
       "open_findings": []
     },
