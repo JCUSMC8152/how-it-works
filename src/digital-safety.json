@@ -1,0 +1,402 @@
+[
+  {
+    "title": "How phishing manipulates attention",
+    "explain": "A deceptive message can imitate a trusted service and use urgency to discourage verification. A separate known channel breaks that chain.",
+    "steps": [
+      "Unexpected message",
+      "Pressure to act",
+      "Pause",
+      "Independent verification"
+    ],
+    "scenario": "A fictional delivery message insists you verify your account within five minutes. What do you do?",
+    "options": [
+      "Use the message link immediately",
+      "Open the provider’s known website independently",
+      "Send the sender your account code"
+    ],
+    "correct": 1,
+    "feedback": "Check from an independently known website or contact method. Do not share codes or use unexpected links.",
+    "limit": "A familiar logo, polished writing or legitimate-looking name does not prove authenticity.",
+    "source": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+    "slug": "phishing",
+    "s": "Unexpected delivery notice",
+    "nodes": [
+      "Inbox notice",
+      "Urgent request",
+      "Account access"
+    ],
+    "outcomes": [
+      [
+        "Unverified link",
+        "Risk of disclosure",
+        "Pause before signing in"
+      ],
+      [
+        "Independent website",
+        "Check expected delivery",
+        "No secret shared"
+      ],
+      [
+        "Unverified sender",
+        "Code exposure risk",
+        "Do not share codes"
+      ]
+    ],
+    "notes": [
+      "A link in an unexpected message is not independently verified.",
+      "Independent navigation separates the message from the verification.",
+      "One-time codes are sensitive and should not be given to an unexpected sender."
+    ],
+    "reviewed": "2026-12-20"
+  },
+  {
+    "title": "How multi-factor authentication adds a gate",
+    "explain": "A second proof can prevent a password alone from being enough to sign in. Different authentication methods have different strengths.",
+    "steps": [
+      "Account",
+      "Password",
+      "Independent proof",
+      "Authorized session"
+    ],
+    "scenario": "You receive an approval request for a sign-in you did not start.",
+    "options": [
+      "Approve it to stop notifications",
+      "Approve and change your password later",
+      "Deny and review your account through a trusted route"
+    ],
+    "correct": 2,
+    "feedback": "Deny unexpected prompts. Use a trusted page to secure the account and check recent activity.",
+    "limit": "MFA is an additional defense, not a guarantee against every attack.",
+    "source": "https://www.cisa.gov/secure-our-world",
+    "slug": "mfa",
+    "s": "Unrequested sign-in",
+    "nodes": [
+      "Unknown sign-in",
+      "Approval prompt",
+      "Your account"
+    ],
+    "outcomes": [
+      [
+        "Unexpected request",
+        "Approval permits access",
+        "Account risk"
+      ],
+      [
+        "Approval first",
+        "Possible unauthorized session",
+        "Risk remains"
+      ],
+      [
+        "Deny request",
+        "Trusted account review",
+        "No approval granted"
+      ]
+    ],
+    "notes": [
+      "An approval can authorize someone else’s sign-in.",
+      "Changing a password later does not undo all consequences of approving.",
+      "Deny the request and independently inspect the account."
+    ],
+    "reviewed": "2026-12-20"
+  },
+  {
+    "title": "How a reused password connects accounts",
+    "explain": "If a password is reused, compromise of one service can put other accounts at risk. Distinct credentials separate those risks.",
+    "steps": [
+      "Site A",
+      "Shared credential",
+      "Site B",
+      "Separate unique passwords"
+    ],
+    "scenario": "Two fictional accounts have the same password. One service reports an exposure. Which change reduces the linked risk?",
+    "options": [
+      "Use separate long, random passwords stored in a trusted password manager",
+      "Add the same digit to both passwords",
+      "Keep both passwords unchanged"
+    ],
+    "correct": 0,
+    "feedback": "Unique passwords isolate the accounts. Review and update affected credentials using trusted sign-in pages.",
+    "limit": "This is about password reuse rather than the existing How It Works hashing lesson.",
+    "source": "https://www.cisa.gov/secure-our-world",
+    "slug": "password-reuse",
+    "s": "Two accounts, one credential",
+    "nodes": [
+      "Service A",
+      "Shared password",
+      "Service B"
+    ],
+    "outcomes": [
+      [
+        "Unique password A",
+        "Separate credentials",
+        "Unique password B"
+      ],
+      [
+        "Small shared variation",
+        "Predictable relationship",
+        "Linked risk remains"
+      ],
+      [
+        "Same password A",
+        "One exposure",
+        "Same password B"
+      ]
+    ],
+    "notes": [
+      "Distinct credentials reduce the chance that one service compromise affects another.",
+      "Small predictable changes do not provide the same isolation.",
+      "Reuse leaves the two accounts linked through the same secret."
+    ],
+    "reviewed": "2026-12-20"
+  },
+  {
+    "title": "How software updates close known gaps",
+    "explain": "A developer can fix a known defect in a new release. The device gains that particular correction after the authentic patch is successfully installed.",
+    "steps": [
+      "Discovered defect",
+      "Vendor fix",
+      "Verified update",
+      "Running version checked"
+    ],
+    "scenario": "An authentic operating system update is available. How do you apply it safely?",
+    "options": [
+      "Install a copy sent by an unknown contact",
+      "Use the built-in updater and verify installation",
+      "Assume announcing the update means it is installed"
+    ],
+    "correct": 1,
+    "feedback": "Use the genuine updater, follow restart instructions, and confirm the installed version.",
+    "limit": "A patch does not prove a device has no other weaknesses.",
+    "source": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+    "slug": "updates",
+    "s": "Update available",
+    "nodes": [
+      "Current version",
+      "Vendor patch",
+      "Installation pending"
+    ],
+    "outcomes": [
+      [
+        "Unknown copy",
+        "Authenticity uncertain",
+        "Do not install"
+      ],
+      [
+        "Trusted updater",
+        "Restart if needed",
+        "Installed version checked"
+      ],
+      [
+        "Release announced",
+        "No installation",
+        "Defect may remain"
+      ]
+    ],
+    "notes": [
+      "An unknown sender is not a trusted software distribution channel.",
+      "The genuine update and version check help confirm the fix was installed.",
+      "A release announcement alone does not change the installed software."
+    ],
+    "reviewed": "2026-12-20"
+  },
+  {
+    "title": "How home Wi-Fi encryption protects a link",
+    "explain": "Wi-Fi encryption protects communication across the wireless link. HTTPS protects another layer when an app connects to a service.",
+    "steps": [
+      "Device",
+      "Encrypted Wi-Fi link",
+      "Router",
+      "Service"
+    ],
+    "scenario": "Your fictional router supports WPA3 Personal. What is the best starting configuration?",
+    "options": [
+      "Disable encryption",
+      "Use obsolete WEP",
+      "Choose WPA3 Personal with a unique strong passphrase"
+    ],
+    "correct": 2,
+    "feedback": "Choose modern supported encryption and keep the router updated; WPA2 Personal is an alternative when WPA3 is unavailable.",
+    "limit": "Wireless encryption is not an assurance that sites or devices are trustworthy.",
+    "source": "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network",
+    "slug": "wifi",
+    "s": "Wireless link",
+    "nodes": [
+      "Your device",
+      "Wi-Fi signal",
+      "Home router"
+    ],
+    "outcomes": [
+      [
+        "Device",
+        "Unprotected radio link",
+        "Router"
+      ],
+      [
+        "Device",
+        "Obsolete WEP",
+        "Weak protection"
+      ],
+      [
+        "Device",
+        "WPA3 Personal link",
+        "Router"
+      ]
+    ],
+    "notes": [
+      "Unencrypted wireless traffic is more exposed.",
+      "WEP is outdated and should not be selected for a modern network.",
+      "WPA3 Personal provides modern protection where supported; keep firmware current."
+    ],
+    "reviewed": "2026-12-20"
+  },
+  {
+    "title": "How ransomware recovery depends on isolation",
+    "explain": "Malicious software can make files inaccessible. Separating affected systems helps limit spread, and a clean backup supports recovery.",
+    "steps": [
+      "Unusual file behavior",
+      "Isolate affected system",
+      "Assess with trusted support",
+      "Restore verified clean data"
+    ],
+    "scenario": "A fictional home PC suddenly displays a ransom message. What is the safest initial action?",
+    "options": [
+      "Disconnect the affected device from the network and seek trusted support",
+      "Connect every backup drive immediately",
+      "Ignore it and continue sharing files"
+    ],
+    "correct": 0,
+    "feedback": "Isolation reduces the risk of spread. Do not attach backup drives to an affected device before assessing it.",
+    "limit": "Real incident response depends on your environment; businesses should follow their incident response plan.",
+    "source": "https://www.cisa.gov/stopransomware/ransomware-guide",
+    "slug": "ransomware",
+    "s": "Suspicious file changes",
+    "nodes": [
+      "Affected device",
+      "Shared network",
+      "Other files"
+    ],
+    "outcomes": [
+      [
+        "Affected device isolated",
+        "Trusted support",
+        "Protected backups"
+      ],
+      [
+        "Affected device",
+        "Backup drives attached",
+        "Further data at risk"
+      ],
+      [
+        "Affected device",
+        "Connected network",
+        "Spread risk"
+      ]
+    ],
+    "notes": [
+      "Isolate the impacted device to reduce spread; follow your incident response plan.",
+      "Connecting backups before assessment can put copies at risk.",
+      "Ignoring the event leaves the device connected and may worsen the incident."
+    ],
+    "reviewed": "2026-12-20"
+  },
+  {
+    "title": "How backup restoration tests protect continuity",
+    "explain": "A backup is useful only if the files you need can be recovered in usable form. An isolated restore test checks that assumption.",
+    "steps": [
+      "Original files",
+      "Independent backup",
+      "Test restore",
+      "Compare recovered files"
+    ],
+    "scenario": "You have an old backup that has never been restored. What should you do before relying on it?",
+    "options": [
+      "Delete the original files",
+      "Restore a small sample to a separate test location and verify it",
+      "Assume the backup is complete"
+    ],
+    "correct": 1,
+    "feedback": "A test restore checks recoverability without overwriting the originals. Keep protected, independently recoverable copies.",
+    "limit": "A sample restore is not proof every file or system can be restored.",
+    "source": "https://www.cisa.gov/stopransomware/ransomware-guide",
+    "slug": "backups",
+    "s": "Untested recovery copy",
+    "nodes": [
+      "Original data",
+      "Backup copy",
+      "Recovery unknown"
+    ],
+    "outcomes": [
+      [
+        "Original deleted",
+        "Unverified backup",
+        "Recovery risk"
+      ],
+      [
+        "Original intact",
+        "Separate test restore",
+        "Compare recovered data"
+      ],
+      [
+        "Original data",
+        "Backup assumed usable",
+        "Recovery unverified"
+      ]
+    ],
+    "notes": [
+      "Deleting the originals before verification creates unnecessary risk.",
+      "Restore a sample to a separate place and compare it without overwriting originals.",
+      "A backup existing does not prove it can restore successfully."
+    ],
+    "reviewed": "2026-12-20"
+  },
+  {
+    "title": "How website certificates connect names and trust",
+    "explain": "During an HTTPS connection, the client checks whether a certificate is valid for the requested hostname and chains to a trusted issuer.",
+    "steps": [
+      "Requested site name",
+      "Certificate",
+      "Trust and name checks",
+      "Secure connection"
+    ],
+    "scenario": "A fictional browser warns that the site certificate is invalid. You need to sign in.",
+    "options": [
+      "Dismiss the warning and enter your credentials",
+      "Send the site owner your password",
+      "Stop and verify the site independently"
+    ],
+    "correct": 2,
+    "feedback": "Do not bypass the warning to submit sensitive data. Check the actual website address and seek trusted support.",
+    "limit": "A valid HTTPS certificate protects a connection; it does not prove a business or its content is legitimate.",
+    "source": "https://support.google.com/chrome/answer/95617",
+    "slug": "certificates",
+    "s": "Certificate warning",
+    "nodes": [
+      "Requested hostname",
+      "Certificate check",
+      "Browser warning"
+    ],
+    "outcomes": [
+      [
+        "Warning bypassed",
+        "Identity unresolved",
+        "Sensitive data at risk"
+      ],
+      [
+        "Password sent",
+        "Secret disclosure",
+        "Account risk"
+      ],
+      [
+        "Connection stopped",
+        "Trusted verification",
+        "No credentials shared"
+      ]
+    ],
+    "notes": [
+      "Do not enter credentials after an unresolved certificate warning.",
+      "Never send a password in an attempt to verify a website.",
+      "Pause, confirm the correct site independently and use trusted support."
+    ],
+    "reviewed": "2026-12-20"
+  }
+]
