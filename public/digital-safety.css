@@ -1,0 +1,20 @@
+.safety-header{padding-block:48px 12px}.safety-header h1{margin-block:10px 15px}.safety-header .lead{max-width:64ch}
+.safety-controls{display:flex;gap:12px;flex-wrap:wrap;align-items:end;background:#e3eff0;padding:20px;border-radius:18px;margin-block:18px}
+.safety-controls label{min-width:0;flex:1 1 230px;font-weight:700}.safety-controls select{width:100%;padding:10px;border:1px solid #61818a;background:#fff;border-radius:8px;margin-top:5px;color:#173b48}
+.safety-lab{padding:28px;margin:20px 0 44px;border:1px solid #c4d5d8;border-radius:24px;background:#fff;box-shadow:0 6px 24px #173b4810}
+.safety-lab h2{font-size:clamp(1.7rem,3vw,2.4rem);margin:8px 0}.safety-lab h3{margin:24px 0 8px}
+.safety-diagram{border:1px solid #78969a;background:linear-gradient(145deg,#143c47,#102830);border-radius:18px;padding:20px;color:#f4fafb;margin:18px 0}
+.safety-diagram figcaption{color:#d8eced;font-weight:700;margin-bottom:14px}
+.safety-nodes{display:grid;grid-template-columns:1fr 40px 1fr 40px 1fr;gap:8px;align-items:center}
+.safety-node{min-width:0;display:flex;min-height:115px;align-items:center;justify-content:center;flex-direction:column;text-align:center;gap:10px;border:2px solid #94b8bf;padding:12px;border-radius:15px;background:#edf8f8;color:#173b48}
+.safety-node span{font-size:.78rem;font-weight:750;letter-spacing:.04em;color:#385f6a}
+.safety-node strong{overflow-wrap:anywhere}
+.safety-arrow{text-align:center;color:#f6c887;font-weight:800;font-size:1.5rem}
+.safety-diagram[data-result=safer] .safety-node{border-color:#67d7b9;background:#dbf7ee}.safety-diagram[data-result=risk] .safety-node:last-child{background:#ffe4dc;border-color:#e47754}
+.safety-diagram[data-result=safer] .safety-arrow{color:#8de4c2}.safety-diagram[data-result=risk] .safety-arrow{color:#ffb394}
+.safety-choices{display:grid;gap:10px;list-style:none;padding:0}.safety-choices button{width:100%;text-align:left}
+.safety-result{border-left:4px solid #a95210;background:#f8ead4;padding:14px;min-height:50px;border-radius:0 8px 8px 0;font-weight:650}
+.safety-lab details{background:#eef4f3;padding:16px;border-radius:12px;margin:15px 0}.safety-lab details summary{cursor:pointer;font-weight:700}
+.safety-lab [hidden],#safety-controls[hidden],#safety-topics[hidden],.safety-lab[hidden]{display:none!important}
+@media(max-width:650px){.safety-lab{padding:16px}.safety-nodes{grid-template-columns:1fr}.safety-arrow{transform:rotate(90deg);line-height:1}.safety-node{min-height:68px}.safety-controls{padding:14px}.safety-controls button{flex:1}.safety-diagram{padding:14px}}
+@media(prefers-reduced-motion:no-preference){.safety-node{transition:background-color .2s,border-color .2s}}
