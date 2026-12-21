@@ -1,0 +1,990 @@
+{
+  "created": "2026-12-21T15:47:02.931Z",
+  "source": "76178749ff5191694cfbb4617166745c47c24b5c",
+  "base": "https://04c7aaf5.cgh-how-it-works.pages.dev",
+  "comparison": "What If engine-overheating",
+  "ids": [
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "results": [
+    {
+      "id": 46,
+      "slug": "package-delivery",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Package Reaches Your Door | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Label exists; carrier possession not yet confirmed.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Label created",
+          "result": "Label exists; carrier possession not yet confirmed.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FROM LABEL TO DOOR | LABEL | A routing label exists; carrier possession is not yet confirmed | LABEL | ACCEPT | SORT | LOCAL | DOOR | PARCEL | Label created ≠ carrier accepted",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-046-desktop-state-0.png",
+            "sha256": "10a051953f9c8512e93b913de295c2ed3524f3c5587eb7bdc5403a7b13502d1e",
+            "bytes": 71997
+          }
+        },
+        {
+          "option": "Accepted",
+          "result": "Carrier acceptance scan confirms receipt in this story.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "FROM LABEL TO DOOR | ACCEPTED | An acceptance scan records carrier receipt in this story | LABEL | ACCEPT | SORT | LOCAL | DOOR | PARCEL | Each status is a recorded event, not continuous location",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-046-desktop-state-1.png",
+            "sha256": "a7e4bb5620556b902ac20bd379e3276d9a1662ca23fc0c22cf59e8294c413023",
+            "bytes": 74920
+          }
+        },
+        {
+          "option": "Sorted at hub",
+          "result": "Hub scan records a sorting event.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "FROM LABEL TO DOOR | HUB SORT | A hub scan and conveyor route the parcel by destination | LABEL | ACCEPT | SORT | LOCAL | DOOR | PARCEL | Each status is a recorded event, not continuous location",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-046-desktop-state-2.png",
+            "sha256": "0f7a13b9dbd63e6dd21d03b2a5f5c284aa84ed853cb9526185aa9bae223c7eb0",
+            "bytes": 77334
+          }
+        },
+        {
+          "option": "Out for delivery",
+          "result": "Parcel is assigned to a local delivery route.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "FROM LABEL TO DOOR | LOCAL ROUTE | The local station assigns the parcel to a delivery route | LABEL | ACCEPT | SORT | LOCAL | DOOR | PARCEL | PARCEL | Each status is a recorded event, not continuous location",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-046-desktop-state-3.png",
+            "sha256": "e3a704c6b870c7c651f0b8c44639d971750e53a72ed7dd7cf6413f5497bf180a",
+            "bytes": 77442
+          }
+        },
+        {
+          "option": "Delivered",
+          "result": "Delivery event closes this fictional journey.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "FROM LABEL TO DOOR | DELIVERED | A delivery event closes this fictional parcel journey | LABEL | ACCEPT | SORT | LOCAL | DOOR | PARCEL | Each status is a recorded event, not continuous location",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-046-desktop-state-4.png",
+            "sha256": "ca6c65600890743eabe8f72a83209b69f680fcbb11cc229e6899d277d0d64d2f",
+            "bytes": 75058
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Label",
+        "after": "2 / 5 · Collect",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9165380001068115,
+        "paused": false,
+        "animationCount": 2,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 46,
+      "slug": "package-delivery",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Package Reaches Your Door | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Label exists; carrier possession not yet confirmed.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Label created",
+          "result": "Label exists; carrier possession not yet confirmed.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "PACKAGE JOURNEY | LABEL | Label exists; carrier possession is not confirmed | ROUTING LABEL | Destination + service data | STATUS: LABEL CREATED | SORTING HUB | LOCAL STATION | PARCEL | FRONT DOOR | AWAITING ROUTE | A scan records an event, | not continuous location. | Illustrative route · no delivery-time promise",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-046-phone-state-0.png",
+            "sha256": "a9495507bb23d25d8ea930746c4bd556a0cd9a443e73b0bcc2836192646c5b5d",
+            "bytes": 51330
+          }
+        },
+        {
+          "option": "Accepted",
+          "result": "Carrier acceptance scan confirms receipt in this story.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "PACKAGE JOURNEY | ACCEPTED | Acceptance scan records carrier receipt | ROUTING LABEL | Destination + service data | Label travels with parcel | CARRIER INTAKE | LOCAL STATION | PARCEL | FRONT DOOR | AWAITING ROUTE | A scan records an event, | not continuous location. | Illustrative route · no delivery-time promise",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-046-phone-state-1.png",
+            "sha256": "5c5dcc7cfdedb971109da8d80965f13ac44353e3436c03dc3537459fb72a69a6",
+            "bytes": 52872
+          }
+        },
+        {
+          "option": "Sorted at hub",
+          "result": "Hub scan records a sorting event.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "PACKAGE JOURNEY | HUB SORT | Hub scan routes the parcel by destination | ROUTING LABEL | Destination + service data | Label travels with parcel | SORTING HUB | LOCAL STATION | PARCEL | FRONT DOOR | AWAITING ROUTE | A scan records an event, | not continuous location. | Illustrative route · no delivery-time promise",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-046-phone-state-2.png",
+            "sha256": "54f3c32e3babb48d46079e785fd4c5d8d520a0aa51df00ed6dc5b0311f2e68cb",
+            "bytes": 53589
+          }
+        },
+        {
+          "option": "Out for delivery",
+          "result": "Parcel is assigned to a local delivery route.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "PACKAGE JOURNEY | LOCAL ROUTE | Local station assigns a delivery route | ROUTING LABEL | Destination + service data | Label travels with parcel | SORTING HUB | LOCAL STATION | PARCEL | FRONT DOOR | AWAITING ROUTE | A scan records an event, | not continuous location. | Illustrative route · no delivery-time promise",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-046-phone-state-3.png",
+            "sha256": "06f92be2d68733a52136957e6ecbfc354315c57aa9f0664ae1335b19f839ffb9",
+            "bytes": 51542
+          }
+        },
+        {
+          "option": "Delivered",
+          "result": "Delivery event closes this fictional journey.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "PACKAGE JOURNEY | DELIVERED | Delivery event closes this fictional journey | ROUTING LABEL | Destination + service data | Label travels with parcel | SORTING HUB | LOCAL STATION | PARCEL | FRONT DOOR | DELIVERY RECORDED | A scan records an event, | not continuous location. | Illustrative route · no delivery-time promise",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-046-phone-state-4.png",
+            "sha256": "407132732357c14cad78f8987004751eb9bf8b0aa8529a32fae50ea820be4518",
+            "bytes": 53164
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Label",
+        "after": "2 / 5 · Collect",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 47,
+      "slug": "traffic-signals",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Traffic Signals Coordinate an Intersection | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "North–south green; east–west red; pedestrians wait.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "North–south green",
+          "result": "North–south green; east–west red; pedestrians wait.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "A CONTROLLED FOUR-WAY INTERSECTION | N–S GREEN | North–south vehicles may proceed; conflicting movement stays stopped | N–S | E–W | WAIT | Conflicting movement remains red",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-047-desktop-state-0.png",
+            "sha256": "d7036d566a3d5bf4025c23492a23e0035802efbad5411a2c2ec9fecefa95189b",
+            "bytes": 70715
+          }
+        },
+        {
+          "option": "Yellow",
+          "result": "North–south yellow; conflicting traffic remains red.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "A CONTROLLED FOUR-WAY INTERSECTION | YELLOW | North–south yellow warns that its green is ending | N–S | E–W | WAIT | Conflicting movement remains red",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-047-desktop-state-1.png",
+            "sha256": "da2245f8fd0d2427b92b492986464434929dd2c24aeaba167e6d5ff220b9cb05",
+            "bytes": 67437
+          }
+        },
+        {
+          "option": "All red",
+          "result": "All directions red during the conceptual clearance interval.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "A CONTROLLED FOUR-WAY INTERSECTION | ALL RED | A conceptual all-red interval lets the intersection clear | N–S | E–W | WAIT | Conflicting movement remains red",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-047-desktop-state-2.png",
+            "sha256": "3e0223da37cb857a55b39a9f540b23261adab633025feeb2b82a2785b51d7e8f",
+            "bytes": 67107
+          }
+        },
+        {
+          "option": "East–west green",
+          "result": "East–west green; north–south red; pedestrians wait.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "A CONTROLLED FOUR-WAY INTERSECTION | E–W GREEN | East–west vehicles may proceed; north–south stays stopped | N–S | E–W | WAIT | Conflicting movement remains red",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-047-desktop-state-3.png",
+            "sha256": "f31a382f95aa5115f2d4de34e351b7961b3b936654cdeb42dc988e09b85fbba6",
+            "bytes": 71048
+          }
+        },
+        {
+          "option": "Pedestrian phase",
+          "result": "All vehicles red; walk indication then pedestrian clearance must complete before vehicle green.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "A CONTROLLED FOUR-WAY INTERSECTION | WALK | All vehicles are stopped while the pedestrian interval is shown | N–S | E–W | WALK | Button requests service; it does not instantly stop traffic",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-047-desktop-state-4.png",
+            "sha256": "498a08afc691124f86ea5efba48ed690e89a0fa7261ae9608a5d8db0e60bd21b",
+            "bytes": 73894
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Controller",
+        "after": "2 / 4 · Green",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9000380039215088,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 47,
+      "slug": "traffic-signals",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Traffic Signals Coordinate an Intersection | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "North–south green; east–west red; pedestrians wait.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "North–south green",
+          "result": "North–south green; east–west red; pedestrians wait.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SIGNAL CONTROLLER | N–S GREEN | N–S vehicles proceed; conflicting traffic stops | N–S | E–W | Conceptual sequence · real timings and phases vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-047-phone-state-0.png",
+            "sha256": "0974a5e7ff9dff5390a13884d043050553de28bcc45851e1642fa2f9b8a07293",
+            "bytes": 43759
+          }
+        },
+        {
+          "option": "Yellow",
+          "result": "North–south yellow; conflicting traffic remains red.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SIGNAL CONTROLLER | YELLOW | N–S green is ending; conflicting traffic stays stopped | N–S | E–W | Conceptual sequence · real timings and phases vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-047-phone-state-1.png",
+            "sha256": "e9f321dea514a61ee8a22bf08da9c18c22e773f41109318116b0ed4114fa682a",
+            "bytes": 43244
+          }
+        },
+        {
+          "option": "All red",
+          "result": "All directions red during the conceptual clearance interval.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SIGNAL CONTROLLER | ALL RED | All vehicle directions stop during clearance | N–S | E–W | Conceptual sequence · real timings and phases vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-047-phone-state-2.png",
+            "sha256": "71c8c04ea05ddb4916629b91e934f70d2c92ef670e0a2e10ff6b42b85dcfb4eb",
+            "bytes": 42535
+          }
+        },
+        {
+          "option": "East–west green",
+          "result": "East–west green; north–south red; pedestrians wait.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SIGNAL CONTROLLER | E–W GREEN | E–W vehicles proceed; north–south stops | N–S | E–W | Conceptual sequence · real timings and phases vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-047-phone-state-3.png",
+            "sha256": "cf3f13606bfaac03e9335b89a7bd1334ac33be2f0e1194d4d81a19ac6a2dc0ef",
+            "bytes": 43566
+          }
+        },
+        {
+          "option": "Pedestrian phase",
+          "result": "All vehicles red; walk indication then pedestrian clearance must complete before vehicle green.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SIGNAL CONTROLLER | WALK | Vehicles stop while the walk interval runs | N–S | E–W | Conceptual sequence · real timings and phases vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-047-phone-state-4.png",
+            "sha256": "c961c0689ad3ed9f9254f951c6d5fc7abb5db9b0c662ff688eea198bfffb7944",
+            "bytes": 45864
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Controller",
+        "after": "2 / 4 · Green",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 48,
+      "slug": "plant-growth",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Plant Turns Sunlight into Growth | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Light, water and CO₂ are available; sugars can be made.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Light + water + CO₂",
+          "result": "Light, water and CO₂ are available; sugars can be made.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "SUNLIGHT → SUGARS → GROWTH | RESOURCES READY | Light, water and carbon dioxide support photosynthesis | CO₂ FROM AIR | WATER + MINERALS | SUGARS | → NEW TISSUE | Respiration releases usable energy day and night",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-048-desktop-state-0.png",
+            "sha256": "b40110e46dadf3a15d58026916f082b50ebfdd503134f2eda5a4bdb3f5a29608",
+            "bytes": 101610
+          }
+        },
+        {
+          "option": "No light",
+          "result": "Without light, this model stops photosynthesis; respiration can continue.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "SUNLIGHT → SUGARS → GROWTH | NO LIGHT | Without light, this model stops photosynthesis; respiration continues | CO₂ FROM AIR | WATER + MINERALS | SUGAR OUTPUT | LIMITED | Respiration releases usable energy day and night",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-048-desktop-state-1.png",
+            "sha256": "15454d93fd8d8be0e4b75387894bea0d70eb55f346158451f40254cedd802de5",
+            "bytes": 99033
+          }
+        },
+        {
+          "option": "Low water",
+          "result": "Limited water restricts photosynthesis and other plant functions.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "SUNLIGHT → SUGARS → GROWTH | LOW WATER | Limited water restricts photosynthesis and other plant functions | CO₂ FROM AIR | WATER + MINERALS | SUGAR OUTPUT | LIMITED | Respiration releases usable energy day and night",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-048-desktop-state-2.png",
+            "sha256": "4f04ed393597f256bc62763c65738973573aeded0ba446c6ec179869f6a69971",
+            "bytes": 98716
+          }
+        },
+        {
+          "option": "Low CO₂",
+          "result": "Limited CO₂ restricts carbon fixation. Most dry-mass carbon enters from air.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "SUNLIGHT → SUGARS → GROWTH | LOW CO₂ | Limited carbon dioxide restricts carbon fixation | CO₂ FROM AIR | WATER + MINERALS | SUGAR OUTPUT | LIMITED | Respiration releases usable energy day and night",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-048-desktop-state-3.png",
+            "sha256": "5797d445336ac4be6ee26b219074b4900d84314c7cf254f6490d3eccc6d4ddbf",
+            "bytes": 98739
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Plant system",
+        "after": "2 / 5 · Photosynthesis",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9165719747543335,
+        "paused": false,
+        "animationCount": 4,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 48,
+      "slug": "plant-growth",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Plant Turns Sunlight into Growth | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Light, water and CO₂ are available; sugars can be made.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Light + water + CO₂",
+          "result": "Light, water and CO₂ are available; sugars can be made.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "PLANT RESOURCES | RESOURCES READY | Light, water and CO₂ support photosynthesis | CO₂ | H₂O + minerals | SUGARS BUILD | → tissues | Most dry-mass carbon enters from air as CO₂",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-048-phone-state-0.png",
+            "sha256": "5d1cb8c4c9c46a548665bcfb628d08ad9558c941aaae550eaa7347825f1d12e1",
+            "bytes": 57317
+          }
+        },
+        {
+          "option": "No light",
+          "result": "Without light, this model stops photosynthesis; respiration can continue.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "PLANT RESOURCES | NO LIGHT | No light: photosynthesis stops in this model | CO₂ | H₂O + minerals | OUTPUT LIMITED | → tissues | Most dry-mass carbon enters from air as CO₂",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-048-phone-state-1.png",
+            "sha256": "d541c3ad7b233e03d4a356ce69ae14b11fa1740213f52f5b8ff933300204af2f",
+            "bytes": 55952
+          }
+        },
+        {
+          "option": "Low water",
+          "result": "Limited water restricts photosynthesis and other plant functions.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "PLANT RESOURCES | LOW WATER | Low water restricts plant functions | CO₂ | H₂O + minerals | OUTPUT LIMITED | → tissues | Most dry-mass carbon enters from air as CO₂",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-048-phone-state-2.png",
+            "sha256": "66a44396b8267201ddd99023bff15046e0d0d84ed754236cd9dadc5198689819",
+            "bytes": 55628
+          }
+        },
+        {
+          "option": "Low CO₂",
+          "result": "Limited CO₂ restricts carbon fixation. Most dry-mass carbon enters from air.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "PLANT RESOURCES | LOW CO₂ | Low CO₂ restricts carbon fixation | CO₂ | H₂O + minerals | OUTPUT LIMITED | → tissues | Most dry-mass carbon enters from air as CO₂",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-048-phone-state-3.png",
+            "sha256": "aa369848a9d6a9d861ea956467aa09775b1bbeb90df3059df80cee1a59aa07e7",
+            "bytes": 57234
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Plant system",
+        "after": "2 / 5 · Photosynthesis",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 49,
+      "slug": "clouds-and-rain",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Clouds Form and Rain Falls | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Water vapor is invisible; no cloud yet.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Warm moist air",
+          "result": "Water vapor is invisible; no cloud yet.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "FROM INVISIBLE VAPOR TO RAIN | MOIST AIR | Water vapor is present but invisible; no cloud yet | invisible vapor | VAPOR | conceptual parcel | Droplet and rain sizes are exaggerated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-049-desktop-state-0.png",
+            "sha256": "78b1ef237f6fd2214a40c63cae9aaeada597755869433693a002556fd297444b",
+            "bytes": 75414
+          }
+        },
+        {
+          "option": "Rising and cooling",
+          "result": "Rising air expands and cools toward saturation.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "FROM INVISIBLE VAPOR TO RAIN | RISING + COOLING | Rising air expands and cools toward saturation | invisible vapor | COOLING | conceptual parcel | Droplet and rain sizes are exaggerated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-049-desktop-state-1.png",
+            "sha256": "28ba92639041294dbed856bf45aa9836ec026d7e2cf8752b47e670f90464b0f8",
+            "bytes": 75229
+          }
+        },
+        {
+          "option": "Cloud droplets",
+          "result": "Condensation creates visible tiny droplets around particles.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 18,
+          "text": "FROM INVISIBLE VAPOR TO RAIN | CLOUD DROPLETS | Visible tiny droplets form around particles | DROPLETS | conceptual parcel | Droplet and rain sizes are exaggerated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-049-desktop-state-2.png",
+            "sha256": "ce0b92062f4b79962479eadfe3b0ac4158b7d9584b5951dafeffe05344917e94",
+            "bytes": 75366
+          }
+        },
+        {
+          "option": "Growing drops",
+          "result": "Collisions or ice processes grow precipitation particles.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 13,
+          "text": "FROM INVISIBLE VAPOR TO RAIN | PARTICLES GROW | Collisions or ice processes build larger particles | GROWTH | conceptual parcel | Droplet and rain sizes are exaggerated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-049-desktop-state-3.png",
+            "sha256": "fa98e91c6b91ee47f24359885cd3829ff53cc103de845834199085a0b5547f2e",
+            "bytes": 77035
+          }
+        },
+        {
+          "option": "Rain falling",
+          "result": "Larger particles fall; some can evaporate below the cloud.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 11,
+          "text": "FROM INVISIBLE VAPOR TO RAIN | RAIN FALLS | Large particles fall; some may evaporate below cloud | FALLING | conceptual parcel | Falling particles can partly or fully evaporate below cloud",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-049-desktop-state-4.png",
+            "sha256": "d4a215fb6be40b7b46877272cccbd7e7eb7e3bfcb160f37fc2e5e982a0884ae4",
+            "bytes": 74701
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Moist air",
+        "after": "2 / 5 · Cool",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9165040254592896,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 49,
+      "slug": "clouds-and-rain",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Clouds Form and Rain Falls | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Water vapor is invisible; no cloud yet.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Warm moist air",
+          "result": "Water vapor is invisible; no cloud yet.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "AIR PARCEL JOURNEY | MOIST AIR | Invisible water vapor is present; no cloud yet | WARM + MOIST | sizes exaggerated | Cloud = visible droplets or ice, not invisible vapor",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-049-phone-state-0.png",
+            "sha256": "8e7f39ac5588652d9be76b6cc9bfce90f3bcf9c848d2e61cdcef1d52603ef122",
+            "bytes": 44694
+          }
+        },
+        {
+          "option": "Rising and cooling",
+          "result": "Rising air expands and cools toward saturation.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "AIR PARCEL JOURNEY | RISING + COOLING | Rising air expands and cools | EXPANDS + COOLS | sizes exaggerated | Cloud = visible droplets or ice, not invisible vapor",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-049-phone-state-1.png",
+            "sha256": "3aa958f41f912a079a440368ed7260b90fa015091878ad8c913f35f30ed04245",
+            "bytes": 43884
+          }
+        },
+        {
+          "option": "Cloud droplets",
+          "result": "Condensation creates visible tiny droplets around particles.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "AIR PARCEL JOURNEY | CLOUD DROPLETS | Visible droplets form around particles | SATURATED | sizes exaggerated | Cloud = visible droplets or ice, not invisible vapor",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-049-phone-state-2.png",
+            "sha256": "97d68856c4fc7eb66c494ba42bb8fa43d64598430c32412c9340bb1f0aa7596c",
+            "bytes": 41435
+          }
+        },
+        {
+          "option": "Growing drops",
+          "result": "Collisions or ice processes grow precipitation particles.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "AIR PARCEL JOURNEY | PARTICLES GROW | Collisions or ice processes grow particles | GROWING | sizes exaggerated | Cloud = visible droplets or ice, not invisible vapor",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-049-phone-state-3.png",
+            "sha256": "f1021f04b067f1c92cd4611aa878cc70ed2a15bcfdff239198b552264286e67a",
+            "bytes": 43131
+          }
+        },
+        {
+          "option": "Rain falling",
+          "result": "Larger particles fall; some can evaporate below the cloud.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "AIR PARCEL JOURNEY | RAIN FALLS | Large particles fall; some may evaporate | some evaporate | PRECIPITATING | sizes exaggerated | Cloud = visible droplets or ice, not invisible vapor",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-049-phone-state-4.png",
+            "sha256": "966318f8200f4e50ae1376d85ea2dc7555c3a367268cd11f239332e3629562db",
+            "bytes": 42430
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Moist air",
+        "after": "2 / 5 · Cool",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 50,
+      "slug": "bridge-loads",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Bridge Carries Weight | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Beam load bends the deck: upper region compression, lower region tension for this simple supported downward load.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Beam",
+          "result": "Beam load bends the deck: upper region compression, lower region tension for this simple supported downward load.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "BEAM BRIDGE LOAD PATH | BEAM | Bending puts the upper beam region in compression and lower region in tension | TOP: COMPRESSION | BOTTOM: TENSION | Schematic load path only · not a capacity or safety calculation",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-050-desktop-state-0.png",
+            "sha256": "e611d27981f36cc964e9b5096fc255101fc2b2ab7c6e4db03f03cc96be0be33c",
+            "bytes": 68564
+          }
+        },
+        {
+          "option": "Arch",
+          "result": "Arch carries compression toward abutments with outward thrust.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "ARCH BRIDGE LOAD PATH | ARCH | The arch carries much of the load in compression and pushes outward at supports | OUTWARD THRUST → ABUTMENTS | Schematic load path only · not a capacity or safety calculation",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-050-desktop-state-1.png",
+            "sha256": "63d4c4f8ffccbe9b59dfa7e17a47a935047f9d67a9fc97b398ec97834ec127e7",
+            "bytes": 85071
+          }
+        },
+        {
+          "option": "Suspension",
+          "result": "Deck → hangers in tension → main cables in tension → towers in compression and anchorages → ground.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "SUSPENSION BRIDGE LOAD PATH | SUSPENSION | Hangers and main cables carry tension; towers carry compression | CABLES + HANGERS: TENSION | TOWERS: COMPRESSION · CABLES END AT ANCHORAGES | Schematic load path only · not a capacity or safety calculation",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-050-desktop-state-2.png",
+            "sha256": "8e9f74b34b79000c9223ce90494229dc9e887afe618f45395b98ce07e4401917",
+            "bytes": 81879
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Load path",
+        "after": "2 / 5 · Beam",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9000380039215088,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 50,
+      "slug": "bridge-loads",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Bridge Carries Weight | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Beam load bends the deck: upper region compression, lower region tension for this simple supported downward load.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Beam",
+          "result": "Beam load bends the deck: upper region compression, lower region tension for this simple supported downward load.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BRIDGE LOAD PATH | BEAM | Beam bends: compression above, tension below | TOP: COMPRESSION | BOTTOM: TENSION | Schematic load path only · not a capacity or safety calculation",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-050-phone-state-0.png",
+            "sha256": "621fb6d2b0f28bca961e193a79bc7bb3fe6add0c3fd77abd4479543a7712fe76",
+            "bytes": 39005
+          }
+        },
+        {
+          "option": "Arch",
+          "result": "Arch carries compression toward abutments with outward thrust.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BRIDGE LOAD PATH | ARCH | Arch compression pushes outward at supports | OUTWARD THRUST → ABUTMENTS | Schematic load path only · not a capacity or safety calculation",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-050-phone-state-1.png",
+            "sha256": "7cd0590006e48a10845d21c86e0d9fe388166fcd74d94e7c5024ad222018a09d",
+            "bytes": 46621
+          }
+        },
+        {
+          "option": "Suspension",
+          "result": "Deck → hangers in tension → main cables in tension → towers in compression and anchorages → ground.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BRIDGE LOAD PATH | SUSPENSION | Cables carry tension; towers carry compression | CABLES + HANGERS: TENSION | TOWERS: COMPRESSION · CABLES END AT ANCHORAGES | Schematic load path only · not a capacity or safety calculation",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-final-hiw-050-phone-state-2.png",
+            "sha256": "a467d4d66beb5b425e0dedfde56f14b18b2f5e4e39c8044319cec2adedb5b911",
+            "bytes": 45897
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Load path",
+        "after": "2 / 5 · Beam",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "mode": "desktop",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 1400,
+        "scrollWidth": 1400,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/preview-final-whatif-engine-reference-desktop.png",
+        "sha256": "cbb81b67819ab1a3a8f8a989ccdada320230239eac2a144dd9d4d14078b93818",
+        "bytes": 187143
+      },
+      "exceptions": []
+    },
+    {
+      "mode": "phone",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/preview-final-whatif-engine-reference-phone.png",
+        "sha256": "1939bb7cbe62a7a4c281384a00d0948af7bd7d4704fd8d055becd84701ebe9ba",
+        "bytes": 98167
+      },
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}

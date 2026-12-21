@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T15:40:00Z",
+  "updated": "2026-12-21T16:01:12Z",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -1132,14 +1132,23 @@
       "id": 46,
       "slug": "package-delivery",
       "title": "How a Package Reaches Your Door",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-hiw-046-desktop-state-4.png",
+          "docs/visual-review/windows-20261210/live-hiw-046-phone-state-4.png"
+        ],
+        "tests": [
+          "2026-12-21: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-21: Preview deployment 04c7aaf5-7443-46ea-a8f8-0b171a57c996 passed 10 desktop/phone cases and all 44 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-21: Keyboard controls and meaningful component/media motion passed; reduced-motion scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-21: Every ID was inspected beside the What If engine-overheating reference; mobile clipping, reduced-motion traffic, title collisions, a preview asset fault and a live bridge title overlap were corrected before qualification.",
+          "2026-12-21: Final production deployment 75b1585c-e551-4235-bfa6-1c4ddde1bf5 passed the complete uncached custom-domain gate plus the targeted 2-case/6-state live confirmation for the sole ID 050 geometry correction."
+        ],
+        "source_commit": "76178749ff5191694cfbb4617166745c47c24b5c",
+        "merged_commit": "5b2863176f30216c723cd7bae7591daecbfbac81",
+        "preview_deployment": "04c7aaf5-7443-46ea-a8f8-0b171a57c996",
+        "production_deployment": "75b1585c-e551-4235-bfa6-1c4ddde1bf5d"
       },
       "open_findings": []
     },
@@ -1147,14 +1156,23 @@
       "id": 47,
       "slug": "traffic-signals",
       "title": "How Traffic Signals Coordinate an Intersection",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-hiw-047-desktop-state-4.png",
+          "docs/visual-review/windows-20261210/live-hiw-047-phone-state-4.png"
+        ],
+        "tests": [
+          "2026-12-21: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-21: Preview deployment 04c7aaf5-7443-46ea-a8f8-0b171a57c996 passed 10 desktop/phone cases and all 44 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-21: Keyboard controls and meaningful component/media motion passed; reduced-motion scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-21: Every ID was inspected beside the What If engine-overheating reference; mobile clipping, reduced-motion traffic, title collisions, a preview asset fault and a live bridge title overlap were corrected before qualification.",
+          "2026-12-21: Final production deployment 75b1585c-e551-4235-bfa6-1c4ddde1bf5 passed the complete uncached custom-domain gate plus the targeted 2-case/6-state live confirmation for the sole ID 050 geometry correction."
+        ],
+        "source_commit": "76178749ff5191694cfbb4617166745c47c24b5c",
+        "merged_commit": "5b2863176f30216c723cd7bae7591daecbfbac81",
+        "preview_deployment": "04c7aaf5-7443-46ea-a8f8-0b171a57c996",
+        "production_deployment": "75b1585c-e551-4235-bfa6-1c4ddde1bf5d"
       },
       "open_findings": []
     },
@@ -1162,14 +1180,23 @@
       "id": 48,
       "slug": "plant-growth",
       "title": "How a Plant Turns Sunlight into Growth",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-hiw-048-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-hiw-048-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-21: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-21: Preview deployment 04c7aaf5-7443-46ea-a8f8-0b171a57c996 passed 10 desktop/phone cases and all 44 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-21: Keyboard controls and meaningful component/media motion passed; reduced-motion scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-21: Every ID was inspected beside the What If engine-overheating reference; mobile clipping, reduced-motion traffic, title collisions, a preview asset fault and a live bridge title overlap were corrected before qualification.",
+          "2026-12-21: Final production deployment 75b1585c-e551-4235-bfa6-1c4ddde1bf5 passed the complete uncached custom-domain gate plus the targeted 2-case/6-state live confirmation for the sole ID 050 geometry correction."
+        ],
+        "source_commit": "76178749ff5191694cfbb4617166745c47c24b5c",
+        "merged_commit": "5b2863176f30216c723cd7bae7591daecbfbac81",
+        "preview_deployment": "04c7aaf5-7443-46ea-a8f8-0b171a57c996",
+        "production_deployment": "75b1585c-e551-4235-bfa6-1c4ddde1bf5d"
       },
       "open_findings": []
     },
@@ -1177,14 +1204,23 @@
       "id": 49,
       "slug": "clouds-and-rain",
       "title": "How Clouds Form and Rain Falls",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-hiw-049-desktop-state-4.png",
+          "docs/visual-review/windows-20261210/live-hiw-049-phone-state-4.png"
+        ],
+        "tests": [
+          "2026-12-21: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-21: Preview deployment 04c7aaf5-7443-46ea-a8f8-0b171a57c996 passed 10 desktop/phone cases and all 44 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-21: Keyboard controls and meaningful component/media motion passed; reduced-motion scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-21: Every ID was inspected beside the What If engine-overheating reference; mobile clipping, reduced-motion traffic, title collisions, a preview asset fault and a live bridge title overlap were corrected before qualification.",
+          "2026-12-21: Final production deployment 75b1585c-e551-4235-bfa6-1c4ddde1bf5 passed the complete uncached custom-domain gate plus the targeted 2-case/6-state live confirmation for the sole ID 050 geometry correction."
+        ],
+        "source_commit": "76178749ff5191694cfbb4617166745c47c24b5c",
+        "merged_commit": "5b2863176f30216c723cd7bae7591daecbfbac81",
+        "preview_deployment": "04c7aaf5-7443-46ea-a8f8-0b171a57c996",
+        "production_deployment": "75b1585c-e551-4235-bfa6-1c4ddde1bf5d"
       },
       "open_findings": []
     },
@@ -1192,14 +1228,23 @@
       "id": 50,
       "slug": "bridge-loads",
       "title": "How a Bridge Carries Weight",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-fix-hiw-050-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-fix-hiw-050-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-21: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-21: Preview deployment 04c7aaf5-7443-46ea-a8f8-0b171a57c996 passed 10 desktop/phone cases and all 44 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-21: Keyboard controls and meaningful component/media motion passed; reduced-motion scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-21: Every ID was inspected beside the What If engine-overheating reference; mobile clipping, reduced-motion traffic, title collisions, a preview asset fault and a live bridge title overlap were corrected before qualification.",
+          "2026-12-21: Final production deployment 75b1585c-e551-4235-bfa6-1c4ddde1bf5 passed the complete uncached custom-domain gate plus the targeted 2-case/6-state live confirmation for the sole ID 050 geometry correction."
+        ],
+        "source_commit": "589b19bd23de2658bd5df8062414c6b3b95ba161",
+        "merged_commit": "5b2863176f30216c723cd7bae7591daecbfbac81",
+        "preview_deployment": "56325af3-612c-4d97-970e-475ee5271ee8",
+        "production_deployment": "75b1585c-e551-4235-bfa6-1c4ddde1bf5d"
       },
       "open_findings": []
     },

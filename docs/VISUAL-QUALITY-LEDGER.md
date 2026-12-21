@@ -28,6 +28,28 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 043 | How a Grocery Store Gets Stocked | Passed and published | Recognizable shelf stock, order calculation, supplier truck and moving cartons change coherently for 20-, 40- and 60-unit forecasts. |
 | 044 | How a Paycheck Works | Passed and published | Gross pay, withholding, optional retirement and benefit deductions visibly reconcile to $850, $800 or $770 net pay. |
 | 045 | How a Card Payment Reaches a Business | Passed and published | Customer, merchant, acquirer, network and issuer distinguish authorization, capture, clearing and illustrative $97 settlement funding. |
+| 046 | How a Package Reaches Your Door | Passed and published | Labeled parcel, intake scanner, sorting hub, local delivery van and front door change coherently across label-created, accepted, routed and delivered states. |
+| 047 | How Traffic Signals Coordinate an Intersection | Passed and published | A recognizable four-way intersection, vehicle signal heads, pedestrian signal and moving road users show protected phases, clearance and pedestrian service. |
+| 048 | How a Plant Turns Sunlight into Growth | Passed and published | Sun, leaf, stomatal exchange, roots, water path, sugar production and tissue growth expose the distinct inputs and outputs of photosynthesis and respiration. |
+| 049 | How Clouds Form and Rain Falls | Passed and published | Surface evaporation, rising/cooling air, cloud droplets, coalescence and falling precipitation show the state-specific water-cycle mechanism at teaching scale. |
+| 050 | How a Bridge Carries Weight | Passed and published | Beam, arch and suspension structures show distinct load paths with a moving truck/load, tension/compression labeling, supports and foundations. |
+
+## Batch 046–050 publication evidence
+
+- Exact IDs passed and published: 046, 047, 048, 049 and 050.
+- Primary source commit: `76178749ff5191694cfbb4617166745c47c24b5c`; pull request [#28](https://github.com/JCUSMC8152/how-it-works/pull/28).
+- Live-review correction commit: `589b19bd23de2658bd5df8062414c6b3b95ba161`; pull request [#29](https://github.com/JCUSMC8152/how-it-works/pull/29).
+- Preview deployments: `04c7aaf5-7443-46ea-a8f8-0b171a57c996` (complete batch) and `56325af3-612c-4d97-970e-475ee5271ee8` (lesson 050 clearance correction).
+- Tests: 211/211 model tests; 200 lessons and 206 indexed pages built.
+- Render review: the complete hosted batch passed 10 desktop/phone cases and all 44 selectable states at 1400×1000 and 393×900 reduced-motion widths in Windows Edge.
+- Interaction review: keyboard controls advanced; parcels/scanners/vehicles, traffic phases and road users, plant media, cloud droplets/rain, and bridge loads/components moved meaningfully; reduced-motion scenes retained complete selected states without continuous animation.
+- Accessibility/runtime review: zero horizontal overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.
+- Visual comparison: every lesson was inspected against the What If engine-overheating reference. Inspection caught mobile delivery clipping, traffic motion surviving reduced-motion, mobile title collisions, a malformed preview asset upload and the live suspension-tower/subtitle overlap; each was corrected and the affected hosted gates rerun.
+- Live screenshots: `docs/visual-review/windows-20261210/live-hiw-046-*.png` through `live-hiw-049-*.png`, plus `live-fix-hiw-050-*.png`.
+- Reports: `edge-preview-final-046-050-review.json`, `edge-live-046-050-review.json`, `edge-preview-fix-050-review.json` and `edge-live-fix-050-review.json`.
+- Final merged commit: `5b2863176f30216c723cd7bae7591daecbfbac81`.
+- Final production deployment: `75b1585c-e551-4235-bfa6-1c4ddde1bf5d`.
+- Custom-domain result: the full 10-case/44-state gate passed, then the sole geometry correction for ID 050 passed its final 2-case/6-state preview and live gates.
 
 ## Batch 041–045 publication evidence
 
@@ -189,11 +211,11 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 043 | How a Grocery Store Gets Stocked | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 044 | How a Paycheck Works | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 045 | How a Card Payment Reaches a Business | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 046 | How a Package Reaches Your Door | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 047 | How Traffic Signals Coordinate an Intersection | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 048 | How a Plant Turns Sunlight into Growth | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 049 | How Clouds Form and Rain Falls | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 050 | How a Bridge Carries Weight | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 046 | How a Package Reaches Your Door | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
+| 047 | How Traffic Signals Coordinate an Intersection | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
+| 048 | How a Plant Turns Sunlight into Growth | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
+| 049 | How Clouds Form and Rain Falls | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
+| 050 | How a Bridge Carries Weight | Passed and published | Final live correction cleared the title region and passed desktop/phone, motion and reduced-motion checks. |
 | 051 | How a Lever Trades Force for Distance | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 052 | How a Screw Jack Lifts | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 053 | How a Ratchet Holds Its Place | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
