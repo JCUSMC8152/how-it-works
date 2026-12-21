@@ -152,3 +152,5 @@ export function logisticsNaturalScene(id,n,mobile=false){
   if(id===50)return bridgeScene(n,mobile);
   throw Error('Unsupported logistics/natural lesson');
 }
+
+// Asset revision: 2026-12-21 reviewed batch 046-050.

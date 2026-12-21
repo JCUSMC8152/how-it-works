@@ -20,6 +20,8 @@ function illustratedMotion(id,n,route,label){
   else art=flow([11,12,13,17,18,19,20].includes(id)?'#d18a42':'#378ca4',4);
   return `<g class="mechanism-motion" aria-hidden="true">${art}</g>`;
 }
+
+// Asset revision: 2026-12-21 reviewed batch 046-050.
 export function decorate(svg,id,n,stage,playing,reduced){if(id>=101)return; // Expansion snapshots use explicit state geometry, without decorative motion.
 const [d,label]=flows[id]||extendedFlows[id];
 if(id>=51){
