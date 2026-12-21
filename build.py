@@ -3,7 +3,7 @@ import json,html,shutil
 D=json.loads(Path('src/lessons.json').read_text(encoding='utf-8'));out=Path('dist');out.mkdir(exist_ok=True)
 for p in Path('public').iterdir():
  if p.is_file():shutil.copy(p,out/p.name)
-for f in ['app.js','models.js','diagrams.js','human-diagrams.js','human-systems-2.js','civic-business-diagrams.js','motion.js','style.css','extended-data.js','extended-diagrams.js','expansion-data.js','expansion-diagrams.js','new-data.js','new-diagrams.js']:shutil.copy(Path('src')/f,out/f)
+for f in ['app.js','models.js','diagrams.js','human-diagrams.js','human-systems-2.js','civic-business-diagrams.js','logistics-natural-diagrams.js','motion.js','style.css','extended-data.js','extended-diagrams.js','expansion-data.js','expansion-diagrams.js','new-data.js','new-diagrams.js']:shutil.copy(Path('src')/f,out/f)
 origin='https://howitworks.crawfordgroupholdings.com'
 def esc(v):return html.escape(str(v),quote=True)
 def page(route,title,desc,body,script=False):
