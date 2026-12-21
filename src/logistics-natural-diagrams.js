@@ -135,7 +135,7 @@ function bridgeScene(n,m){
     s+=flow(`M${W/2} ${deckY-60}V${deckY-5}Q${W/2-100} ${m?330:235} ${left+10} ${m?410:280}`,true,C.red,6,2)+flow(`M${W/2} ${deckY-60}V${deckY-5}Q${W/2+100} ${m?330:235} ${right-10} ${m?410:280}`,true,C.red,6,2);
     s+=`<path d="M${left+12} ${m?417:287}h-38m38 0l-28-22m${right-12} 22h38m-38 0l28-22" stroke="${C.gold}" stroke-width="5"/>`+txt(W/2,m?462:318,'OUTWARD THRUST → ABUTMENTS',13,C.gold,900,'middle');
   }else{
-    const top=m?106:44, towerL=m?95:145,towerR=m?305:455;
+    const top=m?106:82, towerL=m?95:145,towerR=m?305:455;
     s+=`<path d="M${towerL} ${m?410:290}V${top}M${towerR} ${m?410:290}V${top}" stroke="${C.red}" stroke-width="18"/><path d="M${left-25} ${m?350:250}Q${towerL} ${top} ${W/2} ${deckY-32}Q${towerR} ${top} ${right+25} ${m?350:250}" fill="none" stroke="${C.cyan}" stroke-width="8"/>`;
     const hs=m?[130,165,200,235,270]:[185,230,275,325,370,415]; hs.forEach(x=>{const y=top+Math.pow((x-(x<W/2?towerL:towerR))/(W/2-towerL),2)*(deckY-top-32);s+=`<path d="M${x} ${y}V${deckY}" stroke="${C.cyan}" stroke-width="4"/>`;});
     s+=txt(W/2,m?330:235,'CABLES + HANGERS: TENSION',13,C.cyan,900,'middle')+txt(W/2,m?463:321,'TOWERS: COMPRESSION · CABLES END AT ANCHORAGES',m?12:13,C.red,900,'middle');
