@@ -1,0 +1,934 @@
+{
+  "created": "2026-12-22T15:11:29.805Z",
+  "source": "b0b700f0bf3d56dd097f437b61ce6e1882105de7",
+  "base": "https://d2b13896.cgh-how-it-works.pages.dev",
+  "comparison": "What If engine-overheating",
+  "ids": [
+    51,
+    52,
+    53,
+    54,
+    55
+  ],
+  "results": [
+    {
+      "id": 51,
+      "slug": "lever-force-distance",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Lever Trades Force for Distance | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How a Lever Trades Force for Distance — 1 / 1",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "1 / 1",
+          "result": "Effort arm 0.2 m: 120 N balances 120 N at 0.2 m; both moments are 24 N m. Effort point travels 1 times as far for the same small rotation.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "LEVER: FORCE × DISTANCE | 1:1 ARM RATIO | A 1× effort arm balances the same 120 N load with 120 N | EFFORT 120 N | LOAD 120 N | EFFORT ARM 0.2 m | LOAD ARM 0.2 m | Balanced moments: 120 × 0.2 = 120 × 0.2 = 24 N·m | Ideal static balance; real pivots add friction and structure has weight",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-051-desktop-state-0.png",
+            "sha256": "84a072a31b855f12b7b0a4c85d1326fa9b511b7d3b216009f3c6f5f465c26938",
+            "bytes": 74911
+          }
+        },
+        {
+          "option": "2 / 1",
+          "result": "Effort arm 0.4 m: 60 N balances 120 N at 0.2 m; both moments are 24 N m. Effort point travels 2 times as far for the same small rotation.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "LEVER: FORCE × DISTANCE | 2:1 ARM RATIO | A 2× effort arm balances the same 120 N load with 60 N | EFFORT 60 N | LOAD 120 N | EFFORT ARM 0.4 m | LOAD ARM 0.2 m | Balanced moments: 60 × 0.4 = 120 × 0.2 = 24 N·m | Ideal static balance; real pivots add friction and structure has weight",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-051-desktop-state-1.png",
+            "sha256": "9f52c468ff5140ef3c3ff0577d492555e18efc65bb4d65da9157e62e807f7f25",
+            "bytes": 76223
+          }
+        },
+        {
+          "option": "3 / 1",
+          "result": "Effort arm 0.6 m: 40 N balances 120 N at 0.2 m; both moments are 24 N m. Effort point travels 3 times as far for the same small rotation.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "LEVER: FORCE × DISTANCE | 3:1 ARM RATIO | A 3× effort arm balances the same 120 N load with 40 N | EFFORT 40 N | LOAD 120 N | EFFORT ARM 0.6 m | LOAD ARM 0.2 m | Balanced moments: 40 × 0.6 = 120 × 0.2 = 24 N·m | Ideal static balance; real pivots add friction and structure has weight",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-051-desktop-state-2.png",
+            "sha256": "0c0bfdf641e63d2194c5f4464eae9e562b4312774ea3149b3044b7113b4a24b6",
+            "bytes": 76334
+          }
+        },
+        {
+          "option": "4 / 1",
+          "result": "Effort arm 0.8 m: 30 N balances 120 N at 0.2 m; both moments are 24 N m. Effort point travels 4 times as far for the same small rotation.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "LEVER: FORCE × DISTANCE | 4:1 ARM RATIO | A 4× effort arm balances the same 120 N load with 30 N | EFFORT 30 N | LOAD 120 N | EFFORT ARM 0.8 m | LOAD ARM 0.2 m | Balanced moments: 30 × 0.8 = 120 × 0.2 = 24 N·m | Ideal static balance; real pivots add friction and structure has weight",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-051-desktop-state-3.png",
+            "sha256": "ec957186f5d160b3d66e81228c2a9eda17009ceeef8e45eba9d93a506681077c",
+            "bytes": 76825
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Pivot",
+        "after": "2 / 4 · Moment",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.8998719453811646,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 51,
+      "slug": "lever-force-distance",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Lever Trades Force for Distance | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How a Lever Trades Force for Distance — 1 / 1",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "1 / 1",
+          "result": "Effort arm 0.2 m: 120 N balances 120 N at 0.2 m; both moments are 24 N m. Effort point travels 1 times as far for the same small rotation.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "LEVER: FORCE × DISTANCE | 1:1 ARM RATIO | Longer effort arm needs less force: 120 N | EFFORT 120 N | LOAD 120 N | Effort arm: 0.2 m | Load arm: 0.2 m | 120 N × 0.2 m = 24 N·m | Ideal static balance; real pivots add friction and structure has weight",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-051-phone-state-0.png",
+            "sha256": "8b58e61e07c940eb67094fe65e4f4343128a474d1d8c0e1380bdf4ce0c96da35",
+            "bytes": 42001
+          }
+        },
+        {
+          "option": "2 / 1",
+          "result": "Effort arm 0.4 m: 60 N balances 120 N at 0.2 m; both moments are 24 N m. Effort point travels 2 times as far for the same small rotation.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "LEVER: FORCE × DISTANCE | 2:1 ARM RATIO | Longer effort arm needs less force: 60 N | EFFORT 60 N | LOAD 120 N | Effort arm: 0.4 m | Load arm: 0.2 m | 60 N × 0.4 m = 24 N·m | Ideal static balance; real pivots add friction and structure has weight",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-051-phone-state-1.png",
+            "sha256": "aee75804b9294f9c7ffc7cfad336deeef1cab5f83d86df541d5f39476b84de32",
+            "bytes": 42448
+          }
+        },
+        {
+          "option": "3 / 1",
+          "result": "Effort arm 0.6 m: 40 N balances 120 N at 0.2 m; both moments are 24 N m. Effort point travels 3 times as far for the same small rotation.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "LEVER: FORCE × DISTANCE | 3:1 ARM RATIO | Longer effort arm needs less force: 40 N | EFFORT 40 N | LOAD 120 N | Effort arm: 0.6 m | Load arm: 0.2 m | 40 N × 0.6 m = 24 N·m | Ideal static balance; real pivots add friction and structure has weight",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-051-phone-state-2.png",
+            "sha256": "7d8100b261737c5c363adb16f089e6f279ca90116ab7a04aded507e884382d67",
+            "bytes": 42477
+          }
+        },
+        {
+          "option": "4 / 1",
+          "result": "Effort arm 0.8 m: 30 N balances 120 N at 0.2 m; both moments are 24 N m. Effort point travels 4 times as far for the same small rotation.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "LEVER: FORCE × DISTANCE | 4:1 ARM RATIO | Longer effort arm needs less force: 30 N | EFFORT 30 N | LOAD 120 N | Effort arm: 0.8 m | Load arm: 0.2 m | 30 N × 0.8 m = 24 N·m | Ideal static balance; real pivots add friction and structure has weight",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-051-phone-state-3.png",
+            "sha256": "5ac4253f73fb4239b260123c19d5a4bffea418e6be237d96524251dc5db95dfa",
+            "bytes": 42381
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Pivot",
+        "after": "2 / 4 · Moment",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 52,
+      "slug": "screw-jack",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Screw Jack Lifts | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How a Screw Jack Lifts — 2 mm",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "2 mm",
+          "result": "Lead 2 mm: a 100 mm lift takes 50 turns. For 1000 N load, ideal torque = F × lead / (2π) = 0.32 N m.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "SCREW JACK | 2 mm / TURN | Thread lead sets travel per turn: 50 turns produce 100 mm ideal lift | 1000 N LOAD | ROTATION → TRAVEL | 2 mm each turn | IDEAL LIFT | 50 turns / 100 mm | Pitch is exaggerated; friction and capacity are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-052-desktop-state-0.png",
+            "sha256": "d0603fb0faf4547a701d332e3e55c939a4b444c242fe23cc1f3543b7c43ccd7e",
+            "bytes": 80497
+          }
+        },
+        {
+          "option": "4 mm",
+          "result": "Lead 4 mm: a 100 mm lift takes 25 turns. For 1000 N load, ideal torque = F × lead / (2π) = 0.64 N m.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "SCREW JACK | 4 mm / TURN | Thread lead sets travel per turn: 25 turns produce 100 mm ideal lift | 1000 N LOAD | ROTATION → TRAVEL | 4 mm each turn | IDEAL LIFT | 25 turns / 100 mm | Pitch is exaggerated; friction and capacity are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-052-desktop-state-1.png",
+            "sha256": "68071459c2a25ea3818ac0ebd375100456082aeec53f8adf518f431b4b7153c1",
+            "bytes": 77565
+          }
+        },
+        {
+          "option": "8 mm",
+          "result": "Lead 8 mm: a 100 mm lift takes 12.5 turns. For 1000 N load, ideal torque = F × lead / (2π) = 1.27 N m.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "SCREW JACK | 8 mm / TURN | Thread lead sets travel per turn: 12.5 turns produce 100 mm ideal lift | 1000 N LOAD | ROTATION → TRAVEL | 8 mm each turn | IDEAL LIFT | 12.5 turns / 100 mm | Pitch is exaggerated; friction and capacity are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-052-desktop-state-2.png",
+            "sha256": "76f57ec5585cceeb4faa2fbaa84f6c2a4bd5bf19a5b6ada226cd3210479165bb",
+            "bytes": 76990
+          }
+        },
+        {
+          "option": "10 mm",
+          "result": "Lead 10 mm: a 100 mm lift takes 10 turns. For 1000 N load, ideal torque = F × lead / (2π) = 1.59 N m.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "SCREW JACK | 10 mm / TURN | Thread lead sets travel per turn: 10 turns produce 100 mm ideal lift | 1000 N LOAD | ROTATION → TRAVEL | 10 mm each turn | IDEAL LIFT | 10 turns / 100 mm | Pitch is exaggerated; friction and capacity are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-052-desktop-state-3.png",
+            "sha256": "2a2cd0843df498538d6c21b9ae25d4bc64e9ff4b376050a6362be9b2ab084093",
+            "bytes": 73354
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Thread",
+        "after": "2 / 4 · Turn",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166040420532227,
+        "paused": false,
+        "animationCount": 2,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 52,
+      "slug": "screw-jack",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Screw Jack Lifts | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How a Screw Jack Lifts — 2 mm",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "2 mm",
+          "result": "Lead 2 mm: a 100 mm lift takes 50 turns. For 1000 N load, ideal torque = F × lead / (2π) = 0.32 N m.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SCREW JACK | 2 mm / TURN | 50 handle turns raise the saddle 100 mm | 1000 N LOAD | 100 mm ÷ 2 mm/turn = 50 turns | Pitch is exaggerated; friction and capacity are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-052-phone-state-0.png",
+            "sha256": "94e82db2b5da1ba6d54f6b75d6e25a534a748e34d19edcf34e231b3f30f39a81",
+            "bytes": 45325
+          }
+        },
+        {
+          "option": "4 mm",
+          "result": "Lead 4 mm: a 100 mm lift takes 25 turns. For 1000 N load, ideal torque = F × lead / (2π) = 0.64 N m.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SCREW JACK | 4 mm / TURN | 25 handle turns raise the saddle 100 mm | 1000 N LOAD | 100 mm ÷ 4 mm/turn = 25 turns | Pitch is exaggerated; friction and capacity are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-052-phone-state-1.png",
+            "sha256": "de0ac6703a5874b0079e90b1046944fb55cd3ae45352d009ec9098af5d21c7cf",
+            "bytes": 45371
+          }
+        },
+        {
+          "option": "8 mm",
+          "result": "Lead 8 mm: a 100 mm lift takes 12.5 turns. For 1000 N load, ideal torque = F × lead / (2π) = 1.27 N m.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SCREW JACK | 8 mm / TURN | 12.5 handle turns raise the saddle 100 mm | 1000 N LOAD | 100 mm ÷ 8 mm/turn = 12.5 turns | Pitch is exaggerated; friction and capacity are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-052-phone-state-2.png",
+            "sha256": "28ae791cb4998a42073c66076b643bb4654aa488bcb14f920188c86f0fb24afb",
+            "bytes": 43988
+          }
+        },
+        {
+          "option": "10 mm",
+          "result": "Lead 10 mm: a 100 mm lift takes 10 turns. For 1000 N load, ideal torque = F × lead / (2π) = 1.59 N m.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SCREW JACK | 10 mm / TURN | 10 handle turns raise the saddle 100 mm | 1000 N LOAD | 100 mm ÷ 10 mm/turn = 10 turns | Pitch is exaggerated; friction and capacity are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-052-phone-state-3.png",
+            "sha256": "ff4feb42dc185ae6cf601a880b8f513be51da7234a64f3d90d599121839d3ec5",
+            "bytes": 43634
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Thread",
+        "after": "2 / 4 · Turn",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 53,
+      "slug": "ratchet-pawl",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Ratchet Holds Its Place | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How a Ratchet Holds Its Place — Pawl re-engaged",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Forward drive",
+          "result": "Forward rotation lifts the pawl over a sloping tooth face.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "RATCHET + PAWL | FORWARD DRIVE | Drive turns the toothed wheel while the pawl rides over each tooth | PAWL | FORWARD TOOTH PASSES → PAWL DROPS INTO NEXT GAP | Teaching geometry; tooth strength, impact and wear are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-053-desktop-state-0.png",
+            "sha256": "5b0fbd6fcf559b86d2895d46757e7e03cb1e3b55c13c6f77b80664a3a37aee9b",
+            "bytes": 76037
+          }
+        },
+        {
+          "option": "Reverse attempt",
+          "result": "Reverse rotation presses a steep tooth face against the engaged pawl: blocked.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "RATCHET + PAWL | REVERSE BLOCKED | Reverse torque seats the pawl face against a tooth and stops the wheel | PAWL | REVERSE ATTEMPT → PAWL/TOOTH CONTACT → STOP | Teaching geometry; tooth strength, impact and wear are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-053-desktop-state-1.png",
+            "sha256": "01ea83d91e5c06277ed83cb33af573150e4738114f7f9fd2230a23ebb902f8ad",
+            "bytes": 77608
+          }
+        },
+        {
+          "option": "Pawl released",
+          "result": "Pawl lifted clear: both directions are available in this schematic.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "RATCHET + PAWL | PAWL RELEASED | The pawl is intentionally lifted clear, so the wheel is no longer held | PAWL | PAWL CLEAR → WHEEL FREE IN EITHER DIRECTION | Teaching geometry; tooth strength, impact and wear are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-053-desktop-state-2.png",
+            "sha256": "7e10d7fa1c761d91a6b52f758a16273a8dc11a1da42d35cd9704e2ef041b299a",
+            "bytes": 74269
+          }
+        },
+        {
+          "option": "Pawl re-engaged",
+          "result": "Pawl seated in the next gap: reverse rotation is blocked again.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "RATCHET + PAWL | RE-ENGAGED | The pawl returns to a gap and can hold the next reverse attempt | PAWL | FORWARD TOOTH PASSES → PAWL DROPS INTO NEXT GAP | Teaching geometry; tooth strength, impact and wear are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-053-desktop-state-3.png",
+            "sha256": "5336f24a885eda88ce5ca9b9f1a461e9352c79df3c9dd1d891548d97b051d5f6",
+            "bytes": 76060
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Teeth",
+        "after": "2 / 4 · Forward",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9000040292739868,
+        "paused": false,
+        "animationCount": 2,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 53,
+      "slug": "ratchet-pawl",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Ratchet Holds Its Place | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How a Ratchet Holds Its Place — Pawl re-engaged",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Forward drive",
+          "result": "Forward rotation lifts the pawl over a sloping tooth face.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "RATCHET + PAWL | FORWARD DRIVE | Wheel advances; pawl rides over teeth | PAWL | TOOTH-BY-TOOTH INDEXING | State shows the actual pawl position | Teaching geometry; tooth strength, impact and wear are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-053-phone-state-0.png",
+            "sha256": "c38f94121208de352c9dc17298bc89b94c61d2d60474ddc3ecd7177c4c578eb5",
+            "bytes": 46440
+          }
+        },
+        {
+          "option": "Reverse attempt",
+          "result": "Reverse rotation presses a steep tooth face against the engaged pawl: blocked.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "RATCHET + PAWL | REVERSE BLOCKED | Pawl seats against a tooth and blocks reverse | PAWL | CONTACT FACE CARRIES REVERSE LOAD | Wheel only rocks into the stop | Teaching geometry; tooth strength, impact and wear are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-053-phone-state-1.png",
+            "sha256": "07fb436de6ef52576948c0adde6ceba2a303e34cc00db35fd7ccb5c7666f4651",
+            "bytes": 46995
+          }
+        },
+        {
+          "option": "Pawl released",
+          "result": "Pawl lifted clear: both directions are available in this schematic.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "RATCHET + PAWL | PAWL RELEASED | Pawl lifted clear; wheel can move either way | PAWL | NO CONTACT: HOLDING FUNCTION DISABLED | State shows the actual pawl position | Teaching geometry; tooth strength, impact and wear are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-053-phone-state-2.png",
+            "sha256": "7509045ae65b7d0caafa9f931f3b42a8370caa7b735d13c38a781a9cefdba3c3",
+            "bytes": 45536
+          }
+        },
+        {
+          "option": "Pawl re-engaged",
+          "result": "Pawl seated in the next gap: reverse rotation is blocked again.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "RATCHET + PAWL | RE-ENGAGED | Pawl returns to a tooth before holding | PAWL | TOOTH-BY-TOOTH INDEXING | State shows the actual pawl position | Teaching geometry; tooth strength, impact and wear are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-053-phone-state-3.png",
+            "sha256": "8d49515ecaaaf462f94c4114e6ac240e98ac67fa8762dc475fdafe180899bc71",
+            "bytes": 45637
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Teeth",
+        "after": "2 / 4 · Forward",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 54,
+      "slug": "ball-bearing",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Ball Bearings Support a Shaft | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How Ball Bearings Support a Shaft — Stationary",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Stationary",
+          "result": "Inner race, outer race and balls are stationary.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BALL BEARING CUTAWAY | STATIONARY | Balls separate the shaft race from the fixed outer housing | BALLS ROLL BETWEEN INNER AND OUTER RACEWAYS | Contact deformation is exaggerated; life and capacity are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-054-desktop-state-0.png",
+            "sha256": "11ed950c9fb58a33dff1819ee47e3c60c7ebaea3c2bbfd8d8aa450d2c66f2d82",
+            "bytes": 92753
+          }
+        },
+        {
+          "option": "Inner race turns",
+          "result": "Inner race turns; balls spin and circulate between the races.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 9,
+          "text": "BALL BEARING CUTAWAY | INNER RACE TURNS | The turning inner race makes each ball roll and circulate around the raceway | BALLS ROLL BETWEEN INNER AND OUTER RACEWAYS | Contact deformation is exaggerated; life and capacity are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-054-desktop-state-1.png",
+            "sha256": "6fe3cc443a2d38f5480e5356b34e85c6ccb5bc86bdefae3b59f41251159c19d2",
+            "bytes": 94334
+          }
+        },
+        {
+          "option": "Radial load",
+          "result": "A downward shaft load passes through lower ball contacts into the outer race and housing.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BALL BEARING CUTAWAY | RADIAL LOAD | A radial force crosses the loaded balls into the stationary housing | RADIAL LOAD | LOAD PATH: SHAFT → INNER RACE → BALLS → OUTER RACE / HOUSING | Contact deformation is exaggerated; life and capacity are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-054-desktop-state-2.png",
+            "sha256": "6f0b2584b2defa59fbbbbeb240c4f7da80cf123be22d5cdd78d02f0bdd97b9b2",
+            "bytes": 97749
+          }
+        },
+        {
+          "option": "Poor lubrication",
+          "result": "Inadequate lubrication can increase friction and wear; no lifetime is predicted.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "BALL BEARING CUTAWAY | POOR LUBRICATION | Insufficient lubricant increases sliding friction and local heating | POOR LUBRICATION → MORE SLIDING FRICTION + HEAT | Contact deformation is exaggerated; life and capacity are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-054-desktop-state-3.png",
+            "sha256": "ab553d848a3366331513af33082251a80278a1da3d705b4869a5b2f074f4df6b",
+            "bytes": 95944
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Races",
+        "after": "2 / 4 · Rolling elements",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166699647903442,
+        "paused": false,
+        "animationCount": 9,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 54,
+      "slug": "ball-bearing",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Ball Bearings Support a Shaft | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How Ball Bearings Support a Shaft — Stationary",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Stationary",
+          "result": "Inner race, outer race and balls are stationary.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BALL BEARING CUTAWAY | STATIONARY | Balls separate stationary races | ROLLING CONTACT SEPARATES THE RACES | Real contact patches are small and elastic | Contact deformation is exaggerated; life and capacity are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-054-phone-state-0.png",
+            "sha256": "e313678b50f6a48584367343a0004a0c9a24b40bace2110669f78561da533958",
+            "bytes": 58223
+          }
+        },
+        {
+          "option": "Inner race turns",
+          "result": "Inner race turns; balls spin and circulate between the races.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BALL BEARING CUTAWAY | INNER RACE TURNS | Inner race drives rolling elements | ROLLING CONTACT SEPARATES THE RACES | Real contact patches are small and elastic | Contact deformation is exaggerated; life and capacity are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-054-phone-state-1.png",
+            "sha256": "6bcdb6470627f5c6670f461ffbd956d0cfe542b887888fa02e6c2250eedf2fa5",
+            "bytes": 58992
+          }
+        },
+        {
+          "option": "Radial load",
+          "result": "A downward shaft load passes through lower ball contacts into the outer race and housing.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BALL BEARING CUTAWAY | RADIAL LOAD | Load passes through a compressed contact zone | RADIAL LOAD | SHAFT → INNER RACE → BALLS → OUTER RACE | Real contact patches are small and elastic | Contact deformation is exaggerated; life and capacity are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-054-phone-state-2.png",
+            "sha256": "5b10508dd725a9841ca976b7c2b5079920a8b0cccb07b0929ba7b6934a67bc98",
+            "bytes": 61934
+          }
+        },
+        {
+          "option": "Poor lubrication",
+          "result": "Inadequate lubrication can increase friction and wear; no lifetime is predicted.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BALL BEARING CUTAWAY | POOR LUBRICATION | Thin lubricant film raises friction and heat | THIN FILM → MORE SLIDING + HEAT | Real contact patches are small and elastic | Contact deformation is exaggerated; life and capacity are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-054-phone-state-3.png",
+            "sha256": "b19d579e80c1bdf9360ed8f7c7d9a574beb12e38f222f69cc6e4ebb68a9f07ab",
+            "bytes": 60751
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Races",
+        "after": "2 / 4 · Rolling elements",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 55,
+      "slug": "open-differential",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How an Open Differential Turns Corners | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How an Open Differential Turns Corners — 100 / 100 rpm",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "100 / 100 rpm",
+          "result": "100 + 100 = 200 rpm: carrier speed is 100 rpm; no wheel-speed difference.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "OPEN DIFFERENTIAL | 100 / 100 rpm | Carrier speed is the average axle speed: (100 + 100) ÷ 2 = 100 rpm | LEFT 100 | RIGHT 100 | DRIVE PINION | RING GEAR / CARRIER | LEFT 100 + RIGHT 100 = 200 rpm total | Spider gears do not spin relative to the carrier | Ideal speed relation only; available traction and torque are separate",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-055-desktop-state-0.png",
+            "sha256": "b5f5db285a360275ebae9c1200fbd30a520e9c2e89c03a455fed2345164b78a5",
+            "bytes": 106380
+          }
+        },
+        {
+          "option": "80 / 120 rpm",
+          "result": "80 + 120 = 200 rpm: carrier remains 100 rpm while outer wheel runs faster.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "OPEN DIFFERENTIAL | 80 / 120 rpm | Carrier speed is the average axle speed: (80 + 120) ÷ 2 = 100 rpm | LEFT 80 | RIGHT 120 | DRIVE PINION | RING GEAR / CARRIER | LEFT 80 + RIGHT 120 = 200 rpm total | Spider gears rotate relative to the carrier as axle speeds differ | Ideal speed relation only; available traction and torque are separate",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-055-desktop-state-1.png",
+            "sha256": "d5ac7c11840c136cf44250bccedb89ac89796161326fc49a072e2eed860c0f22",
+            "bytes": 108926
+          }
+        },
+        {
+          "option": "60 / 140 rpm",
+          "result": "60 + 140 = 200 rpm: a larger speed difference still averages 100 rpm.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "OPEN DIFFERENTIAL | 60 / 140 rpm | Carrier speed is the average axle speed: (60 + 140) ÷ 2 = 100 rpm | LEFT 60 | RIGHT 140 | DRIVE PINION | RING GEAR / CARRIER | LEFT 60 + RIGHT 140 = 200 rpm total | Spider gears rotate relative to the carrier as axle speeds differ | Ideal speed relation only; available traction and torque are separate",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-055-desktop-state-2.png",
+            "sha256": "bc68a7405c2af442da91972b246df812afa4020595f7684086cb6c9d93d9cc13",
+            "bytes": 108533
+          }
+        },
+        {
+          "option": "0 / 200 rpm",
+          "result": "0 + 200 = 200 rpm: one stopped wheel and one fast wheel can satisfy the gearing; usable traction is not guaranteed.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "OPEN DIFFERENTIAL | 0 / 200 rpm | Carrier speed is the average axle speed: (0 + 200) ÷ 2 = 100 rpm | LEFT 0 | RIGHT 200 | DRIVE PINION | RING GEAR / CARRIER | LEFT 0 + RIGHT 200 = 200 rpm total | Spider gears rotate relative to the carrier as axle speeds differ | Ideal speed relation only; available traction and torque are separate",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-055-desktop-state-3.png",
+            "sha256": "dd4a008af513a19c588fe569812d4854cdb37281ab951419f8503d55e72052d1",
+            "bytes": 110576
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Carrier",
+        "after": "2 / 4 · Straight",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.8999040126800537,
+        "paused": false,
+        "animationCount": 3,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 55,
+      "slug": "open-differential",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How an Open Differential Turns Corners | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How an Open Differential Turns Corners — 100 / 100 rpm",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "100 / 100 rpm",
+          "result": "100 + 100 = 200 rpm: carrier speed is 100 rpm; no wheel-speed difference.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "OPEN DIFFERENTIAL | 100 / 100 rpm | Left + right average remains the 100 rpm carrier speed | LEFT 100 | RIGHT 100 | (100 + 100) ÷ 2 = 100 rpm | Spider gears allow unequal axle speeds | Ideal speed relation only; available traction and torque are separate",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-055-phone-state-0.png",
+            "sha256": "1616efd320b433db441124ff5ac21e49daa9c8e07a593232cbbb26b28d8cb3c0",
+            "bytes": 61181
+          }
+        },
+        {
+          "option": "80 / 120 rpm",
+          "result": "80 + 120 = 200 rpm: carrier remains 100 rpm while outer wheel runs faster.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "OPEN DIFFERENTIAL | 80 / 120 rpm | Left + right average remains the 100 rpm carrier speed | LEFT 80 | RIGHT 120 | (80 + 120) ÷ 2 = 100 rpm | Spider gears allow unequal axle speeds | Ideal speed relation only; available traction and torque are separate",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-055-phone-state-1.png",
+            "sha256": "c248848ec3da5f538eeb8a1e7c697c78fd193fe5dfad8946cb4791e3b9bb2508",
+            "bytes": 61512
+          }
+        },
+        {
+          "option": "60 / 140 rpm",
+          "result": "60 + 140 = 200 rpm: a larger speed difference still averages 100 rpm.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "OPEN DIFFERENTIAL | 60 / 140 rpm | Left + right average remains the 100 rpm carrier speed | LEFT 60 | RIGHT 140 | (60 + 140) ÷ 2 = 100 rpm | Spider gears allow unequal axle speeds | Ideal speed relation only; available traction and torque are separate",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-055-phone-state-2.png",
+            "sha256": "b2309c4fef3c16f4f0fc0cc0650eda931683bcb36ca11118ce0f28d54c9255c1",
+            "bytes": 61451
+          }
+        },
+        {
+          "option": "0 / 200 rpm",
+          "result": "0 + 200 = 200 rpm: one stopped wheel and one fast wheel can satisfy the gearing; usable traction is not guaranteed.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "OPEN DIFFERENTIAL | 0 / 200 rpm | Left + right average remains the 100 rpm carrier speed | LEFT 0 | RIGHT 200 | (0 + 200) ÷ 2 = 100 rpm | One wheel stopped; the other doubles in this ideal speed example | Ideal speed relation only; available traction and torque are separate",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/preview-051-055-hiw-055-phone-state-3.png",
+            "sha256": "41579ee4a870583fd37054e9fa4f4d75cf653d0e707d866ada6aec7a085e6795",
+            "bytes": 64297
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Carrier",
+        "after": "2 / 4 · Straight",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "mode": "desktop",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 1400,
+        "scrollWidth": 1400,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/preview-051-055-whatif-engine-reference-desktop.png",
+        "sha256": "cbb81b67819ab1a3a8f8a989ccdada320230239eac2a144dd9d4d14078b93818",
+        "bytes": 187143
+      },
+      "exceptions": []
+    },
+    {
+      "mode": "phone",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/preview-051-055-whatif-engine-reference-phone.png",
+        "sha256": "1939bb7cbe62a7a4c281384a00d0948af7bd7d4704fd8d055becd84701ebe9ba",
+        "bytes": 98167
+      },
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T16:01:12Z",
+  "updated": "2026-12-22T15:20:00Z",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -1252,14 +1252,23 @@
       "id": 51,
       "slug": "lever-force-distance",
       "title": "How a Lever Trades Force for Distance",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-051-055-hiw-051-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-051-055-hiw-051-phone-state-3.png"
+        ],
+        "tests": [
+          "2026-12-22: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-22: Preview deployment d2b13896-538b-4f3c-ac5f-e29b6b8d1e26 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-22: Keyboard controls and meaningful component/part motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-22: Actual local, hosted preview and live renders were compared with the What If engine-overheating reference; subtitle/label collisions, missing crank geometry, lever scale accuracy and obscured wheel labels were corrected before qualification.",
+          "2026-12-22: Production deployment 3fb6d5a5-4678-436b-b16e-080d267e9dd4 passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "b0b700f0bf3d56dd097f437b61ce6e1882105de7",
+        "merged_commit": "1236e06c83bcc9db2bcedb92a311cb81732fee15",
+        "preview_deployment": "d2b13896-538b-4f3c-ac5f-e29b6b8d1e26",
+        "production_deployment": "3fb6d5a5-4678-436b-b16e-080d267e9dd4"
       },
       "open_findings": []
     },
@@ -1267,14 +1276,23 @@
       "id": 52,
       "slug": "screw-jack",
       "title": "How a Screw Jack Lifts",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-051-055-hiw-052-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-051-055-hiw-052-phone-state-3.png"
+        ],
+        "tests": [
+          "2026-12-22: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-22: Preview deployment d2b13896-538b-4f3c-ac5f-e29b6b8d1e26 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-22: Keyboard controls and meaningful component/part motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-22: Actual local, hosted preview and live renders were compared with the What If engine-overheating reference; subtitle/label collisions, missing crank geometry, lever scale accuracy and obscured wheel labels were corrected before qualification.",
+          "2026-12-22: Production deployment 3fb6d5a5-4678-436b-b16e-080d267e9dd4 passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "b0b700f0bf3d56dd097f437b61ce6e1882105de7",
+        "merged_commit": "1236e06c83bcc9db2bcedb92a311cb81732fee15",
+        "preview_deployment": "d2b13896-538b-4f3c-ac5f-e29b6b8d1e26",
+        "production_deployment": "3fb6d5a5-4678-436b-b16e-080d267e9dd4"
       },
       "open_findings": []
     },
@@ -1282,14 +1300,23 @@
       "id": 53,
       "slug": "ratchet-pawl",
       "title": "How a Ratchet Holds Its Place",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-051-055-hiw-053-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/live-051-055-hiw-053-phone-state-1.png"
+        ],
+        "tests": [
+          "2026-12-22: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-22: Preview deployment d2b13896-538b-4f3c-ac5f-e29b6b8d1e26 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-22: Keyboard controls and meaningful component/part motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-22: Actual local, hosted preview and live renders were compared with the What If engine-overheating reference; subtitle/label collisions, missing crank geometry, lever scale accuracy and obscured wheel labels were corrected before qualification.",
+          "2026-12-22: Production deployment 3fb6d5a5-4678-436b-b16e-080d267e9dd4 passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "b0b700f0bf3d56dd097f437b61ce6e1882105de7",
+        "merged_commit": "1236e06c83bcc9db2bcedb92a311cb81732fee15",
+        "preview_deployment": "d2b13896-538b-4f3c-ac5f-e29b6b8d1e26",
+        "production_deployment": "3fb6d5a5-4678-436b-b16e-080d267e9dd4"
       },
       "open_findings": []
     },
@@ -1297,14 +1324,23 @@
       "id": 54,
       "slug": "ball-bearing",
       "title": "How Ball Bearings Support a Shaft",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-051-055-hiw-054-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-051-055-hiw-054-phone-state-3.png"
+        ],
+        "tests": [
+          "2026-12-22: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-22: Preview deployment d2b13896-538b-4f3c-ac5f-e29b6b8d1e26 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-22: Keyboard controls and meaningful component/part motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-22: Actual local, hosted preview and live renders were compared with the What If engine-overheating reference; subtitle/label collisions, missing crank geometry, lever scale accuracy and obscured wheel labels were corrected before qualification.",
+          "2026-12-22: Production deployment 3fb6d5a5-4678-436b-b16e-080d267e9dd4 passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "b0b700f0bf3d56dd097f437b61ce6e1882105de7",
+        "merged_commit": "1236e06c83bcc9db2bcedb92a311cb81732fee15",
+        "preview_deployment": "d2b13896-538b-4f3c-ac5f-e29b6b8d1e26",
+        "production_deployment": "3fb6d5a5-4678-436b-b16e-080d267e9dd4"
       },
       "open_findings": []
     },
@@ -1312,14 +1348,23 @@
       "id": 55,
       "slug": "open-differential",
       "title": "How an Open Differential Turns Corners",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-051-055-hiw-055-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-051-055-hiw-055-phone-state-3.png"
+        ],
+        "tests": [
+          "2026-12-22: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-22: Preview deployment d2b13896-538b-4f3c-ac5f-e29b6b8d1e26 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-22: Keyboard controls and meaningful component/part motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-22: Actual local, hosted preview and live renders were compared with the What If engine-overheating reference; subtitle/label collisions, missing crank geometry, lever scale accuracy and obscured wheel labels were corrected before qualification.",
+          "2026-12-22: Production deployment 3fb6d5a5-4678-436b-b16e-080d267e9dd4 passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "b0b700f0bf3d56dd097f437b61ce6e1882105de7",
+        "merged_commit": "1236e06c83bcc9db2bcedb92a311cb81732fee15",
+        "preview_deployment": "d2b13896-538b-4f3c-ac5f-e29b6b8d1e26",
+        "production_deployment": "3fb6d5a5-4678-436b-b16e-080d267e9dd4"
       },
       "open_findings": []
     },

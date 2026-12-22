@@ -33,6 +33,27 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 048 | How a Plant Turns Sunlight into Growth | Passed and published | Sun, leaf, stomatal exchange, roots, water path, sugar production and tissue growth expose the distinct inputs and outputs of photosynthesis and respiration. |
 | 049 | How Clouds Form and Rain Falls | Passed and published | Surface evaporation, rising/cooling air, cloud droplets, coalescence and falling precipitation show the state-specific water-cycle mechanism at teaching scale. |
 | 050 | How a Bridge Carries Weight | Passed and published | Beam, arch and suspension structures show distinct load paths with a moving truck/load, tension/compression labeling, supports and foundations. |
+| 051 | How a Lever Trades Force for Distance | Passed and published | Effort/load arrows, fulcrum and ratio-correct arm geometry show equal 24 N·m moments while force falls as distance rises. |
+| 052 | How a Screw Jack Lifts | Passed and published | Load saddle, threaded screw, turning crank and lift arrow connect thread lead to turns, travel and ideal torque. |
+| 053 | How a Ratchet Holds Its Place | Passed and published | Toothed wheel and pivoted pawl visibly distinguish forward indexing, reverse contact/stop, release and re-engagement. |
+| 054 | How Ball Bearings Support a Shaft | Passed and published | Inner/outer races, rolling balls, radial load path and poor-lubrication heat state show rolling contact and friction consequences. |
+| 055 | How an Open Differential Turns Corners | Passed and published | Drive pinion, ring carrier, spider/side gears, axles and wheels show the fixed average speed relation across equal and unequal wheel speeds. |
+
+## Batch 051–055 publication evidence
+
+- Exact IDs passed and published: 051, 052, 053, 054 and 055.
+- Source commit: `b0b700f0bf3d56dd097f437b61ce6e1882105de7`; pull request [#30](https://github.com/JCUSMC8152/how-it-works/pull/30).
+- Preview deployment: `d2b13896-538b-4f3c-ac5f-e29b6b8d1e26`.
+- Tests: 211/211 model tests; 200 lessons and 206 indexed pages built.
+- Render review: preview and production each passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 reduced-motion widths in Windows Edge.
+- Interaction review: keyboard controls advanced; lever arms, screw crank/lift, ratchet contact, bearing rotation/load/heat and differential gears/wheels changed meaningfully; reduced-motion scenes preserved the complete selected state without continuous animation.
+- Accessibility/runtime review: zero horizontal overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.
+- Visual comparison: every lesson was inspected against the What If engine-overheating reference. Review caught and corrected the bearing subtitle collision, differential heading/pinion collision, missing screw-jack crank, non-ratio lever geometry, ratchet label collision and obscured differential wheel labels before publication.
+- Live screenshots: `docs/visual-review/windows-20261210/live-051-055-hiw-051-*.png` through `live-051-055-hiw-055-*.png`.
+- Reports: `edge-preview-051-055-review.json` and `edge-live-051-055-review.json`.
+- Final merged commit: `1236e06c83bcc9db2bcedb92a311cb81732fee15`.
+- Final production deployment: `3fb6d5a5-4678-436b-b16e-080d267e9dd4`.
+- Custom-domain result: all 10 desktop/phone cases and 40 state screenshots passed against current uncached production assets.
 
 ## Batch 046–050 publication evidence
 
@@ -216,11 +237,11 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 048 | How a Plant Turns Sunlight into Growth | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
 | 049 | How Clouds Form and Rain Falls | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
 | 050 | How a Bridge Carries Weight | Passed and published | Final live correction cleared the title region and passed desktop/phone, motion and reduced-motion checks. |
-| 051 | How a Lever Trades Force for Distance | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 052 | How a Screw Jack Lifts | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 053 | How a Ratchet Holds Its Place | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 054 | How Ball Bearings Support a Shaft | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 055 | How an Open Differential Turns Corners | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 051 | How a Lever Trades Force for Distance | Passed and published | Ratio-correct live desktop and reduced-motion phone geometry plus all four states passed. |
+| 052 | How a Screw Jack Lifts | Passed and published | Full crank rotation, lead/travel state changes and static reduced-motion equivalent passed. |
+| 053 | How a Ratchet Holds Its Place | Passed and published | Forward, blocked, released and re-engaged pawl positions passed desktop/phone review. |
+| 054 | How Ball Bearings Support a Shaft | Passed and published | Rolling elements, radial load path and poor-lubrication heat state passed the live gate. |
+| 055 | How an Open Differential Turns Corners | Passed and published | Equal/unequal axle-speed states, visible gearing and ideal average-speed relation passed. |
 | 056 | How a Clutch Connects Rotation | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 057 | How a Centrifugal Pump Moves Water | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 058 | How a Check Valve Prevents Backflow | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
