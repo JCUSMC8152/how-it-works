@@ -26,11 +26,11 @@ export function decorate(svg,id,n,stage,playing,reduced){if(id>=101)return; // E
 const [d,label]=flows[id]||extendedFlows[id];
 if(id>=51){
 // Inactive physical snapshots must not imply energy, fluid or signal flow.
-const off={56:[0,3],57:[0,3],58:[0,2],62:[2],63:[0],64:[0,2,3],65:[0,3],68:[],69:[0,2],70:[0],73:[0,2],74:[1],77:[0,2],78:[],81:[0,3],82:[],83:[0],84:[1,3],85:[0,3],87:[0,2],89:[0,2],90:[2],93:[0],94:[],99:[1,2,3],100:[0]};
+const off={62:[2],63:[0],64:[0,2,3],65:[0,3],68:[],69:[0,2],70:[0],73:[0,2],74:[1],77:[0,2],78:[],81:[0,3],82:[],83:[0],84:[1,3],85:[0,3],87:[0,2],89:[0,2],90:[2],93:[0],94:[],99:[1,2,3],100:[0]};
 if(off[id]?.includes(n))return;
 }
 const active=[...svg.querySelectorAll('text')].filter(t=>stage.toLowerCase().split(/[^a-z]+/).filter(w=>w.length>3).some(w=>t.textContent.toLowerCase().includes(w)));
-active.forEach(t=>{t.setAttribute('fill',id<=55?'#ffd28b':'#8f4209');t.setAttribute('font-weight','800')});
+active.forEach(t=>{t.setAttribute('fill',id<=60?'#ffd28b':'#8f4209');t.setAttribute('font-weight','800')});
 // Some states explicitly have no flow or have a different direction/path.
 if((id===4&&n===0)||(id===5&&n===2)||([12,15,16,17,19].includes(id)&&n===0)||(id===13&&n===0)||(id===14&&(n===0||n===3))||(id===19&&n>1)||(id===26&&n===3)||(id===8&&n===0))return;
 let route=d;
@@ -43,6 +43,6 @@ if(id===20&&n===1)route='M130 155H165V90H360V155H445';
 if(id===32&&n===2)route='M210 150L300 100V30';
 if(id===1){if(playing&&!reduced)svg.unpauseAnimations();else{svg.pauseAnimations();svg.setCurrentTime(.85)}return}
 if(id<=50){svg.insertAdjacentHTML('beforeend',illustratedMotion(id,n,route,label));if(reduced){svg.pauseAnimations();svg.setCurrentTime(1.5);svg.querySelectorAll('animate,animateTransform,animateMotion').forEach(animation=>animation.remove())}else if(!playing){svg.pauseAnimations();svg.setCurrentTime(1.5)}else svg.unpauseAnimations();return}
-if(id<=55){if(reduced){svg.pauseAnimations();svg.setCurrentTime(1.5);svg.querySelectorAll('animate,animateTransform,animateMotion').forEach(animation=>animation.remove())}else if(!playing){svg.pauseAnimations();svg.setCurrentTime(1.5)}else svg.unpauseAnimations();return}
+if(id<=60){if(reduced){svg.pauseAnimations();svg.setCurrentTime(1.5);svg.querySelectorAll('animate,animateTransform,animateMotion').forEach(animation=>animation.remove())}else if(!playing){svg.pauseAnimations();svg.setCurrentTime(1.5)}else svg.unpauseAnimations();return}
 const ns='http://www.w3.org/2000/svg',g=document.createElementNS(ns,'g'),dot=document.createElementNS(ns,'circle'),title=document.createElementNS(ns,'title');g.setAttribute('aria-label',label);title.textContent=label;g.append(title);dot.setAttribute('r','7');dot.setAttribute('fill','#b45b13');dot.setAttribute('stroke','#fff');dot.setAttribute('stroke-width','2');const motion=document.createElementNS(ns,'animateMotion');motion.setAttribute('path',route);motion.setAttribute('dur','3.5s');motion.setAttribute('repeatCount','indefinite');dot.append(motion);g.append(dot);svg.append(g);if(!playing||reduced){svg.pauseAnimations();svg.setCurrentTime(1.5)}else svg.unpauseAnimations();}
 
