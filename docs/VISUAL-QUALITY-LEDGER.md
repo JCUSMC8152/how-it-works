@@ -38,6 +38,27 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 053 | How a Ratchet Holds Its Place | Passed and published | Toothed wheel and pivoted pawl visibly distinguish forward indexing, reverse contact/stop, release and re-engagement. |
 | 054 | How Ball Bearings Support a Shaft | Passed and published | Inner/outer races, rolling balls, radial load path and poor-lubrication heat state show rolling contact and friction consequences. |
 | 055 | How an Open Differential Turns Corners | Passed and published | Drive pinion, ring carrier, spider/side gears, axles and wheels show the fixed average speed relation across equal and unequal wheel speeds. |
+| 056 | How a Clutch Connects Rotation | Passed and published | Flywheel/input and friction/output members visibly separate, slip with heat, couple to the same speed and release to independent rotation. |
+| 057 | How a Centrifugal Pump Moves Water | Passed and published | Volute, impeller, inlet eye and outlet show stopped, primed flow, added outlet resistance and air-ingestion consequences. |
+| 058 | How a Check Valve Prevents Backflow | Passed and published | Cutaway seat, spring and poppet respond visibly to equal, forward and reverse pressure differences without implying a universal cracking pressure. |
+| 059 | How a Zipper Joins Two Edges | Passed and published | Fabric tapes, shaped tooth rows and slider channels show separation, convergence, interlock and reverse opening. |
+| 060 | How a Sewing Machine Makes a Lockstitch | Passed and published | Needle, fabric, top thread, bobbin supply, rotary hook and take-up sequence show loop capture, interlock and feed advance. |
+
+## Batch 056–060 publication evidence
+
+- Exact IDs passed and published: 056, 057, 058, 059 and 060.
+- Source commit: `2746513fcc1fa77d0b53d163ebdd8c3453bcdd1d`; pull request [#31](https://github.com/JCUSMC8152/how-it-works/pull/31).
+- Preview deployment: `ad3bb950-78b4-4faa-8aac-b3ca2f50d455`.
+- Tests: 211/211 model tests; 200 lessons and 206 indexed pages built.
+- Render review: local, preview and production each passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 reduced-motion widths in Windows Edge.
+- Interaction review: keyboard controls advanced; clutch faces/rotors, pump impeller/media, valve poppet/spring, zipper slider/teeth and lockstitch needle/hook/thread changed meaningfully; reduced-motion scenes preserved each complete selected cause-and-effect state without continuous animation.
+- Accessibility/runtime review: zero horizontal overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.
+- Visual comparison: every lesson was inspected at desktop and phone widths against the What If engine-overheating reference; recognizable components, state hierarchy, scientific caveats and responsive labels remained clear through all states on local, preview and production renders.
+- Live screenshots: `docs/visual-review/windows-20261210/live-056-060-hiw-056-*.png` through `live-056-060-hiw-060-*.png`.
+- Reports: `edge-preview-056-060-review.json` and `edge-live-056-060-review.json`.
+- Final merged commit: `f9769cdc423d95048c621ee08f89679a32376777`.
+- Final production deployment: `fc138e58-e48b-41ab-bbab-e15c1f4f777f`.
+- Custom-domain result: all 10 desktop/phone cases and 40 state screenshots passed against current uncached production assets.
 
 ## Batch 051–055 publication evidence
 
@@ -242,11 +263,11 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 053 | How a Ratchet Holds Its Place | Passed and published | Forward, blocked, released and re-engaged pawl positions passed desktop/phone review. |
 | 054 | How Ball Bearings Support a Shaft | Passed and published | Rolling elements, radial load path and poor-lubrication heat state passed the live gate. |
 | 055 | How an Open Differential Turns Corners | Passed and published | Equal/unequal axle-speed states, visible gearing and ideal average-speed relation passed. |
-| 056 | How a Clutch Connects Rotation | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 057 | How a Centrifugal Pump Moves Water | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 058 | How a Check Valve Prevents Backflow | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 059 | How a Zipper Joins Two Edges | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 060 | How a Sewing Machine Makes a Lockstitch | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 056 | How a Clutch Connects Rotation | Passed and published | Separated, slipping, coupled and released clutch states passed live desktop/phone and reduced-motion review. |
+| 057 | How a Centrifugal Pump Moves Water | Passed and published | Volute, impeller and fluid/air states passed the live cause-and-effect gate. |
+| 058 | How a Check Valve Prevents Backflow | Passed and published | Forward opening, reverse seating, spring response and labeled pressure states passed. |
+| 059 | How a Zipper Joins Two Edges | Passed and published | Slider-channel closing, joined teeth and reverse opening passed responsive review. |
+| 060 | How a Sewing Machine Makes a Lockstitch | Passed and published | Needle, loop, hook, take-up and feed states passed live desktop/phone review. |
 | 061 | How a Transformer Changes AC Voltage | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 062 | How a Bridge Rectifier Makes One-Way Current | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 063 | How a Capacitor Stores Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |

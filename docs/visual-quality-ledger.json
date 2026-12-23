@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:20:00Z",
+  "updated": "2026-12-23T15:21:00Z",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -1372,14 +1372,23 @@
       "id": 56,
       "slug": "friction-clutch",
       "title": "How a Clutch Connects Rotation",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-056-060-hiw-056-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/live-056-060-hiw-056-phone-state-1.png"
+        ],
+        "tests": [
+          "2026-12-23: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-23: Preview deployment ad3bb950-78b4-4faa-8aac-b3ca2f50d455 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-23: Keyboard controls and meaningful component/media motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-23: Actual local, hosted-preview and live renders were inspected against the What If engine-overheating reference; recognizable components, hierarchy, labels and scientific caveats remained clear in every state.",
+          "2026-12-23: Production deployment fc138e58-e48b-41ab-bbab-e15c1f4f777f passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "2746513fcc1fa77d0b53d163ebdd8c3453bcdd1d",
+        "merged_commit": "f9769cdc423d95048c621ee08f89679a32376777",
+        "preview_deployment": "ad3bb950-78b4-4faa-8aac-b3ca2f50d455",
+        "production_deployment": "fc138e58-e48b-41ab-bbab-e15c1f4f777f"
       },
       "open_findings": []
     },
@@ -1387,14 +1396,23 @@
       "id": 57,
       "slug": "centrifugal-pump",
       "title": "How a Centrifugal Pump Moves Water",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-056-060-hiw-057-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-056-060-hiw-057-phone-state-3.png"
+        ],
+        "tests": [
+          "2026-12-23: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-23: Preview deployment ad3bb950-78b4-4faa-8aac-b3ca2f50d455 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-23: Keyboard controls and meaningful component/media motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-23: Actual local, hosted-preview and live renders were inspected against the What If engine-overheating reference; recognizable components, hierarchy, labels and scientific caveats remained clear in every state.",
+          "2026-12-23: Production deployment fc138e58-e48b-41ab-bbab-e15c1f4f777f passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "2746513fcc1fa77d0b53d163ebdd8c3453bcdd1d",
+        "merged_commit": "f9769cdc423d95048c621ee08f89679a32376777",
+        "preview_deployment": "ad3bb950-78b4-4faa-8aac-b3ca2f50d455",
+        "production_deployment": "fc138e58-e48b-41ab-bbab-e15c1f4f777f"
       },
       "open_findings": []
     },
@@ -1402,14 +1420,23 @@
       "id": 58,
       "slug": "check-valve",
       "title": "How a Check Valve Prevents Backflow",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-056-060-hiw-058-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-056-060-hiw-058-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-23: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-23: Preview deployment ad3bb950-78b4-4faa-8aac-b3ca2f50d455 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-23: Keyboard controls and meaningful component/media motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-23: Actual local, hosted-preview and live renders were inspected against the What If engine-overheating reference; recognizable components, hierarchy, labels and scientific caveats remained clear in every state.",
+          "2026-12-23: Production deployment fc138e58-e48b-41ab-bbab-e15c1f4f777f passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "2746513fcc1fa77d0b53d163ebdd8c3453bcdd1d",
+        "merged_commit": "f9769cdc423d95048c621ee08f89679a32376777",
+        "preview_deployment": "ad3bb950-78b4-4faa-8aac-b3ca2f50d455",
+        "production_deployment": "fc138e58-e48b-41ab-bbab-e15c1f4f777f"
       },
       "open_findings": []
     },
@@ -1417,14 +1444,23 @@
       "id": 59,
       "slug": "zipper",
       "title": "How a Zipper Joins Two Edges",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-056-060-hiw-059-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-056-060-hiw-059-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-23: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-23: Preview deployment ad3bb950-78b4-4faa-8aac-b3ca2f50d455 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-23: Keyboard controls and meaningful component/media motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-23: Actual local, hosted-preview and live renders were inspected against the What If engine-overheating reference; recognizable components, hierarchy, labels and scientific caveats remained clear in every state.",
+          "2026-12-23: Production deployment fc138e58-e48b-41ab-bbab-e15c1f4f777f passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "2746513fcc1fa77d0b53d163ebdd8c3453bcdd1d",
+        "merged_commit": "f9769cdc423d95048c621ee08f89679a32376777",
+        "preview_deployment": "ad3bb950-78b4-4faa-8aac-b3ca2f50d455",
+        "production_deployment": "fc138e58-e48b-41ab-bbab-e15c1f4f777f"
       },
       "open_findings": []
     },
@@ -1432,14 +1468,23 @@
       "id": 60,
       "slug": "sewing-lockstitch",
       "title": "How a Sewing Machine Makes a Lockstitch",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-056-060-hiw-060-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-056-060-hiw-060-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-23: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-23: Preview deployment ad3bb950-78b4-4faa-8aac-b3ca2f50d455 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-23: Keyboard controls and meaningful component/media motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-23: Actual local, hosted-preview and live renders were inspected against the What If engine-overheating reference; recognizable components, hierarchy, labels and scientific caveats remained clear in every state.",
+          "2026-12-23: Production deployment fc138e58-e48b-41ab-bbab-e15c1f4f777f passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "2746513fcc1fa77d0b53d163ebdd8c3453bcdd1d",
+        "merged_commit": "f9769cdc423d95048c621ee08f89679a32376777",
+        "preview_deployment": "ad3bb950-78b4-4faa-8aac-b3ca2f50d455",
+        "production_deployment": "fc138e58-e48b-41ab-bbab-e15c1f4f777f"
       },
       "open_findings": []
     },

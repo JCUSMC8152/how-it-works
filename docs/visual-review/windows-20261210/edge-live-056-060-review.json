@@ -1,0 +1,934 @@
+{
+  "created": "2026-12-23T15:17:05.217Z",
+  "source": "working-tree",
+  "base": "https://howitworks.crawfordgroupholdings.com",
+  "comparison": "What If engine-overheating",
+  "ids": [
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "results": [
+    {
+      "id": 56,
+      "slug": "friction-clutch",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Clutch Connects Rotation | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How a Clutch Connects Rotation — Separated",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Separated",
+          "result": "Plates separated: input turns at an illustrative 1000 rpm; output receives no clutch torque.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "FRICTION CLUTCH | SEPARATED | Separated friction faces transmit no clutch torque | INPUT 1000 rpm | OUTPUT UNDRIVEN | SEPARATED FACES → INDEPENDENT ROTATION | Speed snapshots only; torque capacity and thermal limits are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-056-desktop-state-0.png",
+            "sha256": "b47ae7fdefc50215fc35433b41cc1af675b6082dc3f1f948b700ba0eefcb9a9e",
+            "bytes": 80477
+          }
+        },
+        {
+          "option": "Slipping",
+          "result": "Plates contact: input 1000 rpm, output 600 rpm in this snapshot; slip generates heat.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "FRICTION CLUTCH | SLIPPING | Relative slip transfers torque while dissipating some energy as heat | INPUT 1000 rpm | OUTPUT 600 rpm | CONTACT + RELATIVE SLIP → TORQUE TRANSFER + HEAT | Speed snapshots only; torque capacity and thermal limits are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-056-desktop-state-1.png",
+            "sha256": "45c7bbd4e3d2ffd96746597e037a519d7427e8ec64243bf61377d0de55b5dd22",
+            "bytes": 66168
+          }
+        },
+        {
+          "option": "Fully coupled",
+          "result": "Plates coupled: input and output both turn at 1000 rpm under the assumed load.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "FRICTION CLUTCH | COUPLED | Sufficient static friction couples input and output at the same speed | INPUT 1000 rpm | OUTPUT 1000 rpm | CLAMPED FACES → STATIC FRICTION → SAME SPEED | Speed snapshots only; torque capacity and thermal limits are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-056-desktop-state-2.png",
+            "sha256": "90221cd238db7ecfe125016d4ff6124f476a1faebb25944ee03fb850c413dd8a",
+            "bytes": 63372
+          }
+        },
+        {
+          "option": "Release again",
+          "result": "Clamping removed: input and output can rotate independently; output does not instantly stop.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "FRICTION CLUTCH | RELEASED | Removing clamp force separates the sides; inertia does not vanish instantly | INPUT 1000 rpm | OUTPUT COASTS | SEPARATED FACES → INDEPENDENT ROTATION | Speed snapshots only; torque capacity and thermal limits are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-056-desktop-state-3.png",
+            "sha256": "7d7da236ba74e489335641528a4cb7c8d9ff7e56a9fa0fccc852902d116f7279",
+            "bytes": 64606
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Input",
+        "after": "2 / 4 · Contact",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166719913482666,
+        "paused": false,
+        "animationCount": 3,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 56,
+      "slug": "friction-clutch",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Clutch Connects Rotation | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How a Clutch Connects Rotation — Separated",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Separated",
+          "result": "Plates separated: input turns at an illustrative 1000 rpm; output receives no clutch torque.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FRICTION CLUTCH | SEPARATED | Engine side turns; output is disconnected | INPUT 1000 rpm | OUTPUT UNDRIVEN | AIR GAP → NO CLUTCH TORQUE | Speed snapshots are illustrative | Speed snapshots only; torque capacity and thermal limits are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-056-phone-state-0.png",
+            "sha256": "48172aad395d59675a5c61e7c9c75bbb80e00b9a1c1f1d06ca57e15a3327a664",
+            "bytes": 57386
+          }
+        },
+        {
+          "option": "Slipping",
+          "result": "Plates contact: input 1000 rpm, output 600 rpm in this snapshot; slip generates heat.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FRICTION CLUTCH | SLIPPING | Friction contact accelerates the output and makes heat | INPUT 1000 rpm | OUTPUT 600 rpm | RELATIVE SPEED → FRICTION HEAT | Speed snapshots are illustrative | Speed snapshots only; torque capacity and thermal limits are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-056-phone-state-1.png",
+            "sha256": "33a658f892f5088ce5c30f0742d2a14e2b89e476f59fe1eeec39bd667d03cf43",
+            "bytes": 59851
+          }
+        },
+        {
+          "option": "Fully coupled",
+          "result": "Plates coupled: input and output both turn at 1000 rpm under the assumed load.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FRICTION CLUTCH | COUPLED | Static friction locks both sides to one speed | INPUT 1000 rpm | OUTPUT 1000 rpm | NO RELATIVE SLIP → LOCKED SPEED | Speed snapshots are illustrative | Speed snapshots only; torque capacity and thermal limits are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-056-phone-state-2.png",
+            "sha256": "f4cda54ae3461947010e7f575fd14a426915e4a63b95debdf4a7cc1d08856f9d",
+            "bytes": 59186
+          }
+        },
+        {
+          "option": "Release again",
+          "result": "Clamping removed: input and output can rotate independently; output does not instantly stop.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FRICTION CLUTCH | RELEASED | Clamp force removed; output can coast independently | INPUT 1000 rpm | OUTPUT COASTS | AIR GAP → NO CLUTCH TORQUE | Output speed decays through other losses, not instantly | Speed snapshots only; torque capacity and thermal limits are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-056-phone-state-3.png",
+            "sha256": "0f3aee481c9c17a7eb6acc5aef970d55f3abe9446d339a1568e074f45b9ae643",
+            "bytes": 59029
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Input",
+        "after": "2 / 4 · Contact",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 57,
+      "slug": "centrifugal-pump",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Centrifugal Pump Moves Water | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How a Centrifugal Pump Moves Water — Primed and turning",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Stopped",
+          "result": "Stopped impeller: no driven pressure rise; other system pressures may still move water.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CENTRIFUGAL PUMP | STOPPED | A stopped impeller provides no driven pressure rise | INLET / EYE | OUTLET | NO SHAFT ENERGY → NO DRIVEN PRESSURE RISE | Qualitative pump only; pressure, flow and cavitation are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-057-desktop-state-0.png",
+            "sha256": "0c967b4775d754f47ada266387f8bb0b2a987aec960bf5ea1342e5554aaaacfc",
+            "bytes": 85812
+          }
+        },
+        {
+          "option": "Primed and turning",
+          "result": "Primed impeller turns: liquid enters the eye and exits toward the casing outlet.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "CENTRIFUGAL PUMP | PRIMED | A primed rotating impeller adds energy to liquid entering at its eye | INLET / EYE | OUTLET | LIQUID ENTERS EYE → IMPELLER ADDS ENERGY → OUTLET | Qualitative pump only; pressure, flow and cavitation are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-057-desktop-state-1.png",
+            "sha256": "c8a21c5ad822c0b0d6535b6ccc0a9ec9e64b1f7728e8c1638821df5e1a0a01bc",
+            "bytes": 73434
+          }
+        },
+        {
+          "option": "Outlet resistance rises",
+          "result": "Greater outlet resistance shifts the operating point toward less flow on a typical fixed-speed pump curve.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "CENTRIFUGAL PUMP | HIGH RESIST. | Higher outlet resistance shifts a typical fixed-speed operating point toward less flow | INLET / EYE | OUTLET | OUTLET RESISTANCE ↑ → OPERATING FLOW ↓ | Qualitative pump only; pressure, flow and cavitation are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-057-desktop-state-2.png",
+            "sha256": "0fc08603e03a15edeccc68083c537d406ac5743115c103496d74bb6aea29d2fb",
+            "bytes": 79241
+          }
+        },
+        {
+          "option": "Air at inlet",
+          "result": "Air at the inlet can disrupt pumping; this simplified pump does not self-prime.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 7,
+          "text": "CENTRIFUGAL PUMP | AIR INGESTED | Air at the inlet disrupts pumping in this non-self-priming example | INLET / EYE | OUTLET | AIR AT INLET → CONTINUOUS LIQUID PATH LOST | Qualitative pump only; pressure, flow and cavitation are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-057-desktop-state-3.png",
+            "sha256": "f46296c1c788a21c0887924caca0bb248e0dff35d39a57665e38646af7bc2903",
+            "bytes": 75783
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Inlet",
+        "after": "2 / 4 · Impeller",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9165719747543335,
+        "paused": false,
+        "animationCount": 2,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 57,
+      "slug": "centrifugal-pump",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Centrifugal Pump Moves Water | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How a Centrifugal Pump Moves Water — Primed and turning",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Stopped",
+          "result": "Stopped impeller: no driven pressure rise; other system pressures may still move water.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CENTRIFUGAL PUMP | STOPPED | No shaft input: no driven pressure rise | INLET / EYE | OUTLET | IMPELLER STOPPED | The casing guides flow toward the outlet | Qualitative pump only; pressure, flow and cavitation are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-057-phone-state-0.png",
+            "sha256": "9ac65a363d2b52eaee309d7d2e2e38b3c11a4198b7143d0fc7406dda319cab4c",
+            "bytes": 54868
+          }
+        },
+        {
+          "option": "Primed and turning",
+          "result": "Primed impeller turns: liquid enters the eye and exits toward the casing outlet.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CENTRIFUGAL PUMP | PRIMED | Liquid enters the eye and leaves through the volute | INLET / EYE | OUTLET | SHAFT → IMPELLER → LIQUID ENERGY | The casing guides flow toward the outlet | Qualitative pump only; pressure, flow and cavitation are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-057-phone-state-1.png",
+            "sha256": "4fa2d17b67a5a11c68b62746fbf27eb392c9ce551d2f08ebd5d95631ced1e82c",
+            "bytes": 56086
+          }
+        },
+        {
+          "option": "Outlet resistance rises",
+          "result": "Greater outlet resistance shifts the operating point toward less flow on a typical fixed-speed pump curve.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CENTRIFUGAL PUMP | HIGH RESIST. | Outlet resistance reduces this fixed-speed flow | INLET / EYE | OUTLET | MORE RESISTANCE → LESS FLOW | Pressure can rise while flow falls | Qualitative pump only; pressure, flow and cavitation are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-057-phone-state-2.png",
+            "sha256": "402b42516b4324092ed8a2a968be334601a691f46700bdd40209173750e9a567",
+            "bytes": 57059
+          }
+        },
+        {
+          "option": "Air at inlet",
+          "result": "Air at the inlet can disrupt pumping; this simplified pump does not self-prime.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CENTRIFUGAL PUMP | AIR INGESTED | Air breaks the continuous liquid path | INLET / EYE | OUTLET | AIR POCKETS → LOST PRIME | The casing guides flow toward the outlet | Qualitative pump only; pressure, flow and cavitation are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-057-phone-state-3.png",
+            "sha256": "5d159fb8e309789b394a742f8ce8159be6cf7154984cd4b9d536cb4afe534267",
+            "bytes": 56781
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Inlet",
+        "after": "2 / 4 · Impeller",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 58,
+      "slug": "check-valve",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Check Valve Prevents Backflow | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How a Check Valve Prevents Backflow — 100 / 100 kPa",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "100 / 100 kPa",
+          "result": "Equal pressures: spring holds the valve closed.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SPRING CHECK VALVE | ΔP = 0 | Equal upstream and downstream pressures leave the spring-loaded poppet closed | UPSTREAM 100 kPa | DOWNSTREAM 100 kPa | EQUAL PRESSURE + SPRING → POPPET STAYS SEATED | Teaching threshold only; leakage, water hammer and flow coefficient omitted",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-058-desktop-state-0.png",
+            "sha256": "b6d9556653f80e18bd84f938fe13bf779cb734d957b3655745ce2586e2cb585f",
+            "bytes": 76540
+          }
+        },
+        {
+          "option": "120 / 100 kPa",
+          "result": "20 kPa forward difference exceeds this invented 10 kPa cracking threshold: open.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "SPRING CHECK VALVE | OPEN +20 | A 20 kPa forward difference exceeds the invented 10 kPa cracking threshold | UPSTREAM 120 kPa | DOWNSTREAM 100 kPa | FORWARD ΔP EXCEEDS THRESHOLD → POPPET OPENS | Teaching threshold only; leakage, water hammer and flow coefficient omitted",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-058-desktop-state-1.png",
+            "sha256": "32239bf5c34128717376f1a5ccb2219526cbbb451bacb5e29c48b5cd16b4b581",
+            "bytes": 80358
+          }
+        },
+        {
+          "option": "100 / 120 kPa",
+          "result": "20 kPa reverse difference pushes the valve toward the seat: closed.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SPRING CHECK VALVE | REVERSE −20 | A 20 kPa reverse difference pushes the poppet more firmly toward its seat | UPSTREAM 100 kPa | DOWNSTREAM 120 kPa | REVERSE ΔP → POPPET PRESSED INTO SEAT | Teaching threshold only; leakage, water hammer and flow coefficient omitted",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-058-desktop-state-2.png",
+            "sha256": "26d3933f4badad8ac8ea1f5421d31ae69a41eaa6376340f00122d2793f288048",
+            "bytes": 78338
+          }
+        },
+        {
+          "option": "130 / 100 kPa",
+          "result": "30 kPa forward difference: open; actual flow still depends on valve and system resistance.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "SPRING CHECK VALVE | OPEN +30 | A 30 kPa forward difference opens the valve; actual flow still depends on resistance | UPSTREAM 130 kPa | DOWNSTREAM 100 kPa | FORWARD ΔP EXCEEDS THRESHOLD → POPPET OPENS | Teaching threshold only; leakage, water hammer and flow coefficient omitted",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-058-desktop-state-3.png",
+            "sha256": "e1bb592351852a35511ad9e6f23d757dd81639952d0d80b112f8cbe9c5501637",
+            "bytes": 79698
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Seat",
+        "after": "2 / 4 · Forward pressure",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9000680446624756,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 58,
+      "slug": "check-valve",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Check Valve Prevents Backflow | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How a Check Valve Prevents Backflow — 100 / 100 kPa",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "100 / 100 kPa",
+          "result": "Equal pressures: spring holds the valve closed.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SPRING CHECK VALVE | ΔP = 0 | Equal pressure; spring keeps the poppet seated | UPSTREAM 100 kPa | DOWNSTREAM 100 kPa | SPRING HOLDS POPPET ON SEAT | Illustrative cracking threshold: 10 kPa | Teaching threshold only; leakage, water hammer and flow coefficient omitted",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-058-phone-state-0.png",
+            "sha256": "0233075b016be8609eb7602223e57d1b4e33fa363f837c8c3762c956e66ce5bb",
+            "bytes": 46779
+          }
+        },
+        {
+          "option": "120 / 100 kPa",
+          "result": "20 kPa forward difference exceeds this invented 10 kPa cracking threshold: open.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SPRING CHECK VALVE | OPEN +20 | Forward pressure exceeds the 10 kPa teaching threshold | UPSTREAM 120 kPa | DOWNSTREAM 100 kPa | FORWARD FORCE > SPRING → OPEN | Illustrative cracking threshold: 10 kPa | Teaching threshold only; leakage, water hammer and flow coefficient omitted",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-058-phone-state-1.png",
+            "sha256": "594af94bfbdda7df67f5a033e3677d3c7575a73240e2787010b7a74f25669574",
+            "bytes": 48141
+          }
+        },
+        {
+          "option": "100 / 120 kPa",
+          "result": "20 kPa reverse difference pushes the valve toward the seat: closed.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SPRING CHECK VALVE | REVERSE −20 | Reverse pressure presses the poppet into its seat | UPSTREAM 100 kPa | DOWNSTREAM 120 kPa | REVERSE FORCE + SPRING → SEALED | Illustrative cracking threshold: 10 kPa | Teaching threshold only; leakage, water hammer and flow coefficient omitted",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-058-phone-state-2.png",
+            "sha256": "136f69d94c3ce7b5b6992fc3e449d4b3326457f29de8b1fbf7e12b506185470c",
+            "bytes": 47508
+          }
+        },
+        {
+          "option": "130 / 100 kPa",
+          "result": "30 kPa forward difference: open; actual flow still depends on valve and system resistance.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SPRING CHECK VALVE | OPEN +30 | Larger forward difference opens the same valve farther | UPSTREAM 130 kPa | DOWNSTREAM 100 kPa | FORWARD FORCE > SPRING → OPEN | Illustrative cracking threshold: 10 kPa | Teaching threshold only; leakage, water hammer and flow coefficient omitted",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-058-phone-state-3.png",
+            "sha256": "d23ddff7b631f6444f7bccbfbd86c95c6c8e5d128efa064113eb1374e89adb81",
+            "bytes": 48024
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Seat",
+        "after": "2 / 4 · Forward pressure",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 59,
+      "slug": "zipper",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Zipper Joins Two Edges | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How a Zipper Joins Two Edges — Separate tapes",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Separate tapes",
+          "result": "Rows are separated ahead of the slider.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "ZIPPER SLIDER | SEPARATE | Two flexible tapes carry opposing rows of shaped teeth | ROWS APART | Generic toothed zipper; coil and molded designs use different geometry",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-059-desktop-state-0.png",
+            "sha256": "7d9b9db1a8f804dc12f1cf9fa25a96779da52267f82d196afaec59246ce6cc31",
+            "bytes": 69454
+          }
+        },
+        {
+          "option": "Close slider",
+          "result": "Slider channels bring neighboring teeth into engagement.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "ZIPPER SLIDER | CLOSING | A converging slider channel guides neighboring teeth into engagement | SLIDER TRAVEL → CHANNELS CONVERGE → TEETH ENGAGE | Generic toothed zipper; coil and molded designs use different geometry",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-059-desktop-state-1.png",
+            "sha256": "e93e4e6224ce650ebbd8a2d9a1b112099272c87f7a5fa41c1f0a9083ec30db26",
+            "bytes": 71379
+          }
+        },
+        {
+          "option": "Joined teeth",
+          "result": "Engaged tooth shapes hold the two tapes together behind the slider.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "ZIPPER SLIDER | JOINED | Interlocked tooth heads and recesses resist sideways separation | ALTERNATING TEETH INTERLOCK ACROSS CENTER | Generic toothed zipper; coil and molded designs use different geometry",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-059-desktop-state-2.png",
+            "sha256": "b6abbc611464d9635d2f4736c6993581a6f690a2339b886e5daefe5480af91fb",
+            "bytes": 67116
+          }
+        },
+        {
+          "option": "Open slider",
+          "result": "Divider guides teeth apart as the slider travels in the opening direction.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "ZIPPER SLIDER | OPENING | Reverse slider travel uses its divider to separate the rows | REVERSE TRAVEL → DIVIDER SEPARATES ROWS | Generic toothed zipper; coil and molded designs use different geometry",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-059-desktop-state-3.png",
+            "sha256": "3749f0b6993d2dc8bf56970a5d0edb12294c1e61af9e5115b4f3db9b81ea3241",
+            "bytes": 71726
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Two tapes",
+        "after": "2 / 4 · Slider",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9000719785690308,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 59,
+      "slug": "zipper",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Zipper Joins Two Edges | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How a Zipper Joins Two Edges — Separate tapes",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Separate tapes",
+          "result": "Rows are separated ahead of the slider.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "ZIPPER SLIDER | SEPARATE | Two toothed tapes remain apart | TWO TAPES + TWO TOOTH ROWS | Slider guides the teeth; it does not bond them | Generic toothed zipper; coil and molded designs use different geometry",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-059-phone-state-0.png",
+            "sha256": "837ab0a13be4db6d793dd6eea93800302013827c40f8b8bef22710987a3de38e",
+            "bytes": 46375
+          }
+        },
+        {
+          "option": "Close slider",
+          "result": "Slider channels bring neighboring teeth into engagement.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "ZIPPER SLIDER | CLOSING | Converging slider channels mesh teeth behind it | CHANNELS CONVERGE → TEETH MESH | Slider guides the teeth; it does not bond them | Generic toothed zipper; coil and molded designs use different geometry",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-059-phone-state-1.png",
+            "sha256": "2411685ad3cc3f61d723c875a6a66be90cbb480575a4a5eb111eb663ee33692c",
+            "bytes": 46540
+          }
+        },
+        {
+          "option": "Joined teeth",
+          "result": "Engaged tooth shapes hold the two tapes together behind the slider.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "ZIPPER SLIDER | JOINED | Alternating tooth features interlock across the centerline | INTERLOCK RESISTS SIDEWAYS PULL | Slider guides the teeth; it does not bond them | Generic toothed zipper; coil and molded designs use different geometry",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-059-phone-state-2.png",
+            "sha256": "48687a3e4371bdfa90b49b9494e3f99caa499f7365c291832ccf494aa96a817f",
+            "bytes": 44540
+          }
+        },
+        {
+          "option": "Open slider",
+          "result": "Divider guides teeth apart as the slider travels in the opening direction.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "ZIPPER SLIDER | OPENING | The divider sends teeth into separate channels | DIVIDER → TWO SEPARATE CHANNELS | Slider guides the teeth; it does not bond them | Generic toothed zipper; coil and molded designs use different geometry",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-059-phone-state-3.png",
+            "sha256": "cb2be363e558638544d66af5027a9029214c69101ed92683081c307d39f9d482",
+            "bytes": 47334
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Two tapes",
+        "after": "2 / 4 · Slider",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 60,
+      "slug": "sewing-lockstitch",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Sewing Machine Makes a Lockstitch | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How a Sewing Machine Makes a Lockstitch — Needle descends",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Needle descends",
+          "result": "Needle brings top thread through the fabric beside the bobbin mechanism.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "LOCKSTITCH CYCLE | NEEDLE DOWN | The eye-point needle carries top thread through both fabric layers | FABRIC | BOBBIN THREAD SUPPLY | NEEDLE + TOP THREAD → THROUGH FABRIC | Representative two-thread lockstitch; hook timing and thread paths vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-060-desktop-state-0.png",
+            "sha256": "0916b3431331c350b9a59de2fdb947da80002184382a2b10fcaead0a32714f35",
+            "bytes": 59679
+          }
+        },
+        {
+          "option": "Loop forms",
+          "result": "Needle starts rising; top thread forms a loop for the hook to catch.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "LOCKSTITCH CYCLE | LOOP FORMS | As the needle begins rising, slack top thread forms a loop for the hook | FABRIC | BOBBIN THREAD SUPPLY | NEEDLE RISES → TOP-THREAD LOOP FORMS | Representative two-thread lockstitch; hook timing and thread paths vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-060-desktop-state-1.png",
+            "sha256": "3594f4795c4f59d089dea45f4f6e8792f69c6b9f593a570caafbb7c36d606edb",
+            "bytes": 73112
+          }
+        },
+        {
+          "option": "Hook carries loop",
+          "result": "Hook takes the top-thread loop around the bobbin-thread supply.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "LOCKSTITCH CYCLE | HOOK SWEEPS | The hook catches the top-thread loop and sweeps it around the lower-thread supply | FABRIC | BOBBIN THREAD SUPPLY | ROTARY HOOK → LOOP AROUND LOWER THREAD | Representative two-thread lockstitch; hook timing and thread paths vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-060-desktop-state-2.png",
+            "sha256": "cbc2b185d81fdbce4c8b1fcb62550fa0c92dbd1d477cb1d30b994c25d1837de4",
+            "bytes": 75641
+          }
+        },
+        {
+          "option": "Take-up tightens",
+          "result": "Take-up draws the interlock into the fabric; feed advances for the next stitch.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "LOCKSTITCH CYCLE | TAKE-UP | The take-up lever removes slack while feed dogs move fabric for the next stitch | FABRIC | BOBBIN THREAD SUPPLY | TAKE-UP REMOVES SLACK → FEED DOGS ADVANCE | Representative two-thread lockstitch; hook timing and thread paths vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-060-desktop-state-3.png",
+            "sha256": "71ad3cb844c61a24b83f73bc24dbbc24de553c59edd2f9491da0debc12f760f4",
+            "bytes": 75895
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Needle",
+        "after": "2 / 4 · Loop",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166719913482666,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 60,
+      "slug": "sewing-lockstitch",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Sewing Machine Makes a Lockstitch | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How a Sewing Machine Makes a Lockstitch — Needle descends",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Needle descends",
+          "result": "Needle brings top thread through the fabric beside the bobbin mechanism.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "LOCKSTITCH CYCLE | NEEDLE DOWN | Needle carries the top thread through fabric | FABRIC | BOBBIN THREAD SUPPLY | TOP THREAD PASSES THROUGH FABRIC | Representative two-thread lockstitch; hook timing and thread paths vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-060-phone-state-0.png",
+            "sha256": "f12539e3706f3f5d92c85d819eba86024bc1e7d180a7794e79d42d1880e2c1ef",
+            "bytes": 44882
+          }
+        },
+        {
+          "option": "Loop forms",
+          "result": "Needle starts rising; top thread forms a loop for the hook to catch.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "LOCKSTITCH CYCLE | LOOP FORMS | Rising needle leaves a loop beside its eye | FABRIC | BOBBIN THREAD SUPPLY | RISING NEEDLE → CATCHABLE LOOP | Representative two-thread lockstitch; hook timing and thread paths vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-060-phone-state-1.png",
+            "sha256": "609c3492fc238d836a4e336127fe1f768330bda4e79168dbbd5b709c091fdfa9",
+            "bytes": 44995
+          }
+        },
+        {
+          "option": "Hook carries loop",
+          "result": "Hook takes the top-thread loop around the bobbin-thread supply.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "LOCKSTITCH CYCLE | HOOK SWEEPS | Rotary hook carries that loop around the bobbin thread | FABRIC | BOBBIN THREAD SUPPLY | HOOK SWEEPS LOOP AROUND BOBBIN | Representative two-thread lockstitch; hook timing and thread paths vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-060-phone-state-2.png",
+            "sha256": "0da25d7605488538c1eb10d00498c45630ce24077caeb8eaa06ba605b2ac599a",
+            "bytes": 46310
+          }
+        },
+        {
+          "option": "Take-up tightens",
+          "result": "Take-up draws the interlock into the fabric; feed advances for the next stitch.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "LOCKSTITCH CYCLE | TAKE-UP | Take-up tightens the interlock; feed dogs advance fabric | FABRIC | BOBBIN THREAD SUPPLY | TAKE-UP TIGHTENS + FEED ADVANCES | Representative two-thread lockstitch; hook timing and thread paths vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-060-hiw-060-phone-state-3.png",
+            "sha256": "0647db311cf335006e38390fc4ae34ab237bddf7149cd2ebb5f9bcd6722a8ec4",
+            "bytes": 47040
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Needle",
+        "after": "2 / 4 · Loop",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "mode": "desktop",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 1400,
+        "scrollWidth": 1400,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-056-060-whatif-engine-reference-desktop.png",
+        "sha256": "cbb81b67819ab1a3a8f8a989ccdada320230239eac2a144dd9d4d14078b93818",
+        "bytes": 187143
+      },
+      "exceptions": []
+    },
+    {
+      "mode": "phone",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-056-060-whatif-engine-reference-phone.png",
+        "sha256": "1939bb7cbe62a7a4c281384a00d0948af7bd7d4704fd8d055becd84701ebe9ba",
+        "bytes": 98167
+      },
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}
