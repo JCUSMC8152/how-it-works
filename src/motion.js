@@ -23,6 +23,18 @@ function illustratedMotion(id,n,route,label){
 
 // Asset revision: 2026-12-21 reviewed batch 046-050.
 export function decorate(svg,id,n,stage,playing,reduced){if(id>=101)return; // Expansion snapshots use explicit state geometry, without decorative motion.
+if(id>=61&&id<=65){
+ if(reduced){
+  svg.querySelectorAll('animate,animateTransform,animateMotion').forEach(animation=>animation.remove());
+  svg.pauseAnimations();
+ }else if(playing){
+  svg.unpauseAnimations();
+ }else{
+  svg.pauseAnimations();
+  svg.setCurrentTime(1.5);
+ }
+ return;
+}
 const [d,label]=flows[id]||extendedFlows[id];
 if(id>=51){
 // Inactive physical snapshots must not imply energy, fluid or signal flow.
