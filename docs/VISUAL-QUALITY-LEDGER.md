@@ -43,6 +43,23 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 058 | How a Check Valve Prevents Backflow | Passed and published | Cutaway seat, spring and poppet respond visibly to equal, forward and reverse pressure differences without implying a universal cracking pressure. |
 | 059 | How a Zipper Joins Two Edges | Passed and published | Fabric tapes, shaped tooth rows and slider channels show separation, convergence, interlock and reverse opening. |
 | 060 | How a Sewing Machine Makes a Lockstitch | Passed and published | Needle, fabric, top thread, bobbin supply, rotary hook and take-up sequence show loop capture, interlock and feed advance. |
+| 061 | How a Transformer Changes AC Voltage | Passed and published | A shared iron core and visibly different winding counts connect reversing flux to the ideal output voltage and current. |
+| 062 | How a Bridge Rectifier Makes One-Way Current | Passed and published | The active diode pair changes with input polarity while current keeps its load direction. The smoothing state shows capacitor discharge between peaks. |
+| 063 | How a Capacitor Stores Energy | Passed and published | Opposite plate charge and the developing field change with voltage. Readouts preserve the linear charge and quadratic stored-energy relationships. |
+| 064 | How Induction Cooking Heats a Pan | Passed and published | The coil field, pan base, and heat rising through the cookware distinguish active, weakly coupled, and pan-removed conditions. |
+| 065 | How a Microwave Oven Transfers Energy | Passed and published | The metal cavity, propagating field, and food cross-section distinguish dielectric heating, uneven absorption, and conduction during standing. |
+
+## Batch 061–065 publication evidence
+
+Published and verified December 24, 2026. Exact new passes are 061, 062, 063, 064, and 065. Corrected and reverified 056, 057, and 060. In the earlier desktop frames, clutch rotors and the pump impeller could move out of view, and the lockstitch hook could move off its bobbin axis. See the fresh evidence below for these three lessons.
+
+- [PR #32](https://github.com/JCUSMC8152/how-it-works/pull/32). Source `b18d672136197b5d776a7e88b8775374b6ad35b2`. Merge `dd2658596c5a6b8685b3a6d4701d18bf6258e486`.
+- [Preview](https://f4ae3115.cgh-how-it-works.pages.dev) deployment `f4ae3115-06b4-43be-80e6-6e2b61feb040`. [Production](https://howitworks.crawfordgroupholdings.com) deployment `e4edb4fa-2f10-4eb0-bd9d-ac5f8ca5f059`.
+- 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.
+- Chromium passed 20 viewport cases and 80 state captures for 056–065 on both [preview](visual-review/windows-20261210/chromium-preview-056-065-review.json) and [production](visual-review/windows-20261210/chromium-live-056-065-review.json). Reviewed playback, keyboard advance, control labels, layout, and reduced motion.
+- Lessons 061–065 passed 30 axe scans on each environment, with visible motion at 320 px and static equivalents at 1280 px in [the production accessibility and motion report](visual-review/windows-20261210/axe-live-061-065-final.json). The reviewer waits for fonts before comparing frames.
+- Inspected the rendered [desktop states](visual-review/windows-20261210/live-061-065-desktop-states.jpg) and [phone states](visual-review/windows-20261210/live-061-065-phone-states.jpg) against the What If engine-overheating [desktop](visual-review/windows-20261210/live-056-065-whatif-engine-reference-desktop.png) and [phone](visual-review/windows-20261210/live-056-065-whatif-engine-reference-phone.png) reference. Also rechecked the corrected mechanisms on [desktop](visual-review/windows-20261210/live-056-057-060-rotation-repairs.jpg) and [phone](visual-review/windows-20261210/live-056-057-060-phone-rotation-repairs.jpg).
+- Per-lesson screenshots, reports, and deployment IDs are in [the per-ID ledger](visual-quality-ledger.json).
 
 ## Batch 056–060 publication evidence
 
@@ -263,16 +280,16 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 053 | How a Ratchet Holds Its Place | Passed and published | Forward, blocked, released and re-engaged pawl positions passed desktop/phone review. |
 | 054 | How Ball Bearings Support a Shaft | Passed and published | Rolling elements, radial load path and poor-lubrication heat state passed the live gate. |
 | 055 | How an Open Differential Turns Corners | Passed and published | Equal/unequal axle-speed states, visible gearing and ideal average-speed relation passed. |
-| 056 | How a Clutch Connects Rotation | Passed and published | Separated, slipping, coupled and released clutch states passed live desktop/phone and reduced-motion review. |
-| 057 | How a Centrifugal Pump Moves Water | Passed and published | Volute, impeller and fluid/air states passed the live cause-and-effect gate. |
+| 056 | How a Clutch Connects Rotation | Passed and published | Reverified after rotation repair. Kept both clutch rotors centered on their shafts throughout rotation and made the gap, slipping contact, matched speed, and release visible. |
+| 057 | How a Centrifugal Pump Moves Water | Passed and published | Reverified after rotation repair. Kept the impeller centered in all states. Restricted flow still uses the same shaft speed. |
 | 058 | How a Check Valve Prevents Backflow | Passed and published | Forward opening, reverse seating, spring response and labeled pressure states passed. |
 | 059 | How a Zipper Joins Two Edges | Passed and published | Slider-channel closing, joined teeth and reverse opening passed responsive review. |
-| 060 | How a Sewing Machine Makes a Lockstitch | Passed and published | Needle, loop, hook, take-up and feed states passed live desktop/phone review. |
-| 061 | How a Transformer Changes AC Voltage | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 062 | How a Bridge Rectifier Makes One-Way Current | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 063 | How a Capacitor Stores Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 064 | How Induction Cooking Heats a Pan | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 065 | How a Microwave Oven Transfers Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 060 | How a Sewing Machine Makes a Lockstitch | Passed and published | Reverified after rotation repair. Kept the rotary hook on the bobbin axis during the sweep and moved the bobbin label clear of the readout. |
+| 061 | How a Transformer Changes AC Voltage | Passed and published | A shared iron core and visibly different winding counts connect reversing flux to the ideal output voltage and current. |
+| 062 | How a Bridge Rectifier Makes One-Way Current | Passed and published | The active diode pair changes with input polarity while current keeps its load direction. The smoothing state shows capacitor discharge between peaks. |
+| 063 | How a Capacitor Stores Energy | Passed and published | Opposite plate charge and the developing field change with voltage. Readouts preserve the linear charge and quadratic stored-energy relationships. |
+| 064 | How Induction Cooking Heats a Pan | Passed and published | The coil field, pan base, and heat rising through the cookware distinguish active, weakly coupled, and pan-removed conditions. |
+| 065 | How a Microwave Oven Transfers Energy | Passed and published | The metal cavity, propagating field, and food cross-section distinguish dielectric heating, uneven absorption, and conduction during standing. |
 | 066 | How a Heat Pump Warms a Home | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 067 | How Insulation Slows Heat Flow | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 068 | How a Vacuum Flask Keeps Drinks Warm | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |

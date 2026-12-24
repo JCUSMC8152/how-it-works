@@ -1,0 +1,1809 @@
+{
+  "created": "2026-12-24T15:07:11.929Z",
+  "source": "dd2658596c5a6b8685b3a6d4701d18bf6258e486",
+  "base": "https://howitworks.crawfordgroupholdings.com",
+  "comparison": "What If engine-overheating",
+  "ids": [
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+  ],
+  "results": [
+    {
+      "id": 56,
+      "slug": "friction-clutch",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Clutch Connects Rotation | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How a Clutch Connects Rotation — Separated",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Separated",
+          "result": "Plates separated: input turns at an illustrative 1000 rpm; output receives no clutch torque.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "FRICTION CLUTCH | SEPARATED | Separated friction faces transmit no clutch torque | INPUT 1000 rpm | OUTPUT UNDRIVEN | SEPARATED FACES → INDEPENDENT ROTATION | Speed snapshots only; torque capacity and thermal limits are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-056-desktop-state-0.png",
+            "sha256": "54f75640cfe66b533931ccbb87a495445d33cd110b40a9c787c8d12c9fffdcbd",
+            "bytes": 119502
+          }
+        },
+        {
+          "option": "Slipping",
+          "result": "Plates contact: input 1000 rpm, output 600 rpm in this snapshot; slip generates heat.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "FRICTION CLUTCH | SLIPPING | Relative slip transfers torque while dissipating some energy as heat | INPUT 1000 rpm | OUTPUT 600 rpm | CONTACT + RELATIVE SLIP → TORQUE TRANSFER + HEAT | Speed snapshots only; torque capacity and thermal limits are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-056-desktop-state-1.png",
+            "sha256": "6a89e83e4a91de0ca43c84c7febbdd74ff63a4e202fb22270e31e0dc2e2f151b",
+            "bytes": 126531
+          }
+        },
+        {
+          "option": "Fully coupled",
+          "result": "Plates coupled: input and output both turn at 1000 rpm under the assumed load.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "FRICTION CLUTCH | COUPLED | Sufficient static friction couples input and output at the same speed | INPUT 1000 rpm | OUTPUT 1000 rpm | CLAMPED FACES → STATIC FRICTION → SAME SPEED | Speed snapshots only; torque capacity and thermal limits are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-056-desktop-state-2.png",
+            "sha256": "755b1d563feafac4cd6651ec7479d3878b7441f7c068417d50602c142a4e60fa",
+            "bytes": 121588
+          }
+        },
+        {
+          "option": "Release again",
+          "result": "Clamping removed: input and output can rotate independently; output does not instantly stop.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "FRICTION CLUTCH | RELEASED | Removing clamp force separates the sides; inertia does not vanish instantly | INPUT 1000 rpm | OUTPUT COASTS | SEPARATED FACES → INDEPENDENT ROTATION | Speed snapshots only; torque capacity and thermal limits are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-056-desktop-state-3.png",
+            "sha256": "42a5bdbab6f0cbc668670f57d5f421f8e430e1fd8345106e4bcc60960f400ff3",
+            "bytes": 124915
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Input",
+        "after": "2 / 4 · Contact",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.899988055229187,
+        "paused": false,
+        "animationCount": 3,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 56,
+      "slug": "friction-clutch",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Clutch Connects Rotation | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How a Clutch Connects Rotation — Separated",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Separated",
+          "result": "Plates separated: input turns at an illustrative 1000 rpm; output receives no clutch torque.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FRICTION CLUTCH | SEPARATED | Engine side turns; output is disconnected | INPUT 1000 rpm | OUTPUT UNDRIVEN | AIR GAP → NO CLUTCH TORQUE | Speed snapshots are illustrative | Speed snapshots only; torque capacity and thermal limits are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-056-phone-state-0.png",
+            "sha256": "f1c9cacb6ec86c9eac47be53e4b00da26203eef7fd5e8cc4c1eaceed35bc34f2",
+            "bytes": 76147
+          }
+        },
+        {
+          "option": "Slipping",
+          "result": "Plates contact: input 1000 rpm, output 600 rpm in this snapshot; slip generates heat.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FRICTION CLUTCH | SLIPPING | Friction contact accelerates the output and makes heat | INPUT 1000 rpm | OUTPUT 600 rpm | RELATIVE SPEED → FRICTION HEAT | Speed snapshots are illustrative | Speed snapshots only; torque capacity and thermal limits are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-056-phone-state-1.png",
+            "sha256": "8fbe9fd9cbf7a1d4c131ac3e81ddb87f102de1e95b9633296a785157ebfabeef",
+            "bytes": 79862
+          }
+        },
+        {
+          "option": "Fully coupled",
+          "result": "Plates coupled: input and output both turn at 1000 rpm under the assumed load.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FRICTION CLUTCH | COUPLED | Static friction locks both sides to one speed | INPUT 1000 rpm | OUTPUT 1000 rpm | NO RELATIVE SLIP → LOCKED SPEED | Speed snapshots are illustrative | Speed snapshots only; torque capacity and thermal limits are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-056-phone-state-2.png",
+            "sha256": "df4fb8079583df1bdc1fd6b18a88f2ecddffc12e22d6046c066bfcf21f5a9bec",
+            "bytes": 78608
+          }
+        },
+        {
+          "option": "Release again",
+          "result": "Clamping removed: input and output can rotate independently; output does not instantly stop.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "FRICTION CLUTCH | RELEASED | Clamp force removed; output can coast independently | INPUT 1000 rpm | OUTPUT COASTS | AIR GAP → NO CLUTCH TORQUE | Output speed decays through other losses, not instantly | Speed snapshots only; torque capacity and thermal limits are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-056-phone-state-3.png",
+            "sha256": "a72d9f584742c54bd8fd787e4c8bda9e5025a44c4b8af2507bc78a4e293b4dbf",
+            "bytes": 78323
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Input",
+        "after": "2 / 4 · Contact",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 57,
+      "slug": "centrifugal-pump",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Centrifugal Pump Moves Water | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How a Centrifugal Pump Moves Water — Primed and turning",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Stopped",
+          "result": "Stopped impeller: no driven pressure rise; other system pressures may still move water.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CENTRIFUGAL PUMP | STOPPED | A stopped impeller provides no driven pressure rise | INLET / EYE | OUTLET | NO SHAFT ENERGY → NO DRIVEN PRESSURE RISE | Qualitative pump only; pressure, flow and cavitation are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-057-desktop-state-0.png",
+            "sha256": "3a2c86b015eed4fb48e8606401c146b4adefcb36005e4de48b28a3a270bd1d86",
+            "bytes": 109205
+          }
+        },
+        {
+          "option": "Primed and turning",
+          "result": "Primed impeller turns: liquid enters the eye and exits toward the casing outlet.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "CENTRIFUGAL PUMP | PRIMED | A primed rotating impeller adds energy to liquid entering at its eye | INLET / EYE | OUTLET | LIQUID ENTERS EYE → IMPELLER ADDS ENERGY → OUTLET | Qualitative pump only; pressure, flow and cavitation are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-057-desktop-state-1.png",
+            "sha256": "c1b4bfde6e93d74be49ff263e8cd1df3637f09833236fd3c7b3c1b78668de1c8",
+            "bytes": 111677
+          }
+        },
+        {
+          "option": "Outlet resistance rises",
+          "result": "Greater outlet resistance shifts the operating point toward less flow on a typical fixed-speed pump curve.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "CENTRIFUGAL PUMP | HIGH RESIST. | Higher outlet resistance shifts a typical fixed-speed operating point toward less flow | INLET / EYE | OUTLET | OUTLET RESISTANCE ↑ → OPERATING FLOW ↓ | Qualitative pump only; pressure, flow and cavitation are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-057-desktop-state-2.png",
+            "sha256": "15fb19a5e36773c4fc578880c62970084cfa0fe8c80e4f95067860d630bdf896",
+            "bytes": 117678
+          }
+        },
+        {
+          "option": "Air at inlet",
+          "result": "Air at the inlet can disrupt pumping; this simplified pump does not self-prime.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 7,
+          "text": "CENTRIFUGAL PUMP | AIR INGESTED | Air at the inlet disrupts pumping in this non-self-priming example | INLET / EYE | OUTLET | AIR AT INLET → CONTINUOUS LIQUID PATH LOST | Qualitative pump only; pressure, flow and cavitation are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-057-desktop-state-3.png",
+            "sha256": "c9055ff9b414ac0a7d990127e2bf6a97acdfb8d58619fda3d139250b7c5711fe",
+            "bytes": 113321
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Inlet",
+        "after": "2 / 4 · Impeller",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.8999899625778198,
+        "paused": false,
+        "animationCount": 2,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 57,
+      "slug": "centrifugal-pump",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Centrifugal Pump Moves Water | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How a Centrifugal Pump Moves Water — Primed and turning",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Stopped",
+          "result": "Stopped impeller: no driven pressure rise; other system pressures may still move water.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CENTRIFUGAL PUMP | STOPPED | No shaft input: no driven pressure rise | INLET / EYE | OUTLET | IMPELLER STOPPED | The casing guides flow toward the outlet | Qualitative pump only; pressure, flow and cavitation are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-057-phone-state-0.png",
+            "sha256": "a627c738ef2f0c22772c13c3a8f03878002e2828032460903999c4cc81c03694",
+            "bytes": 74671
+          }
+        },
+        {
+          "option": "Primed and turning",
+          "result": "Primed impeller turns: liquid enters the eye and exits toward the casing outlet.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CENTRIFUGAL PUMP | PRIMED | Liquid enters the eye and leaves through the volute | INLET / EYE | OUTLET | SHAFT → IMPELLER → LIQUID ENERGY | The casing guides flow toward the outlet | Qualitative pump only; pressure, flow and cavitation are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-057-phone-state-1.png",
+            "sha256": "fcac4fdf6fe3d3bd8fb842ea6ea36b4d79ea25b8abf42b36eb3c01f338740377",
+            "bytes": 76547
+          }
+        },
+        {
+          "option": "Outlet resistance rises",
+          "result": "Greater outlet resistance shifts the operating point toward less flow on a typical fixed-speed pump curve.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CENTRIFUGAL PUMP | HIGH RESIST. | Outlet resistance reduces this fixed-speed flow | INLET / EYE | OUTLET | MORE RESISTANCE → LESS FLOW | Pressure can rise while flow falls | Qualitative pump only; pressure, flow and cavitation are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-057-phone-state-2.png",
+            "sha256": "3b6f4a06d4a49cd9e17cff178b872c70e461b2ece19ec9b7a2132702dc540136",
+            "bytes": 79513
+          }
+        },
+        {
+          "option": "Air at inlet",
+          "result": "Air at the inlet can disrupt pumping; this simplified pump does not self-prime.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "CENTRIFUGAL PUMP | AIR INGESTED | Air breaks the continuous liquid path | INLET / EYE | OUTLET | AIR POCKETS → LOST PRIME | The casing guides flow toward the outlet | Qualitative pump only; pressure, flow and cavitation are not calculated",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-057-phone-state-3.png",
+            "sha256": "3aa37f6b337cb394d6f7e76232354d6d7064fcf3800eada1908b74c3b2e4e050",
+            "bytes": 76580
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Inlet",
+        "after": "2 / 4 · Impeller",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 58,
+      "slug": "check-valve",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Check Valve Prevents Backflow | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How a Check Valve Prevents Backflow — 100 / 100 kPa",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "100 / 100 kPa",
+          "result": "Equal pressures: spring holds the valve closed.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SPRING CHECK VALVE | ΔP = 0 | Equal upstream and downstream pressures leave the spring-loaded poppet closed | UPSTREAM 100 kPa | DOWNSTREAM 100 kPa | EQUAL PRESSURE + SPRING → POPPET STAYS SEATED | Teaching threshold only; leakage, water hammer and flow coefficient omitted",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-058-desktop-state-0.png",
+            "sha256": "8539d9fdb4f86d751f65147e3d263688ce3e8fd6a80afcef227ca6347b0d4b8a",
+            "bytes": 98876
+          }
+        },
+        {
+          "option": "120 / 100 kPa",
+          "result": "20 kPa forward difference exceeds this invented 10 kPa cracking threshold: open.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "SPRING CHECK VALVE | OPEN +20 | A 20 kPa forward difference exceeds the invented 10 kPa cracking threshold | UPSTREAM 120 kPa | DOWNSTREAM 100 kPa | FORWARD ΔP EXCEEDS THRESHOLD → POPPET OPENS | Teaching threshold only; leakage, water hammer and flow coefficient omitted",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-058-desktop-state-1.png",
+            "sha256": "af7247ebe6f361ed7eabedbd33ce48ec13ff2da08259e56eeeb22a63e64a60f5",
+            "bytes": 106153
+          }
+        },
+        {
+          "option": "100 / 120 kPa",
+          "result": "20 kPa reverse difference pushes the valve toward the seat: closed.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SPRING CHECK VALVE | REVERSE −20 | A 20 kPa reverse difference pushes the poppet more firmly toward its seat | UPSTREAM 100 kPa | DOWNSTREAM 120 kPa | REVERSE ΔP → POPPET PRESSED INTO SEAT | Teaching threshold only; leakage, water hammer and flow coefficient omitted",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-058-desktop-state-2.png",
+            "sha256": "61105780e929c330a2bdbbef4daeeaf5394da9f2e65c2e89ae2a6cf58cf9cba8",
+            "bytes": 93091
+          }
+        },
+        {
+          "option": "130 / 100 kPa",
+          "result": "30 kPa forward difference: open; actual flow still depends on valve and system resistance.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "SPRING CHECK VALVE | OPEN +30 | A 30 kPa forward difference opens the valve; actual flow still depends on resistance | UPSTREAM 130 kPa | DOWNSTREAM 100 kPa | FORWARD ΔP EXCEEDS THRESHOLD → POPPET OPENS | Teaching threshold only; leakage, water hammer and flow coefficient omitted",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-058-desktop-state-3.png",
+            "sha256": "e8afc8b895aecbc329299adf0e4b29154ed1e3f4cf1b4bf3073e0b3b3c1f06df",
+            "bytes": 107514
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Seat",
+        "after": "2 / 4 · Forward pressure",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9000719785690308,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 58,
+      "slug": "check-valve",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Check Valve Prevents Backflow | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How a Check Valve Prevents Backflow — 100 / 100 kPa",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "100 / 100 kPa",
+          "result": "Equal pressures: spring holds the valve closed.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SPRING CHECK VALVE | ΔP = 0 | Equal pressure; spring keeps the poppet seated | UPSTREAM 100 kPa | DOWNSTREAM 100 kPa | SPRING HOLDS POPPET ON SEAT | Illustrative cracking threshold: 10 kPa | Teaching threshold only; leakage, water hammer and flow coefficient omitted",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-058-phone-state-0.png",
+            "sha256": "dda883ad57214449fb3075f8a54f1bf593404b0e9098f3c24eeaa2043de6b2c7",
+            "bytes": 67022
+          }
+        },
+        {
+          "option": "120 / 100 kPa",
+          "result": "20 kPa forward difference exceeds this invented 10 kPa cracking threshold: open.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SPRING CHECK VALVE | OPEN +20 | Forward pressure exceeds the 10 kPa teaching threshold | UPSTREAM 120 kPa | DOWNSTREAM 100 kPa | FORWARD FORCE > SPRING → OPEN | Illustrative cracking threshold: 10 kPa | Teaching threshold only; leakage, water hammer and flow coefficient omitted",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-058-phone-state-1.png",
+            "sha256": "d3fb09bd533a8ef76bcb588b4e1aaa72f0ec3a79ae4c40c3feb1d47ddbb85871",
+            "bytes": 70684
+          }
+        },
+        {
+          "option": "100 / 120 kPa",
+          "result": "20 kPa reverse difference pushes the valve toward the seat: closed.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SPRING CHECK VALVE | REVERSE −20 | Reverse pressure presses the poppet into its seat | UPSTREAM 100 kPa | DOWNSTREAM 120 kPa | REVERSE FORCE + SPRING → SEALED | Illustrative cracking threshold: 10 kPa | Teaching threshold only; leakage, water hammer and flow coefficient omitted",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-058-phone-state-2.png",
+            "sha256": "303af7e9616c03d5ca1c7b8ae0c99cf6957b6fec874d289c86b682da6beecd9e",
+            "bytes": 68416
+          }
+        },
+        {
+          "option": "130 / 100 kPa",
+          "result": "30 kPa forward difference: open; actual flow still depends on valve and system resistance.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "SPRING CHECK VALVE | OPEN +30 | Larger forward difference opens the same valve farther | UPSTREAM 130 kPa | DOWNSTREAM 100 kPa | FORWARD FORCE > SPRING → OPEN | Illustrative cracking threshold: 10 kPa | Teaching threshold only; leakage, water hammer and flow coefficient omitted",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-058-phone-state-3.png",
+            "sha256": "bbb20cb1300944810ec8f93fdde8edd3e2633205bef140a2ed7ac83bc5929221",
+            "bytes": 70509
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Seat",
+        "after": "2 / 4 · Forward pressure",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 59,
+      "slug": "zipper",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Zipper Joins Two Edges | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How a Zipper Joins Two Edges — Separate tapes",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Separate tapes",
+          "result": "Rows are separated ahead of the slider.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "ZIPPER SLIDER | SEPARATE | Two flexible tapes carry opposing rows of shaped teeth | ROWS APART | Generic toothed zipper; coil and molded designs use different geometry",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-059-desktop-state-0.png",
+            "sha256": "683a12a3a616a6bc7f748710a6d0795a065171137cab5d8f681a4e8ad9f11873",
+            "bytes": 86972
+          }
+        },
+        {
+          "option": "Close slider",
+          "result": "Slider channels bring neighboring teeth into engagement.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "ZIPPER SLIDER | CLOSING | A converging slider channel guides neighboring teeth into engagement | SLIDER TRAVEL → CHANNELS CONVERGE → TEETH ENGAGE | Generic toothed zipper; coil and molded designs use different geometry",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-059-desktop-state-1.png",
+            "sha256": "864ddd82920ffac39e75e40b1e59d9f76ab6d229875e61ad0ce6ee23d67466e5",
+            "bytes": 91985
+          }
+        },
+        {
+          "option": "Joined teeth",
+          "result": "Engaged tooth shapes hold the two tapes together behind the slider.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "ZIPPER SLIDER | JOINED | Interlocked tooth heads and recesses resist sideways separation | ALTERNATING TEETH INTERLOCK ACROSS CENTER | Generic toothed zipper; coil and molded designs use different geometry",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-059-desktop-state-2.png",
+            "sha256": "aa21026bc2d7bb7ae98520524226596611f22d2c5ffd26b58dba9c97685d042b",
+            "bytes": 85869
+          }
+        },
+        {
+          "option": "Open slider",
+          "result": "Divider guides teeth apart as the slider travels in the opening direction.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "ZIPPER SLIDER | OPENING | Reverse slider travel uses its divider to separate the rows | REVERSE TRAVEL → DIVIDER SEPARATES ROWS | Generic toothed zipper; coil and molded designs use different geometry",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-059-desktop-state-3.png",
+            "sha256": "a3a235182cfe0511bbc613c76f46004f7984df419711aec535edc2ef0fee4a7d",
+            "bytes": 90761
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Two tapes",
+        "after": "2 / 4 · Slider",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.8999840021133423,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 59,
+      "slug": "zipper",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Zipper Joins Two Edges | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How a Zipper Joins Two Edges — Separate tapes",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Separate tapes",
+          "result": "Rows are separated ahead of the slider.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "ZIPPER SLIDER | SEPARATE | Two toothed tapes remain apart | TWO TAPES + TWO TOOTH ROWS | Slider guides the teeth; it does not bond them | Generic toothed zipper; coil and molded designs use different geometry",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-059-phone-state-0.png",
+            "sha256": "7d7ec63c0ea2e503513d4eff1d82e785924af42128b24c9bcd004d94e7b360e5",
+            "bytes": 61950
+          }
+        },
+        {
+          "option": "Close slider",
+          "result": "Slider channels bring neighboring teeth into engagement.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "ZIPPER SLIDER | CLOSING | Converging slider channels mesh teeth behind it | CHANNELS CONVERGE → TEETH MESH | Slider guides the teeth; it does not bond them | Generic toothed zipper; coil and molded designs use different geometry",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-059-phone-state-1.png",
+            "sha256": "b170ccd3460eebf13f6cb53aa030f6007ea093917eea27443cc35e2646eaa692",
+            "bytes": 63980
+          }
+        },
+        {
+          "option": "Joined teeth",
+          "result": "Engaged tooth shapes hold the two tapes together behind the slider.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "ZIPPER SLIDER | JOINED | Alternating tooth features interlock across the centerline | INTERLOCK RESISTS SIDEWAYS PULL | Slider guides the teeth; it does not bond them | Generic toothed zipper; coil and molded designs use different geometry",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-059-phone-state-2.png",
+            "sha256": "5b074a7120caa5c5a66836c0cdaa1e9b1b55a3fae9f6165bc392588e99b4ae27",
+            "bytes": 62461
+          }
+        },
+        {
+          "option": "Open slider",
+          "result": "Divider guides teeth apart as the slider travels in the opening direction.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "ZIPPER SLIDER | OPENING | The divider sends teeth into separate channels | DIVIDER → TWO SEPARATE CHANNELS | Slider guides the teeth; it does not bond them | Generic toothed zipper; coil and molded designs use different geometry",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-059-phone-state-3.png",
+            "sha256": "e49d8d163ee53ece89310b4f1fe810e9fd8076dadc80645621eff94193816d1a",
+            "bytes": 64844
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Two tapes",
+        "after": "2 / 4 · Slider",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 60,
+      "slug": "sewing-lockstitch",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Sewing Machine Makes a Lockstitch | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How a Sewing Machine Makes a Lockstitch — Needle descends",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Needle descends",
+          "result": "Needle brings top thread through the fabric beside the bobbin mechanism.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "LOCKSTITCH CYCLE | NEEDLE DOWN | The eye-point needle carries top thread through both fabric layers | FABRIC | BOBBIN THREAD | NEEDLE + TOP THREAD → THROUGH FABRIC | Representative two-thread lockstitch; hook timing and thread paths vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-060-desktop-state-0.png",
+            "sha256": "98febc4f5bdbf0e32c3a2bf55f38d1d0937f4357551b12c0bee5e577842ff60e",
+            "bytes": 85618
+          }
+        },
+        {
+          "option": "Loop forms",
+          "result": "Needle starts rising; top thread forms a loop for the hook to catch.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "LOCKSTITCH CYCLE | LOOP FORMS | As the needle begins rising, slack top thread forms a loop for the hook | FABRIC | BOBBIN THREAD | NEEDLE RISES → TOP-THREAD LOOP FORMS | Representative two-thread lockstitch; hook timing and thread paths vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-060-desktop-state-1.png",
+            "sha256": "76b93abeb97ae7205d03a38ad004880f2fa5d70d440ad5880368073d9fc8565b",
+            "bytes": 98835
+          }
+        },
+        {
+          "option": "Hook carries loop",
+          "result": "Hook takes the top-thread loop around the bobbin-thread supply.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "LOCKSTITCH CYCLE | HOOK SWEEPS | The hook catches the top-thread loop and sweeps it around the lower-thread supply | FABRIC | BOBBIN THREAD | ROTARY HOOK → LOOP AROUND LOWER THREAD | Representative two-thread lockstitch; hook timing and thread paths vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-060-desktop-state-2.png",
+            "sha256": "929e4527cbcc81d85bfa3651778cee291245ce64a7944384def5819c6d12b25f",
+            "bytes": 92227
+          }
+        },
+        {
+          "option": "Take-up tightens",
+          "result": "Take-up draws the interlock into the fabric; feed advances for the next stitch.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "LOCKSTITCH CYCLE | TAKE-UP | The take-up lever removes slack while feed dogs move fabric for the next stitch | FABRIC | BOBBIN THREAD | TAKE-UP REMOVES SLACK → FEED DOGS ADVANCE | Representative two-thread lockstitch; hook timing and thread paths vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-060-desktop-state-3.png",
+            "sha256": "0c43266942dab295ec9b1a37c3bd57f71d1c0c63e164ac1de98830dc4b055fe7",
+            "bytes": 100481
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Needle",
+        "after": "2 / 4 · Loop",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.8999840021133423,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 60,
+      "slug": "sewing-lockstitch",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Sewing Machine Makes a Lockstitch | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How a Sewing Machine Makes a Lockstitch — Needle descends",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Needle descends",
+          "result": "Needle brings top thread through the fabric beside the bobbin mechanism.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "LOCKSTITCH CYCLE | NEEDLE DOWN | Needle carries the top thread through fabric | FABRIC | BOBBIN THREAD | TOP THREAD PASSES THROUGH FABRIC | Representative two-thread lockstitch; hook timing and thread paths vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-060-phone-state-0.png",
+            "sha256": "9b84e331d3957afc084b99d0a8503ffaf2c06097a39c6c973c2c547ca188de56",
+            "bytes": 65291
+          }
+        },
+        {
+          "option": "Loop forms",
+          "result": "Needle starts rising; top thread forms a loop for the hook to catch.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "LOCKSTITCH CYCLE | LOOP FORMS | Rising needle leaves a loop beside its eye | FABRIC | BOBBIN THREAD | RISING NEEDLE → CATCHABLE LOOP | Representative two-thread lockstitch; hook timing and thread paths vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-060-phone-state-1.png",
+            "sha256": "86ef05d6f499f85a144dce51aa4de658b7db4573e01ad1e68a1389d3b87500e3",
+            "bytes": 63847
+          }
+        },
+        {
+          "option": "Hook carries loop",
+          "result": "Hook takes the top-thread loop around the bobbin-thread supply.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "LOCKSTITCH CYCLE | HOOK SWEEPS | Rotary hook carries that loop around the bobbin thread | FABRIC | BOBBIN THREAD | HOOK SWEEPS LOOP AROUND BOBBIN | Representative two-thread lockstitch; hook timing and thread paths vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-060-phone-state-2.png",
+            "sha256": "7ecdedcbacf30f34f512b8b34ff989b040eba986b041cac8cc72603a00519fa5",
+            "bytes": 67665
+          }
+        },
+        {
+          "option": "Take-up tightens",
+          "result": "Take-up draws the interlock into the fabric; feed advances for the next stitch.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "LOCKSTITCH CYCLE | TAKE-UP | Take-up tightens the interlock; feed dogs advance fabric | FABRIC | BOBBIN THREAD | TAKE-UP TIGHTENS + FEED ADVANCES | Representative two-thread lockstitch; hook timing and thread paths vary",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-060-phone-state-3.png",
+            "sha256": "de0e858e949579b39cf5a338767264cbbacedc296e07376f356d874004410702",
+            "bytes": 67643
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Needle",
+        "after": "2 / 4 · Loop",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 61,
+      "slug": "ac-transformer",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Transformer Changes AC Voltage | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How a Transformer Changes AC Voltage — 1 / 1",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "1 / 2",
+          "result": "Ideal 120 V AC input, turns ratio 0.5: output 60 V AC. At 120 W output, secondary current is 2 A; primary current is 1 A.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "AC transformer | Step down · 1:2 | ∿ | ∿ | SHARED | IRON CORE | Primary winding | Secondary winding | PRIMARY | 120 V / 1 A | SECONDARY | 60 V / 2 A | TURNS SHOWN | 4 → 2 | Changing core flux induces secondary voltage. | Ideal RMS values at 120 W, with losses omitted.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-061-desktop-state-0.png",
+            "sha256": "e89c89acb0643960195c35e89e09f308e2d8eee91121fdbd81f908417a4b4829",
+            "bytes": 127447
+          }
+        },
+        {
+          "option": "1 / 1",
+          "result": "Ideal 120 V AC input, turns ratio 1: output 120 V AC. At 120 W output, secondary current is 1 A; primary current is 1 A.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "AC transformer | Equal turns · 1:1 | ∿ | ∿ | SHARED | IRON CORE | Primary winding | Secondary winding | PRIMARY | 120 V / 1 A | SECONDARY | 120 V / 1 A | TURNS SHOWN | 4 → 4 | Changing core flux induces secondary voltage. | Ideal RMS values at 120 W, with losses omitted.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-061-desktop-state-1.png",
+            "sha256": "2de7b5e4e9f9ab0b57ac9e0eba184520cb2253ddb5ba9cbded6798e61cd83ae6",
+            "bytes": 127908
+          }
+        },
+        {
+          "option": "2 / 1",
+          "result": "Ideal 120 V AC input, turns ratio 2: output 240 V AC. At 120 W output, secondary current is 0.5 A; primary current is 1 A.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "AC transformer | Step up · 2:1 | ∿ | ∿ | SHARED | IRON CORE | Primary winding | Secondary winding | PRIMARY | 120 V / 1 A | SECONDARY | 240 V / 0.5 A | TURNS SHOWN | 4 → 8 | Changing core flux induces secondary voltage. | Ideal RMS values at 120 W, with losses omitted.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-061-desktop-state-2.png",
+            "sha256": "4da5a58103f156cfd08e02c917bb05381aee0b7ae2ac3a0436b093d3b1c5b6db",
+            "bytes": 116708
+          }
+        },
+        {
+          "option": "4 / 1",
+          "result": "Ideal 120 V AC input, turns ratio 4: output 480 V AC. At 120 W output, secondary current is 0.25 A; primary current is 1 A.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "AC transformer | Step up · 4:1 | ∿ | ∿ | SHARED | IRON CORE | Primary winding | Secondary winding | PRIMARY | 120 V / 1 A | SECONDARY | 480 V / 0.25 A | TURNS SHOWN | 4 → 16 | Changing core flux induces secondary voltage. | Ideal RMS values at 120 W, with losses omitted.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-061-desktop-state-3.png",
+            "sha256": "9f61de3fc06f56ea3d37838dd358b616d5a36c9e5560e6b49136f4e867a15061",
+            "bytes": 131774
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Primary",
+        "after": "2 / 4 · Secondary",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9000040292739868,
+        "paused": false,
+        "animationCount": 3,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 61,
+      "slug": "ac-transformer",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Transformer Changes AC Voltage | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How a Transformer Changes AC Voltage — 1 / 1",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "1 / 2",
+          "result": "Ideal 120 V AC input, turns ratio 0.5: output 60 V AC. At 120 W output, secondary current is 2 A; primary current is 1 A.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "AC transformer | Step down · 1:2 | ∿ | ∿ | SHARED | IRON CORE | Primary winding | Secondary winding | PRIMARY | 120 V / 1 A | SECONDARY | 60 V / 2 A | TURNS SHOWN | 4 → 2 | Changing core flux induces secondary voltage. | Ideal RMS values at 120 W, with losses omitted.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-061-phone-state-0.png",
+            "sha256": "8201d27f9425edc897f0a2f9c50b96108e6405f5293e9ed8f9fffb5ceb840429",
+            "bytes": 81994
+          }
+        },
+        {
+          "option": "1 / 1",
+          "result": "Ideal 120 V AC input, turns ratio 1: output 120 V AC. At 120 W output, secondary current is 1 A; primary current is 1 A.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "AC transformer | Equal turns · 1:1 | ∿ | ∿ | SHARED | IRON CORE | Primary winding | Secondary winding | PRIMARY | 120 V / 1 A | SECONDARY | 120 V / 1 A | TURNS SHOWN | 4 → 4 | Changing core flux induces secondary voltage. | Ideal RMS values at 120 W, with losses omitted.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-061-phone-state-1.png",
+            "sha256": "9e69788283df9adca9c42d30045b5ebd7032b18d56c61818da8625195b974fec",
+            "bytes": 80819
+          }
+        },
+        {
+          "option": "2 / 1",
+          "result": "Ideal 120 V AC input, turns ratio 2: output 240 V AC. At 120 W output, secondary current is 0.5 A; primary current is 1 A.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "AC transformer | Step up · 2:1 | ∿ | ∿ | SHARED | IRON CORE | Primary winding | Secondary winding | PRIMARY | 120 V / 1 A | SECONDARY | 240 V / 0.5 A | TURNS SHOWN | 4 → 8 | Changing core flux induces secondary voltage. | Ideal RMS values at 120 W, with losses omitted.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-061-phone-state-2.png",
+            "sha256": "a16a3af7b0d29d39f3222b15b0c2061279031a931d97f9071a7b31066dac8447",
+            "bytes": 82215
+          }
+        },
+        {
+          "option": "4 / 1",
+          "result": "Ideal 120 V AC input, turns ratio 4: output 480 V AC. At 120 W output, secondary current is 0.25 A; primary current is 1 A.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "AC transformer | Step up · 4:1 | ∿ | ∿ | SHARED | IRON CORE | Primary winding | Secondary winding | PRIMARY | 120 V / 1 A | SECONDARY | 480 V / 0.25 A | TURNS SHOWN | 4 → 16 | Changing core flux induces secondary voltage. | Ideal RMS values at 120 W, with losses omitted.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-061-phone-state-3.png",
+            "sha256": "314b8d0edf23a388d70c9f14e13a2fb4b099bb7e5016cc61897be13993c49e50",
+            "bytes": 82339
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Primary",
+        "after": "2 / 4 · Secondary",
+        "advanced": true
+      },
+      "motion": {
+        "a": 0,
+        "b": 0,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 62,
+      "slug": "bridge-rectifier",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Bridge Rectifier Makes One-Way Current | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How a Bridge Rectifier Makes One-Way Current — Positive half-cycle",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Positive half-cycle",
+          "result": "Positive half-cycle: diode pair A conducts; load current flows downward.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "Bridge rectifier | Positive input half-cycle | A + | B − | LOAD + | − | Bridge redirects both input polarities | CONDUCTING | Pair A | LOAD CURRENT | Downward ↓ | OUTPUT | Pulsating DC | The load keeps the same polarity on both half-cycles. | Smoothing reduces ripple without regulating voltage.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-062-desktop-state-0.png",
+            "sha256": "87aa2d14326861165f7d8741225cf83801157d309ae372d423f251bad60639c3",
+            "bytes": 102838
+          }
+        },
+        {
+          "option": "Negative half-cycle",
+          "result": "Negative half-cycle: diode pair B conducts; load current still flows downward.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "Bridge rectifier | Negative input half-cycle | A − | B + | LOAD + | − | Bridge redirects both input polarities | CONDUCTING | Pair B | LOAD CURRENT | Downward ↓ | OUTPUT | Pulsating DC | The load keeps the same polarity on both half-cycles. | Smoothing reduces ripple without regulating voltage.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-062-desktop-state-1.png",
+            "sha256": "04592ce0e6d7ad3c3bf58b1ff613dd190da451eb4e88ce43500a1fc637381bce",
+            "bytes": 103574
+          }
+        },
+        {
+          "option": "Zero crossing",
+          "result": "At an ideal zero crossing there is no source-driven load current.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "Bridge rectifier | Ideal zero crossing | A 0 | B 0 | LOAD + | − | Bridge redirects both input polarities | CONDUCTING | No diodes | LOAD CURRENT | Zero | OUTPUT | Zero here | The load keeps the same polarity on both half-cycles. | Smoothing reduces ripple without regulating voltage.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-062-desktop-state-2.png",
+            "sha256": "226c8ef97e2ea932b029cacbbd7ac008adaa49ecee81ec994ecab2c309441f81",
+            "bytes": 109386
+          }
+        },
+        {
+          "option": "Smoothing added",
+          "result": "A charged smoothing capacitor supplies the load between peaks; output ripple is reduced, not eliminated.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 6,
+          "text": "Bridge rectifier | Between peaks with smoothing | A | B | LOAD + | − | Capacitor supplies the load | CONDUCTING | Capacitor | LOAD CURRENT | Downward ↓ | OUTPUT | Reduced ripple | The load keeps the same polarity on both half-cycles. | Smoothing reduces ripple without regulating voltage.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-062-desktop-state-3.png",
+            "sha256": "ac1d46028c1c5d1470ca25dbf5161886e696ad60b3e7bbd496b35670125e891e",
+            "bytes": 118583
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · AC input",
+        "after": "2 / 4 · First pair",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166979789733887,
+        "paused": false,
+        "animationCount": 6,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 62,
+      "slug": "bridge-rectifier",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Bridge Rectifier Makes One-Way Current | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How a Bridge Rectifier Makes One-Way Current — Positive half-cycle",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Positive half-cycle",
+          "result": "Positive half-cycle: diode pair A conducts; load current flows downward.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "Bridge rectifier | Positive input half-cycle | A + | B − | LOAD + | − | Bridge redirects both input polarities | CONDUCTING | Pair A | LOAD CURRENT | Downward ↓ | OUTPUT | Pulsating DC | The load keeps the same polarity on both half-cycles. | Smoothing reduces ripple without regulating voltage.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-062-phone-state-0.png",
+            "sha256": "83b1eb53ae5626ff93751d26ec7e0fc6eae6d9c2b4b0ac7bf0fbac510917ac13",
+            "bytes": 73335
+          }
+        },
+        {
+          "option": "Negative half-cycle",
+          "result": "Negative half-cycle: diode pair B conducts; load current still flows downward.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "Bridge rectifier | Negative input half-cycle | A − | B + | LOAD + | − | Bridge redirects both input polarities | CONDUCTING | Pair B | LOAD CURRENT | Downward ↓ | OUTPUT | Pulsating DC | The load keeps the same polarity on both half-cycles. | Smoothing reduces ripple without regulating voltage.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-062-phone-state-1.png",
+            "sha256": "84fbfcae2f499717ce0cd9b44d2cd74f4f61b6896964c9e0b573fa8ce2dcd3ea",
+            "bytes": 74391
+          }
+        },
+        {
+          "option": "Zero crossing",
+          "result": "At an ideal zero crossing there is no source-driven load current.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "Bridge rectifier | Ideal zero crossing | A 0 | B 0 | LOAD + | − | Bridge redirects both input polarities | CONDUCTING | No diodes | LOAD CURRENT | Zero | OUTPUT | Zero here | The load keeps the same polarity on both half-cycles. | Smoothing reduces ripple without regulating voltage.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-062-phone-state-2.png",
+            "sha256": "911ff4c51571b0205fdab9b27e285f92f1e48abcd4be0990744682648662d738",
+            "bytes": 69871
+          }
+        },
+        {
+          "option": "Smoothing added",
+          "result": "A charged smoothing capacitor supplies the load between peaks; output ripple is reduced, not eliminated.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "Bridge rectifier | Between peaks with smoothing | A | B | LOAD + | − | Capacitor supplies the load | CONDUCTING | Capacitor | LOAD CURRENT | Downward ↓ | OUTPUT | Reduced ripple | The load keeps the same polarity on both half-cycles. | Smoothing reduces ripple without regulating voltage.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-062-phone-state-3.png",
+            "sha256": "3afccfb6e0e9c1245b14b0fdf7df3acde190df945ab9746e38ae96a1ab5b0bca",
+            "bytes": 76387
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · AC input",
+        "after": "2 / 4 · First pair",
+        "advanced": true
+      },
+      "motion": {
+        "a": 0,
+        "b": 0,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 63,
+      "slug": "capacitor-energy",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Capacitor Stores Energy | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How a Capacitor Stores Energy — 0 V",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "0 V",
+          "result": "At 0 V with C = 100 µF: Q = CV = 0 µC; E = ½CV² = 0.0 mJ. Equal and opposite plate charges are shown.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "Parallel-plate capacitor | 0 V across 100 µF | PLATE | PLATE | No electric field | Insulating dielectric | PLATE CHARGE | 0 µC | STORED ENERGY | 0.0 mJ | FIELD | None | Energy is stored in the field between the plates. | The dielectric separates opposite charges.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-063-desktop-state-0.png",
+            "sha256": "17e9ca88201f2f123758495c67dd429a440ed9d9a5cea1ab6c3e48f7af923966",
+            "bytes": 97718
+          }
+        },
+        {
+          "option": "2 V",
+          "result": "At 2 V with C = 100 µF: Q = CV = 200 µC; E = ½CV² = 0.2 mJ. Equal and opposite plate charges are shown.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "Parallel-plate capacitor | 2 V across 100 µF | PLATE | PLATE | + | − | + | − | Insulating dielectric | PLATE CHARGE | ±200 µC | STORED ENERGY | 0.2 mJ | FIELD | Lower | Energy is stored in the field between the plates. | The dielectric separates opposite charges.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-063-desktop-state-1.png",
+            "sha256": "987639e7ada2b2ed24a184e1cdb544c1f249fc89e0e42a01933cab5da8a6c149",
+            "bytes": 98164
+          }
+        },
+        {
+          "option": "4 V",
+          "result": "At 4 V with C = 100 µF: Q = CV = 400 µC; E = ½CV² = 0.8 mJ. Equal and opposite plate charges are shown.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "Parallel-plate capacitor | 4 V across 100 µF | PLATE | PLATE | + | − | + | − | + | − | + | − | Insulating dielectric | PLATE CHARGE | ±400 µC | STORED ENERGY | 0.8 mJ | FIELD | Stronger | Energy is stored in the field between the plates. | The dielectric separates opposite charges.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-063-desktop-state-2.png",
+            "sha256": "4c111538e852e37c10fd1b4998763b3ee90ca1ee72c34adb3dd85acedde3c6bb",
+            "bytes": 99756
+          }
+        },
+        {
+          "option": "6 V",
+          "result": "At 6 V with C = 100 µF: Q = CV = 600 µC; E = ½CV² = 1.8 mJ. Equal and opposite plate charges are shown.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "Parallel-plate capacitor | 6 V across 100 µF | PLATE | PLATE | + | − | + | − | + | − | + | − | + | − | + | − | Insulating dielectric | PLATE CHARGE | ±600 µC | STORED ENERGY | 1.8 mJ | FIELD | Strongest | Energy is stored in the field between the plates. | The dielectric separates opposite charges.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-063-desktop-state-3.png",
+            "sha256": "340569cb8a21cf3204fd962a27791166049b3aee7b36759db118924f61c409b2",
+            "bytes": 102149
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Plates",
+        "after": "2 / 4 · Charge",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166500568389893,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 63,
+      "slug": "capacitor-energy",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Capacitor Stores Energy | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How a Capacitor Stores Energy — 0 V",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "0 V",
+          "result": "At 0 V with C = 100 µF: Q = CV = 0 µC; E = ½CV² = 0.0 mJ. Equal and opposite plate charges are shown.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "Parallel-plate capacitor | 0 V across 100 µF | PLATE | PLATE | No electric field | Insulating dielectric | PLATE CHARGE | 0 µC | STORED ENERGY | 0.0 mJ | FIELD | None | Energy is stored in the field between the plates. | The dielectric separates opposite charges.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-063-phone-state-0.png",
+            "sha256": "f5cdb6bf64b88990c838a89e787ee8881e17f76418cf03ff52a14e3ca892447f",
+            "bytes": 64624
+          }
+        },
+        {
+          "option": "2 V",
+          "result": "At 2 V with C = 100 µF: Q = CV = 200 µC; E = ½CV² = 0.2 mJ. Equal and opposite plate charges are shown.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "Parallel-plate capacitor | 2 V across 100 µF | PLATE | PLATE | + | − | + | − | Insulating dielectric | PLATE CHARGE | ±200 µC | STORED ENERGY | 0.2 mJ | FIELD | Lower | Energy is stored in the field between the plates. | The dielectric separates opposite charges.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-063-phone-state-1.png",
+            "sha256": "ce450bd42f2889abb98b2d29b09c9899ec59d4a125185b166eca1d34534704c2",
+            "bytes": 65548
+          }
+        },
+        {
+          "option": "4 V",
+          "result": "At 4 V with C = 100 µF: Q = CV = 400 µC; E = ½CV² = 0.8 mJ. Equal and opposite plate charges are shown.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "Parallel-plate capacitor | 4 V across 100 µF | PLATE | PLATE | + | − | + | − | + | − | + | − | Insulating dielectric | PLATE CHARGE | ±400 µC | STORED ENERGY | 0.8 mJ | FIELD | Stronger | Energy is stored in the field between the plates. | The dielectric separates opposite charges.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-063-phone-state-2.png",
+            "sha256": "8293d1ce16bb3ed1d9ae0ba91f047482db68cb0387b9c6578972c5112af78b6e",
+            "bytes": 66243
+          }
+        },
+        {
+          "option": "6 V",
+          "result": "At 6 V with C = 100 µF: Q = CV = 600 µC; E = ½CV² = 1.8 mJ. Equal and opposite plate charges are shown.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "Parallel-plate capacitor | 6 V across 100 µF | PLATE | PLATE | + | − | + | − | + | − | + | − | + | − | + | − | Insulating dielectric | PLATE CHARGE | ±600 µC | STORED ENERGY | 1.8 mJ | FIELD | Strongest | Energy is stored in the field between the plates. | The dielectric separates opposite charges.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-063-phone-state-3.png",
+            "sha256": "bd9276a0794a7b811c3ea495d976a623905932d681b3ee723cceeeffef2819ae",
+            "bytes": 67127
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Plates",
+        "after": "2 / 4 · Charge",
+        "advanced": true
+      },
+      "motion": {
+        "a": 0,
+        "b": 0,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 64,
+      "slug": "induction-cooking",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How Induction Cooking Heats a Pan | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How Induction Cooking Heats a Pan — Coil off",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Coil off",
+          "result": "Coil off: no driven induction heating; cookware may still retain heat.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "Induction cooktop | Drive switched off | Compatible pan | Induction coil | Glass cooktop | COIL | Off | COUPLING | Inactive | PAN HEATING | None added | Changing fields induce currents in compatible metal. | The hot pan can also warm the glass surface.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-064-desktop-state-0.png",
+            "sha256": "99c727d1f67ae8548280d13ed4c11607ef6e07f931f7792c2a8f0765ef19f43d",
+            "bytes": 106499
+          }
+        },
+        {
+          "option": "Compatible pan",
+          "result": "Compatible pan above an energized coil: magnetic coupling creates heat in the pan.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 4,
+          "text": "Induction cooktop | Compatible pan heats | Compatible pan | Induction coil | Glass cooktop | COIL | AC drive | COUPLING | Strong | PAN HEATING | In the pan base | Changing fields induce currents in compatible metal. | The hot pan can also warm the glass surface.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-064-desktop-state-1.png",
+            "sha256": "ea7e4240da92cb9d7ad5a60e551bc968e3ac21f4a3318a48edb496342b0a6a55",
+            "bytes": 115297
+          }
+        },
+        {
+          "option": "Unsuitable pan",
+          "result": "This unsuitable pan couples poorly; this teaching model shows no useful induction heating.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "Induction cooktop | Unsuitable cookware | Poorly coupled pan | Induction coil | Glass cooktop | COIL | AC drive | COUPLING | Weak | PAN HEATING | None added | Changing fields induce currents in compatible metal. | The hot pan can also warm the glass surface.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-064-desktop-state-2.png",
+            "sha256": "41d3028115e8a5e311d07f62b128853add68ea4b7494fe8df38df582c6b5f524",
+            "bytes": 104054
+          }
+        },
+        {
+          "option": "Pan removed",
+          "result": "Pan removed: a pan-detection controller stops the illustrated drive; real designs vary.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "Induction cooktop | Pan detection stops drive | Pan removed | Induction coil | Glass cooktop | COIL | Off | COUPLING | No pan | PAN HEATING | None added | Changing fields induce currents in compatible metal. | The hot pan can also warm the glass surface.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-064-desktop-state-3.png",
+            "sha256": "94c5c8a3652d7f3980e1e863bf2d7acb0d13d55889495968554e516931fa34c6",
+            "bytes": 102854
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Coil",
+        "after": "2 / 4 · Field",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9167319536209106,
+        "paused": false,
+        "animationCount": 4,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 64,
+      "slug": "induction-cooking",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How Induction Cooking Heats a Pan | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How Induction Cooking Heats a Pan — Coil off",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Coil off",
+          "result": "Coil off: no driven induction heating; cookware may still retain heat.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "Induction cooktop | Drive switched off | Compatible pan | Induction coil | Glass cooktop | COIL | Off | COUPLING | Inactive | PAN HEATING | None added | Changing fields induce currents in compatible metal. | The hot pan can also warm the glass surface.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-064-phone-state-0.png",
+            "sha256": "4c594354e925a73f5cb923da76c3be24d6b9e32c0e1593ec1cfae96245add524",
+            "bytes": 71053
+          }
+        },
+        {
+          "option": "Compatible pan",
+          "result": "Compatible pan above an energized coil: magnetic coupling creates heat in the pan.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "Induction cooktop | Compatible pan heats | Compatible pan | Induction coil | Glass cooktop | COIL | AC drive | COUPLING | Strong | PAN HEATING | In the pan base | Changing fields induce currents in compatible metal. | The hot pan can also warm the glass surface.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-064-phone-state-1.png",
+            "sha256": "2193cd67726a413ef69221a04bdc1ba60d5cd7060d43c34584cd374fdcfbd387",
+            "bytes": 75741
+          }
+        },
+        {
+          "option": "Unsuitable pan",
+          "result": "This unsuitable pan couples poorly; this teaching model shows no useful induction heating.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "Induction cooktop | Unsuitable cookware | Poorly coupled pan | Induction coil | Glass cooktop | COIL | AC drive | COUPLING | Weak | PAN HEATING | None added | Changing fields induce currents in compatible metal. | The hot pan can also warm the glass surface.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-064-phone-state-2.png",
+            "sha256": "b26591d277de2dc510e4f813e13f23e17b01c258e454e2581a58f43bd682acad",
+            "bytes": 75093
+          }
+        },
+        {
+          "option": "Pan removed",
+          "result": "Pan removed: a pan-detection controller stops the illustrated drive; real designs vary.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "Induction cooktop | Pan detection stops drive | Pan removed | Induction coil | Glass cooktop | COIL | Off | COUPLING | No pan | PAN HEATING | None added | Changing fields induce currents in compatible metal. | The hot pan can also warm the glass surface.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-064-phone-state-3.png",
+            "sha256": "05431f7fad5a49d17ffb3c4be9600686099cda998c9433cbdf04e003a861290a",
+            "bytes": 68046
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Coil",
+        "after": "2 / 4 · Field",
+        "advanced": true
+      },
+      "motion": {
+        "a": 0,
+        "b": 0,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 65,
+      "slug": "microwave-heating",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Microwave Oven Transfers Energy | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "How a Microwave Oven Transfers Energy — Moist food",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Field off",
+          "result": "Source off: no microwave energy added; stored heat can still move.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "Microwave oven | Field off | OFF | Microwave source | Food cross-section | SOURCE | Off | IN THE FOOD | No new input | PROCESS | Source off | Color shows qualitative energy or heat distribution. | Standing can reduce differences. Temperatures vary.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-065-desktop-state-0.png",
+            "sha256": "96901fa6162538e2739ca4e0f36c42e0554689c9833dc5b1013ccc2a53080458",
+            "bytes": 103833
+          }
+        },
+        {
+          "option": "Moist food",
+          "result": "Moist food absorbs microwave energy through dielectric loss; depth depends on composition.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 5,
+          "text": "Microwave oven | Moist food absorbs energy | ON | Microwave source | Food cross-section | SOURCE | Powered | IN THE FOOD | Energy absorbed | PROCESS | Dielectric loss | Color shows qualitative energy or heat distribution. | Standing can reduce differences. Temperatures vary.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-065-desktop-state-1.png",
+            "sha256": "35dd742838d785d50940569dea2a40c532d7ec39c35a27b1440481e69fb9e87e",
+            "bytes": 124344
+          }
+        },
+        {
+          "option": "Uneven heating",
+          "result": "A nonuniform field and food geometry create unequal heating in this schematic.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 5,
+          "text": "Microwave oven | Unequal heating | ON | Microwave source | Food cross-section | SOURCE | Powered | IN THE FOOD | Hot and cool zones | PROCESS | Uneven heating | Color shows qualitative energy or heat distribution. | Standing can reduce differences. Temperatures vary.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-065-desktop-state-2.png",
+            "sha256": "e061a263eda75557bf00e36afd4bf8c4d054b538cb1d79e56629cdd34255927a",
+            "bytes": 117198
+          }
+        },
+        {
+          "option": "Standing time",
+          "result": "Source off during standing: conduction redistributes existing heat; uniformity is not guaranteed.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 2,
+          "text": "Microwave oven | Standing time | OFF | Microwave source | Food cross-section | SOURCE | Off | IN THE FOOD | Heat spreads | PROCESS | Conduction | Color shows qualitative energy or heat distribution. | Standing can reduce differences. Temperatures vary.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-065-desktop-state-3.png",
+            "sha256": "2387572e48dae057edfe55a1cc64b5bbf967809b406a6be401f07bad2ea58578",
+            "bytes": 100311
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Source",
+        "after": "2 / 4 · Absorption",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9167319536209106,
+        "paused": false,
+        "animationCount": 5,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 65,
+      "slug": "microwave-heating",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Microwave Oven Transfers Energy | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "How a Microwave Oven Transfers Energy — Moist food",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Field off",
+          "result": "Source off: no microwave energy added; stored heat can still move.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "Microwave oven | Field off | OFF | Microwave source | Food cross-section | SOURCE | Off | IN THE FOOD | No new input | PROCESS | Source off | Color shows qualitative energy or heat distribution. | Standing can reduce differences. Temperatures vary.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-065-phone-state-0.png",
+            "sha256": "2d63f800369d360ff995ef7fadc04996e8397a8ff3c0d5e2123eb98b48a13f92",
+            "bytes": 67891
+          }
+        },
+        {
+          "option": "Moist food",
+          "result": "Moist food absorbs microwave energy through dielectric loss; depth depends on composition.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "Microwave oven | Moist food absorbs energy | ON | Microwave source | Food cross-section | SOURCE | Powered | IN THE FOOD | Energy absorbed | PROCESS | Dielectric loss | Color shows qualitative energy or heat distribution. | Standing can reduce differences. Temperatures vary.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-065-phone-state-1.png",
+            "sha256": "8a401bb1ad6f0f22a464ef7bb1ef6933245a1dc7196f0530efa94ac29c0e6536",
+            "bytes": 81039
+          }
+        },
+        {
+          "option": "Uneven heating",
+          "result": "A nonuniform field and food geometry create unequal heating in this schematic.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "Microwave oven | Unequal heating | ON | Microwave source | Food cross-section | SOURCE | Powered | IN THE FOOD | Hot and cool zones | PROCESS | Uneven heating | Color shows qualitative energy or heat distribution. | Standing can reduce differences. Temperatures vary.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-065-phone-state-2.png",
+            "sha256": "8a87b096bdbcb79d7b715bc38954ceae61966acd189646af4f38a29edbe91cb6",
+            "bytes": 79061
+          }
+        },
+        {
+          "option": "Standing time",
+          "result": "Source off during standing: conduction redistributes existing heat; uniformity is not guaranteed.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 0,
+          "animationCount": 0,
+          "text": "Microwave oven | Standing time | OFF | Microwave source | Food cross-section | SOURCE | Off | IN THE FOOD | Heat spreads | PROCESS | Conduction | Color shows qualitative energy or heat distribution. | Standing can reduce differences. Temperatures vary.",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-056-065-hiw-065-phone-state-3.png",
+            "sha256": "453b2d47be127e8915568f27e49c72f42a5ed9d1aad00b38233f5ca34bc86d12",
+            "bytes": 73279
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 4 · Source",
+        "after": "2 / 4 · Absorption",
+        "advanced": true
+      },
+      "motion": {
+        "a": 0,
+        "b": 0,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "mode": "desktop",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 1400,
+        "scrollWidth": 1400,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-056-065-whatif-engine-reference-desktop.png",
+        "sha256": "83c7c857c54eb010a7789107eaec401ef0949734fc7025b014e7b69774557bf8",
+        "bytes": 244870
+      },
+      "exceptions": []
+    },
+    {
+      "mode": "phone",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-056-065-whatif-engine-reference-phone.png",
+        "sha256": "502ae583abd266b19bd8175a2cedb70e9c412f3bace0bcdaa19b2e48a15c865d",
+        "bytes": 129611
+      },
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}
