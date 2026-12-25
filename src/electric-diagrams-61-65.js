@@ -198,3 +198,5 @@ const scenes = [transformer, rectifier, capacitor, induction, microwave];
 export function electricScene(id, state, mobile) {
   return scenes[id - 61](state, mobile);
 }
+
+export {frame, label, line, box, circle, breathe, arrow, ink, muted, cyan, amber, coral, green, dim, steel, panel};
