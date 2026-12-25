@@ -1,0 +1,9 @@
+# Digital Safety Lab — supplemental Free Learning resource
+
+Owner-approved CGH Innovation & Implementation Program, 2026-12-20. This adds a separate scenario-based resource at /digital-safety, linked from the existing home page. It does **not** alter the 200 existing lesson records or their SVG model upgrade program. Eight fictional scenarios independently show the consequences of three choices with accessible standard buttons, stable text, diagrams that change their labels and outcomes, reset, no-motion behavior, static explanations and reviewed primary links. No real accounts, communications, telemetry or credentials. The static content uses original writing and no third-party imagery or copied release text.
+
+Build: python build.py; node --test tests/models.test.mjs tests/digital-safety.test.mjs; node --check public/digital-safety.js. The sitemap now has 207 entries (200 mechanism lessons plus seven site routes including the supplemental lab); historical 206-entry evidence remains historical. The 200 original model tests must stay passing. Before production deployment: compare each of 24 choices and feedback at desktop/mobile widths, keyboard and no-JS flows, reduced motion, route and asset hashes, original platform regression, visual fidelity, source review, prior deployment rollback and any required owner gate. Do not call this a security training certification; practical education only. No direct-upload Pages deployment from the source PR alone.
+
+References reviewed December 20: FTC phishing and home Wi-Fi guidance, CISA Secure Our World and StopRansomware guide, Google Chrome connection-security support. Original source links are included alongside each scenario.
+
+Existing quality upgrade process continues for the original 200 IDs. This separate resource is neither a replacement nor evidence that those visual upgrades are complete.
