@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T15:08:00Z",
+  "updated": "2026-12-25T14:59:36Z",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -1716,14 +1716,37 @@
       "id": 66,
       "slug": "heat-pump-heating",
       "title": "How a Heat Pump Warms a Home",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/066-070/live-66-desktop-state-0.png",
+          "docs/visual-review/066-070/live-66-desktop-state-1.png",
+          "docs/visual-review/066-070/live-66-desktop-state-2.png",
+          "docs/visual-review/066-070/live-66-desktop-state-3.png",
+          "docs/visual-review/066-070/live-66-phone-state-0.png",
+          "docs/visual-review/066-070/live-66-phone-state-1.png",
+          "docs/visual-review/066-070/live-66-phone-state-2.png",
+          "docs/visual-review/066-070/live-66-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/066-070/live-66-motion-start.png",
+          "docs/visual-review/066-070/live-66-motion-end.png"
+        ],
+        "tests": [
+          "2026-12-25: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-25: Both hosted preview and production passed 20 Chromium cases, 80 state checks, and 60 axe scans across four viewport and motion settings.",
+          "2026-12-25: Keyboard advance, keyboard enlarge and fit, and playback and pause all passed. Reduced-motion states are static and preserve the complete mechanism.",
+          "2026-12-25: All 40 desktop and phone state screenshots matched byte-for-byte between preview and production. The live scenes and motion frames were manually compared with the rendered What If engine-overheating reference.",
+          "Compressor stroke and refrigerant paths show how 1 kW of input work combines with the selected amount of outdoor heat. Flow and readouts distinguish all four COP cases."
+        ],
+        "reports": [
+          "docs/visual-review/066-070/preview-review.json",
+          "docs/visual-review/066-070/live-review.json"
+        ],
+        "source_commit": "7f60193aaa4269fda7ea1ce758a42b5f04e2e993",
+        "merged_commit": "311420862d72ed5c1cd53b1de2a2712283f696e8",
+        "preview_deployment": "a55d5a7e-0700-4eef-8130-f3489eced94a",
+        "production_deployment": "d35f284c-725b-4b6f-a36c-d36918f9682d"
       },
       "open_findings": []
     },
@@ -1731,14 +1754,37 @@
       "id": 67,
       "slug": "insulation-heat-flow",
       "title": "How Insulation Slows Heat Flow",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/066-070/live-67-desktop-state-0.png",
+          "docs/visual-review/066-070/live-67-desktop-state-1.png",
+          "docs/visual-review/066-070/live-67-desktop-state-2.png",
+          "docs/visual-review/066-070/live-67-desktop-state-3.png",
+          "docs/visual-review/066-070/live-67-phone-state-0.png",
+          "docs/visual-review/066-070/live-67-phone-state-1.png",
+          "docs/visual-review/066-070/live-67-phone-state-2.png",
+          "docs/visual-review/066-070/live-67-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/066-070/live-67-motion-start.png",
+          "docs/visual-review/066-070/live-67-motion-end.png"
+        ],
+        "tests": [
+          "2026-12-25: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-25: Both hosted preview and production passed 20 Chromium cases, 80 state checks, and 60 axe scans across four viewport and motion settings.",
+          "2026-12-25: Keyboard advance, keyboard enlarge and fit, and playback and pause all passed. Reduced-motion states are static and preserve the complete mechanism.",
+          "2026-12-25: All 40 desktop and phone state screenshots matched byte-for-byte between preview and production. The live scenes and motion frames were manually compared with the rendered What If engine-overheating reference.",
+          "Wall layers and warm-to-cool heat bands show how added resistance lowers conduction from 20 W to 2.5 W across the same temperature difference."
+        ],
+        "reports": [
+          "docs/visual-review/066-070/preview-review.json",
+          "docs/visual-review/066-070/live-review.json"
+        ],
+        "source_commit": "7f60193aaa4269fda7ea1ce758a42b5f04e2e993",
+        "merged_commit": "311420862d72ed5c1cd53b1de2a2712283f696e8",
+        "preview_deployment": "a55d5a7e-0700-4eef-8130-f3489eced94a",
+        "production_deployment": "d35f284c-725b-4b6f-a36c-d36918f9682d"
       },
       "open_findings": []
     },
@@ -1746,14 +1792,37 @@
       "id": 68,
       "slug": "vacuum-flask",
       "title": "How a Vacuum Flask Keeps Drinks Warm",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/066-070/live-68-desktop-state-0.png",
+          "docs/visual-review/066-070/live-68-desktop-state-1.png",
+          "docs/visual-review/066-070/live-68-desktop-state-2.png",
+          "docs/visual-review/066-070/live-68-desktop-state-3.png",
+          "docs/visual-review/066-070/live-68-phone-state-0.png",
+          "docs/visual-review/066-070/live-68-phone-state-1.png",
+          "docs/visual-review/066-070/live-68-phone-state-2.png",
+          "docs/visual-review/066-070/live-68-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/066-070/live-68-motion-start.png",
+          "docs/visual-review/066-070/live-68-motion-end.png"
+        ],
+        "tests": [
+          "2026-12-25: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-25: Both hosted preview and production passed 20 Chromium cases, 80 state checks, and 60 axe scans across four viewport and motion settings.",
+          "2026-12-25: Keyboard advance, keyboard enlarge and fit, and playback and pause all passed. Reduced-motion states are static and preserve the complete mechanism.",
+          "2026-12-25: All 40 desktop and phone state screenshots matched byte-for-byte between preview and production. The live scenes and motion frames were manually compared with the rendered What If engine-overheating reference.",
+          "The cutaway distinguishes the air gap, vacuum gap, reflective lining, and the persistent heat path through the neck and stopper."
+        ],
+        "reports": [
+          "docs/visual-review/066-070/preview-review.json",
+          "docs/visual-review/066-070/live-review.json"
+        ],
+        "source_commit": "7f60193aaa4269fda7ea1ce758a42b5f04e2e993",
+        "merged_commit": "311420862d72ed5c1cd53b1de2a2712283f696e8",
+        "preview_deployment": "a55d5a7e-0700-4eef-8130-f3489eced94a",
+        "production_deployment": "d35f284c-725b-4b6f-a36c-d36918f9682d"
       },
       "open_findings": []
     },
@@ -1761,14 +1830,37 @@
       "id": 69,
       "slug": "loudspeaker",
       "title": "How a Loudspeaker Makes Sound",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/066-070/live-69-desktop-state-0.png",
+          "docs/visual-review/066-070/live-69-desktop-state-1.png",
+          "docs/visual-review/066-070/live-69-desktop-state-2.png",
+          "docs/visual-review/066-070/live-69-desktop-state-3.png",
+          "docs/visual-review/066-070/live-69-phone-state-0.png",
+          "docs/visual-review/066-070/live-69-phone-state-1.png",
+          "docs/visual-review/066-070/live-69-phone-state-2.png",
+          "docs/visual-review/066-070/live-69-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/066-070/live-69-motion-start.png",
+          "docs/visual-review/066-070/live-69-motion-end.png"
+        ],
+        "tests": [
+          "2026-12-25: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-25: Both hosted preview and production passed 20 Chromium cases, 80 state checks, and 60 axe scans across four viewport and motion settings.",
+          "2026-12-25: Keyboard advance, keyboard enlarge and fit, and playback and pause all passed. Reduced-motion states are static and preserve the complete mechanism.",
+          "2026-12-25: All 40 desktop and phone state screenshots matched byte-for-byte between preview and production. The live scenes and motion frames were manually compared with the rendered What If engine-overheating reference.",
+          "The voice coil and cone move together. The force direction and air-pressure snapshots distinguish positive current, negative current, rest, and zero crossing."
+        ],
+        "reports": [
+          "docs/visual-review/066-070/preview-review.json",
+          "docs/visual-review/066-070/live-review.json"
+        ],
+        "source_commit": "7f60193aaa4269fda7ea1ce758a42b5f04e2e993",
+        "merged_commit": "311420862d72ed5c1cd53b1de2a2712283f696e8",
+        "preview_deployment": "a55d5a7e-0700-4eef-8130-f3489eced94a",
+        "production_deployment": "d35f284c-725b-4b6f-a36c-d36918f9682d"
       },
       "open_findings": []
     },
@@ -1776,14 +1868,37 @@
       "id": 70,
       "slug": "dynamic-microphone",
       "title": "How a Dynamic Microphone Detects Sound",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/066-070/live-70-desktop-state-0.png",
+          "docs/visual-review/066-070/live-70-desktop-state-1.png",
+          "docs/visual-review/066-070/live-70-desktop-state-2.png",
+          "docs/visual-review/066-070/live-70-desktop-state-3.png",
+          "docs/visual-review/066-070/live-70-phone-state-0.png",
+          "docs/visual-review/066-070/live-70-phone-state-1.png",
+          "docs/visual-review/066-070/live-70-phone-state-2.png",
+          "docs/visual-review/066-070/live-70-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/066-070/live-70-motion-start.png",
+          "docs/visual-review/066-070/live-70-motion-end.png"
+        ],
+        "tests": [
+          "2026-12-25: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-25: Both hosted preview and production passed 20 Chromium cases, 80 state checks, and 60 axe scans across four viewport and motion settings.",
+          "2026-12-25: Keyboard advance, keyboard enlarge and fit, and playback and pause all passed. Reduced-motion states are static and preserve the complete mechanism.",
+          "2026-12-25: All 40 desktop and phone state screenshots matched byte-for-byte between preview and production. The live scenes and motion frames were manually compared with the rendered What If engine-overheating reference.",
+          "The diaphragm and moving coil are visible together. Opposite motion reverses signal polarity, and faster inward motion gives a larger relative voltage pulse."
+        ],
+        "reports": [
+          "docs/visual-review/066-070/preview-review.json",
+          "docs/visual-review/066-070/live-review.json"
+        ],
+        "source_commit": "7f60193aaa4269fda7ea1ce758a42b5f04e2e993",
+        "merged_commit": "311420862d72ed5c1cd53b1de2a2712283f696e8",
+        "preview_deployment": "a55d5a7e-0700-4eef-8130-f3489eced94a",
+        "production_deployment": "d35f284c-725b-4b6f-a36c-d36918f9682d"
       },
       "open_findings": []
     },

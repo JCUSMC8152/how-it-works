@@ -134,7 +134,8 @@ async function checkReference(context, mode) {
     await page.getByRole('heading', {name: 'Follow the heat.'}).waitFor();
     assert.ok(await page.locator('svg').count());
     await page.evaluate(() => document.fonts.ready.then(() => true));
-    await page.getByRole('heading', {name: 'Follow the heat.'}).evaluate(node => node.scrollIntoView({block: 'start'}));
+    await page.getByRole('heading', {name: 'Follow the heat.'}).evaluate(node =>
+      node.scrollIntoView({block: 'start', behavior: 'instant'}));
     return saveScreenshot(await page.screenshot(), `reference-${mode.name}`);
   } finally {
     await page.close();

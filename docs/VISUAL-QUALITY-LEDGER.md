@@ -48,6 +48,23 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 063 | How a Capacitor Stores Energy | Passed and published | Opposite plate charge and the developing field change with voltage. Readouts preserve the linear charge and quadratic stored-energy relationships. |
 | 064 | How Induction Cooking Heats a Pan | Passed and published | The coil field, pan base, and heat rising through the cookware distinguish active, weakly coupled, and pan-removed conditions. |
 | 065 | How a Microwave Oven Transfers Energy | Passed and published | The metal cavity, propagating field, and food cross-section distinguish dielectric heating, uneven absorption, and conduction during standing. |
+| 066 | How a Heat Pump Warms a Home | Passed and published | Compressor stroke and refrigerant paths show how 1 kW of input work combines with the selected amount of outdoor heat. Flow and readouts distinguish all four COP cases. |
+| 067 | How Insulation Slows Heat Flow | Passed and published | Wall layers and warm-to-cool heat bands show how added resistance lowers conduction from 20 W to 2.5 W across the same temperature difference. |
+| 068 | How a Vacuum Flask Keeps Drinks Warm | Passed and published | The cutaway distinguishes the air gap, vacuum gap, reflective lining, and the persistent heat path through the neck and stopper. |
+| 069 | How a Loudspeaker Makes Sound | Passed and published | The voice coil and cone move together. The force direction and air-pressure snapshots distinguish positive current, negative current, rest, and zero crossing. |
+| 070 | How a Dynamic Microphone Detects Sound | Passed and published | The diaphragm and moving coil are visible together. Opposite motion reverses signal polarity, and faster inward motion gives a larger relative voltage pulse. |
+
+## Batch 066–070 publication evidence
+
+Published and verified December 25, 2026. Exact new passes are 066, 067, 068, 069, and 070.
+
+- [PR #33](https://github.com/JCUSMC8152/how-it-works/pull/33). Source commit `7f60193aaa4269fda7ea1ce758a42b5f04e2e993`. Merge `311420862d72ed5c1cd53b1de2a2712283f696e8`.
+- [Preview](https://a55d5a7e.cgh-how-it-works.pages.dev) deployment `a55d5a7e-0700-4eef-8130-f3489eced94a`. [Production](https://howitworks.crawfordgroupholdings.com) deployment `d35f284c-725b-4b6f-a36c-d36918f9682d`. The four changed production assets matched the released build.
+- All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.
+- Both [hosted preview](visual-review/066-070/preview-review.json) and [production](visual-review/066-070/live-review.json) passed 20 Chromium cases, 80 state checks, and 60 axe scans. The checks covered 1400 and 320 px with motion and 1280 and 393 px with reduced motion, along with keyboard advancement, diagram enlargement, and playback.
+- Reviewed all 40 [desktop](visual-review/066-070/live-desktop-states.jpg) and [phone](visual-review/066-070/live-phone-states.jpg) captures against the What If engine-overheating [desktop](visual-review/066-070/live-reference-desktop.png) and [phone](visual-review/066-070/live-reference-phone.png) captures. All 40 matched byte-for-byte between preview and production. Reviewed [motion frame pairs](visual-review/066-070/live-motion-comparison.jpg) for each lesson.
+- Visual review adjusted the heat-pump color changes to align with the compressor and expansion valve, and confined the flask's gas circulation to the illustrated gap.
+- Live regression smoke checks passed for 055, 060, 061, 065, 071, 101, and 200. The [per-ID ledger](visual-quality-ledger.json) links each new lesson's individual screenshots and motion frames.
 
 ## Batch 061–065 publication evidence
 
@@ -290,11 +307,11 @@ Published and verified December 24, 2026. Exact new passes are 061, 062, 063, 06
 | 063 | How a Capacitor Stores Energy | Passed and published | Opposite plate charge and the developing field change with voltage. Readouts preserve the linear charge and quadratic stored-energy relationships. |
 | 064 | How Induction Cooking Heats a Pan | Passed and published | The coil field, pan base, and heat rising through the cookware distinguish active, weakly coupled, and pan-removed conditions. |
 | 065 | How a Microwave Oven Transfers Energy | Passed and published | The metal cavity, propagating field, and food cross-section distinguish dielectric heating, uneven absorption, and conduction during standing. |
-| 066 | How a Heat Pump Warms a Home | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 067 | How Insulation Slows Heat Flow | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 068 | How a Vacuum Flask Keeps Drinks Warm | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 069 | How a Loudspeaker Makes Sound | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 070 | How a Dynamic Microphone Detects Sound | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 066 | How a Heat Pump Warms a Home | Passed and published | Compressor stroke and refrigerant paths show how 1 kW of input work combines with the selected amount of outdoor heat. Flow and readouts distinguish all four COP cases. |
+| 067 | How Insulation Slows Heat Flow | Passed and published | Wall layers and warm-to-cool heat bands show how added resistance lowers conduction from 20 W to 2.5 W across the same temperature difference. |
+| 068 | How a Vacuum Flask Keeps Drinks Warm | Passed and published | The cutaway distinguishes the air gap, vacuum gap, reflective lining, and the persistent heat path through the neck and stopper. |
+| 069 | How a Loudspeaker Makes Sound | Passed and published | The voice coil and cone move together. The force direction and air-pressure snapshots distinguish positive current, negative current, rest, and zero crossing. |
+| 070 | How a Dynamic Microphone Detects Sound | Passed and published | The diaphragm and moving coil are visible together. Opposite motion reverses signal polarity, and faster inward motion gives a larger relative voltage pulse. |
 | 071 | How Binary Numbers Represent a Count | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 072 | How Logic Gates Combine Decisions | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 073 | How a Transistor Acts as a Switch | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
