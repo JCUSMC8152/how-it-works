@@ -1,0 +1,206 @@
+{
+  "created": "2026-12-21T16:02:41.917Z",
+  "source": "5b2863176f30216c723cd7bae7591daecbfbac81",
+  "base": "https://howitworks.crawfordgroupholdings.com",
+  "comparison": "What If engine-overheating",
+  "ids": [
+    50
+  ],
+  "results": [
+    {
+      "id": 50,
+      "slug": "bridge-loads",
+      "mode": "desktop",
+      "reduced": false,
+      "baseline": {
+        "title": "How a Bridge Carries Weight | How It Works",
+        "innerWidth": 1400,
+        "scrollWidth": 1385,
+        "viewBox": "0 0 600 350",
+        "svgTitle": "Beam load bends the deck: upper region compression, lower region tension for this simple supported downward load.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Beam",
+          "result": "Beam load bends the deck: upper region compression, lower region tension for this simple supported downward load.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "BEAM BRIDGE LOAD PATH | BEAM | Bending puts the upper beam region in compression and lower region in tension | TOP: COMPRESSION | BOTTOM: TENSION | Schematic load path only · not a capacity or safety calculation",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-fix-hiw-050-desktop-state-0.png",
+            "sha256": "e5efefb6e3c3e38ccbaa5db5b7e4bedad0b5edfc27103cb00f186ed67af892a7",
+            "bytes": 68734
+          }
+        },
+        {
+          "option": "Arch",
+          "result": "Arch carries compression toward abutments with outward thrust.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 3,
+          "text": "ARCH BRIDGE LOAD PATH | ARCH | The arch carries much of the load in compression and pushes outward at supports | OUTWARD THRUST → ABUTMENTS | Schematic load path only · not a capacity or safety calculation",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-fix-hiw-050-desktop-state-1.png",
+            "sha256": "63d4c4f8ffccbe9b59dfa7e17a47a935047f9d67a9fc97b398ec97834ec127e7",
+            "bytes": 85071
+          }
+        },
+        {
+          "option": "Suspension",
+          "result": "Deck → hangers in tension → main cables in tension → towers in compression and anchorages → ground.",
+          "viewBox": "0 0 600 350",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 1,
+          "text": "SUSPENSION BRIDGE LOAD PATH | SUSPENSION | Hangers and main cables carry tension; towers carry compression | CABLES + HANGERS: TENSION | TOWERS: COMPRESSION · CABLES END AT ANCHORAGES | Schematic load path only · not a capacity or safety calculation",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-fix-hiw-050-desktop-state-2.png",
+            "sha256": "244522af1925f3bd0f83dbfbc659af6b726218fe01b03a363e5f8f079eb3ed51",
+            "bytes": 80776
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Load path",
+        "after": "2 / 5 · Beam",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.9166699647903442,
+        "paused": false,
+        "animationCount": 1,
+        "pressed": "true"
+      },
+      "exceptions": []
+    },
+    {
+      "id": 50,
+      "slug": "bridge-loads",
+      "mode": "phone",
+      "reduced": true,
+      "baseline": {
+        "title": "How a Bridge Carries Weight | How It Works",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "viewBox": "0 0 400 520",
+        "svgTitle": "Beam load bends the deck: upper region compression, lower region tension for this simple supported downward load.",
+        "paused": true,
+        "duplicateIds": [],
+        "unlabeled": []
+      },
+      "states": [
+        {
+          "option": "Beam",
+          "result": "Beam load bends the deck: upper region compression, lower region tension for this simple supported downward load.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BRIDGE LOAD PATH | BEAM | Beam bends: compression above, tension below | TOP: COMPRESSION | BOTTOM: TENSION | Schematic load path only · not a capacity or safety calculation",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-fix-hiw-050-phone-state-0.png",
+            "sha256": "621fb6d2b0f28bca961e193a79bc7bb3fe6add0c3fd77abd4479543a7712fe76",
+            "bytes": 39005
+          }
+        },
+        {
+          "option": "Arch",
+          "result": "Arch carries compression toward abutments with outward thrust.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BRIDGE LOAD PATH | ARCH | Arch compression pushes outward at supports | OUTWARD THRUST → ABUTMENTS | Schematic load path only · not a capacity or safety calculation",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-fix-hiw-050-phone-state-1.png",
+            "sha256": "7cd0590006e48a10845d21c86e0d9fe388166fcd74d94e7c5024ad222018a09d",
+            "bytes": 46621
+          }
+        },
+        {
+          "option": "Suspension",
+          "result": "Deck → hangers in tension → main cables in tension → towers in compression and anchorages → ground.",
+          "viewBox": "0 0 400 520",
+          "paused": true,
+          "currentTime": 1.5,
+          "animationCount": 0,
+          "text": "BRIDGE LOAD PATH | SUSPENSION | Cables carry tension; towers carry compression | CABLES + HANGERS: TENSION | TOWERS: COMPRESSION · CABLES END AT ANCHORAGES | Schematic load path only · not a capacity or safety calculation",
+          "screenshot": {
+            "path": "docs/visual-review/windows-20261210/live-fix-hiw-050-phone-state-2.png",
+            "sha256": "a467d4d66beb5b425e0dedfde56f14b18b2f5e4e39c8044319cec2adedb5b911",
+            "bytes": 45897
+          }
+        }
+      ],
+      "keyboard": {
+        "before": "1 / 5 · Load path",
+        "after": "2 / 5 · Beam",
+        "advanced": true
+      },
+      "motion": {
+        "a": 1.5,
+        "b": 1.5,
+        "paused": true,
+        "animationCount": 0,
+        "pressed": "true"
+      },
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "mode": "desktop",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 1400,
+        "scrollWidth": 1400,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-fix-whatif-engine-reference-desktop.png",
+        "sha256": "cbb81b67819ab1a3a8f8a989ccdada320230239eac2a144dd9d4d14078b93818",
+        "bytes": 187143
+      },
+      "exceptions": []
+    },
+    {
+      "mode": "phone",
+      "summary": {
+        "title": "What if my engine overheats? | What If",
+        "innerWidth": 393,
+        "scrollWidth": 393,
+        "svgs": 2,
+        "buttons": 13,
+        "headings": [
+          "What if my engineoverheats?",
+          "Follow the heat.",
+          "Try a different road.",
+          "Three small experiments.One bigger understanding.",
+          "Built on heat. Grounded in limits."
+        ]
+      },
+      "screenshot": {
+        "path": "docs/visual-review/windows-20261210/live-fix-whatif-engine-reference-phone.png",
+        "sha256": "1939bb7cbe62a7a4c281384a00d0948af7bd7d4704fd8d055becd84701ebe9ba",
+        "bytes": 98167
+      },
+      "exceptions": []
+    }
+  ],
+  "passed": true
+}

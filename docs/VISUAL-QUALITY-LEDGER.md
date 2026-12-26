@@ -28,6 +28,104 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 043 | How a Grocery Store Gets Stocked | Passed and published | Recognizable shelf stock, order calculation, supplier truck and moving cartons change coherently for 20-, 40- and 60-unit forecasts. |
 | 044 | How a Paycheck Works | Passed and published | Gross pay, withholding, optional retirement and benefit deductions visibly reconcile to $850, $800 or $770 net pay. |
 | 045 | How a Card Payment Reaches a Business | Passed and published | Customer, merchant, acquirer, network and issuer distinguish authorization, capture, clearing and illustrative $97 settlement funding. |
+| 046 | How a Package Reaches Your Door | Passed and published | Labeled parcel, intake scanner, sorting hub, local delivery van and front door change coherently across label-created, accepted, routed and delivered states. |
+| 047 | How Traffic Signals Coordinate an Intersection | Passed and published | A recognizable four-way intersection, vehicle signal heads, pedestrian signal and moving road users show protected phases, clearance and pedestrian service. |
+| 048 | How a Plant Turns Sunlight into Growth | Passed and published | Sun, leaf, stomatal exchange, roots, water path, sugar production and tissue growth expose the distinct inputs and outputs of photosynthesis and respiration. |
+| 049 | How Clouds Form and Rain Falls | Passed and published | Surface evaporation, rising/cooling air, cloud droplets, coalescence and falling precipitation show the state-specific water-cycle mechanism at teaching scale. |
+| 050 | How a Bridge Carries Weight | Passed and published | Beam, arch and suspension structures show distinct load paths with a moving truck/load, tension/compression labeling, supports and foundations. |
+| 051 | How a Lever Trades Force for Distance | Passed and published | Effort/load arrows, fulcrum and ratio-correct arm geometry show equal 24 N·m moments while force falls as distance rises. |
+| 052 | How a Screw Jack Lifts | Passed and published | Load saddle, threaded screw, turning crank and lift arrow connect thread lead to turns, travel and ideal torque. |
+| 053 | How a Ratchet Holds Its Place | Passed and published | Toothed wheel and pivoted pawl visibly distinguish forward indexing, reverse contact/stop, release and re-engagement. |
+| 054 | How Ball Bearings Support a Shaft | Passed and published | Inner/outer races, rolling balls, radial load path and poor-lubrication heat state show rolling contact and friction consequences. |
+| 055 | How an Open Differential Turns Corners | Passed and published | Drive pinion, ring carrier, spider/side gears, axles and wheels show the fixed average speed relation across equal and unequal wheel speeds. |
+| 056 | How a Clutch Connects Rotation | Passed and published | Flywheel/input and friction/output members visibly separate, slip with heat, couple to the same speed and release to independent rotation. |
+| 057 | How a Centrifugal Pump Moves Water | Passed and published | Volute, impeller, inlet eye and outlet show stopped, primed flow, added outlet resistance and air-ingestion consequences. |
+| 058 | How a Check Valve Prevents Backflow | Passed and published | Cutaway seat, spring and poppet respond visibly to equal, forward and reverse pressure differences without implying a universal cracking pressure. |
+| 059 | How a Zipper Joins Two Edges | Passed and published | Fabric tapes, shaped tooth rows and slider channels show separation, convergence, interlock and reverse opening. |
+| 060 | How a Sewing Machine Makes a Lockstitch | Passed and published | Needle, fabric, top thread, bobbin supply, rotary hook and take-up sequence show loop capture, interlock and feed advance. |
+| 061 | How a Transformer Changes AC Voltage | Passed and published | A shared iron core and visibly different winding counts connect reversing flux to the ideal output voltage and current. |
+| 062 | How a Bridge Rectifier Makes One-Way Current | Passed and published | The active diode pair changes with input polarity while current keeps its load direction. The smoothing state shows capacitor discharge between peaks. |
+| 063 | How a Capacitor Stores Energy | Passed and published | Opposite plate charge and the developing field change with voltage. Readouts preserve the linear charge and quadratic stored-energy relationships. |
+| 064 | How Induction Cooking Heats a Pan | Passed and published | The coil field, pan base, and heat rising through the cookware distinguish active, weakly coupled, and pan-removed conditions. |
+| 065 | How a Microwave Oven Transfers Energy | Passed and published | The metal cavity, propagating field, and food cross-section distinguish dielectric heating, uneven absorption, and conduction during standing. |
+| 066 | How a Heat Pump Warms a Home | Passed and published | Compressor stroke and refrigerant paths show how 1 kW of input work combines with the selected amount of outdoor heat. Flow and readouts distinguish all four COP cases. |
+| 067 | How Insulation Slows Heat Flow | Passed and published | Wall layers and warm-to-cool heat bands show how added resistance lowers conduction from 20 W to 2.5 W across the same temperature difference. |
+| 068 | How a Vacuum Flask Keeps Drinks Warm | Passed and published | The cutaway distinguishes the air gap, vacuum gap, reflective lining, and the persistent heat path through the neck and stopper. |
+| 069 | How a Loudspeaker Makes Sound | Passed and published | The voice coil and cone move together. The force direction and air-pressure snapshots distinguish positive current, negative current, rest, and zero crossing. |
+| 070 | How a Dynamic Microphone Detects Sound | Passed and published | The diaphragm and moving coil are visible together. Opposite motion reverses signal polarity, and faster inward motion gives a larger relative voltage pulse. |
+
+## Batch 066–070 publication evidence
+
+Published and verified December 25, 2026. Exact new passes are 066, 067, 068, 069, and 070.
+
+- [PR #33](https://github.com/JCUSMC8152/how-it-works/pull/33). Source commit `7f60193aaa4269fda7ea1ce758a42b5f04e2e993`. Merge `311420862d72ed5c1cd53b1de2a2712283f696e8`.
+- [Preview](https://a55d5a7e.cgh-how-it-works.pages.dev) deployment `a55d5a7e-0700-4eef-8130-f3489eced94a`. [Production](https://howitworks.crawfordgroupholdings.com) deployment `d35f284c-725b-4b6f-a36c-d36918f9682d`. The four changed production assets matched the released build.
+- All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.
+- Both [hosted preview](visual-review/066-070/preview-review.json) and [production](visual-review/066-070/live-review.json) passed 20 Chromium cases, 80 state checks, and 60 axe scans. The checks covered 1400 and 320 px with motion and 1280 and 393 px with reduced motion, along with keyboard advancement, diagram enlargement, and playback.
+- Reviewed all 40 [desktop](visual-review/066-070/live-desktop-states.jpg) and [phone](visual-review/066-070/live-phone-states.jpg) captures against the What If engine-overheating [desktop](visual-review/066-070/live-reference-desktop.png) and [phone](visual-review/066-070/live-reference-phone.png) captures. All 40 matched byte-for-byte between preview and production. Reviewed [motion frame pairs](visual-review/066-070/live-motion-comparison.jpg) for each lesson.
+- Visual review adjusted the heat-pump color changes to align with the compressor and expansion valve, and confined the flask's gas circulation to the illustrated gap.
+- Live regression smoke checks passed for 055, 060, 061, 065, 071, 101, and 200. The [per-ID ledger](visual-quality-ledger.json) links each new lesson's individual screenshots and motion frames.
+
+## Batch 061–065 publication evidence
+
+Published and verified December 24, 2026. Exact new passes are 061, 062, 063, 064, and 065. Corrected and reverified 056, 057, and 060. In the earlier desktop frames, clutch rotors and the pump impeller could move out of view, and the lockstitch hook could move off its bobbin axis. See the fresh evidence below for these three lessons.
+
+- [PR #32](https://github.com/JCUSMC8152/how-it-works/pull/32). Source `b18d672136197b5d776a7e88b8775374b6ad35b2`. Merge `dd2658596c5a6b8685b3a6d4701d18bf6258e486`.
+- [Preview](https://f4ae3115.cgh-how-it-works.pages.dev) deployment `f4ae3115-06b4-43be-80e6-6e2b61feb040`. [Production](https://howitworks.crawfordgroupholdings.com) deployment `e4edb4fa-2f10-4eb0-bd9d-ac5f8ca5f059`.
+- 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.
+- Chromium passed 20 viewport cases and 80 state captures for 056–065 on both [preview](visual-review/windows-20261210/chromium-preview-056-065-review.json) and [production](visual-review/windows-20261210/chromium-live-056-065-review.json). Reviewed playback, keyboard advance, control labels, layout, and reduced motion.
+- Lessons 061–065 passed 30 axe scans on each environment, with visible motion at 320 px and static equivalents at 1280 px in [the production accessibility and motion report](visual-review/windows-20261210/axe-live-061-065-final.json). The reviewer waits for fonts before comparing frames.
+- Inspected the rendered [desktop states](visual-review/windows-20261210/live-061-065-desktop-states.jpg) and [phone states](visual-review/windows-20261210/live-061-065-phone-states.jpg) against the What If engine-overheating [desktop](visual-review/windows-20261210/live-056-065-whatif-engine-reference-desktop.png) and [phone](visual-review/windows-20261210/live-056-065-whatif-engine-reference-phone.png) reference. Also rechecked the corrected mechanisms on [desktop](visual-review/windows-20261210/live-056-057-060-rotation-repairs.jpg) and [phone](visual-review/windows-20261210/live-056-057-060-phone-rotation-repairs.jpg).
+- Per-lesson screenshots, reports, and deployment IDs are in [the per-ID ledger](visual-quality-ledger.json).
+
+## Batch 056–060 publication evidence
+
+- Exact IDs passed and published: 056, 057, 058, 059 and 060.
+- Source commit: `2746513fcc1fa77d0b53d163ebdd8c3453bcdd1d`; pull request [#31](https://github.com/JCUSMC8152/how-it-works/pull/31).
+- Preview deployment: `ad3bb950-78b4-4faa-8aac-b3ca2f50d455`.
+- Tests: 211/211 model tests; 200 lessons and 206 indexed pages built.
+- Render review: local, preview and production each passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 reduced-motion widths in Windows Edge.
+- Interaction review: keyboard controls advanced; clutch faces/rotors, pump impeller/media, valve poppet/spring, zipper slider/teeth and lockstitch needle/hook/thread changed meaningfully; reduced-motion scenes preserved each complete selected cause-and-effect state without continuous animation.
+- Accessibility/runtime review: zero horizontal overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.
+- Visual comparison: every lesson was inspected at desktop and phone widths against the What If engine-overheating reference; recognizable components, state hierarchy, scientific caveats and responsive labels remained clear through all states on local, preview and production renders.
+- Live screenshots: `docs/visual-review/windows-20261210/live-056-060-hiw-056-*.png` through `live-056-060-hiw-060-*.png`.
+- Reports: `edge-preview-056-060-review.json` and `edge-live-056-060-review.json`.
+- Final merged commit: `f9769cdc423d95048c621ee08f89679a32376777`.
+- Final production deployment: `fc138e58-e48b-41ab-bbab-e15c1f4f777f`.
+- Custom-domain result: all 10 desktop/phone cases and 40 state screenshots passed against current uncached production assets.
+
+## Batch 051–055 publication evidence
+
+- Exact IDs passed and published: 051, 052, 053, 054 and 055.
+- Source commit: `b0b700f0bf3d56dd097f437b61ce6e1882105de7`; pull request [#30](https://github.com/JCUSMC8152/how-it-works/pull/30).
+- Preview deployment: `d2b13896-538b-4f3c-ac5f-e29b6b8d1e26`.
+- Tests: 211/211 model tests; 200 lessons and 206 indexed pages built.
+- Render review: preview and production each passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 reduced-motion widths in Windows Edge.
+- Interaction review: keyboard controls advanced; lever arms, screw crank/lift, ratchet contact, bearing rotation/load/heat and differential gears/wheels changed meaningfully; reduced-motion scenes preserved the complete selected state without continuous animation.
+- Accessibility/runtime review: zero horizontal overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.
+- Visual comparison: every lesson was inspected against the What If engine-overheating reference. Review caught and corrected the bearing subtitle collision, differential heading/pinion collision, missing screw-jack crank, non-ratio lever geometry, ratchet label collision and obscured differential wheel labels before publication.
+- Live screenshots: `docs/visual-review/windows-20261210/live-051-055-hiw-051-*.png` through `live-051-055-hiw-055-*.png`.
+- Reports: `edge-preview-051-055-review.json` and `edge-live-051-055-review.json`.
+- Final merged commit: `1236e06c83bcc9db2bcedb92a311cb81732fee15`.
+- Final production deployment: `3fb6d5a5-4678-436b-b16e-080d267e9dd4`.
+- Custom-domain result: all 10 desktop/phone cases and 40 state screenshots passed against current uncached production assets.
+
+## Batch 046–050 publication evidence
+
+- Exact IDs passed and published: 046, 047, 048, 049 and 050.
+- Primary source commit: `76178749ff5191694cfbb4617166745c47c24b5c`; pull request [#28](https://github.com/JCUSMC8152/how-it-works/pull/28).
+- Live-review correction commit: `589b19bd23de2658bd5df8062414c6b3b95ba161`; pull request [#29](https://github.com/JCUSMC8152/how-it-works/pull/29).
+- Preview deployments: `04c7aaf5-7443-46ea-a8f8-0b171a57c996` (complete batch) and `56325af3-612c-4d97-970e-475ee5271ee8` (lesson 050 clearance correction).
+- Tests: 211/211 model tests; 200 lessons and 206 indexed pages built.
+- Render review: the complete hosted batch passed 10 desktop/phone cases and all 44 selectable states at 1400×1000 and 393×900 reduced-motion widths in Windows Edge.
+- Interaction review: keyboard controls advanced; parcels/scanners/vehicles, traffic phases and road users, plant media, cloud droplets/rain, and bridge loads/components moved meaningfully; reduced-motion scenes retained complete selected states without continuous animation.
+- Accessibility/runtime review: zero horizontal overflow, duplicate SVG IDs, unlabeled controls or JavaScript exceptions.
+- Visual comparison: every lesson was inspected against the What If engine-overheating reference. Inspection caught mobile delivery clipping, traffic motion surviving reduced-motion, mobile title collisions, a malformed preview asset upload and the live suspension-tower/subtitle overlap; each was corrected and the affected hosted gates rerun.
+- Live screenshots: `docs/visual-review/windows-20261210/live-hiw-046-*.png` through `live-hiw-049-*.png`, plus `live-fix-hiw-050-*.png`.
+- Reports: `edge-preview-final-046-050-review.json`, `edge-live-046-050-review.json`, `edge-preview-fix-050-review.json` and `edge-live-fix-050-review.json`.
+- Final merged commit: `5b2863176f30216c723cd7bae7591daecbfbac81`.
+- Final production deployment: `75b1585c-e551-4235-bfa6-1c4ddde1bf5d`.
+- Custom-domain result: the full 10-case/44-state gate passed, then the sole geometry correction for ID 050 passed its final 2-case/6-state preview and live gates.
 
 ## Batch 041–045 publication evidence
 
@@ -189,31 +287,31 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 043 | How a Grocery Store Gets Stocked | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 044 | How a Paycheck Works | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 045 | How a Card Payment Reaches a Business | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 046 | How a Package Reaches Your Door | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 047 | How Traffic Signals Coordinate an Intersection | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 048 | How a Plant Turns Sunlight into Growth | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 049 | How Clouds Form and Rain Falls | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 050 | How a Bridge Carries Weight | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 051 | How a Lever Trades Force for Distance | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 052 | How a Screw Jack Lifts | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 053 | How a Ratchet Holds Its Place | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 054 | How Ball Bearings Support a Shaft | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 055 | How an Open Differential Turns Corners | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 056 | How a Clutch Connects Rotation | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 057 | How a Centrifugal Pump Moves Water | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 058 | How a Check Valve Prevents Backflow | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 059 | How a Zipper Joins Two Edges | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 060 | How a Sewing Machine Makes a Lockstitch | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 061 | How a Transformer Changes AC Voltage | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 062 | How a Bridge Rectifier Makes One-Way Current | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 063 | How a Capacitor Stores Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 064 | How Induction Cooking Heats a Pan | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 065 | How a Microwave Oven Transfers Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 066 | How a Heat Pump Warms a Home | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 067 | How Insulation Slows Heat Flow | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 068 | How a Vacuum Flask Keeps Drinks Warm | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 069 | How a Loudspeaker Makes Sound | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 070 | How a Dynamic Microphone Detects Sound | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 046 | How a Package Reaches Your Door | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
+| 047 | How Traffic Signals Coordinate an Intersection | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
+| 048 | How a Plant Turns Sunlight into Growth | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
+| 049 | How Clouds Form and Rain Falls | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
+| 050 | How a Bridge Carries Weight | Passed and published | Final live correction cleared the title region and passed desktop/phone, motion and reduced-motion checks. |
+| 051 | How a Lever Trades Force for Distance | Passed and published | Ratio-correct live desktop and reduced-motion phone geometry plus all four states passed. |
+| 052 | How a Screw Jack Lifts | Passed and published | Full crank rotation, lead/travel state changes and static reduced-motion equivalent passed. |
+| 053 | How a Ratchet Holds Its Place | Passed and published | Forward, blocked, released and re-engaged pawl positions passed desktop/phone review. |
+| 054 | How Ball Bearings Support a Shaft | Passed and published | Rolling elements, radial load path and poor-lubrication heat state passed the live gate. |
+| 055 | How an Open Differential Turns Corners | Passed and published | Equal/unequal axle-speed states, visible gearing and ideal average-speed relation passed. |
+| 056 | How a Clutch Connects Rotation | Passed and published | Reverified after rotation repair. Kept both clutch rotors centered on their shafts throughout rotation and made the gap, slipping contact, matched speed, and release visible. |
+| 057 | How a Centrifugal Pump Moves Water | Passed and published | Reverified after rotation repair. Kept the impeller centered in all states. Restricted flow still uses the same shaft speed. |
+| 058 | How a Check Valve Prevents Backflow | Passed and published | Forward opening, reverse seating, spring response and labeled pressure states passed. |
+| 059 | How a Zipper Joins Two Edges | Passed and published | Slider-channel closing, joined teeth and reverse opening passed responsive review. |
+| 060 | How a Sewing Machine Makes a Lockstitch | Passed and published | Reverified after rotation repair. Kept the rotary hook on the bobbin axis during the sweep and moved the bobbin label clear of the readout. |
+| 061 | How a Transformer Changes AC Voltage | Passed and published | A shared iron core and visibly different winding counts connect reversing flux to the ideal output voltage and current. |
+| 062 | How a Bridge Rectifier Makes One-Way Current | Passed and published | The active diode pair changes with input polarity while current keeps its load direction. The smoothing state shows capacitor discharge between peaks. |
+| 063 | How a Capacitor Stores Energy | Passed and published | Opposite plate charge and the developing field change with voltage. Readouts preserve the linear charge and quadratic stored-energy relationships. |
+| 064 | How Induction Cooking Heats a Pan | Passed and published | The coil field, pan base, and heat rising through the cookware distinguish active, weakly coupled, and pan-removed conditions. |
+| 065 | How a Microwave Oven Transfers Energy | Passed and published | The metal cavity, propagating field, and food cross-section distinguish dielectric heating, uneven absorption, and conduction during standing. |
+| 066 | How a Heat Pump Warms a Home | Passed and published | Compressor stroke and refrigerant paths show how 1 kW of input work combines with the selected amount of outdoor heat. Flow and readouts distinguish all four COP cases. |
+| 067 | How Insulation Slows Heat Flow | Passed and published | Wall layers and warm-to-cool heat bands show how added resistance lowers conduction from 20 W to 2.5 W across the same temperature difference. |
+| 068 | How a Vacuum Flask Keeps Drinks Warm | Passed and published | The cutaway distinguishes the air gap, vacuum gap, reflective lining, and the persistent heat path through the neck and stopper. |
+| 069 | How a Loudspeaker Makes Sound | Passed and published | The voice coil and cone move together. The force direction and air-pressure snapshots distinguish positive current, negative current, rest, and zero crossing. |
+| 070 | How a Dynamic Microphone Detects Sound | Passed and published | The diaphragm and moving coil are visible together. Opposite motion reverses signal polarity, and faster inward motion gives a larger relative voltage pulse. |
 | 071 | How Binary Numbers Represent a Count | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 072 | How Logic Gates Combine Decisions | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 073 | How a Transistor Acts as a Switch | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |

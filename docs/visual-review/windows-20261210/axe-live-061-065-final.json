@@ -1,0 +1,476 @@
+{
+  "base": "https://howitworks.crawfordgroupholdings.com",
+  "passed": true,
+  "results": [
+    {
+      "id": 61,
+      "viewport": "320 px normal motion",
+      "states": [
+        {
+          "option": "1 / 2",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 3
+        },
+        {
+          "option": "1 / 1",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 3
+        },
+        {
+          "option": "2 / 1",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 3
+        },
+        {
+          "option": "4 / 1",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 3
+        }
+      ],
+      "modes": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "start": 0.25,
+      "visibleMotion": true,
+      "errors": []
+    },
+    {
+      "id": 62,
+      "viewport": "320 px normal motion",
+      "states": [
+        {
+          "option": "Positive half-cycle",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 6
+        },
+        {
+          "option": "Negative half-cycle",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 6
+        },
+        {
+          "option": "Zero crossing",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "Smoothing added",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 6
+        }
+      ],
+      "modes": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "start": 0.25,
+      "visibleMotion": true,
+      "errors": []
+    },
+    {
+      "id": 63,
+      "viewport": "320 px normal motion",
+      "states": [
+        {
+          "option": "0 V",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "2 V",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 1
+        },
+        {
+          "option": "4 V",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 1
+        },
+        {
+          "option": "6 V",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 1
+        }
+      ],
+      "modes": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "start": 0.25,
+      "visibleMotion": true,
+      "errors": []
+    },
+    {
+      "id": 64,
+      "viewport": "320 px normal motion",
+      "states": [
+        {
+          "option": "Coil off",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "Compatible pan",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 4
+        },
+        {
+          "option": "Unsuitable pan",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 2
+        },
+        {
+          "option": "Pan removed",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        }
+      ],
+      "modes": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "start": 0.25,
+      "visibleMotion": true,
+      "errors": []
+    },
+    {
+      "id": 65,
+      "viewport": "320 px normal motion",
+      "states": [
+        {
+          "option": "Field off",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "Moist food",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 5
+        },
+        {
+          "option": "Uneven heating",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 5
+        },
+        {
+          "option": "Standing time",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 2
+        }
+      ],
+      "modes": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "start": 0.25,
+      "visibleMotion": true,
+      "errors": []
+    },
+    {
+      "id": 61,
+      "viewport": "1280 px reduced motion",
+      "states": [
+        {
+          "option": "1 / 2",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "1 / 1",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "2 / 1",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "4 / 1",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        }
+      ],
+      "modes": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "start": 0.25,
+      "visibleMotion": false,
+      "errors": []
+    },
+    {
+      "id": 62,
+      "viewport": "1280 px reduced motion",
+      "states": [
+        {
+          "option": "Positive half-cycle",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "Negative half-cycle",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "Zero crossing",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "Smoothing added",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        }
+      ],
+      "modes": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "start": 0.25,
+      "visibleMotion": false,
+      "errors": []
+    },
+    {
+      "id": 63,
+      "viewport": "1280 px reduced motion",
+      "states": [
+        {
+          "option": "0 V",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "2 V",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "4 V",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "6 V",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        }
+      ],
+      "modes": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "start": 0.25,
+      "visibleMotion": false,
+      "errors": []
+    },
+    {
+      "id": 64,
+      "viewport": "1280 px reduced motion",
+      "states": [
+        {
+          "option": "Coil off",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "Compatible pan",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "Unsuitable pan",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "Pan removed",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        }
+      ],
+      "modes": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "start": 0.25,
+      "visibleMotion": false,
+      "errors": []
+    },
+    {
+      "id": 65,
+      "viewport": "1280 px reduced motion",
+      "states": [
+        {
+          "option": "Field off",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "Moist food",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "Uneven heating",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        },
+        {
+          "option": "Standing time",
+          "overflow": [],
+          "pageFits": true,
+          "animations": 0
+        }
+      ],
+      "modes": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "start": 0.25,
+      "visibleMotion": false,
+      "errors": []
+    }
+  ]
+}

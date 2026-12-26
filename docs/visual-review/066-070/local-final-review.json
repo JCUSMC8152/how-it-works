@@ -1,0 +1,1703 @@
+{
+  "base": "http://127.0.0.1:8770/",
+  "browser": "158.0.8127.0",
+  "referenceURL": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
+  "passed": true,
+  "cases": [
+    {
+      "id": 66,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "1",
+          "result": "For 1 kW electrical input and invented heating COP 1: indoor heat = 1 kW; outside heat absorbed = 0 kW. Energy balance: 0 + 1 = 1 kW.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Heat Pump Warms a Home — 1. For 1 kW electrical input and invented heating COP 1: indoor heat = 1 kW; outside heat absorbed = 0 kW. Energy balance: 0 + 1 = 1 kW.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 23,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-66-desktop-state-0.png",
+            "sha256": "64281851a5051263f5eeb69c9de4b7203a0a3d1901254a3d1f1ec7cbab7bff74"
+          }
+        },
+        {
+          "index": 1,
+          "option": "2",
+          "result": "For 1 kW electrical input and invented heating COP 2: indoor heat = 2 kW; outside heat absorbed = 1 kW. Energy balance: 1 + 1 = 2 kW.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Heat Pump Warms a Home — 2. For 1 kW electrical input and invented heating COP 2: indoor heat = 2 kW; outside heat absorbed = 1 kW. Energy balance: 1 + 1 = 2 kW.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 29,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-66-desktop-state-1.png",
+            "sha256": "732d312379805fe65cb7a876b6b67f300c64d4cbfa7cf919b6ef02241c90355d"
+          }
+        },
+        {
+          "index": 2,
+          "option": "3",
+          "result": "For 1 kW electrical input and invented heating COP 3: indoor heat = 3 kW; outside heat absorbed = 2 kW. Energy balance: 2 + 1 = 3 kW.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Heat Pump Warms a Home — 3. For 1 kW electrical input and invented heating COP 3: indoor heat = 3 kW; outside heat absorbed = 2 kW. Energy balance: 2 + 1 = 3 kW.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 29,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-66-desktop-state-2.png",
+            "sha256": "76c7307fc31e3a8279bff7f58e7b0ec014cd2dfe9d4517a63f7d1920cea9bb0c"
+          }
+        },
+        {
+          "index": 3,
+          "option": "4",
+          "result": "For 1 kW electrical input and invented heating COP 4: indoor heat = 4 kW; outside heat absorbed = 3 kW. Energy balance: 3 + 1 = 4 kW.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Heat Pump Warms a Home — 4. For 1 kW electrical input and invented heating COP 4: indoor heat = 4 kW; outside heat absorbed = 3 kW. Energy balance: 3 + 1 = 4 kW.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 29,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-66-desktop-state-3.png",
+            "sha256": "ff297a22b6dd5b34119cc7cd1224d3d2d91932da591bec649e1411d2e121254f"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/066-070/local-final-66-motion-start.png",
+          "sha256": "d9c69da9cfd34b7ae26eba4514da6adc1b495643694091c9bdefcdf656d2fea9"
+        },
+        {
+          "file": "docs/visual-review/066-070/local-final-66-motion-end.png",
+          "sha256": "1ad43ba5142bd6afd3ab8e12a1f74aaa58f4a1087e447e8533486e16d9ef7240"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 66,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "1",
+          "result": "For 1 kW electrical input and invented heating COP 1: indoor heat = 1 kW; outside heat absorbed = 0 kW. Energy balance: 0 + 1 = 1 kW.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Heat Pump Warms a Home — 1. For 1 kW electrical input and invented heating COP 1: indoor heat = 1 kW; outside heat absorbed = 0 kW. Energy balance: 0 + 1 = 1 kW.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "2",
+          "result": "For 1 kW electrical input and invented heating COP 2: indoor heat = 2 kW; outside heat absorbed = 1 kW. Energy balance: 1 + 1 = 2 kW.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Heat Pump Warms a Home — 2. For 1 kW electrical input and invented heating COP 2: indoor heat = 2 kW; outside heat absorbed = 1 kW. Energy balance: 1 + 1 = 2 kW.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "3",
+          "result": "For 1 kW electrical input and invented heating COP 3: indoor heat = 3 kW; outside heat absorbed = 2 kW. Energy balance: 2 + 1 = 3 kW.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Heat Pump Warms a Home — 3. For 1 kW electrical input and invented heating COP 3: indoor heat = 3 kW; outside heat absorbed = 2 kW. Energy balance: 2 + 1 = 3 kW.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "4",
+          "result": "For 1 kW electrical input and invented heating COP 4: indoor heat = 4 kW; outside heat absorbed = 3 kW. Energy balance: 3 + 1 = 4 kW.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Heat Pump Warms a Home — 4. For 1 kW electrical input and invented heating COP 4: indoor heat = 4 kW; outside heat absorbed = 3 kW. Energy balance: 3 + 1 = 4 kW.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 66,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "1",
+          "result": "For 1 kW electrical input and invented heating COP 1: indoor heat = 1 kW; outside heat absorbed = 0 kW. Energy balance: 0 + 1 = 1 kW.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Heat Pump Warms a Home — 1. For 1 kW electrical input and invented heating COP 1: indoor heat = 1 kW; outside heat absorbed = 0 kW. Energy balance: 0 + 1 = 1 kW.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 23,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "2",
+          "result": "For 1 kW electrical input and invented heating COP 2: indoor heat = 2 kW; outside heat absorbed = 1 kW. Energy balance: 1 + 1 = 2 kW.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Heat Pump Warms a Home — 2. For 1 kW electrical input and invented heating COP 2: indoor heat = 2 kW; outside heat absorbed = 1 kW. Energy balance: 1 + 1 = 2 kW.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 29,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "3",
+          "result": "For 1 kW electrical input and invented heating COP 3: indoor heat = 3 kW; outside heat absorbed = 2 kW. Energy balance: 2 + 1 = 3 kW.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Heat Pump Warms a Home — 3. For 1 kW electrical input and invented heating COP 3: indoor heat = 3 kW; outside heat absorbed = 2 kW. Energy balance: 2 + 1 = 3 kW.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 29,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "4",
+          "result": "For 1 kW electrical input and invented heating COP 4: indoor heat = 4 kW; outside heat absorbed = 3 kW. Energy balance: 3 + 1 = 4 kW.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Heat Pump Warms a Home — 4. For 1 kW electrical input and invented heating COP 4: indoor heat = 4 kW; outside heat absorbed = 3 kW. Energy balance: 3 + 1 = 4 kW.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 29,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 66,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "1",
+          "result": "For 1 kW electrical input and invented heating COP 1: indoor heat = 1 kW; outside heat absorbed = 0 kW. Energy balance: 0 + 1 = 1 kW.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Heat Pump Warms a Home — 1. For 1 kW electrical input and invented heating COP 1: indoor heat = 1 kW; outside heat absorbed = 0 kW. Energy balance: 0 + 1 = 1 kW.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-66-phone-state-0.png",
+            "sha256": "6286580651aa9e12d9847adcefcdfdc6c22c45612868a1706f7b62d0d09b90d3"
+          }
+        },
+        {
+          "index": 1,
+          "option": "2",
+          "result": "For 1 kW electrical input and invented heating COP 2: indoor heat = 2 kW; outside heat absorbed = 1 kW. Energy balance: 1 + 1 = 2 kW.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Heat Pump Warms a Home — 2. For 1 kW electrical input and invented heating COP 2: indoor heat = 2 kW; outside heat absorbed = 1 kW. Energy balance: 1 + 1 = 2 kW.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-66-phone-state-1.png",
+            "sha256": "80bffa8818b5a6147dd90578c98eb08dc09005d7bd64b49d0ca4a7deee7451ed"
+          }
+        },
+        {
+          "index": 2,
+          "option": "3",
+          "result": "For 1 kW electrical input and invented heating COP 3: indoor heat = 3 kW; outside heat absorbed = 2 kW. Energy balance: 2 + 1 = 3 kW.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Heat Pump Warms a Home — 3. For 1 kW electrical input and invented heating COP 3: indoor heat = 3 kW; outside heat absorbed = 2 kW. Energy balance: 2 + 1 = 3 kW.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-66-phone-state-2.png",
+            "sha256": "2b3d1b2b94487d6d85862c68b9fd4810d863409182093d794be8a7525f01a1b9"
+          }
+        },
+        {
+          "index": 3,
+          "option": "4",
+          "result": "For 1 kW electrical input and invented heating COP 4: indoor heat = 4 kW; outside heat absorbed = 3 kW. Energy balance: 3 + 1 = 4 kW.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Heat Pump Warms a Home — 4. For 1 kW electrical input and invented heating COP 4: indoor heat = 4 kW; outside heat absorbed = 3 kW. Energy balance: 3 + 1 = 4 kW.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-66-phone-state-3.png",
+            "sha256": "300632b4e9018036b05fc7c9125a8984e81464ffaa65a14ba4bad8dfe0d8e9ea"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 67,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "1 K/W",
+          "result": "With a fixed 20 K temperature difference and R = 1 K/W: heat flow = 20 / 1 = 20 W. This is a whole-path resistance, not a labeled building R-value.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Insulation Slows Heat Flow — 1 K/W. With a fixed 20 K temperature difference and R = 1 K/W: heat flow = 20 / 1 = 20 W. This is a whole-path resistance, not a labeled building R-value.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-67-desktop-state-0.png",
+            "sha256": "f8b65e3ce4b8f6e4f1a7e16e7071607f1566964aac7a100a290bc7c9a5eea890"
+          }
+        },
+        {
+          "index": 1,
+          "option": "2 K/W",
+          "result": "With a fixed 20 K temperature difference and R = 2 K/W: heat flow = 20 / 2 = 10 W. This is a whole-path resistance, not a labeled building R-value.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Insulation Slows Heat Flow — 2 K/W. With a fixed 20 K temperature difference and R = 2 K/W: heat flow = 20 / 2 = 10 W. This is a whole-path resistance, not a labeled building R-value.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-67-desktop-state-1.png",
+            "sha256": "b43281a994ab2800e67ed15bceb463323317fe0a7f9a427a25e2ed36741b1b93"
+          }
+        },
+        {
+          "index": 2,
+          "option": "4 K/W",
+          "result": "With a fixed 20 K temperature difference and R = 4 K/W: heat flow = 20 / 4 = 5 W. This is a whole-path resistance, not a labeled building R-value.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Insulation Slows Heat Flow — 4 K/W. With a fixed 20 K temperature difference and R = 4 K/W: heat flow = 20 / 4 = 5 W. This is a whole-path resistance, not a labeled building R-value.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-67-desktop-state-2.png",
+            "sha256": "ce7b966cf38cb3f95327e4228ff3cd910d94475be7f2d33c99eebb3a112b0bce"
+          }
+        },
+        {
+          "index": 3,
+          "option": "8 K/W",
+          "result": "With a fixed 20 K temperature difference and R = 8 K/W: heat flow = 20 / 8 = 2.5 W. This is a whole-path resistance, not a labeled building R-value.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Insulation Slows Heat Flow — 8 K/W. With a fixed 20 K temperature difference and R = 8 K/W: heat flow = 20 / 8 = 2.5 W. This is a whole-path resistance, not a labeled building R-value.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-67-desktop-state-3.png",
+            "sha256": "ca887c9f234fd51c5e730b5a6095edf8fc2ded7ef57c881db238b453958d80cf"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/066-070/local-final-67-motion-start.png",
+          "sha256": "e9fdada7d266d720a465393210314ada398ef0b9f92691097ed220cd30611496"
+        },
+        {
+          "file": "docs/visual-review/066-070/local-final-67-motion-end.png",
+          "sha256": "e51ba98434143e091973fac641898536b88ca8eaf14632b4ad94ce6306554408"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 67,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "1 K/W",
+          "result": "With a fixed 20 K temperature difference and R = 1 K/W: heat flow = 20 / 1 = 20 W. This is a whole-path resistance, not a labeled building R-value.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Insulation Slows Heat Flow — 1 K/W. With a fixed 20 K temperature difference and R = 1 K/W: heat flow = 20 / 1 = 20 W. This is a whole-path resistance, not a labeled building R-value.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "2 K/W",
+          "result": "With a fixed 20 K temperature difference and R = 2 K/W: heat flow = 20 / 2 = 10 W. This is a whole-path resistance, not a labeled building R-value.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Insulation Slows Heat Flow — 2 K/W. With a fixed 20 K temperature difference and R = 2 K/W: heat flow = 20 / 2 = 10 W. This is a whole-path resistance, not a labeled building R-value.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "4 K/W",
+          "result": "With a fixed 20 K temperature difference and R = 4 K/W: heat flow = 20 / 4 = 5 W. This is a whole-path resistance, not a labeled building R-value.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Insulation Slows Heat Flow — 4 K/W. With a fixed 20 K temperature difference and R = 4 K/W: heat flow = 20 / 4 = 5 W. This is a whole-path resistance, not a labeled building R-value.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "8 K/W",
+          "result": "With a fixed 20 K temperature difference and R = 8 K/W: heat flow = 20 / 8 = 2.5 W. This is a whole-path resistance, not a labeled building R-value.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Insulation Slows Heat Flow — 8 K/W. With a fixed 20 K temperature difference and R = 8 K/W: heat flow = 20 / 8 = 2.5 W. This is a whole-path resistance, not a labeled building R-value.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 67,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "1 K/W",
+          "result": "With a fixed 20 K temperature difference and R = 1 K/W: heat flow = 20 / 1 = 20 W. This is a whole-path resistance, not a labeled building R-value.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Insulation Slows Heat Flow — 1 K/W. With a fixed 20 K temperature difference and R = 1 K/W: heat flow = 20 / 1 = 20 W. This is a whole-path resistance, not a labeled building R-value.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 6,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "2 K/W",
+          "result": "With a fixed 20 K temperature difference and R = 2 K/W: heat flow = 20 / 2 = 10 W. This is a whole-path resistance, not a labeled building R-value.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Insulation Slows Heat Flow — 2 K/W. With a fixed 20 K temperature difference and R = 2 K/W: heat flow = 20 / 2 = 10 W. This is a whole-path resistance, not a labeled building R-value.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 6,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "4 K/W",
+          "result": "With a fixed 20 K temperature difference and R = 4 K/W: heat flow = 20 / 4 = 5 W. This is a whole-path resistance, not a labeled building R-value.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Insulation Slows Heat Flow — 4 K/W. With a fixed 20 K temperature difference and R = 4 K/W: heat flow = 20 / 4 = 5 W. This is a whole-path resistance, not a labeled building R-value.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 6,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "8 K/W",
+          "result": "With a fixed 20 K temperature difference and R = 8 K/W: heat flow = 20 / 8 = 2.5 W. This is a whole-path resistance, not a labeled building R-value.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Insulation Slows Heat Flow — 8 K/W. With a fixed 20 K temperature difference and R = 8 K/W: heat flow = 20 / 8 = 2.5 W. This is a whole-path resistance, not a labeled building R-value.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 6,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 67,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "1 K/W",
+          "result": "With a fixed 20 K temperature difference and R = 1 K/W: heat flow = 20 / 1 = 20 W. This is a whole-path resistance, not a labeled building R-value.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Insulation Slows Heat Flow — 1 K/W. With a fixed 20 K temperature difference and R = 1 K/W: heat flow = 20 / 1 = 20 W. This is a whole-path resistance, not a labeled building R-value.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-67-phone-state-0.png",
+            "sha256": "15babf47afd2625afac311369578857d4503e970a1686d6f88962e7eacd110ef"
+          }
+        },
+        {
+          "index": 1,
+          "option": "2 K/W",
+          "result": "With a fixed 20 K temperature difference and R = 2 K/W: heat flow = 20 / 2 = 10 W. This is a whole-path resistance, not a labeled building R-value.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Insulation Slows Heat Flow — 2 K/W. With a fixed 20 K temperature difference and R = 2 K/W: heat flow = 20 / 2 = 10 W. This is a whole-path resistance, not a labeled building R-value.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-67-phone-state-1.png",
+            "sha256": "abdd3fc539f605be045cc16a3151377f39423b8b8d92b26810efa96b1f998714"
+          }
+        },
+        {
+          "index": 2,
+          "option": "4 K/W",
+          "result": "With a fixed 20 K temperature difference and R = 4 K/W: heat flow = 20 / 4 = 5 W. This is a whole-path resistance, not a labeled building R-value.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Insulation Slows Heat Flow — 4 K/W. With a fixed 20 K temperature difference and R = 4 K/W: heat flow = 20 / 4 = 5 W. This is a whole-path resistance, not a labeled building R-value.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-67-phone-state-2.png",
+            "sha256": "2b21c29075e7a77349f47c160914aa0ca22f7b4cc112d98ad354a7b4ed233ca9"
+          }
+        },
+        {
+          "index": 3,
+          "option": "8 K/W",
+          "result": "With a fixed 20 K temperature difference and R = 8 K/W: heat flow = 20 / 8 = 2.5 W. This is a whole-path resistance, not a labeled building R-value.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Insulation Slows Heat Flow — 8 K/W. With a fixed 20 K temperature difference and R = 8 K/W: heat flow = 20 / 8 = 2.5 W. This is a whole-path resistance, not a labeled building R-value.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-67-phone-state-3.png",
+            "sha256": "32bd9864ee288166cf9991c10dc9e2b0f0e2cd178bb3d7a1d91b8de6dc56a3d8"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 68,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Single wall",
+          "result": "Single wall: conduction through the wall and exchange with surrounding air remain.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Vacuum Flask Keeps Drinks Warm — Single wall. Single wall: conduction through the wall and exchange with surrounding air remain.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-68-desktop-state-0.png",
+            "sha256": "d5dde1d58a17c7d7a8a0c50009d017d6ab29b40a1c0f803f9df2aa5d4692edb6"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Air gap",
+          "result": "Air gap: gas can conduct heat and may circulate within the gap.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Vacuum Flask Keeps Drinks Warm — Air gap. Air gap: gas can conduct heat and may circulate within the gap.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 8,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-68-desktop-state-1.png",
+            "sha256": "b60b0687b8e899caac7b74bc0c8373b1aef6a9479c3989080cec6aef4a77b64d"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Vacuum gap",
+          "result": "Vacuum gap: very little gas conduction or convection; radiation and solid bridges remain.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Vacuum Flask Keeps Drinks Warm — Vacuum gap. Vacuum gap: very little gas conduction or convection; radiation and solid bridges remain.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-68-desktop-state-2.png",
+            "sha256": "8c4dbaeee10f2fa3b0fd2269e755ffea0cae58023c66c6ddda218d1f5e1e9387"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Vacuum and reflective wall",
+          "result": "Reflective vacuum flask: radiation is reduced too, but neck and stopper paths still leak heat.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Vacuum Flask Keeps Drinks Warm — Vacuum and reflective wall. Reflective vacuum flask: radiation is reduced too, but neck and stopper paths still leak heat.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-68-desktop-state-3.png",
+            "sha256": "efae8172490a1b9a905fec1c68c010ef9cf3e8b8bd8e9d4b109859a549a9f7c7"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/066-070/local-final-68-motion-start.png",
+          "sha256": "67c313386cde5f065b84cf4877e1fd1f6b8adf5abc58766278f32bacbc9230b2"
+        },
+        {
+          "file": "docs/visual-review/066-070/local-final-68-motion-end.png",
+          "sha256": "92b456fccaf93d8ad8e6f7af06c2b11ac31978bed09bc87987911c2107e6842d"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 68,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Single wall",
+          "result": "Single wall: conduction through the wall and exchange with surrounding air remain.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Vacuum Flask Keeps Drinks Warm — Single wall. Single wall: conduction through the wall and exchange with surrounding air remain.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Air gap",
+          "result": "Air gap: gas can conduct heat and may circulate within the gap.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Vacuum Flask Keeps Drinks Warm — Air gap. Air gap: gas can conduct heat and may circulate within the gap.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Vacuum gap",
+          "result": "Vacuum gap: very little gas conduction or convection; radiation and solid bridges remain.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Vacuum Flask Keeps Drinks Warm — Vacuum gap. Vacuum gap: very little gas conduction or convection; radiation and solid bridges remain.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Vacuum and reflective wall",
+          "result": "Reflective vacuum flask: radiation is reduced too, but neck and stopper paths still leak heat.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Vacuum Flask Keeps Drinks Warm — Vacuum and reflective wall. Reflective vacuum flask: radiation is reduced too, but neck and stopper paths still leak heat.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 68,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Single wall",
+          "result": "Single wall: conduction through the wall and exchange with surrounding air remain.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Vacuum Flask Keeps Drinks Warm — Single wall. Single wall: conduction through the wall and exchange with surrounding air remain.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 4,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Air gap",
+          "result": "Air gap: gas can conduct heat and may circulate within the gap.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Vacuum Flask Keeps Drinks Warm — Air gap. Air gap: gas can conduct heat and may circulate within the gap.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 8,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Vacuum gap",
+          "result": "Vacuum gap: very little gas conduction or convection; radiation and solid bridges remain.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Vacuum Flask Keeps Drinks Warm — Vacuum gap. Vacuum gap: very little gas conduction or convection; radiation and solid bridges remain.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Vacuum and reflective wall",
+          "result": "Reflective vacuum flask: radiation is reduced too, but neck and stopper paths still leak heat.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Vacuum Flask Keeps Drinks Warm — Vacuum and reflective wall. Reflective vacuum flask: radiation is reduced too, but neck and stopper paths still leak heat.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 3,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 68,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Single wall",
+          "result": "Single wall: conduction through the wall and exchange with surrounding air remain.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Vacuum Flask Keeps Drinks Warm — Single wall. Single wall: conduction through the wall and exchange with surrounding air remain.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-68-phone-state-0.png",
+            "sha256": "e983d7981974e2298119e3c9d1bed793c3e8d4a1e17abc39c9f2fd3776362ff8"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Air gap",
+          "result": "Air gap: gas can conduct heat and may circulate within the gap.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Vacuum Flask Keeps Drinks Warm — Air gap. Air gap: gas can conduct heat and may circulate within the gap.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-68-phone-state-1.png",
+            "sha256": "68d2eaa68e0e0b8a4f3ee3635834b762458b3bba64d90a7caddda4a50cac0cc4"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Vacuum gap",
+          "result": "Vacuum gap: very little gas conduction or convection; radiation and solid bridges remain.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Vacuum Flask Keeps Drinks Warm — Vacuum gap. Vacuum gap: very little gas conduction or convection; radiation and solid bridges remain.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-68-phone-state-2.png",
+            "sha256": "4eecf3203d08d594b803a62b129d4e3a3082f5172a16350cb90700e7e6ccae87"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Vacuum and reflective wall",
+          "result": "Reflective vacuum flask: radiation is reduced too, but neck and stopper paths still leak heat.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Vacuum Flask Keeps Drinks Warm — Vacuum and reflective wall. Reflective vacuum flask: radiation is reduced too, but neck and stopper paths still leak heat.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-68-phone-state-3.png",
+            "sha256": "dbb236bbc1d8fb2092650e9044984022aad6684fa00658874518cf6aacaee37a"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 69,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Zero",
+          "result": "Zero current in this ideal static snapshot: cone at its rest position.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Loudspeaker Makes Sound — Zero. Zero current in this ideal static snapshot: cone at its rest position.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-69-desktop-state-0.png",
+            "sha256": "2f5ad177651bc72ed4a7ab26509ce2a09d66cecb90b2b86c43b7ff2f7f5c1b82"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Positive",
+          "result": "Positive current produces outward force; the schematic cone is displaced outward.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Loudspeaker Makes Sound — Positive. Positive current produces outward force; the schematic cone is displaced outward.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 9,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-69-desktop-state-1.png",
+            "sha256": "02838b4102be4a71ff6f32d3147c3162b1defebff5f5202d0437016ecb2d0f42"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Zero crossing",
+          "result": "At zero current the force contribution is zero; an actual moving cone can still have velocity.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Loudspeaker Makes Sound — Zero crossing. At zero current the force contribution is zero; an actual moving cone can still have velocity.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 9,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-69-desktop-state-2.png",
+            "sha256": "5c4ffa6279d22ddbc53887bf56bab30ad8faa90ddd97b6b85912c676055a3778"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Negative",
+          "result": "Negative current reverses force; the schematic cone is displaced inward.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Loudspeaker Makes Sound — Negative. Negative current reverses force; the schematic cone is displaced inward.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 9,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-69-desktop-state-3.png",
+            "sha256": "09f04bf565f121c83de6dcfad2b7e8b627dfdd2436580dcad6cbcc5b9ccef896"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/066-070/local-final-69-motion-start.png",
+          "sha256": "4e46064c07a609ca6b631d43f3132cc2484fd7a6f347d6dabc1e0e4b79333163"
+        },
+        {
+          "file": "docs/visual-review/066-070/local-final-69-motion-end.png",
+          "sha256": "3dc2cfc680d93255d10f9f6e0340443bd9a62b17bb82d5d700d0ec643327eeb9"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 69,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Zero",
+          "result": "Zero current in this ideal static snapshot: cone at its rest position.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Loudspeaker Makes Sound — Zero. Zero current in this ideal static snapshot: cone at its rest position.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Positive",
+          "result": "Positive current produces outward force; the schematic cone is displaced outward.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Loudspeaker Makes Sound — Positive. Positive current produces outward force; the schematic cone is displaced outward.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Zero crossing",
+          "result": "At zero current the force contribution is zero; an actual moving cone can still have velocity.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Loudspeaker Makes Sound — Zero crossing. At zero current the force contribution is zero; an actual moving cone can still have velocity.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Negative",
+          "result": "Negative current reverses force; the schematic cone is displaced inward.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Loudspeaker Makes Sound — Negative. Negative current reverses force; the schematic cone is displaced inward.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 69,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Zero",
+          "result": "Zero current in this ideal static snapshot: cone at its rest position.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Loudspeaker Makes Sound — Zero. Zero current in this ideal static snapshot: cone at its rest position.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Positive",
+          "result": "Positive current produces outward force; the schematic cone is displaced outward.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Loudspeaker Makes Sound — Positive. Positive current produces outward force; the schematic cone is displaced outward.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 9,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Zero crossing",
+          "result": "At zero current the force contribution is zero; an actual moving cone can still have velocity.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Loudspeaker Makes Sound — Zero crossing. At zero current the force contribution is zero; an actual moving cone can still have velocity.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 9,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Negative",
+          "result": "Negative current reverses force; the schematic cone is displaced inward.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Loudspeaker Makes Sound — Negative. Negative current reverses force; the schematic cone is displaced inward.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 9,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 69,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Zero",
+          "result": "Zero current in this ideal static snapshot: cone at its rest position.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Loudspeaker Makes Sound — Zero. Zero current in this ideal static snapshot: cone at its rest position.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-69-phone-state-0.png",
+            "sha256": "ba295fb9dd4a34309cbe6d2ee05d6fb66ac99ab1e5899548ce4eb55f824cfe9c"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Positive",
+          "result": "Positive current produces outward force; the schematic cone is displaced outward.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Loudspeaker Makes Sound — Positive. Positive current produces outward force; the schematic cone is displaced outward.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-69-phone-state-1.png",
+            "sha256": "5d9f9e3395d3e4a58f30a766b492a73158b6d1d9b1fac523f41d6918e9ef1f70"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Zero crossing",
+          "result": "At zero current the force contribution is zero; an actual moving cone can still have velocity.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Loudspeaker Makes Sound — Zero crossing. At zero current the force contribution is zero; an actual moving cone can still have velocity.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-69-phone-state-2.png",
+            "sha256": "02f7bfd8456ad9160b59ca626ca45d9d283f5c05ac1fe9eecde46307654ee414"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Negative",
+          "result": "Negative current reverses force; the schematic cone is displaced inward.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Loudspeaker Makes Sound — Negative. Negative current reverses force; the schematic cone is displaced inward.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-69-phone-state-3.png",
+            "sha256": "bae78c0327d96d49d4d58e49920b9e4bc68e5c28e8c913d1e6e5c04b5154cd36"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 70,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Stationary",
+          "result": "Stationary coil: no motion-induced voltage in this ideal model.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Dynamic Microphone Detects Sound — Stationary. Stationary coil: no motion-induced voltage in this ideal model.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-70-desktop-state-0.png",
+            "sha256": "0f2e279a67ec53b3a00a6fded3e37874cc4a458bacd1a0b2c4c9dea43c0768bf"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Moving inward",
+          "result": "Inward motion: positive normalized voltage +1 under the chosen sign convention.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Dynamic Microphone Detects Sound — Moving inward. Inward motion: positive normalized voltage +1 under the chosen sign convention.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-70-desktop-state-1.png",
+            "sha256": "82af7375fd3f528171e1f3018c19a6bdb628ac685a3fc102019a3d001a36043d"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Moving outward",
+          "result": "Outward motion: negative normalized voltage −1 under the same convention.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Dynamic Microphone Detects Sound — Moving outward. Outward motion: negative normalized voltage −1 under the same convention.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-70-desktop-state-2.png",
+            "sha256": "a8176eca55aa0f5b3e91f7058a63a2ac715b699248cd4cb43cc42792d2f874e5"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Moving faster",
+          "result": "Faster inward motion: normalized voltage +2; not a real sensitivity specification.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Dynamic Microphone Detects Sound — Moving faster. Faster inward motion: normalized voltage +2; not a real sensitivity specification.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-70-desktop-state-3.png",
+            "sha256": "f45a951f59d3e01b717c881a228ba64deaa4aaa69bf473592fcc6d8c4fb7eed5"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/066-070/local-final-70-motion-start.png",
+          "sha256": "a96f19af5d84ad7a15c97cb6a87aa380a0eee36fa9fb0cc7d2a73ac33694862f"
+        },
+        {
+          "file": "docs/visual-review/066-070/local-final-70-motion-end.png",
+          "sha256": "0d999036512fefa61f43f2b952be52bfbdba329b2b3f7fa81ad7459415f638f4"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 70,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Stationary",
+          "result": "Stationary coil: no motion-induced voltage in this ideal model.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Dynamic Microphone Detects Sound — Stationary. Stationary coil: no motion-induced voltage in this ideal model.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Moving inward",
+          "result": "Inward motion: positive normalized voltage +1 under the chosen sign convention.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Dynamic Microphone Detects Sound — Moving inward. Inward motion: positive normalized voltage +1 under the chosen sign convention.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Moving outward",
+          "result": "Outward motion: negative normalized voltage −1 under the same convention.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Dynamic Microphone Detects Sound — Moving outward. Outward motion: negative normalized voltage −1 under the same convention.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Moving faster",
+          "result": "Faster inward motion: normalized voltage +2; not a real sensitivity specification.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Dynamic Microphone Detects Sound — Moving faster. Faster inward motion: normalized voltage +2; not a real sensitivity specification.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 70,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Stationary",
+          "result": "Stationary coil: no motion-induced voltage in this ideal model.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Dynamic Microphone Detects Sound — Stationary. Stationary coil: no motion-induced voltage in this ideal model.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Moving inward",
+          "result": "Inward motion: positive normalized voltage +1 under the chosen sign convention.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Dynamic Microphone Detects Sound — Moving inward. Inward motion: positive normalized voltage +1 under the chosen sign convention.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 6,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Moving outward",
+          "result": "Outward motion: negative normalized voltage −1 under the same convention.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Dynamic Microphone Detects Sound — Moving outward. Outward motion: negative normalized voltage −1 under the same convention.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 6,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Moving faster",
+          "result": "Faster inward motion: normalized voltage +2; not a real sensitivity specification.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Dynamic Microphone Detects Sound — Moving faster. Faster inward motion: normalized voltage +2; not a real sensitivity specification.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 6,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 70,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Stationary",
+          "result": "Stationary coil: no motion-induced voltage in this ideal model.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Dynamic Microphone Detects Sound — Stationary. Stationary coil: no motion-induced voltage in this ideal model.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-70-phone-state-0.png",
+            "sha256": "46792ccfd605c92b34aa73369df48666efff101d325ca0b40ef21e094f95bc20"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Moving inward",
+          "result": "Inward motion: positive normalized voltage +1 under the chosen sign convention.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Dynamic Microphone Detects Sound — Moving inward. Inward motion: positive normalized voltage +1 under the chosen sign convention.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-70-phone-state-1.png",
+            "sha256": "c443930c2e60504a19def165dcc6b94c037e68557f99e96b42a9b220874df4e4"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Moving outward",
+          "result": "Outward motion: negative normalized voltage −1 under the same convention.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Dynamic Microphone Detects Sound — Moving outward. Outward motion: negative normalized voltage −1 under the same convention.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-70-phone-state-2.png",
+            "sha256": "44a6ea66a15fabf5e718bf07aecbdb78367324883bef34e66ae0610cc3fa8892"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Moving faster",
+          "result": "Faster inward motion: normalized voltage +2; not a real sensitivity specification.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Dynamic Microphone Detects Sound — Moving faster. Faster inward motion: normalized voltage +2; not a real sensitivity specification.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/066-070/local-final-70-phone-state-3.png",
+            "sha256": "984d00044670befcd98ca3029e0185b4aa0d4b7d7c9e692ccf1c2237388f6404"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "file": "docs/visual-review/066-070/local-final-reference-desktop.png",
+      "sha256": "2ef06cc259575aa95c80dcba243f41e8414628e09316093ed8a209aea7ab878a"
+    },
+    {
+      "file": "docs/visual-review/066-070/local-final-reference-phone.png",
+      "sha256": "dda1085487cf5935d28bee6bbc8bf072f1c4e6e6a20bbf7a459d99e570fac1cf"
+    }
+  ]
+}

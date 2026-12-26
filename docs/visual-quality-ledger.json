@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T15:40:00Z",
+  "updated": "2026-12-25T14:59:36Z",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -1132,14 +1132,23 @@
       "id": 46,
       "slug": "package-delivery",
       "title": "How a Package Reaches Your Door",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-hiw-046-desktop-state-4.png",
+          "docs/visual-review/windows-20261210/live-hiw-046-phone-state-4.png"
+        ],
+        "tests": [
+          "2026-12-21: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-21: Preview deployment 04c7aaf5-7443-46ea-a8f8-0b171a57c996 passed 10 desktop/phone cases and all 44 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-21: Keyboard controls and meaningful component/media motion passed; reduced-motion scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-21: Every ID was inspected beside the What If engine-overheating reference; mobile clipping, reduced-motion traffic, title collisions, a preview asset fault and a live bridge title overlap were corrected before qualification.",
+          "2026-12-21: Final production deployment 75b1585c-e551-4235-bfa6-1c4ddde1bf5 passed the complete uncached custom-domain gate plus the targeted 2-case/6-state live confirmation for the sole ID 050 geometry correction."
+        ],
+        "source_commit": "76178749ff5191694cfbb4617166745c47c24b5c",
+        "merged_commit": "5b2863176f30216c723cd7bae7591daecbfbac81",
+        "preview_deployment": "04c7aaf5-7443-46ea-a8f8-0b171a57c996",
+        "production_deployment": "75b1585c-e551-4235-bfa6-1c4ddde1bf5d"
       },
       "open_findings": []
     },
@@ -1147,14 +1156,23 @@
       "id": 47,
       "slug": "traffic-signals",
       "title": "How Traffic Signals Coordinate an Intersection",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-hiw-047-desktop-state-4.png",
+          "docs/visual-review/windows-20261210/live-hiw-047-phone-state-4.png"
+        ],
+        "tests": [
+          "2026-12-21: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-21: Preview deployment 04c7aaf5-7443-46ea-a8f8-0b171a57c996 passed 10 desktop/phone cases and all 44 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-21: Keyboard controls and meaningful component/media motion passed; reduced-motion scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-21: Every ID was inspected beside the What If engine-overheating reference; mobile clipping, reduced-motion traffic, title collisions, a preview asset fault and a live bridge title overlap were corrected before qualification.",
+          "2026-12-21: Final production deployment 75b1585c-e551-4235-bfa6-1c4ddde1bf5 passed the complete uncached custom-domain gate plus the targeted 2-case/6-state live confirmation for the sole ID 050 geometry correction."
+        ],
+        "source_commit": "76178749ff5191694cfbb4617166745c47c24b5c",
+        "merged_commit": "5b2863176f30216c723cd7bae7591daecbfbac81",
+        "preview_deployment": "04c7aaf5-7443-46ea-a8f8-0b171a57c996",
+        "production_deployment": "75b1585c-e551-4235-bfa6-1c4ddde1bf5d"
       },
       "open_findings": []
     },
@@ -1162,14 +1180,23 @@
       "id": 48,
       "slug": "plant-growth",
       "title": "How a Plant Turns Sunlight into Growth",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-hiw-048-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-hiw-048-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-21: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-21: Preview deployment 04c7aaf5-7443-46ea-a8f8-0b171a57c996 passed 10 desktop/phone cases and all 44 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-21: Keyboard controls and meaningful component/media motion passed; reduced-motion scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-21: Every ID was inspected beside the What If engine-overheating reference; mobile clipping, reduced-motion traffic, title collisions, a preview asset fault and a live bridge title overlap were corrected before qualification.",
+          "2026-12-21: Final production deployment 75b1585c-e551-4235-bfa6-1c4ddde1bf5 passed the complete uncached custom-domain gate plus the targeted 2-case/6-state live confirmation for the sole ID 050 geometry correction."
+        ],
+        "source_commit": "76178749ff5191694cfbb4617166745c47c24b5c",
+        "merged_commit": "5b2863176f30216c723cd7bae7591daecbfbac81",
+        "preview_deployment": "04c7aaf5-7443-46ea-a8f8-0b171a57c996",
+        "production_deployment": "75b1585c-e551-4235-bfa6-1c4ddde1bf5d"
       },
       "open_findings": []
     },
@@ -1177,14 +1204,23 @@
       "id": 49,
       "slug": "clouds-and-rain",
       "title": "How Clouds Form and Rain Falls",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-hiw-049-desktop-state-4.png",
+          "docs/visual-review/windows-20261210/live-hiw-049-phone-state-4.png"
+        ],
+        "tests": [
+          "2026-12-21: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-21: Preview deployment 04c7aaf5-7443-46ea-a8f8-0b171a57c996 passed 10 desktop/phone cases and all 44 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-21: Keyboard controls and meaningful component/media motion passed; reduced-motion scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-21: Every ID was inspected beside the What If engine-overheating reference; mobile clipping, reduced-motion traffic, title collisions, a preview asset fault and a live bridge title overlap were corrected before qualification.",
+          "2026-12-21: Final production deployment 75b1585c-e551-4235-bfa6-1c4ddde1bf5 passed the complete uncached custom-domain gate plus the targeted 2-case/6-state live confirmation for the sole ID 050 geometry correction."
+        ],
+        "source_commit": "76178749ff5191694cfbb4617166745c47c24b5c",
+        "merged_commit": "5b2863176f30216c723cd7bae7591daecbfbac81",
+        "preview_deployment": "04c7aaf5-7443-46ea-a8f8-0b171a57c996",
+        "production_deployment": "75b1585c-e551-4235-bfa6-1c4ddde1bf5d"
       },
       "open_findings": []
     },
@@ -1192,14 +1228,23 @@
       "id": 50,
       "slug": "bridge-loads",
       "title": "How a Bridge Carries Weight",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-fix-hiw-050-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-fix-hiw-050-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-21: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-21: Preview deployment 04c7aaf5-7443-46ea-a8f8-0b171a57c996 passed 10 desktop/phone cases and all 44 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-21: Keyboard controls and meaningful component/media motion passed; reduced-motion scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-21: Every ID was inspected beside the What If engine-overheating reference; mobile clipping, reduced-motion traffic, title collisions, a preview asset fault and a live bridge title overlap were corrected before qualification.",
+          "2026-12-21: Final production deployment 75b1585c-e551-4235-bfa6-1c4ddde1bf5 passed the complete uncached custom-domain gate plus the targeted 2-case/6-state live confirmation for the sole ID 050 geometry correction."
+        ],
+        "source_commit": "589b19bd23de2658bd5df8062414c6b3b95ba161",
+        "merged_commit": "5b2863176f30216c723cd7bae7591daecbfbac81",
+        "preview_deployment": "56325af3-612c-4d97-970e-475ee5271ee8",
+        "production_deployment": "75b1585c-e551-4235-bfa6-1c4ddde1bf5d"
       },
       "open_findings": []
     },
@@ -1207,14 +1252,23 @@
       "id": 51,
       "slug": "lever-force-distance",
       "title": "How a Lever Trades Force for Distance",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-051-055-hiw-051-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-051-055-hiw-051-phone-state-3.png"
+        ],
+        "tests": [
+          "2026-12-22: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-22: Preview deployment d2b13896-538b-4f3c-ac5f-e29b6b8d1e26 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-22: Keyboard controls and meaningful component/part motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-22: Actual local, hosted preview and live renders were compared with the What If engine-overheating reference; subtitle/label collisions, missing crank geometry, lever scale accuracy and obscured wheel labels were corrected before qualification.",
+          "2026-12-22: Production deployment 3fb6d5a5-4678-436b-b16e-080d267e9dd4 passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "b0b700f0bf3d56dd097f437b61ce6e1882105de7",
+        "merged_commit": "1236e06c83bcc9db2bcedb92a311cb81732fee15",
+        "preview_deployment": "d2b13896-538b-4f3c-ac5f-e29b6b8d1e26",
+        "production_deployment": "3fb6d5a5-4678-436b-b16e-080d267e9dd4"
       },
       "open_findings": []
     },
@@ -1222,14 +1276,23 @@
       "id": 52,
       "slug": "screw-jack",
       "title": "How a Screw Jack Lifts",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-051-055-hiw-052-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-051-055-hiw-052-phone-state-3.png"
+        ],
+        "tests": [
+          "2026-12-22: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-22: Preview deployment d2b13896-538b-4f3c-ac5f-e29b6b8d1e26 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-22: Keyboard controls and meaningful component/part motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-22: Actual local, hosted preview and live renders were compared with the What If engine-overheating reference; subtitle/label collisions, missing crank geometry, lever scale accuracy and obscured wheel labels were corrected before qualification.",
+          "2026-12-22: Production deployment 3fb6d5a5-4678-436b-b16e-080d267e9dd4 passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "b0b700f0bf3d56dd097f437b61ce6e1882105de7",
+        "merged_commit": "1236e06c83bcc9db2bcedb92a311cb81732fee15",
+        "preview_deployment": "d2b13896-538b-4f3c-ac5f-e29b6b8d1e26",
+        "production_deployment": "3fb6d5a5-4678-436b-b16e-080d267e9dd4"
       },
       "open_findings": []
     },
@@ -1237,14 +1300,23 @@
       "id": 53,
       "slug": "ratchet-pawl",
       "title": "How a Ratchet Holds Its Place",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-051-055-hiw-053-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/live-051-055-hiw-053-phone-state-1.png"
+        ],
+        "tests": [
+          "2026-12-22: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-22: Preview deployment d2b13896-538b-4f3c-ac5f-e29b6b8d1e26 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-22: Keyboard controls and meaningful component/part motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-22: Actual local, hosted preview and live renders were compared with the What If engine-overheating reference; subtitle/label collisions, missing crank geometry, lever scale accuracy and obscured wheel labels were corrected before qualification.",
+          "2026-12-22: Production deployment 3fb6d5a5-4678-436b-b16e-080d267e9dd4 passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "b0b700f0bf3d56dd097f437b61ce6e1882105de7",
+        "merged_commit": "1236e06c83bcc9db2bcedb92a311cb81732fee15",
+        "preview_deployment": "d2b13896-538b-4f3c-ac5f-e29b6b8d1e26",
+        "production_deployment": "3fb6d5a5-4678-436b-b16e-080d267e9dd4"
       },
       "open_findings": []
     },
@@ -1252,14 +1324,23 @@
       "id": 54,
       "slug": "ball-bearing",
       "title": "How Ball Bearings Support a Shaft",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-051-055-hiw-054-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-051-055-hiw-054-phone-state-3.png"
+        ],
+        "tests": [
+          "2026-12-22: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-22: Preview deployment d2b13896-538b-4f3c-ac5f-e29b6b8d1e26 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-22: Keyboard controls and meaningful component/part motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-22: Actual local, hosted preview and live renders were compared with the What If engine-overheating reference; subtitle/label collisions, missing crank geometry, lever scale accuracy and obscured wheel labels were corrected before qualification.",
+          "2026-12-22: Production deployment 3fb6d5a5-4678-436b-b16e-080d267e9dd4 passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "b0b700f0bf3d56dd097f437b61ce6e1882105de7",
+        "merged_commit": "1236e06c83bcc9db2bcedb92a311cb81732fee15",
+        "preview_deployment": "d2b13896-538b-4f3c-ac5f-e29b6b8d1e26",
+        "production_deployment": "3fb6d5a5-4678-436b-b16e-080d267e9dd4"
       },
       "open_findings": []
     },
@@ -1267,14 +1348,23 @@
       "id": 55,
       "slug": "open-differential",
       "title": "How an Open Differential Turns Corners",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-051-055-hiw-055-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-051-055-hiw-055-phone-state-3.png"
+        ],
+        "tests": [
+          "2026-12-22: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-22: Preview deployment d2b13896-538b-4f3c-ac5f-e29b6b8d1e26 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-22: Keyboard controls and meaningful component/part motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-22: Actual local, hosted preview and live renders were compared with the What If engine-overheating reference; subtitle/label collisions, missing crank geometry, lever scale accuracy and obscured wheel labels were corrected before qualification.",
+          "2026-12-22: Production deployment 3fb6d5a5-4678-436b-b16e-080d267e9dd4 passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "b0b700f0bf3d56dd097f437b61ce6e1882105de7",
+        "merged_commit": "1236e06c83bcc9db2bcedb92a311cb81732fee15",
+        "preview_deployment": "d2b13896-538b-4f3c-ac5f-e29b6b8d1e26",
+        "production_deployment": "3fb6d5a5-4678-436b-b16e-080d267e9dd4"
       },
       "open_findings": []
     },
@@ -1282,44 +1372,117 @@
       "id": 56,
       "slug": "friction-clutch",
       "title": "How a Clutch Connects Rotation",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-056-065-hiw-056-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/live-056-065-hiw-056-phone-state-1.png"
+        ],
+        "tests": [
+          "2026-12-24: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-24: Hosted preview and production each passed 20 Chromium cases and 80 state captures across 056–065. Keyboard advance worked. Checks found no overflow, unlabeled controls, duplicate IDs, or runtime exceptions.",
+          "2026-12-24: Desktop and reduced-motion phone renders were inspected against the rendered What If engine-overheating experience.",
+          "2026-12-24: The four changed files on the live custom domain matched the released build.",
+          "Kept both clutch rotors centered on their shafts throughout rotation and made the gap, slipping contact, matched speed, and release visible."
+        ],
+        "reports": [
+          "docs/visual-review/windows-20261210/chromium-preview-056-065-review.json",
+          "docs/visual-review/windows-20261210/chromium-live-056-065-review.json"
+        ],
+        "source_commit": "b18d672136197b5d776a7e88b8775374b6ad35b2",
+        "merged_commit": "dd2658596c5a6b8685b3a6d4701d18bf6258e486",
+        "preview_deployment": "f4ae3115-06b4-43be-80e6-6e2b61feb040",
+        "production_deployment": "e4edb4fa-2f10-4eb0-bd9d-ac5f8ca5f059"
       },
-      "open_findings": []
+      "open_findings": [],
+      "evidence_history": [
+        {
+          "screenshots": [
+            "docs/visual-review/windows-20261210/live-056-060-hiw-056-desktop-state-1.png",
+            "docs/visual-review/windows-20261210/live-056-060-hiw-056-phone-state-1.png"
+          ],
+          "tests": [
+            "2026-12-23: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+            "2026-12-23: Preview deployment ad3bb950-78b4-4faa-8aac-b3ca2f50d455 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+            "2026-12-23: Keyboard controls and meaningful component/media motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+            "2026-12-23: Actual local, hosted-preview and live renders were inspected against the What If engine-overheating reference; recognizable components, hierarchy, labels and scientific caveats remained clear in every state.",
+            "2026-12-23: Production deployment fc138e58-e48b-41ab-bbab-e15c1f4f777f passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+          ],
+          "source_commit": "2746513fcc1fa77d0b53d163ebdd8c3453bcdd1d",
+          "merged_commit": "f9769cdc423d95048c621ee08f89679a32376777",
+          "preview_deployment": "ad3bb950-78b4-4faa-8aac-b3ca2f50d455",
+          "production_deployment": "fc138e58-e48b-41ab-bbab-e15c1f4f777f"
+        }
+      ]
     },
     {
       "id": 57,
       "slug": "centrifugal-pump",
       "title": "How a Centrifugal Pump Moves Water",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-056-065-hiw-057-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/live-056-065-hiw-057-phone-state-1.png"
+        ],
+        "tests": [
+          "2026-12-24: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-24: Hosted preview and production each passed 20 Chromium cases and 80 state captures across 056–065. Keyboard advance worked. Checks found no overflow, unlabeled controls, duplicate IDs, or runtime exceptions.",
+          "2026-12-24: Desktop and reduced-motion phone renders were inspected against the rendered What If engine-overheating experience.",
+          "2026-12-24: The four changed files on the live custom domain matched the released build.",
+          "Kept the impeller centered in all states. Restricted flow still uses the same shaft speed."
+        ],
+        "reports": [
+          "docs/visual-review/windows-20261210/chromium-preview-056-065-review.json",
+          "docs/visual-review/windows-20261210/chromium-live-056-065-review.json"
+        ],
+        "source_commit": "b18d672136197b5d776a7e88b8775374b6ad35b2",
+        "merged_commit": "dd2658596c5a6b8685b3a6d4701d18bf6258e486",
+        "preview_deployment": "f4ae3115-06b4-43be-80e6-6e2b61feb040",
+        "production_deployment": "e4edb4fa-2f10-4eb0-bd9d-ac5f8ca5f059"
       },
-      "open_findings": []
+      "open_findings": [],
+      "evidence_history": [
+        {
+          "screenshots": [
+            "docs/visual-review/windows-20261210/live-056-060-hiw-057-desktop-state-3.png",
+            "docs/visual-review/windows-20261210/live-056-060-hiw-057-phone-state-3.png"
+          ],
+          "tests": [
+            "2026-12-23: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+            "2026-12-23: Preview deployment ad3bb950-78b4-4faa-8aac-b3ca2f50d455 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+            "2026-12-23: Keyboard controls and meaningful component/media motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+            "2026-12-23: Actual local, hosted-preview and live renders were inspected against the What If engine-overheating reference; recognizable components, hierarchy, labels and scientific caveats remained clear in every state.",
+            "2026-12-23: Production deployment fc138e58-e48b-41ab-bbab-e15c1f4f777f passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+          ],
+          "source_commit": "2746513fcc1fa77d0b53d163ebdd8c3453bcdd1d",
+          "merged_commit": "f9769cdc423d95048c621ee08f89679a32376777",
+          "preview_deployment": "ad3bb950-78b4-4faa-8aac-b3ca2f50d455",
+          "production_deployment": "fc138e58-e48b-41ab-bbab-e15c1f4f777f"
+        }
+      ]
     },
     {
       "id": 58,
       "slug": "check-valve",
       "title": "How a Check Valve Prevents Backflow",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-056-060-hiw-058-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-056-060-hiw-058-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-23: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-23: Preview deployment ad3bb950-78b4-4faa-8aac-b3ca2f50d455 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-23: Keyboard controls and meaningful component/media motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-23: Actual local, hosted-preview and live renders were inspected against the What If engine-overheating reference; recognizable components, hierarchy, labels and scientific caveats remained clear in every state.",
+          "2026-12-23: Production deployment fc138e58-e48b-41ab-bbab-e15c1f4f777f passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "2746513fcc1fa77d0b53d163ebdd8c3453bcdd1d",
+        "merged_commit": "f9769cdc423d95048c621ee08f89679a32376777",
+        "preview_deployment": "ad3bb950-78b4-4faa-8aac-b3ca2f50d455",
+        "production_deployment": "fc138e58-e48b-41ab-bbab-e15c1f4f777f"
       },
       "open_findings": []
     },
@@ -1327,14 +1490,23 @@
       "id": 59,
       "slug": "zipper",
       "title": "How a Zipper Joins Two Edges",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-056-060-hiw-059-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-056-060-hiw-059-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-23: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+          "2026-12-23: Preview deployment ad3bb950-78b4-4faa-8aac-b3ca2f50d455 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+          "2026-12-23: Keyboard controls and meaningful component/media motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+          "2026-12-23: Actual local, hosted-preview and live renders were inspected against the What If engine-overheating reference; recognizable components, hierarchy, labels and scientific caveats remained clear in every state.",
+          "2026-12-23: Production deployment fc138e58-e48b-41ab-bbab-e15c1f4f777f passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+        ],
+        "source_commit": "2746513fcc1fa77d0b53d163ebdd8c3453bcdd1d",
+        "merged_commit": "f9769cdc423d95048c621ee08f89679a32376777",
+        "preview_deployment": "ad3bb950-78b4-4faa-8aac-b3ca2f50d455",
+        "production_deployment": "fc138e58-e48b-41ab-bbab-e15c1f4f777f"
       },
       "open_findings": []
     },
@@ -1342,29 +1514,77 @@
       "id": 60,
       "slug": "sewing-lockstitch",
       "title": "How a Sewing Machine Makes a Lockstitch",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-056-065-hiw-060-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-056-065-hiw-060-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-24: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-24: Hosted preview and production each passed 20 Chromium cases and 80 state captures across 056–065. Keyboard advance worked. Checks found no overflow, unlabeled controls, duplicate IDs, or runtime exceptions.",
+          "2026-12-24: Desktop and reduced-motion phone renders were inspected against the rendered What If engine-overheating experience.",
+          "2026-12-24: The four changed files on the live custom domain matched the released build.",
+          "Kept the rotary hook on the bobbin axis during the sweep and moved the bobbin label clear of the readout."
+        ],
+        "reports": [
+          "docs/visual-review/windows-20261210/chromium-preview-056-065-review.json",
+          "docs/visual-review/windows-20261210/chromium-live-056-065-review.json"
+        ],
+        "source_commit": "b18d672136197b5d776a7e88b8775374b6ad35b2",
+        "merged_commit": "dd2658596c5a6b8685b3a6d4701d18bf6258e486",
+        "preview_deployment": "f4ae3115-06b4-43be-80e6-6e2b61feb040",
+        "production_deployment": "e4edb4fa-2f10-4eb0-bd9d-ac5f8ca5f059"
       },
-      "open_findings": []
+      "open_findings": [],
+      "evidence_history": [
+        {
+          "screenshots": [
+            "docs/visual-review/windows-20261210/live-056-060-hiw-060-desktop-state-2.png",
+            "docs/visual-review/windows-20261210/live-056-060-hiw-060-phone-state-2.png"
+          ],
+          "tests": [
+            "2026-12-23: npm test passed 211/211; python3 build.py generated 200 lessons and 206 indexed pages.",
+            "2026-12-23: Preview deployment ad3bb950-78b4-4faa-8aac-b3ca2f50d455 passed 10 desktop/phone cases and all 40 selectable states at 1400×1000 and 393×900 in Windows Edge.",
+            "2026-12-23: Keyboard controls and meaningful component/media motion passed; reduced-motion phone scenes retained the complete selected mechanism without continuous animation.",
+            "2026-12-23: Actual local, hosted-preview and live renders were inspected against the What If engine-overheating reference; recognizable components, hierarchy, labels and scientific caveats remained clear in every state.",
+            "2026-12-23: Production deployment fc138e58-e48b-41ab-bbab-e15c1f4f777f passed the uncached custom-domain gate with zero overflow, duplicate IDs, unlabeled controls or JavaScript exceptions."
+          ],
+          "source_commit": "2746513fcc1fa77d0b53d163ebdd8c3453bcdd1d",
+          "merged_commit": "f9769cdc423d95048c621ee08f89679a32376777",
+          "preview_deployment": "ad3bb950-78b4-4faa-8aac-b3ca2f50d455",
+          "production_deployment": "fc138e58-e48b-41ab-bbab-e15c1f4f777f"
+        }
+      ]
     },
     {
       "id": 61,
       "slug": "ac-transformer",
       "title": "How a Transformer Changes AC Voltage",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-056-065-hiw-061-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-056-065-hiw-061-phone-state-3.png"
+        ],
+        "tests": [
+          "2026-12-24: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-24: Hosted preview and production each passed 20 Chromium cases and 80 state captures across 056–065. Keyboard advance worked. Checks found no overflow, unlabeled controls, duplicate IDs, or runtime exceptions.",
+          "2026-12-24: Desktop and reduced-motion phone renders were inspected against the rendered What If engine-overheating experience.",
+          "2026-12-24: The four changed files on the live custom domain matched the released build.",
+          "A shared iron core and visibly different winding counts connect reversing flux to the ideal output voltage and current.",
+          "2026-12-24: 30 axe scans found no violations in the lesson panels. Motion differed between frame samples at 320 px. At 1280 px with reduced motion the selected state was static."
+        ],
+        "reports": [
+          "docs/visual-review/windows-20261210/chromium-preview-056-065-review.json",
+          "docs/visual-review/windows-20261210/chromium-live-056-065-review.json",
+          "docs/visual-review/windows-20261210/axe-preview-061-065.json",
+          "docs/visual-review/windows-20261210/axe-live-061-065-final.json"
+        ],
+        "source_commit": "b18d672136197b5d776a7e88b8775374b6ad35b2",
+        "merged_commit": "dd2658596c5a6b8685b3a6d4701d18bf6258e486",
+        "preview_deployment": "f4ae3115-06b4-43be-80e6-6e2b61feb040",
+        "production_deployment": "e4edb4fa-2f10-4eb0-bd9d-ac5f8ca5f059"
       },
       "open_findings": []
     },
@@ -1372,14 +1592,30 @@
       "id": 62,
       "slug": "bridge-rectifier",
       "title": "How a Bridge Rectifier Makes One-Way Current",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-056-065-hiw-062-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-056-065-hiw-062-phone-state-3.png"
+        ],
+        "tests": [
+          "2026-12-24: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-24: Hosted preview and production each passed 20 Chromium cases and 80 state captures across 056–065. Keyboard advance worked. Checks found no overflow, unlabeled controls, duplicate IDs, or runtime exceptions.",
+          "2026-12-24: Desktop and reduced-motion phone renders were inspected against the rendered What If engine-overheating experience.",
+          "2026-12-24: The four changed files on the live custom domain matched the released build.",
+          "The active diode pair changes with input polarity while current keeps its load direction. The smoothing state shows capacitor discharge between peaks.",
+          "2026-12-24: 30 axe scans found no violations in the lesson panels. Motion differed between frame samples at 320 px. At 1280 px with reduced motion the selected state was static."
+        ],
+        "reports": [
+          "docs/visual-review/windows-20261210/chromium-preview-056-065-review.json",
+          "docs/visual-review/windows-20261210/chromium-live-056-065-review.json",
+          "docs/visual-review/windows-20261210/axe-preview-061-065.json",
+          "docs/visual-review/windows-20261210/axe-live-061-065-final.json"
+        ],
+        "source_commit": "b18d672136197b5d776a7e88b8775374b6ad35b2",
+        "merged_commit": "dd2658596c5a6b8685b3a6d4701d18bf6258e486",
+        "preview_deployment": "f4ae3115-06b4-43be-80e6-6e2b61feb040",
+        "production_deployment": "e4edb4fa-2f10-4eb0-bd9d-ac5f8ca5f059"
       },
       "open_findings": []
     },
@@ -1387,14 +1623,30 @@
       "id": 63,
       "slug": "capacitor-energy",
       "title": "How a Capacitor Stores Energy",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-056-065-hiw-063-desktop-state-3.png",
+          "docs/visual-review/windows-20261210/live-056-065-hiw-063-phone-state-3.png"
+        ],
+        "tests": [
+          "2026-12-24: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-24: Hosted preview and production each passed 20 Chromium cases and 80 state captures across 056–065. Keyboard advance worked. Checks found no overflow, unlabeled controls, duplicate IDs, or runtime exceptions.",
+          "2026-12-24: Desktop and reduced-motion phone renders were inspected against the rendered What If engine-overheating experience.",
+          "2026-12-24: The four changed files on the live custom domain matched the released build.",
+          "Opposite plate charge and the developing field change with voltage. Readouts preserve the linear charge and quadratic stored-energy relationships.",
+          "2026-12-24: 30 axe scans found no violations in the lesson panels. Motion differed between frame samples at 320 px. At 1280 px with reduced motion the selected state was static."
+        ],
+        "reports": [
+          "docs/visual-review/windows-20261210/chromium-preview-056-065-review.json",
+          "docs/visual-review/windows-20261210/chromium-live-056-065-review.json",
+          "docs/visual-review/windows-20261210/axe-preview-061-065.json",
+          "docs/visual-review/windows-20261210/axe-live-061-065-final.json"
+        ],
+        "source_commit": "b18d672136197b5d776a7e88b8775374b6ad35b2",
+        "merged_commit": "dd2658596c5a6b8685b3a6d4701d18bf6258e486",
+        "preview_deployment": "f4ae3115-06b4-43be-80e6-6e2b61feb040",
+        "production_deployment": "e4edb4fa-2f10-4eb0-bd9d-ac5f8ca5f059"
       },
       "open_findings": []
     },
@@ -1402,14 +1654,30 @@
       "id": 64,
       "slug": "induction-cooking",
       "title": "How Induction Cooking Heats a Pan",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-056-065-hiw-064-desktop-state-1.png",
+          "docs/visual-review/windows-20261210/live-056-065-hiw-064-phone-state-1.png"
+        ],
+        "tests": [
+          "2026-12-24: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-24: Hosted preview and production each passed 20 Chromium cases and 80 state captures across 056–065. Keyboard advance worked. Checks found no overflow, unlabeled controls, duplicate IDs, or runtime exceptions.",
+          "2026-12-24: Desktop and reduced-motion phone renders were inspected against the rendered What If engine-overheating experience.",
+          "2026-12-24: The four changed files on the live custom domain matched the released build.",
+          "The coil field, pan base, and heat rising through the cookware distinguish active, weakly coupled, and pan-removed conditions.",
+          "2026-12-24: 30 axe scans found no violations in the lesson panels. Motion differed between frame samples at 320 px. At 1280 px with reduced motion the selected state was static."
+        ],
+        "reports": [
+          "docs/visual-review/windows-20261210/chromium-preview-056-065-review.json",
+          "docs/visual-review/windows-20261210/chromium-live-056-065-review.json",
+          "docs/visual-review/windows-20261210/axe-preview-061-065.json",
+          "docs/visual-review/windows-20261210/axe-live-061-065-final.json"
+        ],
+        "source_commit": "b18d672136197b5d776a7e88b8775374b6ad35b2",
+        "merged_commit": "dd2658596c5a6b8685b3a6d4701d18bf6258e486",
+        "preview_deployment": "f4ae3115-06b4-43be-80e6-6e2b61feb040",
+        "production_deployment": "e4edb4fa-2f10-4eb0-bd9d-ac5f8ca5f059"
       },
       "open_findings": []
     },
@@ -1417,14 +1685,30 @@
       "id": 65,
       "slug": "microwave-heating",
       "title": "How a Microwave Oven Transfers Energy",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/windows-20261210/live-056-065-hiw-065-desktop-state-2.png",
+          "docs/visual-review/windows-20261210/live-056-065-hiw-065-phone-state-2.png"
+        ],
+        "tests": [
+          "2026-12-24: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-24: Hosted preview and production each passed 20 Chromium cases and 80 state captures across 056–065. Keyboard advance worked. Checks found no overflow, unlabeled controls, duplicate IDs, or runtime exceptions.",
+          "2026-12-24: Desktop and reduced-motion phone renders were inspected against the rendered What If engine-overheating experience.",
+          "2026-12-24: The four changed files on the live custom domain matched the released build.",
+          "The metal cavity, propagating field, and food cross-section distinguish dielectric heating, uneven absorption, and conduction during standing.",
+          "2026-12-24: 30 axe scans found no violations in the lesson panels. Motion differed between frame samples at 320 px. At 1280 px with reduced motion the selected state was static."
+        ],
+        "reports": [
+          "docs/visual-review/windows-20261210/chromium-preview-056-065-review.json",
+          "docs/visual-review/windows-20261210/chromium-live-056-065-review.json",
+          "docs/visual-review/windows-20261210/axe-preview-061-065.json",
+          "docs/visual-review/windows-20261210/axe-live-061-065-final.json"
+        ],
+        "source_commit": "b18d672136197b5d776a7e88b8775374b6ad35b2",
+        "merged_commit": "dd2658596c5a6b8685b3a6d4701d18bf6258e486",
+        "preview_deployment": "f4ae3115-06b4-43be-80e6-6e2b61feb040",
+        "production_deployment": "e4edb4fa-2f10-4eb0-bd9d-ac5f8ca5f059"
       },
       "open_findings": []
     },
@@ -1432,14 +1716,37 @@
       "id": 66,
       "slug": "heat-pump-heating",
       "title": "How a Heat Pump Warms a Home",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/066-070/live-66-desktop-state-0.png",
+          "docs/visual-review/066-070/live-66-desktop-state-1.png",
+          "docs/visual-review/066-070/live-66-desktop-state-2.png",
+          "docs/visual-review/066-070/live-66-desktop-state-3.png",
+          "docs/visual-review/066-070/live-66-phone-state-0.png",
+          "docs/visual-review/066-070/live-66-phone-state-1.png",
+          "docs/visual-review/066-070/live-66-phone-state-2.png",
+          "docs/visual-review/066-070/live-66-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/066-070/live-66-motion-start.png",
+          "docs/visual-review/066-070/live-66-motion-end.png"
+        ],
+        "tests": [
+          "2026-12-25: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-25: Both hosted preview and production passed 20 Chromium cases, 80 state checks, and 60 axe scans across four viewport and motion settings.",
+          "2026-12-25: Keyboard advance, keyboard enlarge and fit, and playback and pause all passed. Reduced-motion states are static and preserve the complete mechanism.",
+          "2026-12-25: All 40 desktop and phone state screenshots matched byte-for-byte between preview and production. The live scenes and motion frames were manually compared with the rendered What If engine-overheating reference.",
+          "Compressor stroke and refrigerant paths show how 1 kW of input work combines with the selected amount of outdoor heat. Flow and readouts distinguish all four COP cases."
+        ],
+        "reports": [
+          "docs/visual-review/066-070/preview-review.json",
+          "docs/visual-review/066-070/live-review.json"
+        ],
+        "source_commit": "7f60193aaa4269fda7ea1ce758a42b5f04e2e993",
+        "merged_commit": "311420862d72ed5c1cd53b1de2a2712283f696e8",
+        "preview_deployment": "a55d5a7e-0700-4eef-8130-f3489eced94a",
+        "production_deployment": "d35f284c-725b-4b6f-a36c-d36918f9682d"
       },
       "open_findings": []
     },
@@ -1447,14 +1754,37 @@
       "id": 67,
       "slug": "insulation-heat-flow",
       "title": "How Insulation Slows Heat Flow",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/066-070/live-67-desktop-state-0.png",
+          "docs/visual-review/066-070/live-67-desktop-state-1.png",
+          "docs/visual-review/066-070/live-67-desktop-state-2.png",
+          "docs/visual-review/066-070/live-67-desktop-state-3.png",
+          "docs/visual-review/066-070/live-67-phone-state-0.png",
+          "docs/visual-review/066-070/live-67-phone-state-1.png",
+          "docs/visual-review/066-070/live-67-phone-state-2.png",
+          "docs/visual-review/066-070/live-67-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/066-070/live-67-motion-start.png",
+          "docs/visual-review/066-070/live-67-motion-end.png"
+        ],
+        "tests": [
+          "2026-12-25: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-25: Both hosted preview and production passed 20 Chromium cases, 80 state checks, and 60 axe scans across four viewport and motion settings.",
+          "2026-12-25: Keyboard advance, keyboard enlarge and fit, and playback and pause all passed. Reduced-motion states are static and preserve the complete mechanism.",
+          "2026-12-25: All 40 desktop and phone state screenshots matched byte-for-byte between preview and production. The live scenes and motion frames were manually compared with the rendered What If engine-overheating reference.",
+          "Wall layers and warm-to-cool heat bands show how added resistance lowers conduction from 20 W to 2.5 W across the same temperature difference."
+        ],
+        "reports": [
+          "docs/visual-review/066-070/preview-review.json",
+          "docs/visual-review/066-070/live-review.json"
+        ],
+        "source_commit": "7f60193aaa4269fda7ea1ce758a42b5f04e2e993",
+        "merged_commit": "311420862d72ed5c1cd53b1de2a2712283f696e8",
+        "preview_deployment": "a55d5a7e-0700-4eef-8130-f3489eced94a",
+        "production_deployment": "d35f284c-725b-4b6f-a36c-d36918f9682d"
       },
       "open_findings": []
     },
@@ -1462,14 +1792,37 @@
       "id": 68,
       "slug": "vacuum-flask",
       "title": "How a Vacuum Flask Keeps Drinks Warm",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/066-070/live-68-desktop-state-0.png",
+          "docs/visual-review/066-070/live-68-desktop-state-1.png",
+          "docs/visual-review/066-070/live-68-desktop-state-2.png",
+          "docs/visual-review/066-070/live-68-desktop-state-3.png",
+          "docs/visual-review/066-070/live-68-phone-state-0.png",
+          "docs/visual-review/066-070/live-68-phone-state-1.png",
+          "docs/visual-review/066-070/live-68-phone-state-2.png",
+          "docs/visual-review/066-070/live-68-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/066-070/live-68-motion-start.png",
+          "docs/visual-review/066-070/live-68-motion-end.png"
+        ],
+        "tests": [
+          "2026-12-25: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-25: Both hosted preview and production passed 20 Chromium cases, 80 state checks, and 60 axe scans across four viewport and motion settings.",
+          "2026-12-25: Keyboard advance, keyboard enlarge and fit, and playback and pause all passed. Reduced-motion states are static and preserve the complete mechanism.",
+          "2026-12-25: All 40 desktop and phone state screenshots matched byte-for-byte between preview and production. The live scenes and motion frames were manually compared with the rendered What If engine-overheating reference.",
+          "The cutaway distinguishes the air gap, vacuum gap, reflective lining, and the persistent heat path through the neck and stopper."
+        ],
+        "reports": [
+          "docs/visual-review/066-070/preview-review.json",
+          "docs/visual-review/066-070/live-review.json"
+        ],
+        "source_commit": "7f60193aaa4269fda7ea1ce758a42b5f04e2e993",
+        "merged_commit": "311420862d72ed5c1cd53b1de2a2712283f696e8",
+        "preview_deployment": "a55d5a7e-0700-4eef-8130-f3489eced94a",
+        "production_deployment": "d35f284c-725b-4b6f-a36c-d36918f9682d"
       },
       "open_findings": []
     },
@@ -1477,14 +1830,37 @@
       "id": 69,
       "slug": "loudspeaker",
       "title": "How a Loudspeaker Makes Sound",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/066-070/live-69-desktop-state-0.png",
+          "docs/visual-review/066-070/live-69-desktop-state-1.png",
+          "docs/visual-review/066-070/live-69-desktop-state-2.png",
+          "docs/visual-review/066-070/live-69-desktop-state-3.png",
+          "docs/visual-review/066-070/live-69-phone-state-0.png",
+          "docs/visual-review/066-070/live-69-phone-state-1.png",
+          "docs/visual-review/066-070/live-69-phone-state-2.png",
+          "docs/visual-review/066-070/live-69-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/066-070/live-69-motion-start.png",
+          "docs/visual-review/066-070/live-69-motion-end.png"
+        ],
+        "tests": [
+          "2026-12-25: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-25: Both hosted preview and production passed 20 Chromium cases, 80 state checks, and 60 axe scans across four viewport and motion settings.",
+          "2026-12-25: Keyboard advance, keyboard enlarge and fit, and playback and pause all passed. Reduced-motion states are static and preserve the complete mechanism.",
+          "2026-12-25: All 40 desktop and phone state screenshots matched byte-for-byte between preview and production. The live scenes and motion frames were manually compared with the rendered What If engine-overheating reference.",
+          "The voice coil and cone move together. The force direction and air-pressure snapshots distinguish positive current, negative current, rest, and zero crossing."
+        ],
+        "reports": [
+          "docs/visual-review/066-070/preview-review.json",
+          "docs/visual-review/066-070/live-review.json"
+        ],
+        "source_commit": "7f60193aaa4269fda7ea1ce758a42b5f04e2e993",
+        "merged_commit": "311420862d72ed5c1cd53b1de2a2712283f696e8",
+        "preview_deployment": "a55d5a7e-0700-4eef-8130-f3489eced94a",
+        "production_deployment": "d35f284c-725b-4b6f-a36c-d36918f9682d"
       },
       "open_findings": []
     },
@@ -1492,14 +1868,37 @@
       "id": 70,
       "slug": "dynamic-microphone",
       "title": "How a Dynamic Microphone Detects Sound",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/066-070/live-70-desktop-state-0.png",
+          "docs/visual-review/066-070/live-70-desktop-state-1.png",
+          "docs/visual-review/066-070/live-70-desktop-state-2.png",
+          "docs/visual-review/066-070/live-70-desktop-state-3.png",
+          "docs/visual-review/066-070/live-70-phone-state-0.png",
+          "docs/visual-review/066-070/live-70-phone-state-1.png",
+          "docs/visual-review/066-070/live-70-phone-state-2.png",
+          "docs/visual-review/066-070/live-70-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/066-070/live-70-motion-start.png",
+          "docs/visual-review/066-070/live-70-motion-end.png"
+        ],
+        "tests": [
+          "2026-12-25: 211 of 211 model tests passed. Built 200 lessons and 206 indexed pages.",
+          "2026-12-25: Both hosted preview and production passed 20 Chromium cases, 80 state checks, and 60 axe scans across four viewport and motion settings.",
+          "2026-12-25: Keyboard advance, keyboard enlarge and fit, and playback and pause all passed. Reduced-motion states are static and preserve the complete mechanism.",
+          "2026-12-25: All 40 desktop and phone state screenshots matched byte-for-byte between preview and production. The live scenes and motion frames were manually compared with the rendered What If engine-overheating reference.",
+          "The diaphragm and moving coil are visible together. Opposite motion reverses signal polarity, and faster inward motion gives a larger relative voltage pulse."
+        ],
+        "reports": [
+          "docs/visual-review/066-070/preview-review.json",
+          "docs/visual-review/066-070/live-review.json"
+        ],
+        "source_commit": "7f60193aaa4269fda7ea1ce758a42b5f04e2e993",
+        "merged_commit": "311420862d72ed5c1cd53b1de2a2712283f696e8",
+        "preview_deployment": "a55d5a7e-0700-4eef-8130-f3489eced94a",
+        "production_deployment": "d35f284c-725b-4b6f-a36c-d36918f9682d"
       },
       "open_findings": []
     },
