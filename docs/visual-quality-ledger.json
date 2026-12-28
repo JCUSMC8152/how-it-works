@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T14:59:36Z",
+  "updated": "2026-12-28T14:23:33.222Z",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -1906,14 +1906,37 @@
       "id": 71,
       "slug": "binary-numbers",
       "title": "How Binary Numbers Represent a Count",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/071-075/live-confirmed-71-desktop-state-0.png",
+          "docs/visual-review/071-075/live-confirmed-71-desktop-state-1.png",
+          "docs/visual-review/071-075/live-confirmed-71-desktop-state-2.png",
+          "docs/visual-review/071-075/live-confirmed-71-desktop-state-3.png",
+          "docs/visual-review/071-075/live-confirmed-71-phone-state-0.png",
+          "docs/visual-review/071-075/live-confirmed-71-phone-state-1.png",
+          "docs/visual-review/071-075/live-confirmed-71-phone-state-2.png",
+          "docs/visual-review/071-075/live-confirmed-71-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/071-075/live-confirmed-71-motion-start.png",
+          "docs/visual-review/071-075/live-confirmed-71-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/071-075/preview-review.json",
+          "docs/visual-review/071-075/live-confirmed-review.json"
+        ],
+        "tests": [
+          "2026-12-28: All 211 model tests passed. The build generated 200 lessons and 206 indexed pages.",
+          "2026-12-28: Preview and production each passed 20 Chromium cases, 80 state checks, and 60 axe scans at desktop and phone widths, with and without reduced motion.",
+          "2026-12-28: Inspected production diagrams and sampled motion against What If's engine-overheating reference. All 40 confirmed production states matched the hosted preview byte-for-byte after clearing stale deployment files from the CDN.",
+          "2026-12-28: Keyboard advance, selection, enlargement, fit, playback, pause and static reduced-motion views passed.",
+          "Four adjustable bit positions feed their selected weights into the decimal sum. Register switches stay inside their tracks during motion."
+        ],
+        "source_commit": "4f7039ff29c62f0ebfaa0aa327a1b899a82161ac",
+        "merged_commit": "3f27e155f82346f8075f2c171ae1c7933b5a0e76",
+        "preview_deployment": "44e4feb4-2497-4af2-b98f-9f27b821844a",
+        "production_deployment": "1560ba76-1664-49e6-86d1-860bf49f12b2"
       },
       "open_findings": []
     },
@@ -1921,14 +1944,37 @@
       "id": 72,
       "slug": "logic-gates",
       "title": "How Logic Gates Combine Decisions",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/071-075/live-confirmed-72-desktop-state-0.png",
+          "docs/visual-review/071-075/live-confirmed-72-desktop-state-1.png",
+          "docs/visual-review/071-075/live-confirmed-72-desktop-state-2.png",
+          "docs/visual-review/071-075/live-confirmed-72-desktop-state-3.png",
+          "docs/visual-review/071-075/live-confirmed-72-phone-state-0.png",
+          "docs/visual-review/071-075/live-confirmed-72-phone-state-1.png",
+          "docs/visual-review/071-075/live-confirmed-72-phone-state-2.png",
+          "docs/visual-review/071-075/live-confirmed-72-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/071-075/live-confirmed-72-motion-start.png",
+          "docs/visual-review/071-075/live-confirmed-72-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/071-075/preview-review.json",
+          "docs/visual-review/071-075/live-confirmed-review.json"
+        ],
+        "tests": [
+          "2026-12-28: All 211 model tests passed. The build generated 200 lessons and 206 indexed pages.",
+          "2026-12-28: Preview and production each passed 20 Chromium cases, 80 state checks, and 60 axe scans at desktop and phone widths, with and without reduced motion.",
+          "2026-12-28: Inspected production diagrams and sampled motion against What If's engine-overheating reference. All 40 confirmed production states matched the hosted preview byte-for-byte after clearing stale deployment files from the CDN.",
+          "2026-12-28: Keyboard advance, selection, enlargement, fit, playback, pause and static reduced-motion views passed.",
+          "AND, OR, and XOR symbols receive the same input pair. The active signals and shutters show which output each rule produces."
+        ],
+        "source_commit": "4f7039ff29c62f0ebfaa0aa327a1b899a82161ac",
+        "merged_commit": "3f27e155f82346f8075f2c171ae1c7933b5a0e76",
+        "preview_deployment": "44e4feb4-2497-4af2-b98f-9f27b821844a",
+        "production_deployment": "1560ba76-1664-49e6-86d1-860bf49f12b2"
       },
       "open_findings": []
     },
@@ -1936,14 +1982,37 @@
       "id": 73,
       "slug": "transistor-switch",
       "title": "How a Transistor Acts as a Switch",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/071-075/live-confirmed-73-desktop-state-0.png",
+          "docs/visual-review/071-075/live-confirmed-73-desktop-state-1.png",
+          "docs/visual-review/071-075/live-confirmed-73-desktop-state-2.png",
+          "docs/visual-review/071-075/live-confirmed-73-desktop-state-3.png",
+          "docs/visual-review/071-075/live-confirmed-73-phone-state-0.png",
+          "docs/visual-review/071-075/live-confirmed-73-phone-state-1.png",
+          "docs/visual-review/071-075/live-confirmed-73-phone-state-2.png",
+          "docs/visual-review/071-075/live-confirmed-73-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/071-075/live-confirmed-73-motion-start.png",
+          "docs/visual-review/071-075/live-confirmed-73-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/071-075/preview-review.json",
+          "docs/visual-review/071-075/live-confirmed-review.json"
+        ],
+        "tests": [
+          "2026-12-28: All 211 model tests passed. The build generated 200 lessons and 206 indexed pages.",
+          "2026-12-28: Preview and production each passed 20 Chromium cases, 80 state checks, and 60 axe scans at desktop and phone widths, with and without reduced motion.",
+          "2026-12-28: Inspected production diagrams and sampled motion against What If's engine-overheating reference. All 40 confirmed production states matched the hosted preview byte-for-byte after clearing stale deployment files from the CDN.",
+          "2026-12-28: Keyboard advance, selection, enlargement, fit, playback, pause and static reduced-motion views passed.",
+          "An n-channel cutaway shows an insulated gate controlling channel formation and current in a separately powered load circuit."
+        ],
+        "source_commit": "4f7039ff29c62f0ebfaa0aa327a1b899a82161ac",
+        "merged_commit": "3f27e155f82346f8075f2c171ae1c7933b5a0e76",
+        "preview_deployment": "44e4feb4-2497-4af2-b98f-9f27b821844a",
+        "production_deployment": "1560ba76-1664-49e6-86d1-860bf49f12b2"
       },
       "open_findings": []
     },
@@ -1951,14 +2020,37 @@
       "id": 74,
       "slug": "cache-reuse",
       "title": "How a Cache Reuses an Earlier Result",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/071-075/live-confirmed-74-desktop-state-0.png",
+          "docs/visual-review/071-075/live-confirmed-74-desktop-state-1.png",
+          "docs/visual-review/071-075/live-confirmed-74-desktop-state-2.png",
+          "docs/visual-review/071-075/live-confirmed-74-desktop-state-3.png",
+          "docs/visual-review/071-075/live-confirmed-74-phone-state-0.png",
+          "docs/visual-review/071-075/live-confirmed-74-phone-state-1.png",
+          "docs/visual-review/071-075/live-confirmed-74-phone-state-2.png",
+          "docs/visual-review/071-075/live-confirmed-74-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/071-075/live-confirmed-74-motion-start.png",
+          "docs/visual-review/071-075/live-confirmed-74-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/071-075/preview-review.json",
+          "docs/visual-review/071-075/live-confirmed-review.json"
+        ],
+        "tests": [
+          "2026-12-28: All 211 model tests passed. The build generated 200 lessons and 206 indexed pages.",
+          "2026-12-28: Preview and production each passed 20 Chromium cases, 80 state checks, and 60 axe scans at desktop and phone widths, with and without reduced motion.",
+          "2026-12-28: Inspected production diagrams and sampled motion against What If's engine-overheating reference. All 40 confirmed production states matched the hosted preview byte-for-byte after clearing stale deployment files from the CDN.",
+          "2026-12-28: Keyboard advance, selection, enlargement, fit, playback, pause and static reduced-motion views passed.",
+          "A browser, cache slot, and source exchange versioned documents. The sequence distinguishes fetch, reuse, a newer source version, and replacement."
+        ],
+        "source_commit": "4f7039ff29c62f0ebfaa0aa327a1b899a82161ac",
+        "merged_commit": "3f27e155f82346f8075f2c171ae1c7933b5a0e76",
+        "preview_deployment": "44e4feb4-2497-4af2-b98f-9f27b821844a",
+        "production_deployment": "1560ba76-1664-49e6-86d1-860bf49f12b2"
       },
       "open_findings": []
     },
@@ -1966,14 +2058,37 @@
       "id": 75,
       "slug": "database-index",
       "title": "How a Database Index Finds a Record",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/071-075/live-confirmed-75-desktop-state-0.png",
+          "docs/visual-review/071-075/live-confirmed-75-desktop-state-1.png",
+          "docs/visual-review/071-075/live-confirmed-75-desktop-state-2.png",
+          "docs/visual-review/071-075/live-confirmed-75-desktop-state-3.png",
+          "docs/visual-review/071-075/live-confirmed-75-phone-state-0.png",
+          "docs/visual-review/071-075/live-confirmed-75-phone-state-1.png",
+          "docs/visual-review/071-075/live-confirmed-75-phone-state-2.png",
+          "docs/visual-review/071-075/live-confirmed-75-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/071-075/live-confirmed-75-motion-start.png",
+          "docs/visual-review/071-075/live-confirmed-75-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/071-075/preview-review.json",
+          "docs/visual-review/071-075/live-confirmed-review.json"
+        ],
+        "tests": [
+          "2026-12-28: All 211 model tests passed. The build generated 200 lessons and 206 indexed pages.",
+          "2026-12-28: Preview and production each passed 20 Chromium cases, 80 state checks, and 60 axe scans at desktop and phone widths, with and without reduced motion.",
+          "2026-12-28: Inspected production diagrams and sampled motion against What If's engine-overheating reference. All 40 confirmed production states matched the hosted preview byte-for-byte after clearing stale deployment files from the CDN.",
+          "2026-12-28: Keyboard advance, selection, enlargement, fit, playback, pause and static reduced-motion views passed.",
+          "A scan advances through physical rows. The alternate index view follows a key to row E and shows the extra entry introduced by inserting row F."
+        ],
+        "source_commit": "4f7039ff29c62f0ebfaa0aa327a1b899a82161ac",
+        "merged_commit": "3f27e155f82346f8075f2c171ae1c7933b5a0e76",
+        "preview_deployment": "44e4feb4-2497-4af2-b98f-9f27b821844a",
+        "production_deployment": "1560ba76-1664-49e6-86d1-860bf49f12b2"
       },
       "open_findings": []
     },

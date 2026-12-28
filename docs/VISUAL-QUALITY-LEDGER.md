@@ -53,6 +53,23 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 068 | How a Vacuum Flask Keeps Drinks Warm | Passed and published | The cutaway distinguishes the air gap, vacuum gap, reflective lining, and the persistent heat path through the neck and stopper. |
 | 069 | How a Loudspeaker Makes Sound | Passed and published | The voice coil and cone move together. The force direction and air-pressure snapshots distinguish positive current, negative current, rest, and zero crossing. |
 | 070 | How a Dynamic Microphone Detects Sound | Passed and published | The diaphragm and moving coil are visible together. Opposite motion reverses signal polarity, and faster inward motion gives a larger relative voltage pulse. |
+| 071 | How Binary Numbers Represent a Count | Passed and published | Four adjustable bit positions feed their selected weights into the decimal sum. Register switches stay inside their tracks during motion. |
+| 072 | How Logic Gates Combine Decisions | Passed and published | AND, OR, and XOR symbols receive the same input pair. The active signals and shutters show which output each rule produces. |
+| 073 | How a Transistor Acts as a Switch | Passed and published | An n-channel cutaway shows an insulated gate controlling channel formation and current in a separately powered load circuit. |
+| 074 | How a Cache Reuses an Earlier Result | Passed and published | A browser, cache slot, and source exchange versioned documents. The sequence distinguishes fetch, reuse, a newer source version, and replacement. |
+| 075 | How a Database Index Finds a Record | Passed and published | A scan advances through physical rows. The alternate index view follows a key to row E and shows the extra entry introduced by inserting row F. |
+
+## Batch 071–075 publication evidence
+
+Published and verified December 28, 2026. Exact new passes are 071, 072, 073, 074, and 075.
+
+- [PR #34](https://github.com/JCUSMC8152/how-it-works/pull/34). Source `4f7039ff29c62f0ebfaa0aa327a1b899a82161ac`. Merge `3f27e155f82346f8075f2c171ae1c7933b5a0e76`.
+- [Preview](https://44e4feb4.cgh-how-it-works.pages.dev) deployment `44e4feb4-2497-4af2-b98f-9f27b821844a`. [Production](https://howitworks.crawfordgroupholdings.com) deployment `1560ba76-1664-49e6-86d1-860bf49f12b2`. The three changed production modules match the build.
+- All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.
+- Both [preview](visual-review/071-075/preview-review.json) and [confirmed production](visual-review/071-075/live-confirmed-review.json) passed 20 Chromium cases, 80 state checks, and 60 axe scans. Checked 1400 and 320 px with motion, and 1280 and 393 px with reduced motion.
+- Compared [desktop](visual-review/071-075/live-desktop-states.jpg), [phone](visual-review/071-075/live-phone-states.jpg), and [motion frames](visual-review/071-075/live-motion-comparison.jpg) against the rendered [desktop](visual-review/071-075/live-confirmed-reference-desktop.png) and [phone](visual-review/071-075/live-confirmed-reference-phone.png) What If engine-overheating reference.
+- Corrected the binary switch movement after the first desktop inspection and added automated bounds checks in both layouts. A stale production animation module initially added an [obsolete dot overlay](visual-review/071-075/live-71-desktop-state-3.png). A targeted CDN purge cleared the three changed lesson assets. The subsequent complete production review matched all 40 approved preview renders byte-for-byte.
+- Keyboard selection passed on 065, 070, 071, 072, 073, 074, 075, 076, 101, and 200. Individual screenshots and frame pairs are linked in the [per-ID ledger](visual-quality-ledger.json).
 
 ## Batch 066–070 publication evidence
 
@@ -312,11 +329,11 @@ Published and verified December 24, 2026. Exact new passes are 061, 062, 063, 06
 | 068 | How a Vacuum Flask Keeps Drinks Warm | Passed and published | The cutaway distinguishes the air gap, vacuum gap, reflective lining, and the persistent heat path through the neck and stopper. |
 | 069 | How a Loudspeaker Makes Sound | Passed and published | The voice coil and cone move together. The force direction and air-pressure snapshots distinguish positive current, negative current, rest, and zero crossing. |
 | 070 | How a Dynamic Microphone Detects Sound | Passed and published | The diaphragm and moving coil are visible together. Opposite motion reverses signal polarity, and faster inward motion gives a larger relative voltage pulse. |
-| 071 | How Binary Numbers Represent a Count | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 072 | How Logic Gates Combine Decisions | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 073 | How a Transistor Acts as a Switch | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 074 | How a Cache Reuses an Earlier Result | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 075 | How a Database Index Finds a Record | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 071 | How Binary Numbers Represent a Count | Passed and published | Four adjustable bit positions feed their selected weights into the decimal sum. Register switches stay inside their tracks during motion. |
+| 072 | How Logic Gates Combine Decisions | Passed and published | AND, OR, and XOR symbols receive the same input pair. The active signals and shutters show which output each rule produces. |
+| 073 | How a Transistor Acts as a Switch | Passed and published | An n-channel cutaway shows an insulated gate controlling channel formation and current in a separately powered load circuit. |
+| 074 | How a Cache Reuses an Earlier Result | Passed and published | A browser, cache slot, and source exchange versioned documents. The sequence distinguishes fetch, reuse, a newer source version, and replacement. |
+| 075 | How a Database Index Finds a Record | Passed and published | A scan advances through physical rows. The alternate index view follows a key to row E and shows the extra entry introduced by inserting row F. |
 | 076 | How Binary Search Narrows a List | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 077 | How Public-Key Encryption Separates Keys | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 078 | How Password Hashing Checks a Login | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
