@@ -10,8 +10,10 @@ const base = new URL(process.env.HIW_BASE);
 const output = process.env.HIW_REVIEW_DIR || 'docs/visual-review/066-070';
 const release = process.env.HIW_REVIEW_RUN || 'local';
 const referenceURL = 'https://whatif.crawfordgroupholdings.com/engine-overheats/';
-const lessons = JSON.parse(fs.readFileSync('src/lessons.json', 'utf8')).slice(65, 70);
-const active = {66: 2, 67: 1, 68: 1, 69: 1, 70: 3};
+const firstId = Number(process.env.HIW_FIRST_ID || 66);
+const lastId = Number(process.env.HIW_LAST_ID || 70);
+const lessons = JSON.parse(fs.readFileSync('src/lessons.json', 'utf8')).filter(lesson => lesson.id >= firstId && lesson.id <= lastId);
+const active = {66: 2, 67: 1, 68: 1, 69: 1, 70: 3, 71: 2, 72: 2, 73: 1, 74: 0, 75: 0};
 const modes = [
   {name: 'desktop', width: 1400, height: 1000, reduced: false, screenshots: true},
   {name: 'phone', width: 393, height: 900, reduced: true, screenshots: true},
@@ -32,6 +34,12 @@ async function inspectSvg(svg) {
     const viewport = element.getBoundingClientRect();
     const ids = [...document.querySelectorAll('[id]')].map(node => node.id);
     const labels = [...element.querySelectorAll('text')];
+    const tracks = [...element.querySelectorAll('[data-switch-track]')];
+    const switches = [...element.querySelectorAll('[data-bit-switch]')];
+    const switchTracksValid = tracks.length === switches.length && switches.every((node, index) => {
+      const knob = node.getBoundingClientRect(), track = tracks[index].getBoundingClientRect();
+      return knob.left >= track.left && knob.right <= track.right && knob.top >= track.top && knob.bottom <= track.bottom;
+    });
     const clipped = labels.filter(node => {
       const rect = node.getBoundingClientRect();
       return rect.left < viewport.left - 1 || rect.top < viewport.top - 1
@@ -43,6 +51,7 @@ async function inspectSvg(svg) {
       horizontalOverflow: document.documentElement.scrollWidth > innerWidth + 1,
       duplicateIds: ids.filter((id, i) => ids.indexOf(id) !== i),
       clipped,
+      switchTracksValid,
       animations: element.querySelectorAll('animate,animateMotion,animateTransform').length
     };
   });
@@ -117,7 +126,7 @@ async function checkLesson(context, mode, lesson, model) {
     const expectedViewBox = mode.width <= 500 ? '0 0 400 520' : '0 0 600 350';
     const passed = !exceptions.length && keyboard && enlarges && fitsAgain && playback
       && visibleMotion !== mode.reduced && scans.every(scan => !scan.violations.length)
-      && states.every(s => s.accessibleName && s.viewBox === expectedViewBox && !s.horizontalOverflow
+      && states.every(s => s.accessibleName && s.viewBox === expectedViewBox && !s.horizontalOverflow && s.switchTracksValid
         && !s.clipped.length && !s.duplicateIds.length && (!mode.reduced || !s.animations));
     return {id: lesson.id, mode: mode.name, passed, states, scans, keyboard, enlarges, fitsAgain, playback, visibleMotion, motionFrames, exceptions};
   } finally {
