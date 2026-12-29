@@ -1,4 +1,5 @@
-| 031 | How Your Heart Circulates Blood | Passed and published | Four chambers, lungs and body show the oxygen-poor and oxygen-rich routes through the two lin| 032 | How Your Lungs Exchange Gases | Passed and published | Airway, expanding lungs, diaphragm and alveolus/capillary inset distinguish ventilation from O₂/CO₂ diffusion| 033 | How Your Ear Hears Sound | Passed and published | Pressure waveform, outer ear, eardrum, ossicles, cochlea and auditory nerve show frequency- an| 034 | How Your Eyes Form an Image | Passed and published | Cornea, iris, pupil, lens, retina and light rays show distant focus, failed near focus, accommodation and bright-light respon| 035 | How Digestion Breaks Down Food | Passed and published | Mouth, esophagus, stomach, small intestine and large intestine show stage-specific breakdown and absorption| 036 | How Muscles Move a Joint | Passed and published | Recognizable bones, elbow hinge, flexor, extensor and tendons show opposing muscle shortening and forearm motion| 037 | How Your Kidneys Filter Blood | Passed and published | Glomerulus, capsule, blood path, tubule loop and collecting duct distinguish filtration, reabsorption and secretion| 038 | How Your Body Controls Temperature | Passed and published | Hypothalamic feedback coordinates sweat glands, skin blood flow and shivering across hot, cold an| 039 | How a Reflex Works | Passed and published | Receptor, sensory neuron, spinal interneuron, motor neuron, muscle and ascending brain sign| 040 | How Vaccines Prepare the Immune System | Passed and published | Vaccine antigen, presenting cell, lymph-node expansion, persistent memory cells and later response show adaptive preparation without promising absolute protection. |
+# Visual quality ledger
+
 An experience passes after the rendered scene is compared with [What If engine overheating](https://whatif.crawfordgroupholdings.com/engine-overheats/) on desktop and phone widths. Check recognizable components, meaningful motion, distinct causal states, controls, a reduced-motion equivalent and model accuracy. Record screenshots, tests, the source commit and verified production deployment for each pass.
 
 | ID | Experience | Status | Rendered review notes |
@@ -23,26 +24,26 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 018 | How Circuit Breakers and GFCIs Protect People | Passed and published | Thermal breaker, differential toroid, contacts, load and leakage path show distinct overload and imbalance trips. |
 | 019 | How LEDs Produce Light | Passed and published | Source, limiter, N/P junction, carriers and photons distinguish off, forward, reverse and missing-limiter states. |
 | 020 | How an EV Charges | Passed and published | Grid, EVSE/DC cabinet, connector, onboard charger, BMS/contactors and cells distinguish AC, DC fast and high-SOC taper. |
-| 041 | Where Tap Water Comes From | Passed and published | Intake, coagulation/settling basin, filter media, disinfectant contact basin, storage tower and home tap expose the complete representative treatment path. |
-| 042 | What Happens After You Flush | Passed and published | Headworks, aeration basin, clarifier and separate treated-liquid and solids paths show that neither debris nor sludge simply disappears. |
-| 043 | How a Grocery Store Gets Stocked | Passed and published | Recognizable shelf stock, order calculation, supplier truck and moving cartons change coherently for 20-, 40- and 60-unit forecasts. |
-| 044 | How a Paycheck Works | Passed and published | Gross pay, withholding, optional retirement and benefit deductions visibly reconcile to $850, $800 or $770 net pay. |
-| 045 | How a Card Payment Reaches a Business | Passed and published | Customer, merchant, acquirer, network and issuer distinguish authorization, capture, clearing and illustrative $97 settlement funding. |
-| 046 | How a Package Reaches Your Door | Passed and published | Labeled parcel, intake scanner, sorting hub, local delivery van and front door change coherently across label-created, accepted, routed and delivered states. |
-| 047 | How Traffic Signals Coordinate an Intersection | Passed and published | A recognizable four-way intersection, vehicle signal heads, pedestrian signal and moving road users show protected phases, clearance and pedestrian service. |
-| 048 | How a Plant Turns Sunlight into Growth | Passed and published | Sun, leaf, stomatal exchange, roots, water path, sugar production and tissue growth expose the distinct inputs and outputs of photosynthesis and respiration. |
-| 049 | How Clouds Form and Rain Falls | Passed and published | Surface evaporation, rising/cooling air, cloud droplets, coalescence and falling precipitation show the state-specific water-cycle mechanism at teaching scale. |
-| 050 | How a Bridge Carries Weight | Passed and published | Beam, arch and suspension structures show distinct load paths with a moving truck/load, tension/compression labeling, supports and foundations. |
-| 051 | How a Lever Trades Force for Distance | Passed and published | Effort/load arrows, fulcrum and ratio-correct arm geometry show equal 24 N·m moments while force falls as distance rises. |
-| 052 | How a Screw Jack Lifts | Passed and published | Load saddle, threaded screw, turning crank and lift arrow connect thread lead to turns, travel and ideal torque. |
-| 053 | How a Ratchet Holds Its Place | Passed and published | Toothed wheel and pivoted pawl visibly distinguish forward indexing, reverse contact/stop, release and re-engagement. |
-| 054 | How Ball Bearings Support a Shaft | Passed and published | Inner/outer races, rolling balls, radial load path and poor-lubrication heat state show rolling contact and friction consequences. |
-| 055 | How an Open Differential Turns Corners | Passed and published | Drive pinion, ring carrier, spider/side gears, axles and wheels show the fixed average speed relation across equal and unequal wheel speeds. |
-| 056 | How a Clutch Connects Rotation | Passed and published | Flywheel/input and friction/output members visibly separate, slip with heat, couple to the same speed and release to independent rotation. |
-| 057 | How a Centrifugal Pump Moves Water | Passed and published | Volute, impeller, inlet eye and outlet show stopped, primed flow, added outlet resistance and air-ingestion consequences. |
-| 058 | How a Check Valve Prevents Backflow | Passed and published | Cutaway seat, spring and poppet respond visibly to equal, forward and reverse pressure differences without implying a universal cracking pressure. |
-| 059 | How a Zipper Joins Two Edges | Passed and published | Fabric tapes, shaped tooth rows and slider channels show separation, convergence, interlock and reverse opening. |
-| 060 | How a Sewing Machine Makes a Lockstitch | Passed and published | Needle, fabric, top thread, bobbin supply, rotary hook and take-up sequence show loop capture, interlock and feed advance. |
+| 041 | Where Tap Water Comes From | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 042 | What Happens After You Flush | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 043 | How a Grocery Store Gets Stocked | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 044 | How a Paycheck Works | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 045 | How a Card Payment Reaches a Business | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 046 | How a Package Reaches Your Door | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
+| 047 | How Traffic Signals Coordinate an Intersection | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
+| 048 | How a Plant Turns Sunlight into Growth | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
+| 049 | How Clouds Form and Rain Falls | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
+| 050 | How a Bridge Carries Weight | Passed and published | Final live correction cleared the title region and passed desktop/phone, motion and reduced-motion checks. |
+| 051 | How a Lever Trades Force for Distance | Passed and published | Ratio-correct live desktop and reduced-motion phone geometry plus all four states passed. |
+| 052 | How a Screw Jack Lifts | Passed and published | Full crank rotation, lead/travel state changes and static reduced-motion equivalent passed. |
+| 053 | How a Ratchet Holds Its Place | Passed and published | Forward, blocked, released and re-engaged pawl positions passed desktop/phone review. |
+| 054 | How Ball Bearings Support a Shaft | Passed and published | Rolling elements, radial load path and poor-lubrication heat state passed the live gate. |
+| 055 | How an Open Differential Turns Corners | Passed and published | Equal/unequal axle-speed states, visible gearing and ideal average-speed relation passed. |
+| 056 | How a Clutch Connects Rotation | Passed and published | Reverified after rotation repair. Kept both clutch rotors centered on their shafts throughout rotation and made the gap, slipping contact, matched speed, and release visible. |
+| 057 | How a Centrifugal Pump Moves Water | Passed and published | Reverified after rotation repair. Kept the impeller centered in all states. Restricted flow still uses the same shaft speed. |
+| 058 | How a Check Valve Prevents Backflow | Passed and published | Forward opening, reverse seating, spring response and labeled pressure states passed. |
+| 059 | How a Zipper Joins Two Edges | Passed and published | Slider-channel closing, joined teeth and reverse opening passed responsive review. |
+| 060 | How a Sewing Machine Makes a Lockstitch | Passed and published | Reverified after rotation repair. Kept the rotary hook on the bobbin axis during the sweep and moved the bobbin label clear of the readout. |
 | 061 | How a Transformer Changes AC Voltage | Passed and published | A shared iron core and visibly different winding counts connect reversing flux to the ideal output voltage and current. |
 | 062 | How a Bridge Rectifier Makes One-Way Current | Passed and published | The active diode pair changes with input polarity while current keeps its load direction. The smoothing state shows capacitor discharge between peaks. |
 | 063 | How a Capacitor Stores Energy | Passed and published | Opposite plate charge and the developing field change with voltage. Readouts preserve the linear charge and quadratic stored-energy relationships. |
@@ -58,6 +59,162 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 073 | How a Transistor Acts as a Switch | Passed and published | An n-channel cutaway shows an insulated gate controlling channel formation and current in a separately powered load circuit. |
 | 074 | How a Cache Reuses an Earlier Result | Passed and published | A browser, cache slot, and source exchange versioned documents. The sequence distinguishes fetch, reuse, a newer source version, and replacement. |
 | 075 | How a Database Index Finds a Record | Passed and published | A scan advances through physical rows. The alternate index view follows a key to row E and shows the extra entry introduced by inserting row F. |
+| 021 | What Happens When You Open an App | Passed and published | SSD, operating-system loader, RAM process pages, CPU cores and display frame show launch, edit, save and close cause-and-effect states. |
+| 022 | How the Internet Delivers a Message | Passed and published | Sender, routed packet paths, receiver buffer and sequence gap show delay, loss detection and retransmission without implying routers guarantee delivery. |
+| 023 | How Wi-Fi Connects Devices | Passed and published | Wireless device, access point, shared airtime, gateway and internet distinguish local radio quality, contention and upstream availability. |
+| 024 | How a Web Browser Loads a Page | Passed and published | Browser chrome and page frame follow DNS, TLS, HTML, asset and render stages through layout and paint. |
+| 025 | How GPS Finds Your Location | Passed and published | Four recognizable satellites, timing signals, receiver clock unknowns and the position solution show why a fourth measurement is needed. |
+| 026 | How a Touchscreen Detects Your Finger | Passed and published | Projected-capacitive row/column electrodes, a finger-coupling field and controller output show localized touch detection without implying a mechanical switch. |
+| 027 | How a Digital Photo Becomes an Image | Passed and published | Lens, sensor, photosite samples, color reconstruction and quantization show the camera-to-image pipeline with state-specific processing. |
+| 028 | How QR Codes Store Information | Passed and published | Finder patterns, data modules, placed damage and decoder steps show predefined recovery and failure cases without presenting the teaching symbol as a scannable QR code. |
+| 029 | How Files Get Compressed | Passed and published | A symbol stream, run cards, exact decode and lossy quantization distinguish reversible representation from discarded detail. |
+| 030 | How an AI Language Model Generates Text | Passed and published | Context tokens, learned parameters, manually assigned toy scores and the selected token show next-token generation while explicitly requiring verification. |
+| 031 | How Your Heart Circulates Blood | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 032 | How Your Lungs Exchange Gases | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 033 | How Your Ear Hears Sound | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 034 | How Your Eyes Form an Image | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 035 | How Digestion Breaks Down Food | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 036 | How Muscles Move a Joint | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 037 | How Your Kidneys Filter Blood | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 038 | How Your Body Controls Temperature | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 039 | How a Reflex Works | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 040 | How Vaccines Prepare the Immune System | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 076 | How Binary Search Narrows a List | Passed and published | A scanner travels to each middle cell while the candidate bracket contracts. The comparison trace distinguishes a matching index from an empty interval. |
+| 077 | How Public-Key Encryption Separates Keys | Passed and published | Sender and recipient terminals exchange a public key or a sealed envelope. The observer receives a sealed copy, and the recipient uses the local private key to recover the message. |
+| 078 | How Password Hashing Checks a Login | Passed and published | Password, salt, and parameters feed the derivation block. The verifier token moves into the readout, and the stored record shows registration, match, rejection, or a replacement salt. |
+| 079 | How a Parity Bit Detects Some Errors | Passed and published | Received bits feed a count tray. Flipped cells are labeled, and a two-flip example keeps an even count and passes. |
+| 080 | How RGB Pixels Make a Color Image | Passed and published | A cutaway lights only the selected red, green, or blue emitters. The active wavefronts travel into the grid, with all three channels yielding white. |
+| 081 | How Insulin Helps Regulate Blood Glucose | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 082 | How Blood Forms a Clot | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 083 | How a Broken Bone Repairs | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 084 | How the Inner Ear Senses Motion | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 085 | How Smell Begins in the Nose | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 086 | How Taste Receptors Start a Signal | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 087 | How Skin Forms a Living Barrier | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 088 | How Bile Helps Digest Fat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 089 | How Hemoglobin Carries Oxygen | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 090 | How Light Helps Set the Body Clock | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 091 | How Earth’s Tilt Creates Seasons | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 092 | How the Moon’s Phases Change | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 093 | How a Solar Eclipse Casts a Shadow | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 094 | How the Moon and Sun Drive Tides | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 095 | How River Meanders Move | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 096 | How Groundwater Moves Through an Aquifer | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 097 | How Tectonic Plates Meet | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 098 | How Rocks Change Through the Rock Cycle | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 099 | How Composting Recycles Organic Matter | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 100 | How Pollination Begins Seed Formation | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 101 | How Rack-and-Pinion Steering Turns Wheels | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 102 | How a Cam Opens a Valve | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 103 | How a Flywheel Stores Rotational Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 104 | How a Belt Drive Transfers Rotation | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 105 | How a Worm Gear Reduces Speed | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 106 | How a Hydraulic Cylinder Extends and Retracts | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 107 | How a Pneumatic Cylinder Uses Compressed Air | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 108 | How a Disc Brake Turns Motion into Heat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 109 | How a Spring Stores Elastic Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 110 | How a Siphon Transfers Liquid | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 111 | How a Fuel Cell Produces Electricity | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 112 | How Electrolysis Splits Water | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 113 | How Regenerative Braking Recovers Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 114 | How a Solar Water Heater Collects Heat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 115 | How District Heating Shares Thermal Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 116 | How a Ground-Source Heat Pump Exchanges Heat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 117 | How a Thermoelectric Module Moves Heat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 118 | How Phase-Change Material Stores Heat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 119 | How a Hydroelectric Plant Generates Power | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 120 | How an Inverter Makes Alternating Current | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 121 | How DNS Resolves a Name | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 122 | How a Router Selects a Network Path | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 123 | How TCP Reassembles an Ordered Stream | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 124 | How an Operating System Schedules Tasks | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 125 | How Virtual Memory Maps Addresses | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 126 | How a Database Transaction Commits | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 127 | How Version Control Merges Changes | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 128 | How a Digital Signature Verifies a Message | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 129 | How Huffman Coding Shortens Common Symbols | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 130 | How a Search Engine Builds an Index | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 131 | How a Synapse Passes a Chemical Signal | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 132 | How an Action Potential Travels | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 133 | How Lymph Returns Tissue Fluid | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 134 | How Antibodies Bind Specific Targets | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 135 | How a Tendon Reflex Responds to Stretch | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 136 | How Sweat Glands Support Evaporative Cooling | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 137 | How a Tooth Detects Heat and Pressure | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 138 | How a Placenta Exchanges Materials | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 139 | How DNA Replication Copies a Sequence | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 140 | How Cellular Respiration Transfers Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 141 | How Ocean Surface Currents Circulate | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 142 | How Upwelling Brings Deep Water Upward | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 143 | How a Sea Breeze Forms | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 144 | How Lightning Separates and Releases Charge | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 145 | How a Rainbow Separates Sunlight | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 146 | How a Glacier Flows | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 147 | How a River Delta Builds Land | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 148 | How a Food Web Transfers Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 149 | How Nitrogen Cycles Through Living Systems | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 150 | How Waves Reshape a Coast | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 151 | How a Differential Lets Wheels Turn at Different Speeds | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 152 | How a Torque Converter Transfers Rotation | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 153 | How a CVT Changes Drive Ratio | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 154 | How a Universal Joint Transfers Rotation | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 155 | How a Lead Screw Converts Rotation to Travel | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 156 | How a Bicycle Derailleur Changes Gears | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 157 | How a Relief Valve Limits Pressure | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 158 | How a Thermostat Opens a Cooling Valve | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 159 | How a Shock Absorber Damps Motion | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 160 | How a Planetary Gear Set Changes Ratios | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 161 | How a Transformer Changes AC Voltage | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 162 | How an Inductor Opposes Current Changes | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 163 | How a Capacitor Stores Charge | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 164 | How a Diode Directs Current | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 165 | How a MOSFET Switches a Load | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 166 | How a Photovoltaic Cell Produces Current | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 167 | How a Battery Management System Balances Cells | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 168 | How a Circuit Breaker Trips | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 169 | How a Heat Exchanger Transfers Heat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 170 | How a Synchronous Generator Produces AC | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 171 | How HTTPS Establishes an Encrypted Session | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 172 | How a Browser Renders a Web Page | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 173 | How a Cache Speeds Up a Request | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 174 | How a Load Balancer Routes Requests | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 175 | How Error-Correcting Codes Recover Bits | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 176 | How a Merkle Tree Checks Data Integrity | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 177 | How a QR Code Survives Damage | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 178 | How a Processor Pipeline Handles Instructions | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 179 | How a Solid-State Drive Stores Data | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 180 | How a Recommendation System Ranks Items | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 181 | How the Small Intestine Absorbs Nutrients | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 182 | How the Liver Processes Nutrients | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 183 | How Insulin Helps Cells Use Glucose | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 184 | How a Muscle Fiber Contracts | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 185 | How the Cochlea Separates Sound Frequencies | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 186 | How Skin Repairs a Small Cut | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 187 | How the Immune System Remembers an Infection | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 188 | How the Eye Focuses Near and Far | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 189 | How Breathing Exchanges Gases | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 190 | How the Diaphragm Changes Lung Volume | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 191 | How Tides Rise and Fall | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 192 | How a Volcano Erupts | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 193 | How an Earthquake Sends Waves | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 194 | How Soil Forms in Layers | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 195 | How a Sinkhole Develops | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 196 | How a Coral Reef Builds Structure | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 197 | How a Seed Germinates | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 198 | How Mycorrhizal Fungi Help Plants | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 199 | How a Tornado Can Form | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 200 | How a Carbon Cycle Moves Matter | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+
+## Batch 076–080 publication evidence
+
+Published and verified December 29, 2026. Exact new passes are 076, 077, 078, 079, and 080.
+
+- [PR #35](https://github.com/JCUSMC8152/how-it-works/pull/35). Source `370c6f35fa56e51eb9d5c64619788a16836af284`. Merge `cd0b65aa4cab04aadb5b45d80cf9bc8ae86831e1`.
+- [Preview](https://a4059174.cgh-how-it-works.pages.dev) deployment `a4059174-7b6d-456f-8310-18fb7541f379`. [Production](https://howitworks.crawfordgroupholdings.com) deployment `f8c43bf4-c216-4441-b6c4-7597009e99fb`. The three changed live modules matched the build.
+- All [211 model tests](visual-review/076-080/model-tests.txt) passed. The [build](visual-review/076-080/build.txt) produced 200 lessons and 206 indexed pages.
+- [Preview](visual-review/076-080/preview-review.json) and [production](visual-review/076-080/live-review.json) each passed 20 Chromium cases, 80 state checks and 60 axe scans. Checked 1400 and 320 px with motion and 1280 and 393 px with reduced motion.
+- Compared [desktop](visual-review/076-080/live-desktop-states.jpg), [reduced-motion phone](visual-review/076-080/live-phone-states.jpg), and [motion pairs](visual-review/076-080/live-motion-comparison.jpg) to the rendered What If engine-overheating [desktop](visual-review/076-080/live-reference-desktop.png) and [phone](visual-review/076-080/live-reference-phone.png) reference. All 40 production states matched the reviewed preview.
+- The [native keyboard smoke test](visual-review/076-080/live-keyboard.json) covers 002, 075–081, 101, and 200. Individual screenshots and frame pairs are linked in the [per-ID ledger](visual-quality-ledger.json).
 
 ## Batch 071–075 publication evidence
 
@@ -278,187 +435,6 @@ Published and verified December 24, 2026. Exact new passes are 061, 062, 063, 06
 - Preview report: `docs/visual-review/windows-20261210/edge-preview-006-010-review.json`
 - Live custom-domain review: all 40 states passed, and representative desktop and reduced-motion phone screenshots for IDs 006–010 were inspected against the live What If reference.
 - Live report: `docs/visual-review/windows-20261210/edge-live-006-010-review.json`
-
-| 021 | What Happens When You Open an App | Passed and published | SSD, operating-system loader, RAM process pages, CPU cores and display frame show launch, edit, save and close cause-and-effect states. |
-| 022 | How the Internet Delivers a Message | Passed and published | Sender, routed packet paths, receiver buffer and sequence gap show delay, loss detection and retransmission without implying routers guarantee delivery. |
-| 023 | How Wi-Fi Connects Devices | Passed and published | Wireless device, access point, shared airtime, gateway and internet distinguish local radio quality, contention and upstream availability. |
-| 024 | How a Web Browser Loads a Page | Passed and published | Browser chrome and page frame follow DNS, TLS, HTML, asset and render stages through layout and paint. |
-| 025 | How GPS Finds Your Location | Passed and published | Four recognizable satellites, timing signals, receiver clock unknowns and the position solution show why a fourth measurement is needed. |
-| 026 | How a Touchscreen Detects Your Finger | Passed and published | Projected-capacitive row/column electrodes, a finger-coupling field and controller output show localized touch detection without implying a mechanical switch. |
-| 027 | How a Digital Photo Becomes an Image | Passed and published | Lens, sensor, photosite samples, color reconstruction and quantization show the camera-to-image pipeline with state-specific processing. |
-| 028 | How QR Codes Store Information | Passed and published | Finder patterns, data modules, placed damage and decoder steps show predefined recovery and failure cases without presenting the teaching symbol as a scannable QR code. |
-| 029 | How Files Get Compressed | Passed and published | A symbol stream, run cards, exact decode and lossy quantization distinguish reversible representation from discarded detail. |
-| 030 | How an AI Language Model Generates Text | Passed and published | Context tokens, learned parameters, manually assigned toy scores and the selected token show next-token generation while explicitly requiring verification. |
-| 031 | How Your Heart Circulates Blood | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 032 | How Your Lungs Exchange Gases | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 033 | How Your Ear Hears Sound | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 034 | How Your Eyes Form an Image | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 035 | How Digestion Breaks Down Food | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 036 | How Muscles Move a Joint | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 037 | How Your Kidneys Filter Blood | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 038 | How Your Body Controls Temperature | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 039 | How a Reflex Works | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 040 | How Vaccines Prepare the Immune System | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 041 | Where Tap Water Comes From | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 042 | What Happens After You Flush | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 043 | How a Grocery Store Gets Stocked | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 044 | How a Paycheck Works | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 045 | How a Card Payment Reaches a Business | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 046 | How a Package Reaches Your Door | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
-| 047 | How Traffic Signals Coordinate an Intersection | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
-| 048 | How a Plant Turns Sunlight into Growth | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
-| 049 | How Clouds Form and Rain Falls | Passed and published | Final live desktop, reduced-motion phone and all selectable states passed. |
-| 050 | How a Bridge Carries Weight | Passed and published | Final live correction cleared the title region and passed desktop/phone, motion and reduced-motion checks. |
-| 051 | How a Lever Trades Force for Distance | Passed and published | Ratio-correct live desktop and reduced-motion phone geometry plus all four states passed. |
-| 052 | How a Screw Jack Lifts | Passed and published | Full crank rotation, lead/travel state changes and static reduced-motion equivalent passed. |
-| 053 | How a Ratchet Holds Its Place | Passed and published | Forward, blocked, released and re-engaged pawl positions passed desktop/phone review. |
-| 054 | How Ball Bearings Support a Shaft | Passed and published | Rolling elements, radial load path and poor-lubrication heat state passed the live gate. |
-| 055 | How an Open Differential Turns Corners | Passed and published | Equal/unequal axle-speed states, visible gearing and ideal average-speed relation passed. |
-| 056 | How a Clutch Connects Rotation | Passed and published | Reverified after rotation repair. Kept both clutch rotors centered on their shafts throughout rotation and made the gap, slipping contact, matched speed, and release visible. |
-| 057 | How a Centrifugal Pump Moves Water | Passed and published | Reverified after rotation repair. Kept the impeller centered in all states. Restricted flow still uses the same shaft speed. |
-| 058 | How a Check Valve Prevents Backflow | Passed and published | Forward opening, reverse seating, spring response and labeled pressure states passed. |
-| 059 | How a Zipper Joins Two Edges | Passed and published | Slider-channel closing, joined teeth and reverse opening passed responsive review. |
-| 060 | How a Sewing Machine Makes a Lockstitch | Passed and published | Reverified after rotation repair. Kept the rotary hook on the bobbin axis during the sweep and moved the bobbin label clear of the readout. |
-| 061 | How a Transformer Changes AC Voltage | Passed and published | A shared iron core and visibly different winding counts connect reversing flux to the ideal output voltage and current. |
-| 062 | How a Bridge Rectifier Makes One-Way Current | Passed and published | The active diode pair changes with input polarity while current keeps its load direction. The smoothing state shows capacitor discharge between peaks. |
-| 063 | How a Capacitor Stores Energy | Passed and published | Opposite plate charge and the developing field change with voltage. Readouts preserve the linear charge and quadratic stored-energy relationships. |
-| 064 | How Induction Cooking Heats a Pan | Passed and published | The coil field, pan base, and heat rising through the cookware distinguish active, weakly coupled, and pan-removed conditions. |
-| 065 | How a Microwave Oven Transfers Energy | Passed and published | The metal cavity, propagating field, and food cross-section distinguish dielectric heating, uneven absorption, and conduction during standing. |
-| 066 | How a Heat Pump Warms a Home | Passed and published | Compressor stroke and refrigerant paths show how 1 kW of input work combines with the selected amount of outdoor heat. Flow and readouts distinguish all four COP cases. |
-| 067 | How Insulation Slows Heat Flow | Passed and published | Wall layers and warm-to-cool heat bands show how added resistance lowers conduction from 20 W to 2.5 W across the same temperature difference. |
-| 068 | How a Vacuum Flask Keeps Drinks Warm | Passed and published | The cutaway distinguishes the air gap, vacuum gap, reflective lining, and the persistent heat path through the neck and stopper. |
-| 069 | How a Loudspeaker Makes Sound | Passed and published | The voice coil and cone move together. The force direction and air-pressure snapshots distinguish positive current, negative current, rest, and zero crossing. |
-| 070 | How a Dynamic Microphone Detects Sound | Passed and published | The diaphragm and moving coil are visible together. Opposite motion reverses signal polarity, and faster inward motion gives a larger relative voltage pulse. |
-| 071 | How Binary Numbers Represent a Count | Passed and published | Four adjustable bit positions feed their selected weights into the decimal sum. Register switches stay inside their tracks during motion. |
-| 072 | How Logic Gates Combine Decisions | Passed and published | AND, OR, and XOR symbols receive the same input pair. The active signals and shutters show which output each rule produces. |
-| 073 | How a Transistor Acts as a Switch | Passed and published | An n-channel cutaway shows an insulated gate controlling channel formation and current in a separately powered load circuit. |
-| 074 | How a Cache Reuses an Earlier Result | Passed and published | A browser, cache slot, and source exchange versioned documents. The sequence distinguishes fetch, reuse, a newer source version, and replacement. |
-| 075 | How a Database Index Finds a Record | Passed and published | A scan advances through physical rows. The alternate index view follows a key to row E and shows the extra entry introduced by inserting row F. |
-| 076 | How Binary Search Narrows a List | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 077 | How Public-Key Encryption Separates Keys | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 078 | How Password Hashing Checks a Login | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 079 | How a Parity Bit Detects Some Errors | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 080 | How RGB Pixels Make a Color Image | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 081 | How Insulin Helps Regulate Blood Glucose | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 082 | How Blood Forms a Clot | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 083 | How a Broken Bone Repairs | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 084 | How the Inner Ear Senses Motion | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 085 | How Smell Begins in the Nose | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 086 | How Taste Receptors Start a Signal | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 087 | How Skin Forms a Living Barrier | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 088 | How Bile Helps Digest Fat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 089 | How Hemoglobin Carries Oxygen | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 090 | How Light Helps Set the Body Clock | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 091 | How Earth’s Tilt Creates Seasons | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 092 | How the Moon’s Phases Change | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 093 | How a Solar Eclipse Casts a Shadow | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 094 | How the Moon and Sun Drive Tides | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 095 | How River Meanders Move | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 096 | How Groundwater Moves Through an Aquifer | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 097 | How Tectonic Plates Meet | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 098 | How Rocks Change Through the Rock Cycle | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 099 | How Composting Recycles Organic Matter | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 100 | How Pollination Begins Seed Formation | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 101 | How Rack-and-Pinion Steering Turns Wheels | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 102 | How a Cam Opens a Valve | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 103 | How a Flywheel Stores Rotational Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 104 | How a Belt Drive Transfers Rotation | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 105 | How a Worm Gear Reduces Speed | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 106 | How a Hydraulic Cylinder Extends and Retracts | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 107 | How a Pneumatic Cylinder Uses Compressed Air | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 108 | How a Disc Brake Turns Motion into Heat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 109 | How a Spring Stores Elastic Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 110 | How a Siphon Transfers Liquid | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 111 | How a Fuel Cell Produces Electricity | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 112 | How Electrolysis Splits Water | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 113 | How Regenerative Braking Recovers Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 114 | How a Solar Water Heater Collects Heat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 115 | How District Heating Shares Thermal Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 116 | How a Ground-Source Heat Pump Exchanges Heat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 117 | How a Thermoelectric Module Moves Heat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 118 | How Phase-Change Material Stores Heat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 119 | How a Hydroelectric Plant Generates Power | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 120 | How an Inverter Makes Alternating Current | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 121 | How DNS Resolves a Name | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 122 | How a Router Selects a Network Path | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 123 | How TCP Reassembles an Ordered Stream | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 124 | How an Operating System Schedules Tasks | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 125 | How Virtual Memory Maps Addresses | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 126 | How a Database Transaction Commits | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 127 | How Version Control Merges Changes | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 128 | How a Digital Signature Verifies a Message | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 129 | How Huffman Coding Shortens Common Symbols | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 130 | How a Search Engine Builds an Index | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 131 | How a Synapse Passes a Chemical Signal | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 132 | How an Action Potential Travels | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 133 | How Lymph Returns Tissue Fluid | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 134 | How Antibodies Bind Specific Targets | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 135 | How a Tendon Reflex Responds to Stretch | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 136 | How Sweat Glands Support Evaporative Cooling | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 137 | How a Tooth Detects Heat and Pressure | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 138 | How a Placenta Exchanges Materials | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 139 | How DNA Replication Copies a Sequence | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 140 | How Cellular Respiration Transfers Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 141 | How Ocean Surface Currents Circulate | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 142 | How Upwelling Brings Deep Water Upward | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 143 | How a Sea Breeze Forms | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 144 | How Lightning Separates and Releases Charge | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 145 | How a Rainbow Separates Sunlight | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 146 | How a Glacier Flows | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 147 | How a River Delta Builds Land | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 148 | How a Food Web Transfers Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 149 | How Nitrogen Cycles Through Living Systems | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 150 | How Waves Reshape a Coast | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 151 | How a Differential Lets Wheels Turn at Different Speeds | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 152 | How a Torque Converter Transfers Rotation | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 153 | How a CVT Changes Drive Ratio | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 154 | How a Universal Joint Transfers Rotation | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 155 | How a Lead Screw Converts Rotation to Travel | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 156 | How a Bicycle Derailleur Changes Gears | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 157 | How a Relief Valve Limits Pressure | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 158 | How a Thermostat Opens a Cooling Valve | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 159 | How a Shock Absorber Damps Motion | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 160 | How a Planetary Gear Set Changes Ratios | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 161 | How a Transformer Changes AC Voltage | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 162 | How an Inductor Opposes Current Changes | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 163 | How a Capacitor Stores Charge | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 164 | How a Diode Directs Current | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 165 | How a MOSFET Switches a Load | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 166 | How a Photovoltaic Cell Produces Current | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 167 | How a Battery Management System Balances Cells | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 168 | How a Circuit Breaker Trips | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 169 | How a Heat Exchanger Transfers Heat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 170 | How a Synchronous Generator Produces AC | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 171 | How HTTPS Establishes an Encrypted Session | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 172 | How a Browser Renders a Web Page | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 173 | How a Cache Speeds Up a Request | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 174 | How a Load Balancer Routes Requests | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 175 | How Error-Correcting Codes Recover Bits | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 176 | How a Merkle Tree Checks Data Integrity | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 177 | How a QR Code Survives Damage | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 178 | How a Processor Pipeline Handles Instructions | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 179 | How a Solid-State Drive Stores Data | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 180 | How a Recommendation System Ranks Items | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 181 | How the Small Intestine Absorbs Nutrients | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 182 | How the Liver Processes Nutrients | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 183 | How Insulin Helps Cells Use Glucose | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 184 | How a Muscle Fiber Contracts | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 185 | How the Cochlea Separates Sound Frequencies | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 186 | How Skin Repairs a Small Cut | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 187 | How the Immune System Remembers an Infection | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 188 | How the Eye Focuses Near and Far | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 189 | How Breathing Exchanges Gases | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 190 | How the Diaphragm Changes Lung Volume | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 191 | How Tides Rise and Fall | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 192 | How a Volcano Erupts | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 193 | How an Earthquake Sends Waves | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 194 | How Soil Forms in Layers | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 195 | How a Sinkhole Develops | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 196 | How a Coral Reef Builds Structure | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 197 | How a Seed Germinates | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 198 | How Mycorrhizal Fungi Help Plants | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 199 | How a Tornado Can Form | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 200 | How a Carbon Cycle Moves Matter | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 
 ## 001 · Inside a four-stroke engine
 

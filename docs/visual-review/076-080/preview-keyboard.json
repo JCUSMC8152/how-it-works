@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "url": "https://a4059174.cgh-how-it-works.pages.dev/",
+  "Chromium": "143.0.7499.0",
+  "viewport": 393,
+  "reducedMotion": true,
+  "samples": [
+    {
+      "id": 2,
+      "selected": "40 / 20",
+      "result": "2 wheel turns per pedal turn; 4.2 m per turn; 120 wheel rpm at 60 pedal rpm. Required pedal torque is 2× wheel torque ideally."
+    },
+    {
+      "id": 75,
+      "selected": "Use ordered index",
+      "result": "Ordered index compares 42 to 30, follows the right branch, and locates key 42."
+    },
+    {
+      "id": 76,
+      "selected": "Find 11",
+      "result": "Target 11: compare 7, then 11. Found at zero-based index 5 in 2 comparisons."
+    },
+    {
+      "id": 77,
+      "selected": "Encrypt for recipient",
+      "result": "Sender encrypts HELLO for the recipient; the display substitutes an illustrative sealed message."
+    },
+    {
+      "id": 78,
+      "selected": "Correct attempt",
+      "result": "Attempt ORBIT with S1 maps to A: comparison matches."
+    },
+    {
+      "id": 79,
+      "selected": "1001 + 1",
+      "result": "One data bit flipped to 1001: three total ones, odd. Error detected."
+    },
+    {
+      "id": 80,
+      "selected": "0, 255, 0",
+      "result": "Red 0, green 255, blue 0: green output."
+    },
+    {
+      "id": 81,
+      "selected": "Glucose rises",
+      "result": "After a meal: rising glucose stimulates beta-cell insulin release in this healthy schematic."
+    },
+    {
+      "id": 101,
+      "selected": "Turn left",
+      "result": "Turning the pinion shifts the rack left; the tie rods change both wheel angles in this schematic."
+    },
+    {
+      "id": 200,
+      "selected": "Food webs move organic carbon",
+      "result": "Food webs move organic carbon."
+    }
+  ]
+}

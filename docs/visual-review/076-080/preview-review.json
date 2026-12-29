@@ -1,0 +1,1784 @@
+{
+  "base": "https://a4059174.cgh-how-it-works.pages.dev/",
+  "source": "370c6f35fa56e51eb9d5c64619788a16836af284",
+  "browser": "143.0.7499.0",
+  "referenceURL": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
+  "passed": true,
+  "cases": [
+    {
+      "id": 76,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Find 3",
+          "result": "Target 3: compare 7, then 3. Found at zero-based index 1 in 2 comparisons.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Binary Search Narrows a List — Find 3. Target 3: compare 7, then 3. Found at zero-based index 1 in 2 comparisons.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 10,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-76-desktop-state-0.png",
+            "sha256": "a0a28225173fee2ed8234b5f2a442825367671f9f45ceba74b42a508c540e880"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Find 11",
+          "result": "Target 11: compare 7, then 11. Found at zero-based index 5 in 2 comparisons.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Binary Search Narrows a List — Find 11. Target 11: compare 7, then 11. Found at zero-based index 5 in 2 comparisons.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 10,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-76-desktop-state-1.png",
+            "sha256": "b5b76b1183b96498aaeba786cd394abe763306f42e1eebd862db7fcc0c96d521"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Find 15",
+          "result": "Target 15: compare 7, 11, 13, 15. Found at zero-based index 7 in 4 comparisons.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Binary Search Narrows a List — Find 15. Target 15: compare 7, 11, 13, 15. Found at zero-based index 7 in 4 comparisons.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 10,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-76-desktop-state-2.png",
+            "sha256": "47aaca06d9a9aa52f521f2065b5fd6ea4aeec3a8f703c8d587ba4b60835bd4f8"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Find 8 (absent)",
+          "result": "Target 8: compare 7, 11, 9. Interval becomes empty: not found after 3 comparisons.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Binary Search Narrows a List — Find 8 (absent). Target 8: compare 7, 11, 9. Interval becomes empty: not found after 3 comparisons.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 11,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-76-desktop-state-3.png",
+            "sha256": "157092539d183e14dcfea7906b43805169ef3f1247525a78bd1ba3093b39c781"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/076-080/preview-76-motion-start.png",
+          "sha256": "d77398e015228838aaab62fe61373d5e427ade9d07324bd2983f2ff7f298e306"
+        },
+        {
+          "file": "docs/visual-review/076-080/preview-76-motion-end.png",
+          "sha256": "61688c121355e269c855f49a1aa15395e3f5e6cb155dcc5259b2c9aba67ab97a"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 76,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Find 3",
+          "result": "Target 3: compare 7, then 3. Found at zero-based index 1 in 2 comparisons.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Binary Search Narrows a List — Find 3. Target 3: compare 7, then 3. Found at zero-based index 1 in 2 comparisons.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Find 11",
+          "result": "Target 11: compare 7, then 11. Found at zero-based index 5 in 2 comparisons.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Binary Search Narrows a List — Find 11. Target 11: compare 7, then 11. Found at zero-based index 5 in 2 comparisons.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Find 15",
+          "result": "Target 15: compare 7, 11, 13, 15. Found at zero-based index 7 in 4 comparisons.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Binary Search Narrows a List — Find 15. Target 15: compare 7, 11, 13, 15. Found at zero-based index 7 in 4 comparisons.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Find 8 (absent)",
+          "result": "Target 8: compare 7, 11, 9. Interval becomes empty: not found after 3 comparisons.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Binary Search Narrows a List — Find 8 (absent). Target 8: compare 7, 11, 9. Interval becomes empty: not found after 3 comparisons.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 76,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Find 3",
+          "result": "Target 3: compare 7, then 3. Found at zero-based index 1 in 2 comparisons.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Binary Search Narrows a List — Find 3. Target 3: compare 7, then 3. Found at zero-based index 1 in 2 comparisons.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 10,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Find 11",
+          "result": "Target 11: compare 7, then 11. Found at zero-based index 5 in 2 comparisons.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Binary Search Narrows a List — Find 11. Target 11: compare 7, then 11. Found at zero-based index 5 in 2 comparisons.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 10,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Find 15",
+          "result": "Target 15: compare 7, 11, 13, 15. Found at zero-based index 7 in 4 comparisons.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Binary Search Narrows a List — Find 15. Target 15: compare 7, 11, 13, 15. Found at zero-based index 7 in 4 comparisons.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 10,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Find 8 (absent)",
+          "result": "Target 8: compare 7, 11, 9. Interval becomes empty: not found after 3 comparisons.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Binary Search Narrows a List — Find 8 (absent). Target 8: compare 7, 11, 9. Interval becomes empty: not found after 3 comparisons.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 11,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 76,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Find 3",
+          "result": "Target 3: compare 7, then 3. Found at zero-based index 1 in 2 comparisons.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Binary Search Narrows a List — Find 3. Target 3: compare 7, then 3. Found at zero-based index 1 in 2 comparisons.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-76-phone-state-0.png",
+            "sha256": "3cfc5ea858f878e787b99c7d5ac07e75f1c123021331fc214be06d54be8bb26e"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Find 11",
+          "result": "Target 11: compare 7, then 11. Found at zero-based index 5 in 2 comparisons.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Binary Search Narrows a List — Find 11. Target 11: compare 7, then 11. Found at zero-based index 5 in 2 comparisons.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-76-phone-state-1.png",
+            "sha256": "efa0a9b8ea80aa84dc0420d109870fcf927b22d127d2cbd8b26ab23ba763c39c"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Find 15",
+          "result": "Target 15: compare 7, 11, 13, 15. Found at zero-based index 7 in 4 comparisons.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Binary Search Narrows a List — Find 15. Target 15: compare 7, 11, 13, 15. Found at zero-based index 7 in 4 comparisons.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-76-phone-state-2.png",
+            "sha256": "f5bbd96c5cb43291700a59e0615e95aec00725f462045ab8838c3f789eb92855"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Find 8 (absent)",
+          "result": "Target 8: compare 7, 11, 9. Interval becomes empty: not found after 3 comparisons.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Binary Search Narrows a List — Find 8 (absent). Target 8: compare 7, 11, 9. Interval becomes empty: not found after 3 comparisons.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-76-phone-state-3.png",
+            "sha256": "74a60fb88ff8d4fb3a60a0b48b95bd484f5dff173f82edb7049e150c49f13b4b"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 77,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Publish public key",
+          "result": "Recipient shares a public key and keeps the private key secret.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Public-Key Encryption Separates Keys — Publish public key. Recipient shares a public key and keeps the private key secret.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-77-desktop-state-0.png",
+            "sha256": "18cc1278c74dbc4091531297088478718017421a5e4d55bda65eb27389b7f0b6"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Encrypt for recipient",
+          "result": "Sender encrypts HELLO for the recipient; the display substitutes an illustrative sealed message.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Public-Key Encryption Separates Keys — Encrypt for recipient. Sender encrypts HELLO for the recipient; the display substitutes an illustrative sealed message.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-77-desktop-state-1.png",
+            "sha256": "113ee5675fe89f6220d8ee2baa00c9575150aad5807845fee75ce2b729a3af77"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Intercept ciphertext",
+          "result": "Observer sees the sealed ciphertext illustration and public key; plaintext is not displayed.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Public-Key Encryption Separates Keys — Intercept ciphertext. Observer sees the sealed ciphertext illustration and public key; plaintext is not displayed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-77-desktop-state-2.png",
+            "sha256": "724a7a64dc168ffe4b6c4d3a386a78be7ba0b97354a6962489bc780efdd126ba"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Decrypt with private key",
+          "result": "Recipient uses the matching private key: HELLO is shown again.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Public-Key Encryption Separates Keys — Decrypt with private key. Recipient uses the matching private key: HELLO is shown again.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-77-desktop-state-3.png",
+            "sha256": "1bf0315814f1e2dfea16b94ce573c526f6eb5a87b7dd21536928641de98bd54e"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/076-080/preview-77-motion-start.png",
+          "sha256": "b1a3784f65c7ee79f48ddfe43ee94ace752022b662e4cd6b654a2e7ec79180a0"
+        },
+        {
+          "file": "docs/visual-review/076-080/preview-77-motion-end.png",
+          "sha256": "5ce7da3dbb6841ad3efbfa629c2306ce6a1cd2d3e20ad1f62a964d7e0cca9f3d"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 77,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Publish public key",
+          "result": "Recipient shares a public key and keeps the private key secret.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Public-Key Encryption Separates Keys — Publish public key. Recipient shares a public key and keeps the private key secret.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Encrypt for recipient",
+          "result": "Sender encrypts HELLO for the recipient; the display substitutes an illustrative sealed message.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Public-Key Encryption Separates Keys — Encrypt for recipient. Sender encrypts HELLO for the recipient; the display substitutes an illustrative sealed message.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Intercept ciphertext",
+          "result": "Observer sees the sealed ciphertext illustration and public key; plaintext is not displayed.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Public-Key Encryption Separates Keys — Intercept ciphertext. Observer sees the sealed ciphertext illustration and public key; plaintext is not displayed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Decrypt with private key",
+          "result": "Recipient uses the matching private key: HELLO is shown again.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Public-Key Encryption Separates Keys — Decrypt with private key. Recipient uses the matching private key: HELLO is shown again.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 77,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Publish public key",
+          "result": "Recipient shares a public key and keeps the private key secret.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Public-Key Encryption Separates Keys — Publish public key. Recipient shares a public key and keeps the private key secret.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Encrypt for recipient",
+          "result": "Sender encrypts HELLO for the recipient; the display substitutes an illustrative sealed message.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Public-Key Encryption Separates Keys — Encrypt for recipient. Sender encrypts HELLO for the recipient; the display substitutes an illustrative sealed message.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Intercept ciphertext",
+          "result": "Observer sees the sealed ciphertext illustration and public key; plaintext is not displayed.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Public-Key Encryption Separates Keys — Intercept ciphertext. Observer sees the sealed ciphertext illustration and public key; plaintext is not displayed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Decrypt with private key",
+          "result": "Recipient uses the matching private key: HELLO is shown again.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Public-Key Encryption Separates Keys — Decrypt with private key. Recipient uses the matching private key: HELLO is shown again.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 77,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Publish public key",
+          "result": "Recipient shares a public key and keeps the private key secret.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Public-Key Encryption Separates Keys — Publish public key. Recipient shares a public key and keeps the private key secret.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-77-phone-state-0.png",
+            "sha256": "cef6e0b0d7a7e6aa9d4eec081de22a8a694ba491f78f24588494e744f60d76ed"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Encrypt for recipient",
+          "result": "Sender encrypts HELLO for the recipient; the display substitutes an illustrative sealed message.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Public-Key Encryption Separates Keys — Encrypt for recipient. Sender encrypts HELLO for the recipient; the display substitutes an illustrative sealed message.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-77-phone-state-1.png",
+            "sha256": "9fa7e6907e427536c67eff442bca9c089e92e1e335d0bb40b9338eaa491cf162"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Intercept ciphertext",
+          "result": "Observer sees the sealed ciphertext illustration and public key; plaintext is not displayed.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Public-Key Encryption Separates Keys — Intercept ciphertext. Observer sees the sealed ciphertext illustration and public key; plaintext is not displayed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-77-phone-state-2.png",
+            "sha256": "9f14f917d291566c801cc2c10c0f8a44aa970a3541ecce10cb0f2be5c92f42d3"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Decrypt with private key",
+          "result": "Recipient uses the matching private key: HELLO is shown again.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Public-Key Encryption Separates Keys — Decrypt with private key. Recipient uses the matching private key: HELLO is shown again.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-77-phone-state-3.png",
+            "sha256": "9b6e72849756db61dc59bdc8646c7e25106b7221e543b0a6daf62bde0206902f"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 78,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Create record",
+          "result": "Toy record: password ORBIT with salt S1 maps to verifier A. No actual hashing is performed.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Password Hashing Checks a Login — Create record. Toy record: password ORBIT with salt S1 maps to verifier A. No actual hashing is performed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-78-desktop-state-0.png",
+            "sha256": "cd7e33632ff9ca6611be399d0ae926c6af72620a97505aba717b524c177e44e4"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Correct attempt",
+          "result": "Attempt ORBIT with S1 maps to A: comparison matches.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Password Hashing Checks a Login — Correct attempt. Attempt ORBIT with S1 maps to A: comparison matches.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-78-desktop-state-1.png",
+            "sha256": "4f91583e72eab41eca5d67ef0035ab424b57d366a4c9587d74d47ecdb47a54db"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Incorrect attempt",
+          "result": "Attempt OTHER with S1 maps to B: comparison does not match.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Password Hashing Checks a Login — Incorrect attempt. Attempt OTHER with S1 maps to B: comparison does not match.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-78-desktop-state-2.png",
+            "sha256": "1eb5e1a4e3dee2aca9658f511fdf9cf209532c30e1eb2707f230e1df95dadbb7"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Same password, new salt",
+          "result": "ORBIT with different salt S2 maps to C: the same password has a different stored verifier.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Password Hashing Checks a Login — Same password, new salt. ORBIT with different salt S2 maps to C: the same password has a different stored verifier.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-78-desktop-state-3.png",
+            "sha256": "fca3e857e04ac7638cf308eb22c13fc1a71a06ad57c7144f775704697f7c51b1"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/076-080/preview-78-motion-start.png",
+          "sha256": "3fcb3b0abcb6334aa8ec18d558ca135617ce84050a761015b76508292a66ac66"
+        },
+        {
+          "file": "docs/visual-review/076-080/preview-78-motion-end.png",
+          "sha256": "ff5ddd5ad0522014307a25aaeb0370f0b7f6eda10f14fef0bba25d3b9e79c9f7"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 78,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Create record",
+          "result": "Toy record: password ORBIT with salt S1 maps to verifier A. No actual hashing is performed.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Password Hashing Checks a Login — Create record. Toy record: password ORBIT with salt S1 maps to verifier A. No actual hashing is performed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Correct attempt",
+          "result": "Attempt ORBIT with S1 maps to A: comparison matches.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Password Hashing Checks a Login — Correct attempt. Attempt ORBIT with S1 maps to A: comparison matches.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Incorrect attempt",
+          "result": "Attempt OTHER with S1 maps to B: comparison does not match.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Password Hashing Checks a Login — Incorrect attempt. Attempt OTHER with S1 maps to B: comparison does not match.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Same password, new salt",
+          "result": "ORBIT with different salt S2 maps to C: the same password has a different stored verifier.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Password Hashing Checks a Login — Same password, new salt. ORBIT with different salt S2 maps to C: the same password has a different stored verifier.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 78,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Create record",
+          "result": "Toy record: password ORBIT with salt S1 maps to verifier A. No actual hashing is performed.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Password Hashing Checks a Login — Create record. Toy record: password ORBIT with salt S1 maps to verifier A. No actual hashing is performed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Correct attempt",
+          "result": "Attempt ORBIT with S1 maps to A: comparison matches.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Password Hashing Checks a Login — Correct attempt. Attempt ORBIT with S1 maps to A: comparison matches.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Incorrect attempt",
+          "result": "Attempt OTHER with S1 maps to B: comparison does not match.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Password Hashing Checks a Login — Incorrect attempt. Attempt OTHER with S1 maps to B: comparison does not match.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Same password, new salt",
+          "result": "ORBIT with different salt S2 maps to C: the same password has a different stored verifier.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Password Hashing Checks a Login — Same password, new salt. ORBIT with different salt S2 maps to C: the same password has a different stored verifier.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 78,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Create record",
+          "result": "Toy record: password ORBIT with salt S1 maps to verifier A. No actual hashing is performed.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Password Hashing Checks a Login — Create record. Toy record: password ORBIT with salt S1 maps to verifier A. No actual hashing is performed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-78-phone-state-0.png",
+            "sha256": "fa0467ab8031ef716a2f05bc1a5e7db25e36c33e3f2dd176f49edd38ae3bb5cf"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Correct attempt",
+          "result": "Attempt ORBIT with S1 maps to A: comparison matches.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Password Hashing Checks a Login — Correct attempt. Attempt ORBIT with S1 maps to A: comparison matches.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-78-phone-state-1.png",
+            "sha256": "8285b5be7afcd43455c5de2395cdb098326c86cee19a4f849bb87565e4832079"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Incorrect attempt",
+          "result": "Attempt OTHER with S1 maps to B: comparison does not match.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Password Hashing Checks a Login — Incorrect attempt. Attempt OTHER with S1 maps to B: comparison does not match.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-78-phone-state-2.png",
+            "sha256": "cd0e246401d4127331c5dc69912bf25f7a1d21403bad5ab2e7659492b6621759"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Same password, new salt",
+          "result": "ORBIT with different salt S2 maps to C: the same password has a different stored verifier.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Password Hashing Checks a Login — Same password, new salt. ORBIT with different salt S2 maps to C: the same password has a different stored verifier.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-78-phone-state-3.png",
+            "sha256": "c99c2c327a7cbbef094fcaa7cf4f9a1487998135f37dea30169106e40d913246"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 79,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "1011 + 1",
+          "result": "1011 plus parity 1: four ones, even. Check passes.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Parity Bit Detects Some Errors — 1011 + 1. 1011 plus parity 1: four ones, even. Check passes.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-79-desktop-state-0.png",
+            "sha256": "af71387d1b0ff4301b67f58d034a9401e00143ff1360897e48735ea865120bde"
+          }
+        },
+        {
+          "index": 1,
+          "option": "1001 + 1",
+          "result": "One data bit flipped to 1001: three total ones, odd. Error detected.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Parity Bit Detects Some Errors — 1001 + 1. One data bit flipped to 1001: three total ones, odd. Error detected.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-79-desktop-state-1.png",
+            "sha256": "3ffcc29a0b05a1245b3731a35725360bbbdd9083bcde31eb4088414c28787b73"
+          }
+        },
+        {
+          "index": 2,
+          "option": "0001 + 1",
+          "result": "Two data bits flipped to 0001: two total ones, even. Error is not detected.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Parity Bit Detects Some Errors — 0001 + 1. Two data bits flipped to 0001: two total ones, even. Error is not detected.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-79-desktop-state-2.png",
+            "sha256": "956162c2ae21be485272d11d735f1a9071d986fa3b9dff0222026699c3fbe848"
+          }
+        },
+        {
+          "index": 3,
+          "option": "1011 + 0",
+          "result": "Parity bit flipped to 0: three total ones, odd. Error detected, but its location is unknown.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Parity Bit Detects Some Errors — 1011 + 0. Parity bit flipped to 0: three total ones, odd. Error detected, but its location is unknown.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-79-desktop-state-3.png",
+            "sha256": "9f110cc0a263bf1b0d6d5d2cd08d339f2fbdba3670dedf58621543ff19be45ee"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/076-080/preview-79-motion-start.png",
+          "sha256": "104c98383d8636bcba8344f181476aca89186efb0a2126427fbde874b3ec7c25"
+        },
+        {
+          "file": "docs/visual-review/076-080/preview-79-motion-end.png",
+          "sha256": "17b4972799c576650d1be1197c2961b8da927b361568412e7169f2b3721e8f4f"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 79,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "1011 + 1",
+          "result": "1011 plus parity 1: four ones, even. Check passes.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Parity Bit Detects Some Errors — 1011 + 1. 1011 plus parity 1: four ones, even. Check passes.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "1001 + 1",
+          "result": "One data bit flipped to 1001: three total ones, odd. Error detected.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Parity Bit Detects Some Errors — 1001 + 1. One data bit flipped to 1001: three total ones, odd. Error detected.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "0001 + 1",
+          "result": "Two data bits flipped to 0001: two total ones, even. Error is not detected.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Parity Bit Detects Some Errors — 0001 + 1. Two data bits flipped to 0001: two total ones, even. Error is not detected.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "1011 + 0",
+          "result": "Parity bit flipped to 0: three total ones, odd. Error detected, but its location is unknown.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Parity Bit Detects Some Errors — 1011 + 0. Parity bit flipped to 0: three total ones, odd. Error detected, but its location is unknown.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 79,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "1011 + 1",
+          "result": "1011 plus parity 1: four ones, even. Check passes.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Parity Bit Detects Some Errors — 1011 + 1. 1011 plus parity 1: four ones, even. Check passes.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "1001 + 1",
+          "result": "One data bit flipped to 1001: three total ones, odd. Error detected.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Parity Bit Detects Some Errors — 1001 + 1. One data bit flipped to 1001: three total ones, odd. Error detected.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "0001 + 1",
+          "result": "Two data bits flipped to 0001: two total ones, even. Error is not detected.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Parity Bit Detects Some Errors — 0001 + 1. Two data bits flipped to 0001: two total ones, even. Error is not detected.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "1011 + 0",
+          "result": "Parity bit flipped to 0: three total ones, odd. Error detected, but its location is unknown.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Parity Bit Detects Some Errors — 1011 + 0. Parity bit flipped to 0: three total ones, odd. Error detected, but its location is unknown.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 79,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "1011 + 1",
+          "result": "1011 plus parity 1: four ones, even. Check passes.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Parity Bit Detects Some Errors — 1011 + 1. 1011 plus parity 1: four ones, even. Check passes.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-79-phone-state-0.png",
+            "sha256": "830d70e6809a874420aab13878db4a371734c3230211c76edaa352ebafa638ab"
+          }
+        },
+        {
+          "index": 1,
+          "option": "1001 + 1",
+          "result": "One data bit flipped to 1001: three total ones, odd. Error detected.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Parity Bit Detects Some Errors — 1001 + 1. One data bit flipped to 1001: three total ones, odd. Error detected.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-79-phone-state-1.png",
+            "sha256": "555930f2541c99522a2725d4312f311f0a450ffbbdb9d479ea0435d34eac5816"
+          }
+        },
+        {
+          "index": 2,
+          "option": "0001 + 1",
+          "result": "Two data bits flipped to 0001: two total ones, even. Error is not detected.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Parity Bit Detects Some Errors — 0001 + 1. Two data bits flipped to 0001: two total ones, even. Error is not detected.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-79-phone-state-2.png",
+            "sha256": "d27f7694fbb346bf0da78e51c458826335eefa459d5fb5dc42ddc655c7e97002"
+          }
+        },
+        {
+          "index": 3,
+          "option": "1011 + 0",
+          "result": "Parity bit flipped to 0: three total ones, odd. Error detected, but its location is unknown.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Parity Bit Detects Some Errors — 1011 + 0. Parity bit flipped to 0: three total ones, odd. Error detected, but its location is unknown.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-79-phone-state-3.png",
+            "sha256": "60d9400e15cfd284211190e0e2b93469752033cdd7d42da2e8f994f9f8913b15"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 80,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "255, 0, 0",
+          "result": "Red channel 255, green 0, blue 0: red output in the simplified RGB model.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How RGB Pixels Make a Color Image — 255, 0, 0. Red channel 255, green 0, blue 0: red output in the simplified RGB model.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-80-desktop-state-0.png",
+            "sha256": "540f780222b91367f58a311ffb14498cc66347e3705f5db24798b1d291397cea"
+          }
+        },
+        {
+          "index": 1,
+          "option": "0, 255, 0",
+          "result": "Red 0, green 255, blue 0: green output.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How RGB Pixels Make a Color Image — 0, 255, 0. Red 0, green 255, blue 0: green output.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-80-desktop-state-1.png",
+            "sha256": "46f067e4ef5bdc64d767a5501740a2a777142287365a0d6c2475622f01db00d2"
+          }
+        },
+        {
+          "index": 2,
+          "option": "0, 0, 255",
+          "result": "Red 0, green 0, blue 255: blue output.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How RGB Pixels Make a Color Image — 0, 0, 255. Red 0, green 0, blue 255: blue output.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-80-desktop-state-2.png",
+            "sha256": "6c3289c0bd2fc2fc15bca6bcf9a115ffce25a7478db316d9fa010dd395db4bc9"
+          }
+        },
+        {
+          "index": 3,
+          "option": "255, 255, 255",
+          "result": "All channels 255: reference white in this simplified display space.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How RGB Pixels Make a Color Image — 255, 255, 255. All channels 255: reference white in this simplified display space.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-80-desktop-state-3.png",
+            "sha256": "896ed01f946daf2e47f354ee8e50fedff6654aa11f068dedf9d255664f6ae57f"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/076-080/preview-80-motion-start.png",
+          "sha256": "4a0af8c204d1bb151a2851060d04fc6563166d35946526047ea153b51f51862f"
+        },
+        {
+          "file": "docs/visual-review/076-080/preview-80-motion-end.png",
+          "sha256": "300c0fadfa04e836ead510afde4565213c897c51b47421997e7578007a26c813"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 80,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "255, 0, 0",
+          "result": "Red channel 255, green 0, blue 0: red output in the simplified RGB model.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How RGB Pixels Make a Color Image — 255, 0, 0. Red channel 255, green 0, blue 0: red output in the simplified RGB model.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "0, 255, 0",
+          "result": "Red 0, green 255, blue 0: green output.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How RGB Pixels Make a Color Image — 0, 255, 0. Red 0, green 255, blue 0: green output.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "0, 0, 255",
+          "result": "Red 0, green 0, blue 255: blue output.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How RGB Pixels Make a Color Image — 0, 0, 255. Red 0, green 0, blue 255: blue output.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "255, 255, 255",
+          "result": "All channels 255: reference white in this simplified display space.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How RGB Pixels Make a Color Image — 255, 255, 255. All channels 255: reference white in this simplified display space.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 80,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "255, 0, 0",
+          "result": "Red channel 255, green 0, blue 0: red output in the simplified RGB model.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How RGB Pixels Make a Color Image — 255, 0, 0. Red channel 255, green 0, blue 0: red output in the simplified RGB model.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "0, 255, 0",
+          "result": "Red 0, green 255, blue 0: green output.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How RGB Pixels Make a Color Image — 0, 255, 0. Red 0, green 255, blue 0: green output.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "0, 0, 255",
+          "result": "Red 0, green 0, blue 255: blue output.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How RGB Pixels Make a Color Image — 0, 0, 255. Red 0, green 0, blue 255: blue output.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "255, 255, 255",
+          "result": "All channels 255: reference white in this simplified display space.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How RGB Pixels Make a Color Image — 255, 255, 255. All channels 255: reference white in this simplified display space.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 80,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "255, 0, 0",
+          "result": "Red channel 255, green 0, blue 0: red output in the simplified RGB model.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How RGB Pixels Make a Color Image — 255, 0, 0. Red channel 255, green 0, blue 0: red output in the simplified RGB model.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-80-phone-state-0.png",
+            "sha256": "d2ecb49b9112d45daed6c99a8af0cf569fb7fd07d45823637f6b510b299ac127"
+          }
+        },
+        {
+          "index": 1,
+          "option": "0, 255, 0",
+          "result": "Red 0, green 255, blue 0: green output.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How RGB Pixels Make a Color Image — 0, 255, 0. Red 0, green 255, blue 0: green output.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-80-phone-state-1.png",
+            "sha256": "814b4e0d90aa28030f9848e41f1886c7e0d02933c625841e71b36c7b4de43741"
+          }
+        },
+        {
+          "index": 2,
+          "option": "0, 0, 255",
+          "result": "Red 0, green 0, blue 255: blue output.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How RGB Pixels Make a Color Image — 0, 0, 255. Red 0, green 0, blue 255: blue output.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-80-phone-state-2.png",
+            "sha256": "ae68d5764709b633b887d35cfd42498852983fd7f4033a2c900d55e2473608d7"
+          }
+        },
+        {
+          "index": 3,
+          "option": "255, 255, 255",
+          "result": "All channels 255: reference white in this simplified display space.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How RGB Pixels Make a Color Image — 255, 255, 255. All channels 255: reference white in this simplified display space.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/076-080/preview-80-phone-state-3.png",
+            "sha256": "1b6783b3f9684dcc3ca5a0a238544864d889d3dee59ecf79584383b7289ec735"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "file": "docs/visual-review/076-080/preview-reference-desktop.png",
+      "sha256": "6716fbacbaefb1f6cf5a3595ad121a20b5e9fd8cd20e86ae9f32ff0f4b09350a"
+    },
+    {
+      "file": "docs/visual-review/076-080/preview-reference-phone.png",
+      "sha256": "a39482fea32ec8e87fae7073ce14a0821a497c3b10742fbeee032ae591a3065d"
+    }
+  ]
+}

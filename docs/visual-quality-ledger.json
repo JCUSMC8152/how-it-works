@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T14:23:33.222Z",
+  "updated": "2026-12-29T14:53:13.892759+00:00",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -2096,14 +2096,41 @@
       "id": 76,
       "slug": "binary-search",
       "title": "How Binary Search Narrows a List",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/076-080/live-76-desktop-state-0.png",
+          "docs/visual-review/076-080/live-76-desktop-state-1.png",
+          "docs/visual-review/076-080/live-76-desktop-state-2.png",
+          "docs/visual-review/076-080/live-76-desktop-state-3.png",
+          "docs/visual-review/076-080/live-76-phone-state-0.png",
+          "docs/visual-review/076-080/live-76-phone-state-1.png",
+          "docs/visual-review/076-080/live-76-phone-state-2.png",
+          "docs/visual-review/076-080/live-76-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/076-080/live-76-motion-start.png",
+          "docs/visual-review/076-080/live-76-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/076-080/preview-review.json",
+          "docs/visual-review/076-080/live-review.json",
+          "docs/visual-review/076-080/live-keyboard.json",
+          "docs/visual-review/076-080/live-asset-integrity.json",
+          "docs/visual-review/076-080/model-tests.txt",
+          "docs/visual-review/076-080/build.txt"
+        ],
+        "tests": [
+          "2026-12-29: All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.",
+          "2026-12-29: Preview and production each passed 20 Chromium cases, 80 state checks and 60 axe scans across four viewport and motion settings.",
+          "2026-12-29: Reviewed live desktop states, reduced-motion phone states and motion pairs against the rendered What If engine-overheating experience. All 40 live state captures matched preview.",
+          "2026-12-29: Native keyboard selection, guided advance, enlargement, fit and playback checks passed.",
+          "A scanner travels to each middle cell while the candidate bracket contracts. The comparison trace distinguishes a matching index from an empty interval."
+        ],
+        "source_commit": "370c6f35fa56e51eb9d5c64619788a16836af284",
+        "merged_commit": "cd0b65aa4cab04aadb5b45d80cf9bc8ae86831e1",
+        "preview_deployment": "a4059174-7b6d-456f-8310-18fb7541f379",
+        "production_deployment": "f8c43bf4-c216-4441-b6c4-7597009e99fb"
       },
       "open_findings": []
     },
@@ -2111,14 +2138,41 @@
       "id": 77,
       "slug": "public-key-encryption",
       "title": "How Public-Key Encryption Separates Keys",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/076-080/live-77-desktop-state-0.png",
+          "docs/visual-review/076-080/live-77-desktop-state-1.png",
+          "docs/visual-review/076-080/live-77-desktop-state-2.png",
+          "docs/visual-review/076-080/live-77-desktop-state-3.png",
+          "docs/visual-review/076-080/live-77-phone-state-0.png",
+          "docs/visual-review/076-080/live-77-phone-state-1.png",
+          "docs/visual-review/076-080/live-77-phone-state-2.png",
+          "docs/visual-review/076-080/live-77-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/076-080/live-77-motion-start.png",
+          "docs/visual-review/076-080/live-77-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/076-080/preview-review.json",
+          "docs/visual-review/076-080/live-review.json",
+          "docs/visual-review/076-080/live-keyboard.json",
+          "docs/visual-review/076-080/live-asset-integrity.json",
+          "docs/visual-review/076-080/model-tests.txt",
+          "docs/visual-review/076-080/build.txt"
+        ],
+        "tests": [
+          "2026-12-29: All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.",
+          "2026-12-29: Preview and production each passed 20 Chromium cases, 80 state checks and 60 axe scans across four viewport and motion settings.",
+          "2026-12-29: Reviewed live desktop states, reduced-motion phone states and motion pairs against the rendered What If engine-overheating experience. All 40 live state captures matched preview.",
+          "2026-12-29: Native keyboard selection, guided advance, enlargement, fit and playback checks passed.",
+          "Sender and recipient terminals exchange a public key or a sealed envelope. The observer receives a sealed copy, and the recipient uses the local private key to recover the message."
+        ],
+        "source_commit": "370c6f35fa56e51eb9d5c64619788a16836af284",
+        "merged_commit": "cd0b65aa4cab04aadb5b45d80cf9bc8ae86831e1",
+        "preview_deployment": "a4059174-7b6d-456f-8310-18fb7541f379",
+        "production_deployment": "f8c43bf4-c216-4441-b6c4-7597009e99fb"
       },
       "open_findings": []
     },
@@ -2126,14 +2180,41 @@
       "id": 78,
       "slug": "password-hashing",
       "title": "How Password Hashing Checks a Login",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/076-080/live-78-desktop-state-0.png",
+          "docs/visual-review/076-080/live-78-desktop-state-1.png",
+          "docs/visual-review/076-080/live-78-desktop-state-2.png",
+          "docs/visual-review/076-080/live-78-desktop-state-3.png",
+          "docs/visual-review/076-080/live-78-phone-state-0.png",
+          "docs/visual-review/076-080/live-78-phone-state-1.png",
+          "docs/visual-review/076-080/live-78-phone-state-2.png",
+          "docs/visual-review/076-080/live-78-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/076-080/live-78-motion-start.png",
+          "docs/visual-review/076-080/live-78-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/076-080/preview-review.json",
+          "docs/visual-review/076-080/live-review.json",
+          "docs/visual-review/076-080/live-keyboard.json",
+          "docs/visual-review/076-080/live-asset-integrity.json",
+          "docs/visual-review/076-080/model-tests.txt",
+          "docs/visual-review/076-080/build.txt"
+        ],
+        "tests": [
+          "2026-12-29: All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.",
+          "2026-12-29: Preview and production each passed 20 Chromium cases, 80 state checks and 60 axe scans across four viewport and motion settings.",
+          "2026-12-29: Reviewed live desktop states, reduced-motion phone states and motion pairs against the rendered What If engine-overheating experience. All 40 live state captures matched preview.",
+          "2026-12-29: Native keyboard selection, guided advance, enlargement, fit and playback checks passed.",
+          "Password, salt, and parameters feed the derivation block. The verifier token moves into the readout, and the stored record shows registration, match, rejection, or a replacement salt."
+        ],
+        "source_commit": "370c6f35fa56e51eb9d5c64619788a16836af284",
+        "merged_commit": "cd0b65aa4cab04aadb5b45d80cf9bc8ae86831e1",
+        "preview_deployment": "a4059174-7b6d-456f-8310-18fb7541f379",
+        "production_deployment": "f8c43bf4-c216-4441-b6c4-7597009e99fb"
       },
       "open_findings": []
     },
@@ -2141,14 +2222,41 @@
       "id": 79,
       "slug": "parity-bit",
       "title": "How a Parity Bit Detects Some Errors",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/076-080/live-79-desktop-state-0.png",
+          "docs/visual-review/076-080/live-79-desktop-state-1.png",
+          "docs/visual-review/076-080/live-79-desktop-state-2.png",
+          "docs/visual-review/076-080/live-79-desktop-state-3.png",
+          "docs/visual-review/076-080/live-79-phone-state-0.png",
+          "docs/visual-review/076-080/live-79-phone-state-1.png",
+          "docs/visual-review/076-080/live-79-phone-state-2.png",
+          "docs/visual-review/076-080/live-79-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/076-080/live-79-motion-start.png",
+          "docs/visual-review/076-080/live-79-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/076-080/preview-review.json",
+          "docs/visual-review/076-080/live-review.json",
+          "docs/visual-review/076-080/live-keyboard.json",
+          "docs/visual-review/076-080/live-asset-integrity.json",
+          "docs/visual-review/076-080/model-tests.txt",
+          "docs/visual-review/076-080/build.txt"
+        ],
+        "tests": [
+          "2026-12-29: All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.",
+          "2026-12-29: Preview and production each passed 20 Chromium cases, 80 state checks and 60 axe scans across four viewport and motion settings.",
+          "2026-12-29: Reviewed live desktop states, reduced-motion phone states and motion pairs against the rendered What If engine-overheating experience. All 40 live state captures matched preview.",
+          "2026-12-29: Native keyboard selection, guided advance, enlargement, fit and playback checks passed.",
+          "Received bits feed a count tray. Flipped cells are labeled, and a two-flip example keeps an even count and passes."
+        ],
+        "source_commit": "370c6f35fa56e51eb9d5c64619788a16836af284",
+        "merged_commit": "cd0b65aa4cab04aadb5b45d80cf9bc8ae86831e1",
+        "preview_deployment": "a4059174-7b6d-456f-8310-18fb7541f379",
+        "production_deployment": "f8c43bf4-c216-4441-b6c4-7597009e99fb"
       },
       "open_findings": []
     },
@@ -2156,14 +2264,41 @@
       "id": 80,
       "slug": "rgb-pixels",
       "title": "How RGB Pixels Make a Color Image",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/076-080/live-80-desktop-state-0.png",
+          "docs/visual-review/076-080/live-80-desktop-state-1.png",
+          "docs/visual-review/076-080/live-80-desktop-state-2.png",
+          "docs/visual-review/076-080/live-80-desktop-state-3.png",
+          "docs/visual-review/076-080/live-80-phone-state-0.png",
+          "docs/visual-review/076-080/live-80-phone-state-1.png",
+          "docs/visual-review/076-080/live-80-phone-state-2.png",
+          "docs/visual-review/076-080/live-80-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/076-080/live-80-motion-start.png",
+          "docs/visual-review/076-080/live-80-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/076-080/preview-review.json",
+          "docs/visual-review/076-080/live-review.json",
+          "docs/visual-review/076-080/live-keyboard.json",
+          "docs/visual-review/076-080/live-asset-integrity.json",
+          "docs/visual-review/076-080/model-tests.txt",
+          "docs/visual-review/076-080/build.txt"
+        ],
+        "tests": [
+          "2026-12-29: All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.",
+          "2026-12-29: Preview and production each passed 20 Chromium cases, 80 state checks and 60 axe scans across four viewport and motion settings.",
+          "2026-12-29: Reviewed live desktop states, reduced-motion phone states and motion pairs against the rendered What If engine-overheating experience. All 40 live state captures matched preview.",
+          "2026-12-29: Native keyboard selection, guided advance, enlargement, fit and playback checks passed.",
+          "A cutaway lights only the selected red, green, or blue emitters. The active wavefronts travel into the grid, with all three channels yielding white."
+        ],
+        "source_commit": "370c6f35fa56e51eb9d5c64619788a16836af284",
+        "merged_commit": "cd0b65aa4cab04aadb5b45d80cf9bc8ae86831e1",
+        "preview_deployment": "a4059174-7b6d-456f-8310-18fb7541f379",
+        "production_deployment": "f8c43bf4-c216-4441-b6c4-7597009e99fb"
       },
       "open_findings": []
     },
