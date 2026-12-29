@@ -13,7 +13,7 @@ const referenceURL = 'https://whatif.crawfordgroupholdings.com/engine-overheats/
 const firstId = Number(process.env.HIW_FIRST_ID || 66);
 const lastId = Number(process.env.HIW_LAST_ID || 70);
 const lessons = JSON.parse(fs.readFileSync('src/lessons.json', 'utf8')).filter(lesson => lesson.id >= firstId && lesson.id <= lastId);
-const active = {66: 2, 67: 1, 68: 1, 69: 1, 70: 3, 71: 2, 72: 2, 73: 1, 74: 0, 75: 0};
+const active = {66: 2, 67: 1, 68: 1, 69: 1, 70: 3, 71: 2, 72: 2, 73: 1, 74: 0, 75: 0, 76: 2, 77: 1, 78: 2, 79: 0, 80: 3};
 const modes = [
   {name: 'desktop', width: 1400, height: 1000, reduced: false, screenshots: true},
   {name: 'phone', width: 393, height: 900, reduced: true, screenshots: true},
