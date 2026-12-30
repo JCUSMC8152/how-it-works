@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "url": "https://howitworks.crawfordgroupholdings.com/",
+  "Chromium": "143.0.7499.0",
+  "viewport": 393,
+  "reducedMotion": true,
+  "samples": [
+    {
+      "id": 2,
+      "selected": "40 / 20",
+      "result": "2 wheel turns per pedal turn; 4.2 m per turn; 120 wheel rpm at 60 pedal rpm. Required pedal torque is 2× wheel torque ideally."
+    },
+    {
+      "id": 85,
+      "selected": "Odor reaches receptors",
+      "result": "Odor molecules reach mucus and interact with compatible receptors."
+    },
+    {
+      "id": 86,
+      "selected": "Salty",
+      "result": "Salty example: ion-related pathways activate selected taste cells; real mechanisms vary with context."
+    },
+    {
+      "id": 87,
+      "selected": "Water loss",
+      "result": "Water can still diffuse outward; the intact barrier limits rather than eliminates loss."
+    },
+    {
+      "id": 88,
+      "selected": "Bile disperses fat",
+      "result": "Bile salts help disperse fat into smaller droplets, increasing accessible surface."
+    },
+    {
+      "id": 89,
+      "selected": "Lung capillary",
+      "result": "In lungs, higher oxygen availability favors loading onto hemoglobin."
+    },
+    {
+      "id": 90,
+      "selected": "Daytime",
+      "result": "Daytime: central timing coordinates many body rhythms, not only sleep."
+    },
+    {
+      "id": 91,
+      "selected": "September equinox",
+      "result": "September equinox: the terminator passes near both poles; roughly equal day and night."
+    },
+    {
+      "id": 101,
+      "selected": "Turn left",
+      "result": "Turning the pinion shifts the rack left; the tie rods change both wheel angles in this schematic."
+    },
+    {
+      "id": 200,
+      "selected": "Food webs move organic carbon",
+      "result": "Food webs move organic carbon."
+    }
+  ]
+}

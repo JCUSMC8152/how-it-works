@@ -1,0 +1,25 @@
+{
+  "deployment": "f55a314b-8082-422a-98cf-bccdcc2bd790",
+  "commit": "635f888c7db5cb4db437a5c1715b338e1f829d7b",
+  "url": "https://f55a314b.cgh-how-it-works.pages.dev",
+  "assets": [
+    {
+      "path": "physiology-diagrams.js",
+      "matches_build": true,
+      "sha256": "c3bbae9b97ac5bf2c91cf3aa4e56ff73162071082cc67d97049961ec99336d5e",
+      "expected": "c3bbae9b97ac5bf2c91cf3aa4e56ff73162071082cc67d97049961ec99336d5e"
+    },
+    {
+      "path": "extended-diagrams.js",
+      "matches_build": true,
+      "sha256": "977b416c9c94c647c5462b6d0a46a9e299a894a70df483cb91081067240c1655",
+      "expected": "977b416c9c94c647c5462b6d0a46a9e299a894a70df483cb91081067240c1655"
+    },
+    {
+      "path": "motion.js",
+      "matches_build": true,
+      "sha256": "86e3ec01ca3f57ff9a1fe41a6e41d94788e4dd438ad9157c59f8b6a6b8054a86",
+      "expected": "86e3ec01ca3f57ff9a1fe41a6e41d94788e4dd438ad9157c59f8b6a6b8054a86"
+    }
+  ]
+}

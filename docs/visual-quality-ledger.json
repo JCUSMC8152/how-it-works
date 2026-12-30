@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T14:31:01.306083+00:00",
+  "updated": "2026-12-30T14:39:18.021966+00:00",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -2533,14 +2533,45 @@
       "id": 86,
       "slug": "sense-of-taste",
       "title": "How Taste Receptors Start a Signal",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/086-090/live-86-desktop-state-0.png",
+          "docs/visual-review/086-090/live-86-desktop-state-1.png",
+          "docs/visual-review/086-090/live-86-desktop-state-2.png",
+          "docs/visual-review/086-090/live-86-desktop-state-3.png",
+          "docs/visual-review/086-090/live-86-phone-state-0.png",
+          "docs/visual-review/086-090/live-86-phone-state-1.png",
+          "docs/visual-review/086-090/live-86-phone-state-2.png",
+          "docs/visual-review/086-090/live-86-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/086-090/live-86-motion-start.png",
+          "docs/visual-review/086-090/live-86-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/086-090/preview-final-review.json",
+          "docs/visual-review/086-090/live-review.json",
+          "docs/visual-review/086-090/live-keyboard.json",
+          "docs/visual-review/086-090/live-asset-integrity.json",
+          "docs/visual-review/086-090/model-tests.txt",
+          "docs/visual-review/086-090/build.txt",
+          "docs/visual-review/086-090/earlier-scene-regression.json"
+        ],
+        "tests": [
+          "2026-12-30: All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.",
+          "2026-12-30: Preview and production each passed 20 Chromium cases, 80 state checks and 60 axe scans across four viewport and motion settings.",
+          "2026-12-30: Reviewed live desktop states, reduced-motion phone states and motion pairs against the rendered What If engine-overheating experience. All 40 live state captures matched preview.",
+          "2026-12-30: Native keyboard selection, guided advance, enlargement, fit and playback checks passed.",
+          "Dissolved stimuli travel to a taste pore. Distinct cell pathways and their active nerve branch visualize sweet, salty, sour, and bitter inputs."
+        ],
+        "scientific_references": [
+          "https://www.nidcd.nih.gov/health/taste-disorders"
+        ],
+        "source_commit": "635f888c7db5cb4db437a5c1715b338e1f829d7b",
+        "merged_commit": "7d77447ce6cd946190ce4c4e34887436ed997604",
+        "preview_deployment": "f55a314b-8082-422a-98cf-bccdcc2bd790",
+        "production_deployment": "c591bf21-9346-4819-9342-0d60985b8654"
       },
       "open_findings": []
     },
@@ -2548,14 +2579,45 @@
       "id": 87,
       "slug": "skin-barrier",
       "title": "How Skin Forms a Living Barrier",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/086-090/live-87-desktop-state-0.png",
+          "docs/visual-review/086-090/live-87-desktop-state-1.png",
+          "docs/visual-review/086-090/live-87-desktop-state-2.png",
+          "docs/visual-review/086-090/live-87-desktop-state-3.png",
+          "docs/visual-review/086-090/live-87-phone-state-0.png",
+          "docs/visual-review/086-090/live-87-phone-state-1.png",
+          "docs/visual-review/086-090/live-87-phone-state-2.png",
+          "docs/visual-review/086-090/live-87-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/086-090/live-87-motion-start.png",
+          "docs/visual-review/086-090/live-87-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/086-090/preview-final-review.json",
+          "docs/visual-review/086-090/live-review.json",
+          "docs/visual-review/086-090/live-keyboard.json",
+          "docs/visual-review/086-090/live-asset-integrity.json",
+          "docs/visual-review/086-090/model-tests.txt",
+          "docs/visual-review/086-090/build.txt",
+          "docs/visual-review/086-090/earlier-scene-regression.json"
+        ],
+        "tests": [
+          "2026-12-30: All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.",
+          "2026-12-30: Preview and production each passed 20 Chromium cases, 80 state checks and 60 axe scans across four viewport and motion settings.",
+          "2026-12-30: Reviewed live desktop states, reduced-motion phone states and motion pairs against the rendered What If engine-overheating experience. All 40 live state captures matched preview.",
+          "2026-12-30: Native keyboard selection, guided advance, enlargement, fit and playback checks passed.",
+          "A skin cutaway distinguishes the outer cells and lipids, living epidermis, and dermis. Water crosses slowly, a breach admits material, and cells move outward during renewal."
+        ],
+        "scientific_references": [
+          "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-chapter-review"
+        ],
+        "source_commit": "635f888c7db5cb4db437a5c1715b338e1f829d7b",
+        "merged_commit": "7d77447ce6cd946190ce4c4e34887436ed997604",
+        "preview_deployment": "f55a314b-8082-422a-98cf-bccdcc2bd790",
+        "production_deployment": "c591bf21-9346-4819-9342-0d60985b8654"
       },
       "open_findings": []
     },
@@ -2563,14 +2625,45 @@
       "id": 88,
       "slug": "bile-fat-digestion",
       "title": "How Bile Helps Digest Fat",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/086-090/live-88-desktop-state-0.png",
+          "docs/visual-review/086-090/live-88-desktop-state-1.png",
+          "docs/visual-review/086-090/live-88-desktop-state-2.png",
+          "docs/visual-review/086-090/live-88-desktop-state-3.png",
+          "docs/visual-review/086-090/live-88-phone-state-0.png",
+          "docs/visual-review/086-090/live-88-phone-state-1.png",
+          "docs/visual-review/086-090/live-88-phone-state-2.png",
+          "docs/visual-review/086-090/live-88-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/086-090/live-88-motion-start.png",
+          "docs/visual-review/086-090/live-88-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/086-090/preview-final-review.json",
+          "docs/visual-review/086-090/live-review.json",
+          "docs/visual-review/086-090/live-keyboard.json",
+          "docs/visual-review/086-090/live-asset-integrity.json",
+          "docs/visual-review/086-090/model-tests.txt",
+          "docs/visual-review/086-090/build.txt",
+          "docs/visual-review/086-090/earlier-scene-regression.json"
+        ],
+        "tests": [
+          "2026-12-30: All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.",
+          "2026-12-30: Preview and production each passed 20 Chromium cases, 80 state checks and 60 axe scans across four viewport and motion settings.",
+          "2026-12-30: Reviewed live desktop states, reduced-motion phone states and motion pairs against the rendered What If engine-overheating experience. All 40 live state captures matched preview.",
+          "2026-12-30: Native keyboard selection, guided advance, enlargement, fit and playback checks passed.",
+          "The liver, gallbladder and bile duct enter the intestinal cutaway. The stages distinguish droplet dispersion, lipase breakdown, and micelle delivery to the lining."
+        ],
+        "scientific_references": [
+          "https://www.ncbi.nlm.nih.gov/books/NBK542254/"
+        ],
+        "source_commit": "635f888c7db5cb4db437a5c1715b338e1f829d7b",
+        "merged_commit": "7d77447ce6cd946190ce4c4e34887436ed997604",
+        "preview_deployment": "f55a314b-8082-422a-98cf-bccdcc2bd790",
+        "production_deployment": "c591bf21-9346-4819-9342-0d60985b8654"
       },
       "open_findings": []
     },
@@ -2578,14 +2671,45 @@
       "id": 89,
       "slug": "hemoglobin-oxygen",
       "title": "How Hemoglobin Carries Oxygen",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/086-090/live-89-desktop-state-0.png",
+          "docs/visual-review/086-090/live-89-desktop-state-1.png",
+          "docs/visual-review/086-090/live-89-desktop-state-2.png",
+          "docs/visual-review/086-090/live-89-desktop-state-3.png",
+          "docs/visual-review/086-090/live-89-phone-state-0.png",
+          "docs/visual-review/086-090/live-89-phone-state-1.png",
+          "docs/visual-review/086-090/live-89-phone-state-2.png",
+          "docs/visual-review/086-090/live-89-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/086-090/live-89-motion-start.png",
+          "docs/visual-review/086-090/live-89-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/086-090/preview-final-review.json",
+          "docs/visual-review/086-090/live-review.json",
+          "docs/visual-review/086-090/live-keyboard.json",
+          "docs/visual-review/086-090/live-asset-integrity.json",
+          "docs/visual-review/086-090/model-tests.txt",
+          "docs/visual-review/086-090/build.txt",
+          "docs/visual-review/086-090/earlier-scene-regression.json"
+        ],
+        "tests": [
+          "2026-12-30: All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.",
+          "2026-12-30: Preview and production each passed 20 Chromium cases, 80 state checks and 60 axe scans across four viewport and motion settings.",
+          "2026-12-30: Reviewed live desktop states, reduced-motion phone states and motion pairs against the rendered What If engine-overheating experience. All 40 live state captures matched preview.",
+          "2026-12-30: Native keyboard selection, guided advance, enlargement, fit and playback checks passed.",
+          "A red cell and its magnified hemoglobin sites show partial occupancy, oxygen loading in the lungs, bound transport, and release toward tissue."
+        ],
+        "scientific_references": [
+          "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases"
+        ],
+        "source_commit": "635f888c7db5cb4db437a5c1715b338e1f829d7b",
+        "merged_commit": "7d77447ce6cd946190ce4c4e34887436ed997604",
+        "preview_deployment": "f55a314b-8082-422a-98cf-bccdcc2bd790",
+        "production_deployment": "c591bf21-9346-4819-9342-0d60985b8654"
       },
       "open_findings": []
     },
@@ -2593,14 +2717,45 @@
       "id": 90,
       "slug": "circadian-clock",
       "title": "How Light Helps Set the Body Clock",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/086-090/live-90-desktop-state-0.png",
+          "docs/visual-review/086-090/live-90-desktop-state-1.png",
+          "docs/visual-review/086-090/live-90-desktop-state-2.png",
+          "docs/visual-review/086-090/live-90-desktop-state-3.png",
+          "docs/visual-review/086-090/live-90-phone-state-0.png",
+          "docs/visual-review/086-090/live-90-phone-state-1.png",
+          "docs/visual-review/086-090/live-90-phone-state-2.png",
+          "docs/visual-review/086-090/live-90-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/086-090/live-90-motion-start.png",
+          "docs/visual-review/086-090/live-90-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/086-090/preview-final-review.json",
+          "docs/visual-review/086-090/live-review.json",
+          "docs/visual-review/086-090/live-keyboard.json",
+          "docs/visual-review/086-090/live-asset-integrity.json",
+          "docs/visual-review/086-090/model-tests.txt",
+          "docs/visual-review/086-090/build.txt",
+          "docs/visual-review/086-090/earlier-scene-regression.json"
+        ],
+        "tests": [
+          "2026-12-30: All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.",
+          "2026-12-30: Preview and production each passed 20 Chromium cases, 80 state checks and 60 axe scans across four viewport and motion settings.",
+          "2026-12-30: Reviewed live desktop states, reduced-motion phone states and motion pairs against the rendered What If engine-overheating experience. All 40 live state captures matched preview.",
+          "2026-12-30: Native keyboard selection, guided advance, enlargement, fit and playback checks passed.",
+          "The eye and brain show retinal timing input and the central clock. Pineal output differs between evening dimness and light late at night."
+        ],
+        "scientific_references": [
+          "https://www.nigms.nih.gov/image-gallery/2841"
+        ],
+        "source_commit": "635f888c7db5cb4db437a5c1715b338e1f829d7b",
+        "merged_commit": "7d77447ce6cd946190ce4c4e34887436ed997604",
+        "preview_deployment": "f55a314b-8082-422a-98cf-bccdcc2bd790",
+        "production_deployment": "c591bf21-9346-4819-9342-0d60985b8654"
       },
       "open_findings": []
     },

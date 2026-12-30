@@ -1,0 +1,1784 @@
+{
+  "base": "https://f55a314b.cgh-how-it-works.pages.dev/",
+  "source": "635f888c7db5cb4db437a5c1715b338e1f829d7b",
+  "browser": "143.0.7499.0",
+  "referenceURL": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
+  "passed": true,
+  "cases": [
+    {
+      "id": 86,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Sweet",
+          "result": "Sweet example: a receptor-mediated pathway activates selected taste cells.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Taste Receptors Start a Signal — Sweet. Sweet example: a receptor-mediated pathway activates selected taste cells.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-86-desktop-state-0.png",
+            "sha256": "bdea0dd8677ee916b975a17cef073ba134dee991c202c098df451a69df0dbf42"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Salty",
+          "result": "Salty example: ion-related pathways activate selected taste cells; real mechanisms vary with context.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Taste Receptors Start a Signal — Salty. Salty example: ion-related pathways activate selected taste cells; real mechanisms vary with context.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-86-desktop-state-1.png",
+            "sha256": "d4dcf8cdcb28c826e2d02078315533f05a064cc6499da8eff61cd708f0617be2"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Sour",
+          "result": "Sour example: acidity activates proton-sensitive taste pathways.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Taste Receptors Start a Signal — Sour. Sour example: acidity activates proton-sensitive taste pathways.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-86-desktop-state-2.png",
+            "sha256": "646aa07f7499a61ec169396ee40bf28cc9d7a336ff4e4497f686bcb4bf5663c3"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Bitter",
+          "result": "Bitter example: a family of receptors triggers signaling; bitterness alone cannot identify a poison.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Taste Receptors Start a Signal — Bitter. Bitter example: a family of receptors triggers signaling; bitterness alone cannot identify a poison.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-86-desktop-state-3.png",
+            "sha256": "72062ac89c0d95366a3502082ac6063d4a19c1b4cd995b8cd461f558a5127b71"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/086-090/preview-final-86-motion-start.png",
+          "sha256": "2de5c7fdb8f2fbab920adb88712c9295d1a93cd9abb714fc6f033b8ed24cc3f7"
+        },
+        {
+          "file": "docs/visual-review/086-090/preview-final-86-motion-end.png",
+          "sha256": "3e0efde5ff2b98969c41e54ed90f55ef34f36964f5ef2c5a29d3c109b21a234c"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 86,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Sweet",
+          "result": "Sweet example: a receptor-mediated pathway activates selected taste cells.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Taste Receptors Start a Signal — Sweet. Sweet example: a receptor-mediated pathway activates selected taste cells.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Salty",
+          "result": "Salty example: ion-related pathways activate selected taste cells; real mechanisms vary with context.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Taste Receptors Start a Signal — Salty. Salty example: ion-related pathways activate selected taste cells; real mechanisms vary with context.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Sour",
+          "result": "Sour example: acidity activates proton-sensitive taste pathways.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Taste Receptors Start a Signal — Sour. Sour example: acidity activates proton-sensitive taste pathways.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Bitter",
+          "result": "Bitter example: a family of receptors triggers signaling; bitterness alone cannot identify a poison.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Taste Receptors Start a Signal — Bitter. Bitter example: a family of receptors triggers signaling; bitterness alone cannot identify a poison.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 86,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Sweet",
+          "result": "Sweet example: a receptor-mediated pathway activates selected taste cells.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Taste Receptors Start a Signal — Sweet. Sweet example: a receptor-mediated pathway activates selected taste cells.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Salty",
+          "result": "Salty example: ion-related pathways activate selected taste cells; real mechanisms vary with context.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Taste Receptors Start a Signal — Salty. Salty example: ion-related pathways activate selected taste cells; real mechanisms vary with context.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Sour",
+          "result": "Sour example: acidity activates proton-sensitive taste pathways.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Taste Receptors Start a Signal — Sour. Sour example: acidity activates proton-sensitive taste pathways.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Bitter",
+          "result": "Bitter example: a family of receptors triggers signaling; bitterness alone cannot identify a poison.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Taste Receptors Start a Signal — Bitter. Bitter example: a family of receptors triggers signaling; bitterness alone cannot identify a poison.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 86,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Sweet",
+          "result": "Sweet example: a receptor-mediated pathway activates selected taste cells.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Taste Receptors Start a Signal — Sweet. Sweet example: a receptor-mediated pathway activates selected taste cells.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-86-phone-state-0.png",
+            "sha256": "0b33ba4aca76d513100d60b07491b81cf5cbb7d801c532b22d565d78a3456baa"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Salty",
+          "result": "Salty example: ion-related pathways activate selected taste cells; real mechanisms vary with context.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Taste Receptors Start a Signal — Salty. Salty example: ion-related pathways activate selected taste cells; real mechanisms vary with context.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-86-phone-state-1.png",
+            "sha256": "1f31cbc6ba4e969f046ef48a8c9c3b56f7910ab91a17ef47896ee71d129bdc48"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Sour",
+          "result": "Sour example: acidity activates proton-sensitive taste pathways.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Taste Receptors Start a Signal — Sour. Sour example: acidity activates proton-sensitive taste pathways.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-86-phone-state-2.png",
+            "sha256": "bc965df04a16e82745fde7b4bd616c1aa781eed8d37fba97e6e181680f44e9ad"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Bitter",
+          "result": "Bitter example: a family of receptors triggers signaling; bitterness alone cannot identify a poison.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Taste Receptors Start a Signal — Bitter. Bitter example: a family of receptors triggers signaling; bitterness alone cannot identify a poison.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-86-phone-state-3.png",
+            "sha256": "9b086eb4394b61f1b27cb271355d13c049eaf41853f3fc0bf82dc9092a0d3327"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 87,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Intact surface",
+          "result": "Intact outer layer: cells and lipids form a selective barrier.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Skin Forms a Living Barrier — Intact surface. Intact outer layer: cells and lipids form a selective barrier.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-87-desktop-state-0.png",
+            "sha256": "d65df10042aaa203c07ca0c801bc30e1da5d9c49b2b0d894e64f5ac78d88c113"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Water loss",
+          "result": "Water can still diffuse outward; the intact barrier limits rather than eliminates loss.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Skin Forms a Living Barrier — Water loss. Water can still diffuse outward; the intact barrier limits rather than eliminates loss.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-87-desktop-state-1.png",
+            "sha256": "6e64864bda117e99e8da21cc54376f64387d8f4b1c3af7dc5e2102daf445734f"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Small surface break",
+          "result": "Surface break: a gap interrupts protection and increases a possible entry path.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Skin Forms a Living Barrier — Small surface break. Surface break: a gap interrupts protection and increases a possible entry path.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-87-desktop-state-2.png",
+            "sha256": "7f764dca684be5ecdd4f18f5cf2bc8256eed32bafdeb362ec06a0937bd142550"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Renewing surface",
+          "result": "Renewal: newer cells move outward as old surface cells are shed.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Skin Forms a Living Barrier — Renewing surface. Renewal: newer cells move outward as old surface cells are shed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-87-desktop-state-3.png",
+            "sha256": "fef7bb3f078014d3d5277e3e17b995e21c6149d6f0dae817e93c94b7f8478809"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/086-090/preview-final-87-motion-start.png",
+          "sha256": "eac26d5e55bcc0d3ce8c7f955502788a03970c376b582ede2cec676b7725207b"
+        },
+        {
+          "file": "docs/visual-review/086-090/preview-final-87-motion-end.png",
+          "sha256": "7283ef56a2f16b8a2994c7300b953c8c55dd5890fa39557324b4f9577342cdd6"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 87,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Intact surface",
+          "result": "Intact outer layer: cells and lipids form a selective barrier.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Skin Forms a Living Barrier — Intact surface. Intact outer layer: cells and lipids form a selective barrier.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Water loss",
+          "result": "Water can still diffuse outward; the intact barrier limits rather than eliminates loss.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Skin Forms a Living Barrier — Water loss. Water can still diffuse outward; the intact barrier limits rather than eliminates loss.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Small surface break",
+          "result": "Surface break: a gap interrupts protection and increases a possible entry path.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Skin Forms a Living Barrier — Small surface break. Surface break: a gap interrupts protection and increases a possible entry path.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Renewing surface",
+          "result": "Renewal: newer cells move outward as old surface cells are shed.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Skin Forms a Living Barrier — Renewing surface. Renewal: newer cells move outward as old surface cells are shed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 87,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Intact surface",
+          "result": "Intact outer layer: cells and lipids form a selective barrier.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Skin Forms a Living Barrier — Intact surface. Intact outer layer: cells and lipids form a selective barrier.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Water loss",
+          "result": "Water can still diffuse outward; the intact barrier limits rather than eliminates loss.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Skin Forms a Living Barrier — Water loss. Water can still diffuse outward; the intact barrier limits rather than eliminates loss.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Small surface break",
+          "result": "Surface break: a gap interrupts protection and increases a possible entry path.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Skin Forms a Living Barrier — Small surface break. Surface break: a gap interrupts protection and increases a possible entry path.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Renewing surface",
+          "result": "Renewal: newer cells move outward as old surface cells are shed.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Skin Forms a Living Barrier — Renewing surface. Renewal: newer cells move outward as old surface cells are shed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 87,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Intact surface",
+          "result": "Intact outer layer: cells and lipids form a selective barrier.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Skin Forms a Living Barrier — Intact surface. Intact outer layer: cells and lipids form a selective barrier.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-87-phone-state-0.png",
+            "sha256": "8c333ac3403cb0e5cc7cddbced3e78b5c807fcef1c43d6b6903223a392d3d097"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Water loss",
+          "result": "Water can still diffuse outward; the intact barrier limits rather than eliminates loss.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Skin Forms a Living Barrier — Water loss. Water can still diffuse outward; the intact barrier limits rather than eliminates loss.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-87-phone-state-1.png",
+            "sha256": "c8b9e2aae4ba3740404530e1ced003923edc6daacc754b98c71c1082f28a2cf5"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Small surface break",
+          "result": "Surface break: a gap interrupts protection and increases a possible entry path.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Skin Forms a Living Barrier — Small surface break. Surface break: a gap interrupts protection and increases a possible entry path.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-87-phone-state-2.png",
+            "sha256": "fce21746660bee5228309741e2dcb65164b470b98c2b39cf33ead3830cb823fb"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Renewing surface",
+          "result": "Renewal: newer cells move outward as old surface cells are shed.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Skin Forms a Living Barrier — Renewing surface. Renewal: newer cells move outward as old surface cells are shed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-87-phone-state-3.png",
+            "sha256": "6a14ad041cc53da6c6eec0d3bb725a0998c4c4db13b5e8992a04566b290221d4"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 88,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Large fat droplet",
+          "result": "Large droplet: relatively little surface area is available to digestive enzymes.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Bile Helps Digest Fat — Large fat droplet. Large droplet: relatively little surface area is available to digestive enzymes.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-88-desktop-state-0.png",
+            "sha256": "2191b2b266c02ede25b80299600444026f3841e3d6efc78ef5531f6f45dbd75a"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Bile disperses fat",
+          "result": "Bile salts help disperse fat into smaller droplets, increasing accessible surface.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Bile Helps Digest Fat — Bile disperses fat. Bile salts help disperse fat into smaller droplets, increasing accessible surface.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-88-desktop-state-1.png",
+            "sha256": "e6a722a24ea9aee3b6bd2b7fd15398ca9d06256e26f6a50f2103d50a39ae602a"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Lipase acts",
+          "result": "Lipase chemically breaks triglycerides into smaller digestion products.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Bile Helps Digest Fat — Lipase acts. Lipase chemically breaks triglycerides into smaller digestion products.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 7,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-88-desktop-state-2.png",
+            "sha256": "b79db65e903c9fd7711891eea14d539949341682d33408382bf82c442a8ed99a"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Products reach intestine lining",
+          "result": "Micelles help carry products to the intestinal surface; bile salts mostly remain in the lumen for later recycling.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Bile Helps Digest Fat — Products reach intestine lining. Micelles help carry products to the intestinal surface; bile salts mostly remain in the lumen for later recycling.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-88-desktop-state-3.png",
+            "sha256": "df3b90263a1adce6618889acc053895984dbfaba586d99b86a6df8e0b3daf90e"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/086-090/preview-final-88-motion-start.png",
+          "sha256": "afeeeb723700d2a8e4db7be8c6959ae55b6c3fe76f1f4d550737ae273de6a5b3"
+        },
+        {
+          "file": "docs/visual-review/086-090/preview-final-88-motion-end.png",
+          "sha256": "5313c7bcedeb858962f4680994fbd774fb1e3de3bf9db1347d5e9cc4cfc82924"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 88,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Large fat droplet",
+          "result": "Large droplet: relatively little surface area is available to digestive enzymes.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Bile Helps Digest Fat — Large fat droplet. Large droplet: relatively little surface area is available to digestive enzymes.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Bile disperses fat",
+          "result": "Bile salts help disperse fat into smaller droplets, increasing accessible surface.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Bile Helps Digest Fat — Bile disperses fat. Bile salts help disperse fat into smaller droplets, increasing accessible surface.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Lipase acts",
+          "result": "Lipase chemically breaks triglycerides into smaller digestion products.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Bile Helps Digest Fat — Lipase acts. Lipase chemically breaks triglycerides into smaller digestion products.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Products reach intestine lining",
+          "result": "Micelles help carry products to the intestinal surface; bile salts mostly remain in the lumen for later recycling.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Bile Helps Digest Fat — Products reach intestine lining. Micelles help carry products to the intestinal surface; bile salts mostly remain in the lumen for later recycling.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 88,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Large fat droplet",
+          "result": "Large droplet: relatively little surface area is available to digestive enzymes.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Bile Helps Digest Fat — Large fat droplet. Large droplet: relatively little surface area is available to digestive enzymes.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Bile disperses fat",
+          "result": "Bile salts help disperse fat into smaller droplets, increasing accessible surface.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Bile Helps Digest Fat — Bile disperses fat. Bile salts help disperse fat into smaller droplets, increasing accessible surface.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Lipase acts",
+          "result": "Lipase chemically breaks triglycerides into smaller digestion products.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Bile Helps Digest Fat — Lipase acts. Lipase chemically breaks triglycerides into smaller digestion products.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 7,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Products reach intestine lining",
+          "result": "Micelles help carry products to the intestinal surface; bile salts mostly remain in the lumen for later recycling.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Bile Helps Digest Fat — Products reach intestine lining. Micelles help carry products to the intestinal surface; bile salts mostly remain in the lumen for later recycling.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 88,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Large fat droplet",
+          "result": "Large droplet: relatively little surface area is available to digestive enzymes.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Bile Helps Digest Fat — Large fat droplet. Large droplet: relatively little surface area is available to digestive enzymes.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-88-phone-state-0.png",
+            "sha256": "e6933d63d0a3cf3fef383e7e0ed9ab7a005e95d3be998c8b48fee017bc76fe8b"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Bile disperses fat",
+          "result": "Bile salts help disperse fat into smaller droplets, increasing accessible surface.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Bile Helps Digest Fat — Bile disperses fat. Bile salts help disperse fat into smaller droplets, increasing accessible surface.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-88-phone-state-1.png",
+            "sha256": "3710eb9a0c3ec5e6e5566afd8c6dc860877320c6431f94a7e9eee7e1b9e7deb1"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Lipase acts",
+          "result": "Lipase chemically breaks triglycerides into smaller digestion products.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Bile Helps Digest Fat — Lipase acts. Lipase chemically breaks triglycerides into smaller digestion products.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-88-phone-state-2.png",
+            "sha256": "e231d4860080d3fc6290cebf33ff1070257e2d80435202f0d28df7bd6be12423"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Products reach intestine lining",
+          "result": "Micelles help carry products to the intestinal surface; bile salts mostly remain in the lumen for later recycling.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Bile Helps Digest Fat — Products reach intestine lining. Micelles help carry products to the intestinal surface; bile salts mostly remain in the lumen for later recycling.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-88-phone-state-3.png",
+            "sha256": "4210e092b42672bd51f0b3ac387f644b22899acb36600ff6cf98b07144c36477"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 89,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Before lungs",
+          "result": "Returning blood carries less oxygen than newly oxygenated blood, but usually is not oxygen-free.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Hemoglobin Carries Oxygen — Before lungs. Returning blood carries less oxygen than newly oxygenated blood, but usually is not oxygen-free.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-89-desktop-state-0.png",
+            "sha256": "33ef4c1d36f669b7c15e47589209885d6a6342710dc2b75f57cabfe065b948db"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Lung capillary",
+          "result": "In lungs, higher oxygen availability favors loading onto hemoglobin.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Hemoglobin Carries Oxygen — Lung capillary. In lungs, higher oxygen availability favors loading onto hemoglobin.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-89-desktop-state-1.png",
+            "sha256": "922f332ece35429e1f2a5918155b9a067f72259163c13ddd9ef8b7e401b94415"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Systemic artery",
+          "result": "Arterial blood transports oxygen largely bound to hemoglobin; some is dissolved.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Hemoglobin Carries Oxygen — Systemic artery. Arterial blood transports oxygen largely bound to hemoglobin; some is dissolved.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-89-desktop-state-2.png",
+            "sha256": "6770ff0ce42dd43b95940cf61612a91d6c4acbacb4cf2a11d0be2bb9c29f3ed3"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Active tissue",
+          "result": "At active tissue, local oxygen demand and conditions favor unloading; not every binding site must empty.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Hemoglobin Carries Oxygen — Active tissue. At active tissue, local oxygen demand and conditions favor unloading; not every binding site must empty.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-89-desktop-state-3.png",
+            "sha256": "13ab31751c68c29d7e1eb1b507ac0f64d2f245404cebc6b97bf954b58a24c21e"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/086-090/preview-final-89-motion-start.png",
+          "sha256": "5a996ea9099055bdc7f8522617ebb507569d792a41575ec8e00fafeaa77a158d"
+        },
+        {
+          "file": "docs/visual-review/086-090/preview-final-89-motion-end.png",
+          "sha256": "bec6d7b112667faa185d9b2af3d67ef972832e163472ce9fe2e94d0b33b74474"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 89,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Before lungs",
+          "result": "Returning blood carries less oxygen than newly oxygenated blood, but usually is not oxygen-free.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Hemoglobin Carries Oxygen — Before lungs. Returning blood carries less oxygen than newly oxygenated blood, but usually is not oxygen-free.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Lung capillary",
+          "result": "In lungs, higher oxygen availability favors loading onto hemoglobin.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Hemoglobin Carries Oxygen — Lung capillary. In lungs, higher oxygen availability favors loading onto hemoglobin.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Systemic artery",
+          "result": "Arterial blood transports oxygen largely bound to hemoglobin; some is dissolved.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Hemoglobin Carries Oxygen — Systemic artery. Arterial blood transports oxygen largely bound to hemoglobin; some is dissolved.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Active tissue",
+          "result": "At active tissue, local oxygen demand and conditions favor unloading; not every binding site must empty.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Hemoglobin Carries Oxygen — Active tissue. At active tissue, local oxygen demand and conditions favor unloading; not every binding site must empty.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 89,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Before lungs",
+          "result": "Returning blood carries less oxygen than newly oxygenated blood, but usually is not oxygen-free.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Hemoglobin Carries Oxygen — Before lungs. Returning blood carries less oxygen than newly oxygenated blood, but usually is not oxygen-free.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Lung capillary",
+          "result": "In lungs, higher oxygen availability favors loading onto hemoglobin.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Hemoglobin Carries Oxygen — Lung capillary. In lungs, higher oxygen availability favors loading onto hemoglobin.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Systemic artery",
+          "result": "Arterial blood transports oxygen largely bound to hemoglobin; some is dissolved.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Hemoglobin Carries Oxygen — Systemic artery. Arterial blood transports oxygen largely bound to hemoglobin; some is dissolved.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Active tissue",
+          "result": "At active tissue, local oxygen demand and conditions favor unloading; not every binding site must empty.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Hemoglobin Carries Oxygen — Active tissue. At active tissue, local oxygen demand and conditions favor unloading; not every binding site must empty.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 89,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Before lungs",
+          "result": "Returning blood carries less oxygen than newly oxygenated blood, but usually is not oxygen-free.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Hemoglobin Carries Oxygen — Before lungs. Returning blood carries less oxygen than newly oxygenated blood, but usually is not oxygen-free.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-89-phone-state-0.png",
+            "sha256": "d53d298deed15679546c4bc810db4ef90f892816574e973e470524232f987bee"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Lung capillary",
+          "result": "In lungs, higher oxygen availability favors loading onto hemoglobin.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Hemoglobin Carries Oxygen — Lung capillary. In lungs, higher oxygen availability favors loading onto hemoglobin.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-89-phone-state-1.png",
+            "sha256": "443b25862b61d1dbfc2502fd2ab57d581db8dc1fa13d0c9fd4a36be07b5cfdcb"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Systemic artery",
+          "result": "Arterial blood transports oxygen largely bound to hemoglobin; some is dissolved.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Hemoglobin Carries Oxygen — Systemic artery. Arterial blood transports oxygen largely bound to hemoglobin; some is dissolved.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-89-phone-state-2.png",
+            "sha256": "7ab2c69287e04242ea04b2b3155bb852fd76938917aa084d187f410f6ffd4b31"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Active tissue",
+          "result": "At active tissue, local oxygen demand and conditions favor unloading; not every binding site must empty.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Hemoglobin Carries Oxygen — Active tissue. At active tissue, local oxygen demand and conditions favor unloading; not every binding site must empty.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-89-phone-state-3.png",
+            "sha256": "df1e791441949870d61f7cbc423cffb0143c426f52f4b5b1941544e0906c5d2a"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 90,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Morning light",
+          "result": "Morning light can provide a timing cue; the direction and size of a shift depend on internal clock time.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Light Helps Set the Body Clock — Morning light. Morning light can provide a timing cue; the direction and size of a shift depend on internal clock time.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-90-desktop-state-0.png",
+            "sha256": "b41e940da211c0cb763a4175187eeddec4febc650843d8f20dfed80626263c24"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Daytime",
+          "result": "Daytime: central timing coordinates many body rhythms, not only sleep.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Light Helps Set the Body Clock — Daytime. Daytime: central timing coordinates many body rhythms, not only sleep.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-90-desktop-state-1.png",
+            "sha256": "85d502c779020145e1745429e0c116449631bf71d71675449cc145ccb159e54c"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Evening dimness",
+          "result": "Evening dimness permits the normal nighttime melatonin signal in this schematic.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Light Helps Set the Body Clock — Evening dimness. Evening dimness permits the normal nighttime melatonin signal in this schematic.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-90-desktop-state-2.png",
+            "sha256": "23f11a0db7222f3704ce7b4102f841c457184045356f108fe4ed80ddfddc5aec"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Light late at night",
+          "result": "Late-night light can suppress melatonin and shift timing depending on exposure and biological phase.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Light Helps Set the Body Clock — Light late at night. Late-night light can suppress melatonin and shift timing depending on exposure and biological phase.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-90-desktop-state-3.png",
+            "sha256": "0c09d9a69050e97d263b78bd38af0c11eb0df9e560410945df6c07785a657619"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/086-090/preview-final-90-motion-start.png",
+          "sha256": "7d634497443138e1a8b9033293fa1bcefa9151070587ee1cb45ba70c1748d842"
+        },
+        {
+          "file": "docs/visual-review/086-090/preview-final-90-motion-end.png",
+          "sha256": "4e3c104245de63672230da69075ce91ab219edd18e42cb6cf223ec5cad72b8c2"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 90,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Morning light",
+          "result": "Morning light can provide a timing cue; the direction and size of a shift depend on internal clock time.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Light Helps Set the Body Clock — Morning light. Morning light can provide a timing cue; the direction and size of a shift depend on internal clock time.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Daytime",
+          "result": "Daytime: central timing coordinates many body rhythms, not only sleep.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Light Helps Set the Body Clock — Daytime. Daytime: central timing coordinates many body rhythms, not only sleep.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Evening dimness",
+          "result": "Evening dimness permits the normal nighttime melatonin signal in this schematic.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Light Helps Set the Body Clock — Evening dimness. Evening dimness permits the normal nighttime melatonin signal in this schematic.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Light late at night",
+          "result": "Late-night light can suppress melatonin and shift timing depending on exposure and biological phase.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Light Helps Set the Body Clock — Light late at night. Late-night light can suppress melatonin and shift timing depending on exposure and biological phase.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 90,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Morning light",
+          "result": "Morning light can provide a timing cue; the direction and size of a shift depend on internal clock time.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Light Helps Set the Body Clock — Morning light. Morning light can provide a timing cue; the direction and size of a shift depend on internal clock time.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Daytime",
+          "result": "Daytime: central timing coordinates many body rhythms, not only sleep.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Light Helps Set the Body Clock — Daytime. Daytime: central timing coordinates many body rhythms, not only sleep.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Evening dimness",
+          "result": "Evening dimness permits the normal nighttime melatonin signal in this schematic.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Light Helps Set the Body Clock — Evening dimness. Evening dimness permits the normal nighttime melatonin signal in this schematic.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Light late at night",
+          "result": "Late-night light can suppress melatonin and shift timing depending on exposure and biological phase.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Light Helps Set the Body Clock — Light late at night. Late-night light can suppress melatonin and shift timing depending on exposure and biological phase.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 90,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Morning light",
+          "result": "Morning light can provide a timing cue; the direction and size of a shift depend on internal clock time.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Light Helps Set the Body Clock — Morning light. Morning light can provide a timing cue; the direction and size of a shift depend on internal clock time.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-90-phone-state-0.png",
+            "sha256": "37e65b743e0244881c25271bdd3be16d2ec91177e14adc13d57e67a276209b0e"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Daytime",
+          "result": "Daytime: central timing coordinates many body rhythms, not only sleep.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Light Helps Set the Body Clock — Daytime. Daytime: central timing coordinates many body rhythms, not only sleep.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-90-phone-state-1.png",
+            "sha256": "d920cb67630f625c14c115d7c6895aea2b6e3cef7a90a9c11374e34d0ef718c4"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Evening dimness",
+          "result": "Evening dimness permits the normal nighttime melatonin signal in this schematic.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Light Helps Set the Body Clock — Evening dimness. Evening dimness permits the normal nighttime melatonin signal in this schematic.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-90-phone-state-2.png",
+            "sha256": "3cb5d31e8ca109260cf9e0f16e40210747faedfe58f79169cdca6859417f5bf0"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Light late at night",
+          "result": "Late-night light can suppress melatonin and shift timing depending on exposure and biological phase.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Light Helps Set the Body Clock — Light late at night. Late-night light can suppress melatonin and shift timing depending on exposure and biological phase.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/086-090/preview-final-90-phone-state-3.png",
+            "sha256": "b0d44d5c3f937fadda3cfb06ca2924881fc4e6830a98db4bcddffa7284b9a748"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "file": "docs/visual-review/086-090/preview-final-reference-desktop.png",
+      "sha256": "6716fbacbaefb1f6cf5a3595ad121a20b5e9fd8cd20e86ae9f32ff0f4b09350a"
+    },
+    {
+      "file": "docs/visual-review/086-090/preview-final-reference-phone.png",
+      "sha256": "a39482fea32ec8e87fae7073ce14a0821a497c3b10742fbeee032ae591a3065d"
+    }
+  ]
+}

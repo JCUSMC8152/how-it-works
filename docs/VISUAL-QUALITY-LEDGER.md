@@ -89,11 +89,11 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 083 | How a Broken Bone Repairs | Passed and published | A longitudinal cutaway shows the hematoma, fibrocartilage bridge, woven bone, and restored contour and canal during remodeling. |
 | 084 | How the Inner Ear Senses Motion | Passed and published | Three canals provide context for the enlarged cupula. It bends in opposite directions at start and stop, recenters during steady rotation, and gives way to an otolith inset for tilt. |
 | 085 | How Smell Begins in the Nose | Passed and published | Odorant shapes travel through the nasal airway into mucus. Cilia contact precedes a combined receptor signal, and sustained exposure lowers the response. |
-| 086 | How Taste Receptors Start a Signal | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 087 | How Skin Forms a Living Barrier | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 088 | How Bile Helps Digest Fat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 089 | How Hemoglobin Carries Oxygen | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 090 | How Light Helps Set the Body Clock | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 086 | How Taste Receptors Start a Signal | Passed and published | Dissolved stimuli travel to a taste pore. Distinct cell pathways and their active nerve branch visualize sweet, salty, sour, and bitter inputs. |
+| 087 | How Skin Forms a Living Barrier | Passed and published | A skin cutaway distinguishes the outer cells and lipids, living epidermis, and dermis. Water crosses slowly, a breach admits material, and cells move outward during renewal. |
+| 088 | How Bile Helps Digest Fat | Passed and published | The liver, gallbladder and bile duct enter the intestinal cutaway. The stages distinguish droplet dispersion, lipase breakdown, and micelle delivery to the lining. |
+| 089 | How Hemoglobin Carries Oxygen | Passed and published | A red cell and its magnified hemoglobin sites show partial occupancy, oxygen loading in the lungs, bound transport, and release toward tissue. |
+| 090 | How Light Helps Set the Body Clock | Passed and published | The eye and brain show retinal timing input and the central clock. Pineal output differs between evening dimness and light late at night. |
 | 091 | How Earth’s Tilt Creates Seasons | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 092 | How the Moon’s Phases Change | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 093 | How a Solar Eclipse Casts a Shadow | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
@@ -204,6 +204,20 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 198 | How Mycorrhizal Fungi Help Plants | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 199 | How a Tornado Can Form | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 200 | How a Carbon Cycle Moves Matter | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+
+## Batch 086–090 publication evidence
+
+Published and verified December 30, 2026. Exact new passes are 086, 087, 088, 089, and 090.
+
+- [PR #37](https://github.com/JCUSMC8152/how-it-works/pull/37). Source `635f888c7db5cb4db437a5c1715b338e1f829d7b`. Merge `7d77447ce6cd946190ce4c4e34887436ed997604`.
+- [Preview](https://f55a314b.cgh-how-it-works.pages.dev) deployment `f55a314b-8082-422a-98cf-bccdcc2bd790`. [Production](https://howitworks.crawfordgroupholdings.com) deployment `c591bf21-9346-4819-9342-0d60985b8654`. The three changed live modules matched the build.
+- All [211 model tests](visual-review/086-090/model-tests.txt) passed. The [build](visual-review/086-090/build.txt) produced 200 lessons and 206 indexed pages.
+- [Preview](visual-review/086-090/preview-final-review.json) and [production](visual-review/086-090/live-review.json) each passed 20 Chromium cases, 80 state checks and 60 axe scans. Checked 1400 and 320 px with motion and 1280 and 393 px with reduced motion.
+- Compared [desktop](visual-review/086-090/live-desktop-states.jpg), [reduced-motion phone](visual-review/086-090/live-phone-states.jpg), and [motion pairs](visual-review/086-090/live-motion-comparison.jpg) to the rendered What If engine-overheating [desktop](visual-review/086-090/live-reference-desktop.png) and [phone](visual-review/086-090/live-reference-phone.png) reference. All 40 production states matched the reviewed preview.
+- An initial production browser session timed out waiting for a diagram. The complete rerun provided the production evidence above.
+- Compared all 40 desktop and phone SVG outputs for lessons 081–085 with the prior build. The [regression check](visual-review/086-090/earlier-scene-regression.json) found identical markup.
+- Checked scene details against NIDCD, OpenStax, NCBI Bookshelf, and NIGMS references linked by lesson in the machine-readable ledger.
+- The [native keyboard smoke test](visual-review/086-090/live-keyboard.json) covers 002, 085–091, 101, and 200. Individual screenshots and frame pairs are linked in the [per-ID ledger](visual-quality-ledger.json).
 
 ## Batch 081–085 publication evidence
 
