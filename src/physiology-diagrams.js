@@ -369,6 +369,7 @@ function clock(n, mobile) {
   const lightColor = dimLight ? '#8ba0be' : amber;
   const source = n===3 ? box(23,47,24,37,'#374e60',cyan,4)+box(27,51,16,23,'#558fad',cyan,2)+circle(35,79,1.4,ink)
     : dimLight ? shape('M46 47q-13 15 8 28-20 10-29-4-9-16 9-24z','#8da4bf','#c0c9da',1.6)
+      : n===0 ? shape('M22 67a16 16 0 0 1 32 0Z','#9f7241',amber,2) + line('M15 69h47m-24-26v-5m-17 13-4-4m35 4 4-4',amber,1.6)
       : circle(38,63,14,'#9f7241',amber,2)+line('M38 41v-5m0 54v-5M17 63h-5m52 0h-5m-36-15-4-4m34 34 4 4m-1-37 4-4M23 79l-4 4',amber,1.6);
   const eye = shape('M89 64q13-15 38-15 24 0 41 15-17 18-40 18-22 0-39-18Z','#496175','#9fc3c8',1.8) +
     ellipse(124,65,11,13,'#5391a4',cyan)+ellipse(124,65,4,8,'#193742') +
@@ -377,6 +378,10 @@ function clock(n, mobile) {
     line('M176 105q20-12 33 1 10-13 25-12m-46 34q12-10 27-2 18-14 34-5m-13-17q23-4 37 13m-49 36q15-16 38-9m-9 17q13-2 22-12','#a382a0',1.6);
   const cue = 'M157 67q24 8 38 52';
   const hormone = dimLight ? green : late ? coral : steel;
+  const rhythmOutput = 'M207 120q54-27 79-65';
+  const rhythms = box(274,25,72,33,'#263e4a',cyan,5) +
+    middle(310,37,'DAILY RHYTHMS',8.5,cyan) +
+    line('M286 48h7l5-6 5 11 5-7h21',cyan,1.4);
   const art = field() + middle(180,18,'LIGHT · RETINA · BRAIN CLOCK',11) +
     source + pointer('M58 65h28',85,65,0,lightColor) +
     (!dimLight ? moving(shape('M-5 -2h5l4 2-4 2h-5Z',lightColor),'M59 65h27',.65,0,'auto') : '') +
@@ -388,6 +393,8 @@ function clock(n, mobile) {
     pointer('M262 135l48 12',309,147,14,hormone) + label(270,122,'PINEAL',10,hormone) +
     label(320,163,dimLight?'HIGHER':late?'LOWER':'LOW',9,hormone,'middle') +
     (dimLight ? moving(shape('M-5 -2h5l4 2-4 2h-5Z',green),'M262 135l48 12',1.15,.12,'auto') : '') +
+    (n===1 ? pointer(rhythmOutput,286,55,306,cyan) + rhythms +
+      moving(shape('M-5 -2h5l4 2-4 2h-5Z',cyan),rhythmOutput,1.07,.3,'auto') : '') +
     middle(180,210,['Light provides a cue for clock timing.','The clock coordinates daily rhythms.','Dim conditions permit the nighttime signal.','Late light can suppress the night signal.'][n],11,dimLight?green:lightColor);
   return frame(mobile,'Light and the body clock',['Morning light','Daytime light','Evening dimness','Light late at night'][n],art,
     [['RETINAL CUE',['Morning light','Daylight','Dim','Light at night'][n],lightColor],
