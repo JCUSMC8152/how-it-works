@@ -49,7 +49,7 @@ function glucoseFeedback(n, mobile) {
     (response ? pointer('M246 71v9',246,80,90,cyan) + moving(insulin, 'M246 57v42h-95l-45 51', 1.3) +
       moving(insulin, 'M270 51V99h35v44', 1.05, .18) + moving(glucose, 'M140 103l-58 53', 1, .32) +
       pointer('M105 120l-14 27',91,147,117,cyan) + pointer('M284 120v22',284,142,90,cyan) : '') +
-    (n === 3 ? pointer('M321 144q16-8 14-24',335,120,262,green) + pointer('M327 80q-8-8-19-9',308,71,190,green) : '') +
+    (n === 3 ? pointer('M327 80q-8-8-19-9',308,71,190,green) : '') +
     muscle + liver + middle(180, 217, ['A regulated baseline before the meal.', 'Absorption adds glucose to blood.', 'Insulin signals uptake and reduces liver output.', 'Falling glucose reduces the release stimulus.'][n], 11, n >= 2 ? green : amber);
   return frame(mobile, 'Blood glucose feedback', ['Before a meal','Glucose rises after absorption','Beta cells release insulin','Glucose returns toward baseline'][n], art,
     [['BLOOD GLUCOSE', ['Baseline','Rising','Elevated','Falling'][n], amber], ['INSULIN SIGNAL', ['Basal','Increasing','Active','Easing'][n], cyan],
@@ -96,7 +96,7 @@ function clot(n, mobile) {
     label(178,177,'Fibrin strands',11,fibrin ? cyan : muted) + line('M269 170l13 7 12-7',fibrin ? cyan : dim,1.8) +
     middle(180,208,['Blood cells pass the intact wall.','Platelets stick and recruit more platelets.','Fibrin reinforces the platelet plug.','The clot breaks down as the lining heals.'][n],12,n===3 ? green : ink);
   return frame(mobile,'Blood clot formation',['Intact vessel','Platelet plug forms','Fibrin stabilizes the plug','Repair and regulated clot removal'][n],art,
-    [['VESSEL WALL', ['Intact','Damaged','Plugged','Repaired'][n], coral], ['PLATELETS', ['Circulating','Gathering','Held in mesh','Clot cleared'][n], amber],
+    [['VESSEL WALL', ['Intact','Damaged','Plugged','Repaired'][n], coral], ['PLATELETS', ['Circulating','Gathering','Held in mesh','Plug resolving'][n], amber],
      ['FIBRIN', ['Absent','Not shown yet','Reinforcing','Breaking down'][n], cyan]],
     ['Platelets and fibrin help seal the local injury.', 'Simplified stages overlap during healing.']);
 }
@@ -114,20 +114,20 @@ function bone(n, mobile) {
   ];
   const material = ['#733c51','#427675','#9c7955','#ad8d66'][n];
   const accent = [coral,cyan,amber,green][n];
-  const callus = `<g opacity="1">${shape(callusShapes[n],material,accent,2)}
-    ${change('opacity', '.38;1', .72)}
-    <animateTransform attributeName="transform" type="translate" values="28 18;0 0" dur=".8s" fill="freeze" additive="sum"/>
-    <animateTransform attributeName="transform" type="scale" values=".84;1" dur=".8s" fill="freeze" additive="sum"/>
-    </g>`;
   const struts = n === 2 ? line('M130 97l24-32 34 71 33-62M128 122l45-58 26 72 24-17M135 85l80 30m-75 9 79-37', '#ffcc90',2.2)
     : n === 3 ? shape('M112 95q69-11 132 0v22q-70 7-132 0Z','#724d45','#dfb98b',1.5)
       : n === 1 ? line('M137 91q40-30 82 0m-84 21q43-28 86 0m-79 19q31-19 66-2', '#80b4ae',2.2)
         : [[164,92],[188,93],[174,119],[198,121],[152,114]].map(([x,y])=>place(x,y,redCell)).join('');
+  const callus = `<g opacity="1">${shape(callusShapes[n],material,accent,2)}${struts}
+    ${change('opacity', '.38;1', .72)}
+    <animateTransform attributeName="transform" type="translate" values="28 18;0 0" dur=".8s" fill="freeze" additive="sum"/>
+    <animateTransform attributeName="transform" type="scale" values=".84;1" dur=".8s" fill="freeze" additive="sum"/>
+    </g>`;
   const art = field() + middle(180,20,'LONG BONE · FRACTURE CROSSING THE SHAFT',11) +
     ends.map(d=>shape(d,'#b89770','#f5c78e',2)).join('') +
     marrow.map(d=>shape(d,'#68474a','#db9c85',1.7)).join('') +
     line('M31 80l86 8m-84 42l87-3m122-39 85-7m-84 46 85 4','#edbf94',1.2) +
-    callus + struts +
+    callus +
     (n === 3 ? line('M123 76q60-5 108 0m-108 58q59 8 108 0',green,2) : '') +
     pointer('M179 175v-15',179,158,270,accent) +
     middle(180,190,['BLOOD COLLECTS IN THE GAP','FIBROCARTILAGE BRIDGES THE GAP','NEW WOVEN BONE LINKS THE ENDS','INNER CANAL AND SHAFT RESHAPE'][n],11,accent) +
@@ -178,14 +178,14 @@ function vestibular(n, mobile) {
   return frame(mobile,'Inner-ear motion sensing',['Rotation starts','Sustained rotation','Rotation stops','Head tilts'][n],art,
     [['SENSING ORGAN',tilt ? 'Utricle / saccule' : 'Semicircular canal',cyan],
     ['STRUCTURE',tilt ? 'Weighted layer' : 'Cupula',amber],
-    ['RESPONSE',['Bends one way','Recenters','Bends opposite','Hair cells shear'][n],green]],
+    ['RESPONSE',['Bends one way','Recenters','Bends opposite','Bundles bend'][n],green]],
     ['Canals sense changing rotation in three planes.', 'Otolith organs sense tilt and linear acceleration.']);
 }
 
 const odor = shape('M-5 -1L0 -5 5 -1 2 4-3 3Z','#73543a',amber,1.3);
 
 function smell(n, mobile) {
-  const signals = [[],[0,2],[0,2],[0,2]][n];
+  const signals = [[],[],[0,2],[0,2]][n];
   const pattern = [amber,'#c4b4ee',cyan];
   const airway = 'M25 147C46 119 83 101 116 106 147 110 153 148 144 181';
   const cross = shape('M144 52C112 44 82 56 70 82L32 115l-17 27 28 4 7 16 27 3 7 20 42 10 28-10q12-30 8-64 18-52-18-69Z','#674450','#bc8190',1.8) +
@@ -194,7 +194,8 @@ function smell(n, mobile) {
     pointer('M130 104l44-43',174,61,315,amber) + label(15,178,'NOSTRIL',10,muted);
   const receptorCells = [211,260,309].map((x,i)=>{
     const active = signals.includes(i);
-    const color = active ? pattern[i] : steel;
+    const contact = n === 1 && (i === 0 || i === 2);
+    const color = active ? pattern[i] : contact ? amber : steel;
     const branch = `M${x} 128v13q0 10 ${261-x} 20v8`;
     return line(`M${x-12} 87q12-10 24 0m-22-1-3-11m20 11 3-11`,color,1.6) +
       shape(`M${x} 87q-10 13-5 28l5 13 5-13q5-15-5-28Z`,active?'#496264':'#385563',color,1.5) +
@@ -205,11 +206,11 @@ function smell(n, mobile) {
   const inset = box(177,31,168,162,'#203944',steel,8) +
     middle(261,48,'OLFACTORY EPITHELIUM',10) +
     box(186,59,150,22,'#47575d','#ad926b',5) + label(193,74,'MUCUS',9,ink) +
-    (n ? place(239,69,odor)+place(280,68,odor)+place(309,70,odor) + moving(odor,'M230 64q24 5 46 15',1.4,.15) : '') +
+    (n ? place(211,74,odor)+place(280,68,odor)+place(309,74,odor) + moving(odor,n===1?'M232 62q-11 0-21 14':'M230 64q24 5 46 15',1.4,.15) : '') +
     receptorCells +
-    ellipse(261,169,29,13,n===0?'#3d5260':'#6d604d',n===0?steel:amber) +
+    ellipse(261,169,29,13,n<2?'#3d5260':'#6d604d',n<2?steel:amber) +
     middle(261,173,'BULB',10,ink) +
-    label(196,187,n===3 ? 'SAME PATTERN · LOWER RESPONSE' : n===0 ? 'NO ODORANT-DRIVEN PATTERN' : 'A + C ACTIVE IN THIS EXAMPLE',8.5,n===0?muted:green);
+    label(196,187,n===3 ? 'SAME PATTERN · LOWER RESPONSE' : n===0 ? 'NO ODORANT-DRIVEN PATTERN' : n===1 ? 'ODORANT CONTACTS CILIA' : 'A + C ACTIVE IN THIS EXAMPLE',8.5,n===0?muted:green);
   const art = field() + middle(180,19,'NASAL AIRWAY · MAGNIFIED SENSORY PATCH',11) +
     cross + (n ? [0,.38,.76].map(delay=>moving(odor,'M25 147C52 122 80 105 115 104',1.45,delay)).join('') +
       place(68,121,odor)+place(108,103,odor) : '') +
