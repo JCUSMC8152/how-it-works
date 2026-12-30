@@ -223,7 +223,187 @@ function smell(n, mobile) {
     ['Different odorants can activate different combinations.', 'Adaptation can reduce the signal during continued exposure.']);
 }
 
-const scenes = [glucoseFeedback, clot, bone, vestibular, smell];
+function taste(n, mobile) {
+  const quality = ['Sweet','Salty','Sour','Bitter'][n];
+  const colors = ['#fdad98',cyan,amber,'#d6b6ef'];
+  const current = colors[n];
+  const stimuli = ['M-7 0l4-5 6-1 4 5-5 5-5 1Z','M-5 -5H5V5H-5Z','M-6 0 0-6 6 0 0 6Z','M-6 2l2-7h7l4 7-5 4Z'];
+  const token = shape(stimuli[n], '#465462', current, 1.7);
+  const cells = ['M164 62Q103 120 143 157Q177 152 170 68Z',
+    'M173 62Q138 125 165 167Q187 151 177 66Z',
+    'M181 62Q217 124 192 168Q171 151 177 66Z',
+    'M189 62Q251 113 223 155Q182 155 185 64Z'];
+  const branches = ['M150 153q13 25 53 25H332','M173 160q16 18 30 18H332','M187 159q9 19 16 19H332','M220 148q-17 20-17 30H332'];
+  const art = field() + middle(180,17,'TASTE BUD · MAGNIFIED CROSS-SECTION',11) +
+    shape('M14 34q74 14 142 0 17-4 22-13 6 9 24 13 71 13 144 1v23H14Z','#31535c','#587782',1.2) +
+    shape('M16 53h146l7 13-27 28-17 45-7 25H16Z','#684451','#b97587',1.5) +
+    shape('M343 53H194l-8 14 35 24 22 47 6 26h94Z','#684451','#b97587',1.5) +
+    line('M26 81l26 13 29-12m-35 32 23-10 29 12m196-22 20-11 21 10m-71 33 23-13 29 15','#a4697b',1.2) +
+    label(24,48,'SALIVA',10,cyan) + middle(178,51,'PORE',9,ink) +
+    place(141,32,token) + place(210,37,token) + moving(token,'M114 35q34-11 62 24',1.25,0) +
+    branches.map((d,i)=>line(d,n===i?current:dim,n===i?3.2:1.7)).join('') +
+    cells.map((d,i)=>shape(d,n===i?'#6b5b61':'#35515d',n===i?current:steel,1.8)).join('') +
+    [147,172,188,211].map((x,i)=>ellipse(x,132,6,9,n===i?current:'#6b8a95')).join('') +
+    [166,174,182,190].map((x,i)=>line(`M${x} 69l${(x-178)/4} -10`,i===n?current:steel,1.8)).join('') +
+    moving(shape('M-8 -2h7l5 2-5 2h-7Z',current),branches[n],1.28,.28,'auto') +
+    label(253,165,'SENSORY NERVE',10,current) + label(28,191,'Illustrative cell pathways',10,muted) +
+    middle(180,213,['Sweet-responsive receptors start a signal.','A sodium-related input starts a signal.','A proton-sensitive pathway responds to acidity.','Bitter-responsive receptors start a signal.'][n],11,current);
+  return frame(mobile,'Taste signaling',quality+' example',art,
+    [['STIMULUS',['Sweet compound','Sodium example','Acidic solution','Bitter compound'][n],current],
+     ['PATHWAY',['Receptor-mediated','Ion-related','Proton-sensitive','Receptor-mediated'][n],cyan],['OUTPUT','Sensory signal',green]],
+    ['Different taste-cell pathways can share a taste bud.', 'The diagram shows examples without mapping the tongue.']);
+}
+
+const water = shape('M0-7q5 6 5 9a5 5 0 0 1-10 0q0-3 5-9Z','#396a83',cyan,1.3);
+
+function skin(n, mobile) {
+  const broken = n === 2, renew = n === 3;
+  const brick = (x,y,w,color) => shape(`M${x} ${y+3}l5-3h${w-9}l4 3v8l-5 3h-${w-9}l-4-3Z`,color,'#dca17e',1);
+  const upper = Array.from({length:3},(_,row)=>Array.from({length:8},(_,j)=>{
+    const x=18+j*31+(row%2)*5;
+    return broken && (j===3 || j===4) ? '' : brick(x,42+row*13,28,row===0?'#a87563':'#926558');
+  }).join('')).join('');
+  const layers = shape('M17 78H267v59q-34-15-59 0-26 15-52 2-27-15-53 0-30 17-47 2-17-13-39-3Z','#6e4655','#b78292',1.5) +
+    shape('M17 138q22-10 39 3 17 15 47-2 26-15 53 0 26 13 52-2 25-15 59 0v54H17Z','#563b52','#9b7187',1.4);
+  const cells = Array.from({length:25},(_,i)=>{
+    const x=29+(i%8)*29+(Math.floor(i/8)%2)*5;
+    const y=91+Math.floor(i/8)*16;
+    return broken && i%8>=3 && i%8<=4 && y<118 ? '' : ellipse(x,y,7,i<8?4.5:6.5,'#936879','#c395a5')+circle(x,y,1.8,'#dfadb6');
+  }).join('');
+  const gap = broken ? shape('M112 39h62l-10 16-6 14-14 10-1 28-15-13-5-20-10-13Z','#172f39','#e3a183',1.7) : '';
+  const material = shape('M0-6l6 4-2 7-7 1-4-5Z','#6a6547',amber,1.5);
+  const art = field() + middle(180,17,'SKIN · CUTAWAY THROUGH THE SURFACE',11) +
+    layers + cells + upper + gap +
+    line('M31 171q36-20 74 3t79 0 70-2','#db8298',4) + line('M31 178q36-20 74 3t79 0 70-2','#69a8bd',3) +
+    label(277,54,'OUTER',10,amber) + label(277,68,'BARRIER',10,amber) +
+    label(277,104,'LIVING',10,muted) + label(277,118,'EPIDERMIS',10,muted) +
+    label(277,167,'DERMIS',10,coral) +
+    (n===0 ? pointer('M147 22v15',147,37,90,green) + line('M138 38h18',green,2.8) : '') +
+    (n===1 ? place(190,23,water)+pointer('M191 87V35',191,35,270,cyan)+moving(water,'M190 95V25',1.42,0)+moving(water,'M218 77V23',1.65,.38) : '') +
+    (broken ? place(141,54,material)+pointer('M143 32v58',143,90,90,amber)+moving(material,'M138 27l5 65',1.4,0)+moving(material,'M155 31l-12 48',1.6,.42) : '') +
+    (renew ? pointer('M76 131V49',76,49,270,green) +
+      place(80,27,slide(ellipse(0,0,12,3.6,'#bd9279',amber),'0 25;0 0',.92)) +
+      moving(ellipse(0,0,8,5,'#b4848e',green),'M79 128V83',1.45,0) : '') +
+    middle(180,211,['Flat surface cells and lipids form a continuous layer.','Some water still diffuses through the intact layer.','The surface gap creates a route for irritants.','New cells move outward as surface cells shed.'][n],11,n===2?amber:green);
+  return frame(mobile,'Skin barrier',['Intact surface','Some water diffuses out','Small surface break','Surface renewal'][n],art,
+    [['OUTER LAYER',['Continuous','Continuous','Interrupted','Renewing'][n],amber],
+     ['MOVEMENT',['Entry limited','Water outward','Entry possible','Cells outward'][n],cyan],
+     ['OUTCOME',['Selective barrier','Loss is limited','Barrier weakened','Surface replaced'][n],green]],
+    ['Flattened outer cells and lipids slow water loss.', 'Deeper epidermal cells replenish the surface.']);
+}
+
+const fat = (r,fill='#c7864c') => circle(0,0,r,fill,amber,1.6)+ellipse(-r*.25,-r*.28,r*.36,r*.17,'#f5bc7f');
+
+function digestion(n, mobile) {
+  const active = n>=1;
+  const bileTone = active ? green : '#829279';
+  const duct = 'M117 65v40h33v15';
+  const liver = shape('M24 39q28-23 91-19 36 0 65 14-10 23-36 26l-62 17Q25 84 21 58z','#71454d','#d695a0',2) +
+    line('M95 28l-5 32-32 9m32-9 27 5','#bb7d8b',1.6) + label(36,53,'LIVER',12,ink);
+  const gall = shape('M114 61q-14 9-12 24 2 12 9 13 10-1 12-13 2-13-9-24Z','#516745',bileTone,1.7) +
+    pointer('M126 83h44',170,83,0,bileTone) + label(176,87,'GALLBLADDER',10,bileTone);
+  const lining = shape('M14 181q6-14 12 0t12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0v17H14Z','#865b69','#d290a2',1.75);
+  const sites = [[134,142],[169,151],[203,138],[235,149]];
+  const product = shape('M0-3l4 2-1 5H-3l-1-5Z','#b97b4e',amber,1.3);
+  const micelle = product + circle(0,0,8,'none',green,1.5) +
+    [0,60,120,180,240,300].map(a=>`<g transform="rotate(${a})">${circle(0,-9,1.5,green)}</g>`).join('');
+  const droplets = n===0 ? place(185,148,fat(25)) : n===1 ? sites.map(([x,y],i)=>
+    place(x,y,slide(fat([10,8,9,7][i]),`${185-x} ${148-y};0 0`,.72+i*.07))).join('') : '';
+  const products = n===2 ? [[126,145],[148,156],[182,139],[207,153],[243,139]].map(([x,y],i)=>
+    place(x,y,slide(product,`${174-x} ${146-y};0 0`,.65+i*.08))).join('') : '';
+  const art = field() + liver + gall +
+    box(14,112,332,85,'#473e4a','#a77889',9) + lining + line(duct,bileTone,4) +
+    (active ? moving(shape('M-5 -2h5l4 2-4 2h-5Z',green),duct,1.1,.03,'auto') : '') +
+    label(22,130,'INTESTINE',10,muted) + label(22,145,'LUMEN',10,muted) +
+    droplets + products +
+    (n===2 ? shape('M167 122q20-11 31 1l-3 9-13-3-4 10-12-3Z','#607187',cyan,1.6) + label(211,126,'LIPASE',10,cyan) : '') +
+    (n===3 ? place(135,145,micelle)+place(199,150,micelle)+place(249,146,micelle) +
+      moving(micelle,'M276 139q-22 0-26 27',1.48,0)+moving(product,'M250 164v21',1.48,.43) +
+      pointer('M276 148v28',276,176,90,green)+label(283,155,'PRODUCTS',9,green) : '') +
+    middle(180,215,['A large droplet exposes limited surface area.','More small droplets expose more fat surface.','Lipase separates triglycerides into products.','Micelles deliver products near the lining.'][n],11,active?green:ink);
+  return frame(mobile,'Bile and fat digestion',['Large fat droplet','Bile disperses fat','Lipase acts','Products reach the lining'][n],art,
+   [['FAT FORM',['Large droplet','Small droplets','Digestion products','Products in micelles'][n],amber],
+    ['BILE ROLE',['Stored for release','Helps disperse fat','Keeps fat dispersed','Helps deliver'][n],green],
+    ['SITE','Small intestine',cyan]],
+   ['Bile helps disperse fat. Lipase breaks triglycerides down.', 'Micelles release products near the lining.']);
+}
+
+const oxygen = circle(-3,0,3.5,'#366579',cyan)+circle(3,0,3.5,'#366579',cyan);
+
+function hemoglobin(n, mobile) {
+  const loadOxygen = n===1, release = n===3;
+  const sourceOrgan = n<=1;
+  const organ = sourceOrgan ? shape('M69 48q-23-22-42-5-16 16-16 38q0 23 25 23l18-9 11-18 8 17 22 10q24 0 24-21 0-25-16-40-17-14-34 5Z','#674956','#c6879c',1.7) +
+    line('M67 38v37m0-16-22 15m22-15 19 15','#eca9b9',3) + [35,45,54,83,93,103].map((x,i)=>circle(x,85+i%2*4,6,'#865767','#d99ba9')).join('')
+    : Array.from({length:7},(_,i)=>{
+      const x=24+(i%3)*35+(Math.floor(i/3)%2)*7,y=51+Math.floor(i/3)*20;
+      return ellipse(x,y,16,8,'#65475e','#be8fa8')+ellipse(x,y,5,3,'#966b88');
+    }).join('');
+  const cSites=[[222,99],[269,99],[222,133],[269,133]];
+  const filled = [2,4,4,2][n];
+  const sample = cSites.map(([x,y],i)=>ellipse(x,y,18,13,'#695267','#e3a2aa') +
+    (i<filled?place(x,y,oxygen):circle(x,y,4.5,'#3f3446','#ba8992'))).join('');
+  const flowingCell = ellipse(0,0,19,10,'#a95268','#ed91a2')+ellipse(0,0,8,4,'#69384d','#d88092')+
+    (n>=1&&n<=2?oxygen:'');
+  const art = field() + middle(180,18,'GAS EXCHANGE · RED CELL CUTAWAY',11) +
+    organ + middle(66,117,sourceOrgan?'LUNG ALVEOLI':'BODY TISSUE',10,sourceOrgan?cyan:coral) +
+    box(16,136,159,45,'#563948','#c67f95',7) + place(48,159,flowingCell)+place(98,162,flowingCell) +
+    moving(flowingCell,'M38 156H151',1.7,0) + label(21,198,'CAPILLARY BLOOD',10,coral) +
+    (loadOxygen ? pointer('M72 120v15',72,135,90,cyan)+moving(oxygen,'M76 83v56h30',1.1,.03) : '') +
+    (release ? pointer('M98 135V114',98,114,270,cyan)+moving(oxygen,'M106 151L73 83',1.32,0) : '') +
+    pointer('M170 159l36-18',206,141,335,steel) +
+    ellipse(251,115,83,59,'#713c52','#e5a1ae') + ellipse(251,115,65,44,'#553543','#c07d92') +
+    sample + middle(251,64,'HEMOGLOBIN',10,ink) +
+    middle(251,169,'O₂ binding sites',10,cyan) +
+    middle(180,215,['Some oxygen remains in returning blood.','Oxygen diffuses in and loads onto hemoglobin.','Blood transports oxygen bound to hemoglobin.','Oxygen unloads toward consuming cells.'][n],11,cyan);
+  return frame(mobile,'Hemoglobin carries oxygen',['Before the lungs','Loading in a lung capillary','Transport in systemic arteries','Unloading at active tissue'][n],art,
+    [['LOCATION',['Returning blood','Lung capillary','Systemic artery','Active tissue'][n],coral],
+     ['OXYGEN',['Some bound','Loads','Mostly bound','Unloads'][n],cyan],
+     ['MECHANISM',['Circulation','Diffusion inward','Blood flow','Diffusion outward'][n],green]],
+    ['Each hemoglobin molecule can bind up to four O₂.', 'The four sites show a sample, without measuring saturation.']);
+}
+
+function clock(n, mobile) {
+  const dimLight = n===2;
+  const late = n===3;
+  const lightColor = dimLight ? '#8ba0be' : amber;
+  const source = n===3 ? box(23,47,24,37,'#374e60',cyan,4)+box(27,51,16,23,'#558fad',cyan,2)+circle(35,79,1.4,ink)
+    : dimLight ? shape('M46 47q-13 15 8 28-20 10-29-4-9-16 9-24z','#8da4bf','#c0c9da',1.6)
+      : n===0 ? shape('M22 67a16 16 0 0 1 32 0Z','#9f7241',amber,2) + line('M15 69h47m-24-26v-5m-17 13-4-4m35 4 4-4',amber,1.6)
+      : circle(38,63,14,'#9f7241',amber,2)+line('M38 41v-5m0 54v-5M17 63h-5m52 0h-5m-36-15-4-4m34 34 4 4m-1-37 4-4M23 79l-4 4',amber,1.6);
+  const eye = shape('M89 64q13-15 38-15 24 0 41 15-17 18-40 18-22 0-39-18Z','#496175','#9fc3c8',1.8) +
+    ellipse(124,65,11,13,'#5391a4',cyan)+ellipse(124,65,4,8,'#193742') +
+    line('M155 56q8 10 0 20','#e7a6a4',2.6);
+  const brain = shape('M159 118q-7-15 8-24 6-14 25-13 18-12 38-2 17-6 32 9 17 3 19 17 18 11 12 29 5 16-13 26-6 14-25 9l-10 12-18-7 1-14q-25 6-38-8-22 1-28-18z','#5e495f','#ab8ca7',1.7) +
+    line('M176 105q20-12 33 1 10-13 25-12m-46 34q12-10 27-2 18-14 34-5m-13-17q23-4 37 13m-49 36q15-16 38-9m-9 17q13-2 22-12','#a382a0',1.6);
+  const cue = 'M157 67q24 8 38 52';
+  const hormone = dimLight ? green : late ? coral : steel;
+  const rhythmOutput = 'M207 120q54-27 79-65';
+  const rhythms = box(274,25,72,33,'#263e4a',cyan,5) +
+    middle(310,37,'DAILY RHYTHMS',8.5,cyan) +
+    line('M286 48h7l5-6 5 11 5-7h21',cyan,1.4);
+  const art = field() + middle(180,18,'LIGHT · RETINA · BRAIN CLOCK',11) +
+    source + pointer('M58 65h28',85,65,0,lightColor) +
+    (!dimLight ? moving(shape('M-5 -2h5l4 2-4 2h-5Z',lightColor),'M59 65h27',.65,0,'auto') : '') +
+    eye + label(108,42,'RETINA',10,cyan) + brain +
+    pointer(cue,195,119,75,dimLight ? dim : cyan) +
+    (!dimLight ? moving(shape('M-5 -2h5l4 2-4 2h-5Z',cyan),cue,1.04,.13,'auto') : '') +
+    circle(196,123,8,'#365c5c',cyan,2) + pointer('M184 123h-27',157,123,180,cyan) +
+    label(101,126,'SCN CLOCK',10,cyan) + circle(257,134,6,'#5d5145',hormone,2) +
+    pointer('M262 135l48 12',309,147,14,hormone) + label(270,122,'PINEAL',10,hormone) +
+    label(320,163,dimLight?'HIGHER':late?'LOWER':'LOW',9,hormone,'middle') +
+    (dimLight ? moving(shape('M-5 -2h5l4 2-4 2h-5Z',green),'M262 135l48 12',1.15,.12,'auto') : '') +
+    (n===1 ? pointer(rhythmOutput,286,55,306,cyan) + rhythms +
+      moving(shape('M-5 -2h5l4 2-4 2h-5Z',cyan),rhythmOutput,1.07,.3,'auto') : '') +
+    middle(180,210,['Light provides a cue for clock timing.','The clock coordinates daily rhythms.','Dim conditions permit the nighttime signal.','Late light can suppress the night signal.'][n],11,dimLight?green:lightColor);
+  return frame(mobile,'Light and the body clock',['Morning light','Daytime light','Evening dimness','Light late at night'][n],art,
+    [['RETINAL CUE',['Morning light','Daylight','Dim','Light at night'][n],lightColor],
+     ['SCN CLOCK',['Timing cue','Coordinates rhythms','Night phase','Timing can shift'][n],cyan],
+     ['MELATONIN',['Daytime low','Low','Rises at night','Can be suppressed'][n],hormone]],
+    ['The effect of light depends on biological timing.', 'Sleep pressure and behavior also affect sleep.']);
+}
+
+const scenes = [glucoseFeedback, clot, bone, vestibular, smell, taste, skin, digestion, hemoglobin, clock];
 
 export function physiologyScene(id, state, mobile) {
   return scenes[id - 81](state, mobile);
