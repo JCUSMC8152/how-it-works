@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T14:53:13.892759+00:00",
+  "updated": "2026-12-30T14:31:01.306083+00:00",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -2306,14 +2306,45 @@
       "id": 81,
       "slug": "insulin-feedback",
       "title": "How Insulin Helps Regulate Blood Glucose",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/081-085/live-81-desktop-state-0.png",
+          "docs/visual-review/081-085/live-81-desktop-state-1.png",
+          "docs/visual-review/081-085/live-81-desktop-state-2.png",
+          "docs/visual-review/081-085/live-81-desktop-state-3.png",
+          "docs/visual-review/081-085/live-81-phone-state-0.png",
+          "docs/visual-review/081-085/live-81-phone-state-1.png",
+          "docs/visual-review/081-085/live-81-phone-state-2.png",
+          "docs/visual-review/081-085/live-81-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/081-085/live-81-motion-start.png",
+          "docs/visual-review/081-085/live-81-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/081-085/preview-review.json",
+          "docs/visual-review/081-085/live-review.json",
+          "docs/visual-review/081-085/live-keyboard.json",
+          "docs/visual-review/081-085/live-asset-integrity.json",
+          "docs/visual-review/081-085/model-tests.txt",
+          "docs/visual-review/081-085/build.txt"
+        ],
+        "tests": [
+          "2026-12-30: All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.",
+          "2026-12-30: Preview and production each passed 20 Chromium cases, 80 state checks and 60 axe scans across four viewport and motion settings.",
+          "2026-12-30: Reviewed live desktop states, reduced-motion phone states and motion pairs against the rendered What If engine-overheating experience. All 40 live state captures matched preview.",
+          "2026-12-30: Native keyboard selection, guided advance, enlargement, fit and playback checks passed.",
+          "Intestine, pancreas, blood vessel, muscle, fat, and liver show where glucose enters and where insulin acts. The final state shows less stimulus for secretion."
+        ],
+        "scientific_references": [
+          "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes",
+          "https://www.niddk.nih.gov/news/archive/2013/new-mechanism-proposed-glucose-lowering-effect-metformin-drug-type-2-diabetes"
+        ],
+        "source_commit": "5a10b7760620aabfb390b2768a14a6a5b712ac14",
+        "merged_commit": "64e994d5be62236bc5c97e41d20d7fe34c1870e3",
+        "preview_deployment": "85cf4889-e110-4369-82b1-9cd173c61902",
+        "production_deployment": "68356311-93b7-4de0-b31f-d41722077082"
       },
       "open_findings": []
     },
@@ -2321,14 +2352,44 @@
       "id": 82,
       "slug": "blood-clotting",
       "title": "How Blood Forms a Clot",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/081-085/live-82-desktop-state-0.png",
+          "docs/visual-review/081-085/live-82-desktop-state-1.png",
+          "docs/visual-review/081-085/live-82-desktop-state-2.png",
+          "docs/visual-review/081-085/live-82-desktop-state-3.png",
+          "docs/visual-review/081-085/live-82-phone-state-0.png",
+          "docs/visual-review/081-085/live-82-phone-state-1.png",
+          "docs/visual-review/081-085/live-82-phone-state-2.png",
+          "docs/visual-review/081-085/live-82-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/081-085/live-82-motion-start.png",
+          "docs/visual-review/081-085/live-82-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/081-085/preview-review.json",
+          "docs/visual-review/081-085/live-review.json",
+          "docs/visual-review/081-085/live-keyboard.json",
+          "docs/visual-review/081-085/live-asset-integrity.json",
+          "docs/visual-review/081-085/model-tests.txt",
+          "docs/visual-review/081-085/build.txt"
+        ],
+        "tests": [
+          "2026-12-30: All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.",
+          "2026-12-30: Preview and production each passed 20 Chromium cases, 80 state checks and 60 axe scans across four viewport and motion settings.",
+          "2026-12-30: Reviewed live desktop states, reduced-motion phone states and motion pairs against the rendered What If engine-overheating experience. All 40 live state captures matched preview.",
+          "2026-12-30: Native keyboard selection, guided advance, enlargement, fit and playback checks passed.",
+          "Red cells move through a vessel cutaway while platelets assemble at the local injury. Fibrin strands reinforce the plug, which resolves as the lining heals."
+        ],
+        "scientific_references": [
+          "https://openstax.org/books/anatomy-and-physiology/pages/18-5-hemostasis"
+        ],
+        "source_commit": "5a10b7760620aabfb390b2768a14a6a5b712ac14",
+        "merged_commit": "64e994d5be62236bc5c97e41d20d7fe34c1870e3",
+        "preview_deployment": "85cf4889-e110-4369-82b1-9cd173c61902",
+        "production_deployment": "68356311-93b7-4de0-b31f-d41722077082"
       },
       "open_findings": []
     },
@@ -2336,14 +2397,44 @@
       "id": 83,
       "slug": "bone-repair",
       "title": "How a Broken Bone Repairs",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/081-085/live-83-desktop-state-0.png",
+          "docs/visual-review/081-085/live-83-desktop-state-1.png",
+          "docs/visual-review/081-085/live-83-desktop-state-2.png",
+          "docs/visual-review/081-085/live-83-desktop-state-3.png",
+          "docs/visual-review/081-085/live-83-phone-state-0.png",
+          "docs/visual-review/081-085/live-83-phone-state-1.png",
+          "docs/visual-review/081-085/live-83-phone-state-2.png",
+          "docs/visual-review/081-085/live-83-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/081-085/live-83-motion-start.png",
+          "docs/visual-review/081-085/live-83-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/081-085/preview-review.json",
+          "docs/visual-review/081-085/live-review.json",
+          "docs/visual-review/081-085/live-keyboard.json",
+          "docs/visual-review/081-085/live-asset-integrity.json",
+          "docs/visual-review/081-085/model-tests.txt",
+          "docs/visual-review/081-085/build.txt"
+        ],
+        "tests": [
+          "2026-12-30: All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.",
+          "2026-12-30: Preview and production each passed 20 Chromium cases, 80 state checks and 60 axe scans across four viewport and motion settings.",
+          "2026-12-30: Reviewed live desktop states, reduced-motion phone states and motion pairs against the rendered What If engine-overheating experience. All 40 live state captures matched preview.",
+          "2026-12-30: Native keyboard selection, guided advance, enlargement, fit and playback checks passed.",
+          "A longitudinal cutaway shows the hematoma, fibrocartilage bridge, woven bone, and restored contour and canal during remodeling."
+        ],
+        "scientific_references": [
+          "https://www.ncbi.nlm.nih.gov/books/NBK551678/"
+        ],
+        "source_commit": "5a10b7760620aabfb390b2768a14a6a5b712ac14",
+        "merged_commit": "64e994d5be62236bc5c97e41d20d7fe34c1870e3",
+        "preview_deployment": "85cf4889-e110-4369-82b1-9cd173c61902",
+        "production_deployment": "68356311-93b7-4de0-b31f-d41722077082"
       },
       "open_findings": []
     },
@@ -2351,14 +2442,45 @@
       "id": 84,
       "slug": "vestibular-balance",
       "title": "How the Inner Ear Senses Motion",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/081-085/live-84-desktop-state-0.png",
+          "docs/visual-review/081-085/live-84-desktop-state-1.png",
+          "docs/visual-review/081-085/live-84-desktop-state-2.png",
+          "docs/visual-review/081-085/live-84-desktop-state-3.png",
+          "docs/visual-review/081-085/live-84-phone-state-0.png",
+          "docs/visual-review/081-085/live-84-phone-state-1.png",
+          "docs/visual-review/081-085/live-84-phone-state-2.png",
+          "docs/visual-review/081-085/live-84-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/081-085/live-84-motion-start.png",
+          "docs/visual-review/081-085/live-84-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/081-085/preview-review.json",
+          "docs/visual-review/081-085/live-review.json",
+          "docs/visual-review/081-085/live-keyboard.json",
+          "docs/visual-review/081-085/live-asset-integrity.json",
+          "docs/visual-review/081-085/model-tests.txt",
+          "docs/visual-review/081-085/build.txt"
+        ],
+        "tests": [
+          "2026-12-30: All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.",
+          "2026-12-30: Preview and production each passed 20 Chromium cases, 80 state checks and 60 axe scans across four viewport and motion settings.",
+          "2026-12-30: Reviewed live desktop states, reduced-motion phone states and motion pairs against the rendered What If engine-overheating experience. All 40 live state captures matched preview.",
+          "2026-12-30: Native keyboard selection, guided advance, enlargement, fit and playback checks passed.",
+          "Three canals provide context for the enlarged cupula. It bends in opposite directions at start and stop, recenters during steady rotation, and gives way to an otolith inset for tilt."
+        ],
+        "scientific_references": [
+          "https://www.ncbi.nlm.nih.gov/books/NBK10863/",
+          "https://www.ncbi.nlm.nih.gov/books/NBK11159/"
+        ],
+        "source_commit": "5a10b7760620aabfb390b2768a14a6a5b712ac14",
+        "merged_commit": "64e994d5be62236bc5c97e41d20d7fe34c1870e3",
+        "preview_deployment": "85cf4889-e110-4369-82b1-9cd173c61902",
+        "production_deployment": "68356311-93b7-4de0-b31f-d41722077082"
       },
       "open_findings": []
     },
@@ -2366,14 +2488,44 @@
       "id": 85,
       "slug": "sense-of-smell",
       "title": "How Smell Begins in the Nose",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/081-085/live-85-desktop-state-0.png",
+          "docs/visual-review/081-085/live-85-desktop-state-1.png",
+          "docs/visual-review/081-085/live-85-desktop-state-2.png",
+          "docs/visual-review/081-085/live-85-desktop-state-3.png",
+          "docs/visual-review/081-085/live-85-phone-state-0.png",
+          "docs/visual-review/081-085/live-85-phone-state-1.png",
+          "docs/visual-review/081-085/live-85-phone-state-2.png",
+          "docs/visual-review/081-085/live-85-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/081-085/live-85-motion-start.png",
+          "docs/visual-review/081-085/live-85-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/081-085/preview-review.json",
+          "docs/visual-review/081-085/live-review.json",
+          "docs/visual-review/081-085/live-keyboard.json",
+          "docs/visual-review/081-085/live-asset-integrity.json",
+          "docs/visual-review/081-085/model-tests.txt",
+          "docs/visual-review/081-085/build.txt"
+        ],
+        "tests": [
+          "2026-12-30: All 211 model tests passed. The build produced 200 lessons and 206 indexed pages.",
+          "2026-12-30: Preview and production each passed 20 Chromium cases, 80 state checks and 60 axe scans across four viewport and motion settings.",
+          "2026-12-30: Reviewed live desktop states, reduced-motion phone states and motion pairs against the rendered What If engine-overheating experience. All 40 live state captures matched preview.",
+          "2026-12-30: Native keyboard selection, guided advance, enlargement, fit and playback checks passed.",
+          "Odorant shapes travel through the nasal airway into mucus. Cilia contact precedes a combined receptor signal, and sustained exposure lowers the response."
+        ],
+        "scientific_references": [
+          "https://www.nidcd.nih.gov/health/smell-disorders"
+        ],
+        "source_commit": "5a10b7760620aabfb390b2768a14a6a5b712ac14",
+        "merged_commit": "64e994d5be62236bc5c97e41d20d7fe34c1870e3",
+        "preview_deployment": "85cf4889-e110-4369-82b1-9cd173c61902",
+        "production_deployment": "68356311-93b7-4de0-b31f-d41722077082"
       },
       "open_findings": []
     },

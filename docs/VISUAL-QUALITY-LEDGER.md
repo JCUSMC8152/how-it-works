@@ -84,11 +84,11 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 078 | How Password Hashing Checks a Login | Passed and published | Password, salt, and parameters feed the derivation block. The verifier token moves into the readout, and the stored record shows registration, match, rejection, or a replacement salt. |
 | 079 | How a Parity Bit Detects Some Errors | Passed and published | Received bits feed a count tray. Flipped cells are labeled, and a two-flip example keeps an even count and passes. |
 | 080 | How RGB Pixels Make a Color Image | Passed and published | A cutaway lights only the selected red, green, or blue emitters. The active wavefronts travel into the grid, with all three channels yielding white. |
-| 081 | How Insulin Helps Regulate Blood Glucose | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 082 | How Blood Forms a Clot | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 083 | How a Broken Bone Repairs | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 084 | How the Inner Ear Senses Motion | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 085 | How Smell Begins in the Nose | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 081 | How Insulin Helps Regulate Blood Glucose | Passed and published | Intestine, pancreas, blood vessel, muscle, fat, and liver show where glucose enters and where insulin acts. The final state shows less stimulus for secretion. |
+| 082 | How Blood Forms a Clot | Passed and published | Red cells move through a vessel cutaway while platelets assemble at the local injury. Fibrin strands reinforce the plug, which resolves as the lining heals. |
+| 083 | How a Broken Bone Repairs | Passed and published | A longitudinal cutaway shows the hematoma, fibrocartilage bridge, woven bone, and restored contour and canal during remodeling. |
+| 084 | How the Inner Ear Senses Motion | Passed and published | Three canals provide context for the enlarged cupula. It bends in opposite directions at start and stop, recenters during steady rotation, and gives way to an otolith inset for tilt. |
+| 085 | How Smell Begins in the Nose | Passed and published | Odorant shapes travel through the nasal airway into mucus. Cilia contact precedes a combined receptor signal, and sustained exposure lowers the response. |
 | 086 | How Taste Receptors Start a Signal | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 087 | How Skin Forms a Living Barrier | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 088 | How Bile Helps Digest Fat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
@@ -204,6 +204,18 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 198 | How Mycorrhizal Fungi Help Plants | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 199 | How a Tornado Can Form | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 200 | How a Carbon Cycle Moves Matter | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+
+## Batch 081–085 publication evidence
+
+Published and verified December 30, 2026. Exact new passes are 081, 082, 083, 084, and 085.
+
+- [PR #36](https://github.com/JCUSMC8152/how-it-works/pull/36). Source `5a10b7760620aabfb390b2768a14a6a5b712ac14`. Merge `64e994d5be62236bc5c97e41d20d7fe34c1870e3`.
+- [Preview](https://85cf4889.cgh-how-it-works.pages.dev) deployment `85cf4889-e110-4369-82b1-9cd173c61902`. [Production](https://howitworks.crawfordgroupholdings.com) deployment `68356311-93b7-4de0-b31f-d41722077082`. The three changed live modules matched the build.
+- All [211 model tests](visual-review/081-085/model-tests.txt) passed. The [build](visual-review/081-085/build.txt) produced 200 lessons and 206 indexed pages.
+- [Preview](visual-review/081-085/preview-review.json) and [production](visual-review/081-085/live-review.json) each passed 20 Chromium cases, 80 state checks and 60 axe scans. Checked 1400 and 320 px with motion and 1280 and 393 px with reduced motion.
+- Compared [desktop](visual-review/081-085/live-desktop-states.jpg), [reduced-motion phone](visual-review/081-085/live-phone-states.jpg), and [motion pairs](visual-review/081-085/live-motion-comparison.jpg) to the rendered What If engine-overheating [desktop](visual-review/081-085/live-reference-desktop.png) and [phone](visual-review/081-085/live-reference-phone.png) reference. All 40 production states matched the reviewed preview.
+- Checked scene details against NIDDK, OpenStax, NCBI Bookshelf, and NIDCD references linked by lesson in the machine-readable ledger.
+- The [native keyboard smoke test](visual-review/081-085/live-keyboard.json) covers 002, 080–086, 101, and 200. Individual screenshots and frame pairs are linked in the [per-ID ledger](visual-quality-ledger.json).
 
 ## Batch 076–080 publication evidence
 

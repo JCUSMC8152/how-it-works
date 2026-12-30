@@ -1,0 +1,1784 @@
+{
+  "base": "https://howitworks.crawfordgroupholdings.com/",
+  "source": "64e994d5be62236bc5c97e41d20d7fe34c1870e3",
+  "browser": "143.0.7499.0",
+  "referenceURL": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
+  "passed": true,
+  "cases": [
+    {
+      "id": 81,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Before meal",
+          "result": "Between meals: the body balances glucose use and production; insulin is not simply absent.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Insulin Helps Regulate Blood Glucose — Before meal. Between meals: the body balances glucose use and production; insulin is not simply absent.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-81-desktop-state-0.png",
+            "sha256": "c5326f255d72175d97bfc838c8b15cac62fd9999a8afa0a767735b042d96114a"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Glucose rises",
+          "result": "After a meal: rising glucose stimulates beta-cell insulin release in this healthy schematic.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Insulin Helps Regulate Blood Glucose — Glucose rises. After a meal: rising glucose stimulates beta-cell insulin release in this healthy schematic.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-81-desktop-state-1.png",
+            "sha256": "ff553d73f6b1027285a1f26668b5b0111df8cbb0859dec01aed624c6a3c872b1"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Insulin response",
+          "result": "Insulin signaling promotes glucose uptake in muscle and fat and changes liver metabolism.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Insulin Helps Regulate Blood Glucose — Insulin response. Insulin signaling promotes glucose uptake in muscle and fat and changes liver metabolism.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 10,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-81-desktop-state-2.png",
+            "sha256": "6bd1ad65c9d3df0ebad3f3050f054eeb14520a7d67f39f3541c720d9aabcbca1"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Return toward balance",
+          "result": "As glucose approaches balance, beta-cell stimulation decreases; other hormones also contribute.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Insulin Helps Regulate Blood Glucose — Return toward balance. As glucose approaches balance, beta-cell stimulation decreases; other hormones also contribute.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-81-desktop-state-3.png",
+            "sha256": "fd623a92369ff495415a12aa3214cd33576a0f075f62f5c69008a1128e594ccd"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/081-085/live-81-motion-start.png",
+          "sha256": "8c0934cbdc05aaacd0f27635f2b1ee98c28493eb88bac5615b1a8474b2b10c5d"
+        },
+        {
+          "file": "docs/visual-review/081-085/live-81-motion-end.png",
+          "sha256": "50da2d2e6f5dfe657193bca03789b5e86aaf27c753fe09a0d5c324f6aa3d4820"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 81,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Before meal",
+          "result": "Between meals: the body balances glucose use and production; insulin is not simply absent.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Insulin Helps Regulate Blood Glucose — Before meal. Between meals: the body balances glucose use and production; insulin is not simply absent.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Glucose rises",
+          "result": "After a meal: rising glucose stimulates beta-cell insulin release in this healthy schematic.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Insulin Helps Regulate Blood Glucose — Glucose rises. After a meal: rising glucose stimulates beta-cell insulin release in this healthy schematic.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Insulin response",
+          "result": "Insulin signaling promotes glucose uptake in muscle and fat and changes liver metabolism.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Insulin Helps Regulate Blood Glucose — Insulin response. Insulin signaling promotes glucose uptake in muscle and fat and changes liver metabolism.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Return toward balance",
+          "result": "As glucose approaches balance, beta-cell stimulation decreases; other hormones also contribute.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Insulin Helps Regulate Blood Glucose — Return toward balance. As glucose approaches balance, beta-cell stimulation decreases; other hormones also contribute.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 81,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Before meal",
+          "result": "Between meals: the body balances glucose use and production; insulin is not simply absent.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Insulin Helps Regulate Blood Glucose — Before meal. Between meals: the body balances glucose use and production; insulin is not simply absent.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Glucose rises",
+          "result": "After a meal: rising glucose stimulates beta-cell insulin release in this healthy schematic.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Insulin Helps Regulate Blood Glucose — Glucose rises. After a meal: rising glucose stimulates beta-cell insulin release in this healthy schematic.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Insulin response",
+          "result": "Insulin signaling promotes glucose uptake in muscle and fat and changes liver metabolism.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Insulin Helps Regulate Blood Glucose — Insulin response. Insulin signaling promotes glucose uptake in muscle and fat and changes liver metabolism.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 10,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Return toward balance",
+          "result": "As glucose approaches balance, beta-cell stimulation decreases; other hormones also contribute.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Insulin Helps Regulate Blood Glucose — Return toward balance. As glucose approaches balance, beta-cell stimulation decreases; other hormones also contribute.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 81,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Before meal",
+          "result": "Between meals: the body balances glucose use and production; insulin is not simply absent.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Insulin Helps Regulate Blood Glucose — Before meal. Between meals: the body balances glucose use and production; insulin is not simply absent.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-81-phone-state-0.png",
+            "sha256": "5c052cea3040ccfd67e4868311f92136a35ba190a6cd3ae045f9edff3bb6a22e"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Glucose rises",
+          "result": "After a meal: rising glucose stimulates beta-cell insulin release in this healthy schematic.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Insulin Helps Regulate Blood Glucose — Glucose rises. After a meal: rising glucose stimulates beta-cell insulin release in this healthy schematic.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-81-phone-state-1.png",
+            "sha256": "889d190aa38a010853eec7c1cc9f2300420aa5437f74837456058f72a758e6be"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Insulin response",
+          "result": "Insulin signaling promotes glucose uptake in muscle and fat and changes liver metabolism.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Insulin Helps Regulate Blood Glucose — Insulin response. Insulin signaling promotes glucose uptake in muscle and fat and changes liver metabolism.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-81-phone-state-2.png",
+            "sha256": "a8b8cb6b827ed47a1c5ee8309ec88b15ce18abd76c51e56bd2827ead0443364a"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Return toward balance",
+          "result": "As glucose approaches balance, beta-cell stimulation decreases; other hormones also contribute.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Insulin Helps Regulate Blood Glucose — Return toward balance. As glucose approaches balance, beta-cell stimulation decreases; other hormones also contribute.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-81-phone-state-3.png",
+            "sha256": "f8b8427fb24296f35d31ce592079d58f2e2fb294926b5cf0b832704df3ed8119"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 82,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Intact vessel",
+          "result": "Intact vessel: blood remains fluid; no injury plug is shown.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Blood Forms a Clot — Intact vessel. Intact vessel: blood remains fluid; no injury plug is shown.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-82-desktop-state-0.png",
+            "sha256": "8d21e6ace87d24c53a44ddba59aeabed3ff5c6888e507e2ccde07c88e74309e2"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Platelet plug",
+          "result": "Injury: activated platelets gather at the damaged wall.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Blood Forms a Clot — Platelet plug. Injury: activated platelets gather at the damaged wall.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 9,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-82-desktop-state-1.png",
+            "sha256": "334b864e4cb0b531b70b8e1baa4216b5e6f00235c9d9cc535c5617e3141f4537"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Fibrin network",
+          "result": "Fibrin fibers reinforce the platelet plug and entrap blood cells.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Blood Forms a Clot — Fibrin network. Fibrin fibers reinforce the platelet plug and entrap blood cells.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 10,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-82-desktop-state-2.png",
+            "sha256": "bfddbfff99ea20dddacdee62b156fd35c668553050d5aa01e23e250b2b22217b"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Repair and removal",
+          "result": "After repair, controlled breakdown removes the clot; timing is not simulated.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Blood Forms a Clot — Repair and removal. After repair, controlled breakdown removes the clot; timing is not simulated.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 7,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-82-desktop-state-3.png",
+            "sha256": "9de07c79717646e523d228a7c215efce9a645f986d82f545cb7170a65894a9f3"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/081-085/live-82-motion-start.png",
+          "sha256": "347598caa050fa2a075f5f9ca0d560f02731a6694b5030e800aa38fa86c78e60"
+        },
+        {
+          "file": "docs/visual-review/081-085/live-82-motion-end.png",
+          "sha256": "c5e259d8baaa561de80d31278d76bfa908b142c171b5846434983758f9bf52ef"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 82,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Intact vessel",
+          "result": "Intact vessel: blood remains fluid; no injury plug is shown.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Blood Forms a Clot — Intact vessel. Intact vessel: blood remains fluid; no injury plug is shown.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Platelet plug",
+          "result": "Injury: activated platelets gather at the damaged wall.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Blood Forms a Clot — Platelet plug. Injury: activated platelets gather at the damaged wall.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Fibrin network",
+          "result": "Fibrin fibers reinforce the platelet plug and entrap blood cells.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Blood Forms a Clot — Fibrin network. Fibrin fibers reinforce the platelet plug and entrap blood cells.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Repair and removal",
+          "result": "After repair, controlled breakdown removes the clot; timing is not simulated.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Blood Forms a Clot — Repair and removal. After repair, controlled breakdown removes the clot; timing is not simulated.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 82,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Intact vessel",
+          "result": "Intact vessel: blood remains fluid; no injury plug is shown.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Blood Forms a Clot — Intact vessel. Intact vessel: blood remains fluid; no injury plug is shown.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Platelet plug",
+          "result": "Injury: activated platelets gather at the damaged wall.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Blood Forms a Clot — Platelet plug. Injury: activated platelets gather at the damaged wall.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 9,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Fibrin network",
+          "result": "Fibrin fibers reinforce the platelet plug and entrap blood cells.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Blood Forms a Clot — Fibrin network. Fibrin fibers reinforce the platelet plug and entrap blood cells.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 10,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Repair and removal",
+          "result": "After repair, controlled breakdown removes the clot; timing is not simulated.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Blood Forms a Clot — Repair and removal. After repair, controlled breakdown removes the clot; timing is not simulated.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 7,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 82,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Intact vessel",
+          "result": "Intact vessel: blood remains fluid; no injury plug is shown.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Blood Forms a Clot — Intact vessel. Intact vessel: blood remains fluid; no injury plug is shown.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-82-phone-state-0.png",
+            "sha256": "6461be02aea3edbe3acfe581143cee29d3df660971f811e29624dcadc70c53d6"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Platelet plug",
+          "result": "Injury: activated platelets gather at the damaged wall.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Blood Forms a Clot — Platelet plug. Injury: activated platelets gather at the damaged wall.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-82-phone-state-1.png",
+            "sha256": "a686d27dbc81b244fb672d09f0fe17e9c80f1159c92001c1ca8bb5ff16f0c37f"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Fibrin network",
+          "result": "Fibrin fibers reinforce the platelet plug and entrap blood cells.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Blood Forms a Clot — Fibrin network. Fibrin fibers reinforce the platelet plug and entrap blood cells.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-82-phone-state-2.png",
+            "sha256": "4c833fb0372a65469227188350c7c7b977bc596a8f72c271e18a3531c53d29f9"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Repair and removal",
+          "result": "After repair, controlled breakdown removes the clot; timing is not simulated.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Blood Forms a Clot — Repair and removal. After repair, controlled breakdown removes the clot; timing is not simulated.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-82-phone-state-3.png",
+            "sha256": "b0a113cdea218920ff765eae6f42c01a36e5a451334699d3ac40c5f0e8affb70"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 83,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Hematoma",
+          "result": "Hematoma and early inflammatory response surround the fracture.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Broken Bone Repairs — Hematoma. Hematoma and early inflammatory response surround the fracture.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-83-desktop-state-0.png",
+            "sha256": "8d3640395d9c3ea98b7426e05d8470b3901d6281322f51f7624772f104f7a31f"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Soft callus",
+          "result": "A soft callus bridges the break; it is not mature bone.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Broken Bone Repairs — Soft callus. A soft callus bridges the break; it is not mature bone.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-83-desktop-state-1.png",
+            "sha256": "e65d4319e1f68160c95c29ce7745b567cfb38321c39c0072e06a4d6f120e77f6"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Hard callus",
+          "result": "A hard bony callus replaces much of the temporary bridge.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Broken Bone Repairs — Hard callus. A hard bony callus replaces much of the temporary bridge.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-83-desktop-state-2.png",
+            "sha256": "f1a8c652095af4d225e54d350f8e084121b928fc221047981a78d19345da7bf8"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Remodeling",
+          "result": "Remodeling reshapes and reorganizes bone; original geometry is not guaranteed.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Broken Bone Repairs — Remodeling. Remodeling reshapes and reorganizes bone; original geometry is not guaranteed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-83-desktop-state-3.png",
+            "sha256": "6f402589b6b2cd5a404dc46b0ed3e5b9fcce875512607611f864e5ea0304bf0a"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/081-085/live-83-motion-start.png",
+          "sha256": "57a9daceebf4acf58abb4bf93e60b7430a95f7bed11b3364c9627501a24bd5ee"
+        },
+        {
+          "file": "docs/visual-review/081-085/live-83-motion-end.png",
+          "sha256": "b659ec89dd466d74232a0bb57f2b937aabc7b2d68d9108b0ef49b9ff100a156c"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 83,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Hematoma",
+          "result": "Hematoma and early inflammatory response surround the fracture.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Broken Bone Repairs — Hematoma. Hematoma and early inflammatory response surround the fracture.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Soft callus",
+          "result": "A soft callus bridges the break; it is not mature bone.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Broken Bone Repairs — Soft callus. A soft callus bridges the break; it is not mature bone.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Hard callus",
+          "result": "A hard bony callus replaces much of the temporary bridge.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Broken Bone Repairs — Hard callus. A hard bony callus replaces much of the temporary bridge.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Remodeling",
+          "result": "Remodeling reshapes and reorganizes bone; original geometry is not guaranteed.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Broken Bone Repairs — Remodeling. Remodeling reshapes and reorganizes bone; original geometry is not guaranteed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 83,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Hematoma",
+          "result": "Hematoma and early inflammatory response surround the fracture.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Broken Bone Repairs — Hematoma. Hematoma and early inflammatory response surround the fracture.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Soft callus",
+          "result": "A soft callus bridges the break; it is not mature bone.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Broken Bone Repairs — Soft callus. A soft callus bridges the break; it is not mature bone.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Hard callus",
+          "result": "A hard bony callus replaces much of the temporary bridge.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Broken Bone Repairs — Hard callus. A hard bony callus replaces much of the temporary bridge.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Remodeling",
+          "result": "Remodeling reshapes and reorganizes bone; original geometry is not guaranteed.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Broken Bone Repairs — Remodeling. Remodeling reshapes and reorganizes bone; original geometry is not guaranteed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 83,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Hematoma",
+          "result": "Hematoma and early inflammatory response surround the fracture.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Broken Bone Repairs — Hematoma. Hematoma and early inflammatory response surround the fracture.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-83-phone-state-0.png",
+            "sha256": "4e908f84364d021d17c266160e9ef8c9e0dfea93e528bf4bf3d5f9055607e9c4"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Soft callus",
+          "result": "A soft callus bridges the break; it is not mature bone.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Broken Bone Repairs — Soft callus. A soft callus bridges the break; it is not mature bone.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-83-phone-state-1.png",
+            "sha256": "9b79489a5b1d1b71a3ad7df7d9658c036e3e6ed1d85bd3a3d46b45ce93db95bb"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Hard callus",
+          "result": "A hard bony callus replaces much of the temporary bridge.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Broken Bone Repairs — Hard callus. A hard bony callus replaces much of the temporary bridge.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-83-phone-state-2.png",
+            "sha256": "ffe851f382365445bd83ab0aa2bb6d83f2cf460c192edfd13ae01f3f6efe883e"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Remodeling",
+          "result": "Remodeling reshapes and reorganizes bone; original geometry is not guaranteed.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Broken Bone Repairs — Remodeling. Remodeling reshapes and reorganizes bone; original geometry is not guaranteed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-83-phone-state-3.png",
+            "sha256": "b77dc94046a066143d57adb5ec0e12860d48e1cf7ea2cd0f01b69070d2c2c720"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 84,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Head starts rotating",
+          "result": "Starting rotation: fluid inertia deflects the canal sensory structure.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Inner Ear Senses Motion — Head starts rotating. Starting rotation: fluid inertia deflects the canal sensory structure.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-84-desktop-state-0.png",
+            "sha256": "160db9804cbc821fbbb7b0c3cae9a6cdbea59bab16011cc6e958c6400b9645c5"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Steady rotation",
+          "result": "Steady rotation: the canal signal can diminish as fluid catches up.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Inner Ear Senses Motion — Steady rotation. Steady rotation: the canal signal can diminish as fluid catches up.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-84-desktop-state-1.png",
+            "sha256": "14baa9bc7b86fb8e1c5b55c21d55288becc5e8d8048f7ae1bb22680e09536a51"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Head stops",
+          "result": "Stopping: relative fluid motion can briefly deflect the sensor in the opposite direction.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Inner Ear Senses Motion — Head stops. Stopping: relative fluid motion can briefly deflect the sensor in the opposite direction.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-84-desktop-state-2.png",
+            "sha256": "7acca7bac74458cd5e3f1e8c8fd7d8870d56bfbd2a2f7c267fee44c405a031c4"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Head tilts",
+          "result": "Tilting: gravity loads otolith structures; the canal and otolith systems provide different information.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Inner Ear Senses Motion — Head tilts. Tilting: gravity loads otolith structures; the canal and otolith systems provide different information.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-84-desktop-state-3.png",
+            "sha256": "ea9fb89e5c86a2779af07234f96699248aa916d034d041f84ffba7229553bc86"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/081-085/live-84-motion-start.png",
+          "sha256": "3cde0913d957f8d7d410c964f50664add0bff1ccbd904da0c0e91c9d9a5f698f"
+        },
+        {
+          "file": "docs/visual-review/081-085/live-84-motion-end.png",
+          "sha256": "578d755053e75e48bfe15d0875e9400fceaf9ea19d6385a614b643281ed37525"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 84,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Head starts rotating",
+          "result": "Starting rotation: fluid inertia deflects the canal sensory structure.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Inner Ear Senses Motion — Head starts rotating. Starting rotation: fluid inertia deflects the canal sensory structure.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Steady rotation",
+          "result": "Steady rotation: the canal signal can diminish as fluid catches up.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Inner Ear Senses Motion — Steady rotation. Steady rotation: the canal signal can diminish as fluid catches up.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Head stops",
+          "result": "Stopping: relative fluid motion can briefly deflect the sensor in the opposite direction.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Inner Ear Senses Motion — Head stops. Stopping: relative fluid motion can briefly deflect the sensor in the opposite direction.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Head tilts",
+          "result": "Tilting: gravity loads otolith structures; the canal and otolith systems provide different information.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Inner Ear Senses Motion — Head tilts. Tilting: gravity loads otolith structures; the canal and otolith systems provide different information.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 84,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Head starts rotating",
+          "result": "Starting rotation: fluid inertia deflects the canal sensory structure.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Inner Ear Senses Motion — Head starts rotating. Starting rotation: fluid inertia deflects the canal sensory structure.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Steady rotation",
+          "result": "Steady rotation: the canal signal can diminish as fluid catches up.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Inner Ear Senses Motion — Steady rotation. Steady rotation: the canal signal can diminish as fluid catches up.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Head stops",
+          "result": "Stopping: relative fluid motion can briefly deflect the sensor in the opposite direction.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Inner Ear Senses Motion — Head stops. Stopping: relative fluid motion can briefly deflect the sensor in the opposite direction.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Head tilts",
+          "result": "Tilting: gravity loads otolith structures; the canal and otolith systems provide different information.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Inner Ear Senses Motion — Head tilts. Tilting: gravity loads otolith structures; the canal and otolith systems provide different information.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 84,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Head starts rotating",
+          "result": "Starting rotation: fluid inertia deflects the canal sensory structure.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Inner Ear Senses Motion — Head starts rotating. Starting rotation: fluid inertia deflects the canal sensory structure.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-84-phone-state-0.png",
+            "sha256": "2deef3576f6de0c13d5005304b976b22b366c139b63fe60a24684ca961a5dd25"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Steady rotation",
+          "result": "Steady rotation: the canal signal can diminish as fluid catches up.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Inner Ear Senses Motion — Steady rotation. Steady rotation: the canal signal can diminish as fluid catches up.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-84-phone-state-1.png",
+            "sha256": "3028832c3303a85e73f9b3f1fd9ed98a327c2758e05cd7732da798212d85c134"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Head stops",
+          "result": "Stopping: relative fluid motion can briefly deflect the sensor in the opposite direction.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Inner Ear Senses Motion — Head stops. Stopping: relative fluid motion can briefly deflect the sensor in the opposite direction.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-84-phone-state-2.png",
+            "sha256": "0d1a61e94a9ec21ce26e942ce0ec04daf8a77785e6dbe772bcbb1c3dcd62da05"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Head tilts",
+          "result": "Tilting: gravity loads otolith structures; the canal and otolith systems provide different information.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Inner Ear Senses Motion — Head tilts. Tilting: gravity loads otolith structures; the canal and otolith systems provide different information.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-84-phone-state-3.png",
+            "sha256": "d135d0681e62b54f94ea68077913705d6852271a10fdfea48b8829b3591938ba"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 85,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "No odor input",
+          "result": "No selected odor stimulus: baseline activity is not drawn.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Smell Begins in the Nose — No odor input. No selected odor stimulus: baseline activity is not drawn.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-85-desktop-state-0.png",
+            "sha256": "644d0f98ac1dc09e8702a4297ad4ca9537c3f7ed04747f64fb0c691928979291"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Odor reaches receptors",
+          "result": "Odor molecules reach mucus and interact with compatible receptors.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Smell Begins in the Nose — Odor reaches receptors. Odor molecules reach mucus and interact with compatible receptors.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 8,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-85-desktop-state-1.png",
+            "sha256": "2212658ca72e84dc289460ca05ce6c305e77eac827635de256c3682ec4f5fdea"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Receptor pattern",
+          "result": "A schematic combination of three receptor groups sends a pattern of signals to the bulb.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Smell Begins in the Nose — Receptor pattern. A schematic combination of three receptor groups sends a pattern of signals to the bulb.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 12,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-85-desktop-state-2.png",
+            "sha256": "6fde175068b0eb944a88faf3cb81e318cfa25fd92f1385f914ef0243963eeffc"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Sustained exposure",
+          "result": "During sustained exposure, perceived intensity may diminish through adaptation; this does not prove the air is safe.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Smell Begins in the Nose — Sustained exposure. During sustained exposure, perceived intensity may diminish through adaptation; this does not prove the air is safe.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 12,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-85-desktop-state-3.png",
+            "sha256": "7f88abc2af91a682347f29ba00540d3fd8073d1a8a7c983adedb2a83243cfa22"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/081-085/live-85-motion-start.png",
+          "sha256": "a23fdb5a284f5e3172fe6a96f38b17aa70b86bf5ebda5554e90dac32e00ea60a"
+        },
+        {
+          "file": "docs/visual-review/081-085/live-85-motion-end.png",
+          "sha256": "6cc03ee2c89eaf0b6c954338fe000273380343826e9f465a3087491669caef18"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 85,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "No odor input",
+          "result": "No selected odor stimulus: baseline activity is not drawn.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Smell Begins in the Nose — No odor input. No selected odor stimulus: baseline activity is not drawn.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Odor reaches receptors",
+          "result": "Odor molecules reach mucus and interact with compatible receptors.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Smell Begins in the Nose — Odor reaches receptors. Odor molecules reach mucus and interact with compatible receptors.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Receptor pattern",
+          "result": "A schematic combination of three receptor groups sends a pattern of signals to the bulb.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Smell Begins in the Nose — Receptor pattern. A schematic combination of three receptor groups sends a pattern of signals to the bulb.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Sustained exposure",
+          "result": "During sustained exposure, perceived intensity may diminish through adaptation; this does not prove the air is safe.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Smell Begins in the Nose — Sustained exposure. During sustained exposure, perceived intensity may diminish through adaptation; this does not prove the air is safe.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 85,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "No odor input",
+          "result": "No selected odor stimulus: baseline activity is not drawn.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Smell Begins in the Nose — No odor input. No selected odor stimulus: baseline activity is not drawn.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Odor reaches receptors",
+          "result": "Odor molecules reach mucus and interact with compatible receptors.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Smell Begins in the Nose — Odor reaches receptors. Odor molecules reach mucus and interact with compatible receptors.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 8,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Receptor pattern",
+          "result": "A schematic combination of three receptor groups sends a pattern of signals to the bulb.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Smell Begins in the Nose — Receptor pattern. A schematic combination of three receptor groups sends a pattern of signals to the bulb.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 12,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Sustained exposure",
+          "result": "During sustained exposure, perceived intensity may diminish through adaptation; this does not prove the air is safe.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Smell Begins in the Nose — Sustained exposure. During sustained exposure, perceived intensity may diminish through adaptation; this does not prove the air is safe.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 12,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 85,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "No odor input",
+          "result": "No selected odor stimulus: baseline activity is not drawn.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Smell Begins in the Nose — No odor input. No selected odor stimulus: baseline activity is not drawn.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-85-phone-state-0.png",
+            "sha256": "43cfeac00fbc8469aba9e4db802a54ecf12f1223f9c5537cc6650c6abf40f119"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Odor reaches receptors",
+          "result": "Odor molecules reach mucus and interact with compatible receptors.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Smell Begins in the Nose — Odor reaches receptors. Odor molecules reach mucus and interact with compatible receptors.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-85-phone-state-1.png",
+            "sha256": "d837b9fdd1424699feb4eef48850074debece80da42438149b6bd4ea6c46c560"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Receptor pattern",
+          "result": "A schematic combination of three receptor groups sends a pattern of signals to the bulb.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Smell Begins in the Nose — Receptor pattern. A schematic combination of three receptor groups sends a pattern of signals to the bulb.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-85-phone-state-2.png",
+            "sha256": "72e3d5756f995d3b03f30482fbe78c0f46b1a19bf72b3756a5b2ef14fcf28858"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Sustained exposure",
+          "result": "During sustained exposure, perceived intensity may diminish through adaptation; this does not prove the air is safe.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Smell Begins in the Nose — Sustained exposure. During sustained exposure, perceived intensity may diminish through adaptation; this does not prove the air is safe.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/081-085/live-85-phone-state-3.png",
+            "sha256": "02633d74c2bd03fda56e540533fe207a23a1ac8513ef983e75dc1b531eba6902"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "file": "docs/visual-review/081-085/live-reference-desktop.png",
+      "sha256": "6716fbacbaefb1f6cf5a3595ad121a20b5e9fd8cd20e86ae9f32ff0f4b09350a"
+    },
+    {
+      "file": "docs/visual-review/081-085/live-reference-phone.png",
+      "sha256": "a39482fea32ec8e87fae7073ce14a0821a497c3b10742fbeee032ae591a3065d"
+    }
+  ]
+}
