@@ -1,0 +1,25 @@
+{
+  "deployment": "9668d787-e3e5-4c12-8c89-667af063415f",
+  "commit": "995a0a332fa51f93037746767e2e4a974d0bc926",
+  "url": "https://9668d787.cgh-how-it-works.pages.dev",
+  "assets": [
+    {
+      "path": "earth-systems-diagrams.js",
+      "matches_build": true,
+      "sha256": "e0202e1aca82e346c9ec5b525df58356a9db43dcf41ebbdf7d6e60a42fc08aff",
+      "expected": "e0202e1aca82e346c9ec5b525df58356a9db43dcf41ebbdf7d6e60a42fc08aff"
+    },
+    {
+      "path": "extended-diagrams.js",
+      "matches_build": true,
+      "sha256": "11a0391a20ce5271506ffca648a745d3734cd376a2cad9ee355452e6b3c46baa",
+      "expected": "11a0391a20ce5271506ffca648a745d3734cd376a2cad9ee355452e6b3c46baa"
+    },
+    {
+      "path": "motion.js",
+      "matches_build": true,
+      "sha256": "693f16f8db3a49f060c1b1cb77ecf42a636cd0a0acaaf521bd5a33b47ca52f65",
+      "expected": "693f16f8db3a49f060c1b1cb77ecf42a636cd0a0acaaf521bd5a33b47ca52f65"
+    }
+  ]
+}

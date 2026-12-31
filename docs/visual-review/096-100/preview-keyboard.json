@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "url": "https://9668d787.cgh-how-it-works.pages.dev/",
+  "browser": "143.0.7499.0",
+  "viewport": 393,
+  "reducedMotion": true,
+  "samples": [
+    {
+      "id": 2,
+      "option": "40 / 20"
+    },
+    {
+      "id": 95,
+      "option": "Outer-bank erosion"
+    },
+    {
+      "id": 96,
+      "option": "Water table"
+    },
+    {
+      "id": 97,
+      "option": "Oceanic subduction"
+    },
+    {
+      "id": 98,
+      "option": "Sediments become rock"
+    },
+    {
+      "id": 99,
+      "option": "Too dry"
+    },
+    {
+      "id": 100,
+      "option": "Transfer to stigma"
+    },
+    {
+      "id": 101,
+      "option": "Turn left"
+    },
+    {
+      "id": 150,
+      "option": "Material loosens"
+    },
+    {
+      "id": 200,
+      "option": "Food webs move organic carbon"
+    }
+  ]
+}

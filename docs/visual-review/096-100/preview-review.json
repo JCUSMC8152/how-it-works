@@ -1,0 +1,1784 @@
+{
+  "base": "https://9668d787.cgh-how-it-works.pages.dev/",
+  "source": "995a0a332fa51f93037746767e2e4a974d0bc926",
+  "browser": "143.0.7499.0",
+  "referenceURL": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
+  "passed": true,
+  "cases": [
+    {
+      "id": 96,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Infiltration",
+          "result": "Water infiltrates soil; some is retained or returned to air before reaching the aquifer.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Groundwater Moves Through an Aquifer — Infiltration. Water infiltrates soil; some is retained or returned to air before reaching the aquifer.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-96-desktop-state-0.png",
+            "sha256": "b26d6c6d564bf8a4e1b8243b8e5afda64111219c61b0f7994ab16cfb51b9d0f3"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Water table",
+          "result": "Below the water table, connected pores are saturated with water.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Groundwater Moves Through an Aquifer — Water table. Below the water table, connected pores are saturated with water.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-96-desktop-state-1.png",
+            "sha256": "9c0d17b707f939b08d324e9aeac7fd91539520af2f618f24b75e4bb7e68c6424"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Groundwater flow",
+          "result": "Groundwater flows through connected spaces toward lower hydraulic head.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Groundwater Moves Through an Aquifer — Groundwater flow. Groundwater flows through connected spaces toward lower hydraulic head.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-96-desktop-state-2.png",
+            "sha256": "308391d04e06099151e57874d2b69c2141f7efdf671a99352997eb4932de6358"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Pumping well",
+          "result": "Pumping lowers nearby head into a cone of depression; impacts depend on pumping and aquifer properties.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Groundwater Moves Through an Aquifer — Pumping well. Pumping lowers nearby head into a cone of depression; impacts depend on pumping and aquifer properties.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-96-desktop-state-3.png",
+            "sha256": "766842dd29cb035abb4098f1cf560ab35396e50188c79b14bbfbc1882f114137"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/096-100/preview-96-motion-start.png",
+          "sha256": "5895930e07e3a7923831ade4d3e86e204604c89899d6d41264a8f97d81303382"
+        },
+        {
+          "file": "docs/visual-review/096-100/preview-96-motion-end.png",
+          "sha256": "20637cf1d799b1f4ffa6e6006cf28b1b7f17e56ee5ae96aaa87488748519a8d8"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 96,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Infiltration",
+          "result": "Water infiltrates soil; some is retained or returned to air before reaching the aquifer.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Groundwater Moves Through an Aquifer — Infiltration. Water infiltrates soil; some is retained or returned to air before reaching the aquifer.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Water table",
+          "result": "Below the water table, connected pores are saturated with water.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Groundwater Moves Through an Aquifer — Water table. Below the water table, connected pores are saturated with water.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Groundwater flow",
+          "result": "Groundwater flows through connected spaces toward lower hydraulic head.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Groundwater Moves Through an Aquifer — Groundwater flow. Groundwater flows through connected spaces toward lower hydraulic head.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Pumping well",
+          "result": "Pumping lowers nearby head into a cone of depression; impacts depend on pumping and aquifer properties.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Groundwater Moves Through an Aquifer — Pumping well. Pumping lowers nearby head into a cone of depression; impacts depend on pumping and aquifer properties.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 96,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Infiltration",
+          "result": "Water infiltrates soil; some is retained or returned to air before reaching the aquifer.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Groundwater Moves Through an Aquifer — Infiltration. Water infiltrates soil; some is retained or returned to air before reaching the aquifer.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Water table",
+          "result": "Below the water table, connected pores are saturated with water.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Groundwater Moves Through an Aquifer — Water table. Below the water table, connected pores are saturated with water.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Groundwater flow",
+          "result": "Groundwater flows through connected spaces toward lower hydraulic head.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Groundwater Moves Through an Aquifer — Groundwater flow. Groundwater flows through connected spaces toward lower hydraulic head.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Pumping well",
+          "result": "Pumping lowers nearby head into a cone of depression; impacts depend on pumping and aquifer properties.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Groundwater Moves Through an Aquifer — Pumping well. Pumping lowers nearby head into a cone of depression; impacts depend on pumping and aquifer properties.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 96,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Infiltration",
+          "result": "Water infiltrates soil; some is retained or returned to air before reaching the aquifer.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Groundwater Moves Through an Aquifer — Infiltration. Water infiltrates soil; some is retained or returned to air before reaching the aquifer.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-96-phone-state-0.png",
+            "sha256": "20a4d8292e869721c0d2bd5e88372402537a0a3f3a4e8d8c6d029da1a9aa7e57"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Water table",
+          "result": "Below the water table, connected pores are saturated with water.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Groundwater Moves Through an Aquifer — Water table. Below the water table, connected pores are saturated with water.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-96-phone-state-1.png",
+            "sha256": "47f4f53fd93ae17be1e3a9b82a4d7c7f09a18c9e75d523a004206c74653d9351"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Groundwater flow",
+          "result": "Groundwater flows through connected spaces toward lower hydraulic head.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Groundwater Moves Through an Aquifer — Groundwater flow. Groundwater flows through connected spaces toward lower hydraulic head.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-96-phone-state-2.png",
+            "sha256": "e6275690897a8b0cad02ad61ed4dc643206f1c35e5224e0a7e11a49c55501c0b"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Pumping well",
+          "result": "Pumping lowers nearby head into a cone of depression; impacts depend on pumping and aquifer properties.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Groundwater Moves Through an Aquifer — Pumping well. Pumping lowers nearby head into a cone of depression; impacts depend on pumping and aquifer properties.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-96-phone-state-3.png",
+            "sha256": "388debf1e15fd3062689e707320379e7d837ececcf02d08acd7690991cd23031"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 97,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Divergent",
+          "result": "Divergent: plates separate and new oceanic crust forms at a spreading ridge.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Tectonic Plates Meet — Divergent. Divergent: plates separate and new oceanic crust forms at a spreading ridge.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-97-desktop-state-0.png",
+            "sha256": "20b63baa347fd5e29120213c680462123ea1ce6c6cbe61858793ad78cf48f273"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Oceanic subduction",
+          "result": "Oceanic subduction: one plate descends beneath another; melting and volcanism can occur above it.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Tectonic Plates Meet — Oceanic subduction. Oceanic subduction: one plate descends beneath another; melting and volcanism can occur above it.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-97-desktop-state-1.png",
+            "sha256": "66b9f84438cff0a836166e5735e94c6e5d3c36df0df18d1979dbaca09d176c09"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Continental collision",
+          "result": "Continental collision: buoyant continental crust shortens and thickens, building mountains.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Tectonic Plates Meet — Continental collision. Continental collision: buoyant continental crust shortens and thickens, building mountains.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-97-desktop-state-2.png",
+            "sha256": "487fcf01774d8a903b763ce8c290a3f6b1ecaaab771c97366b5ab6a0f1993889"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Transform",
+          "result": "Transform: plates slide laterally; crust is neither systematically created nor consumed at the boundary.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Tectonic Plates Meet — Transform. Transform: plates slide laterally; crust is neither systematically created nor consumed at the boundary.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-97-desktop-state-3.png",
+            "sha256": "27f03a065aebf4773c63a1eb1c31947f3b605709ab7728f25f7d71a924858d1d"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/096-100/preview-97-motion-start.png",
+          "sha256": "62a1d61fd64ef4a09ff2be0d7af4da700ddcdd95ae4ca9d4472e605f90d4d4b9"
+        },
+        {
+          "file": "docs/visual-review/096-100/preview-97-motion-end.png",
+          "sha256": "45eb88a5c9f3b043b77185a97a972a260441110223fd8abdf67f9b8c22847787"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 97,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Divergent",
+          "result": "Divergent: plates separate and new oceanic crust forms at a spreading ridge.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Tectonic Plates Meet — Divergent. Divergent: plates separate and new oceanic crust forms at a spreading ridge.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Oceanic subduction",
+          "result": "Oceanic subduction: one plate descends beneath another; melting and volcanism can occur above it.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Tectonic Plates Meet — Oceanic subduction. Oceanic subduction: one plate descends beneath another; melting and volcanism can occur above it.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Continental collision",
+          "result": "Continental collision: buoyant continental crust shortens and thickens, building mountains.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Tectonic Plates Meet — Continental collision. Continental collision: buoyant continental crust shortens and thickens, building mountains.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Transform",
+          "result": "Transform: plates slide laterally; crust is neither systematically created nor consumed at the boundary.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Tectonic Plates Meet — Transform. Transform: plates slide laterally; crust is neither systematically created nor consumed at the boundary.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 97,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Divergent",
+          "result": "Divergent: plates separate and new oceanic crust forms at a spreading ridge.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Tectonic Plates Meet — Divergent. Divergent: plates separate and new oceanic crust forms at a spreading ridge.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Oceanic subduction",
+          "result": "Oceanic subduction: one plate descends beneath another; melting and volcanism can occur above it.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Tectonic Plates Meet — Oceanic subduction. Oceanic subduction: one plate descends beneath another; melting and volcanism can occur above it.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Continental collision",
+          "result": "Continental collision: buoyant continental crust shortens and thickens, building mountains.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Tectonic Plates Meet — Continental collision. Continental collision: buoyant continental crust shortens and thickens, building mountains.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Transform",
+          "result": "Transform: plates slide laterally; crust is neither systematically created nor consumed at the boundary.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Tectonic Plates Meet — Transform. Transform: plates slide laterally; crust is neither systematically created nor consumed at the boundary.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 97,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Divergent",
+          "result": "Divergent: plates separate and new oceanic crust forms at a spreading ridge.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Tectonic Plates Meet — Divergent. Divergent: plates separate and new oceanic crust forms at a spreading ridge.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-97-phone-state-0.png",
+            "sha256": "9bc786bed66bd6262c02032d6c9be3b3ffacf14ee8e78e61d7c3b41b5f10bd59"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Oceanic subduction",
+          "result": "Oceanic subduction: one plate descends beneath another; melting and volcanism can occur above it.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Tectonic Plates Meet — Oceanic subduction. Oceanic subduction: one plate descends beneath another; melting and volcanism can occur above it.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-97-phone-state-1.png",
+            "sha256": "fdf571940ceccd1cbd799cdbb9268bbe5745a239ef0a9573b6f2507601113773"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Continental collision",
+          "result": "Continental collision: buoyant continental crust shortens and thickens, building mountains.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Tectonic Plates Meet — Continental collision. Continental collision: buoyant continental crust shortens and thickens, building mountains.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-97-phone-state-2.png",
+            "sha256": "1672d085dc01f2a6b5feae32c79e1fd50e068686c098fb5adeea758309f0905d"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Transform",
+          "result": "Transform: plates slide laterally; crust is neither systematically created nor consumed at the boundary.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Tectonic Plates Meet — Transform. Transform: plates slide laterally; crust is neither systematically created nor consumed at the boundary.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-97-phone-state-3.png",
+            "sha256": "70f8d5549a7c4c5b9205f31519cf3d6e790a2ff7d83bc36f6263def54a72daab"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 98,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Magma cools",
+          "result": "Magma cools and crystallizes into igneous rock.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Rocks Change Through the Rock Cycle — Magma cools. Magma cools and crystallizes into igneous rock.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 8,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-98-desktop-state-0.png",
+            "sha256": "433eafef1b56ea309c9183275f5995c29041c94af187d9ca4e9114e38ef7e0e1"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Sediments become rock",
+          "result": "Sediment is deposited, compacted and cemented into sedimentary rock.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Rocks Change Through the Rock Cycle — Sediments become rock. Sediment is deposited, compacted and cemented into sedimentary rock.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-98-desktop-state-1.png",
+            "sha256": "0e5185fbe9321eff3f63913462166efde5a22fe93ac3973c971b1a423ceace98"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Heat and pressure",
+          "result": "An existing rock changes minerals and texture without full melting: metamorphic rock.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Rocks Change Through the Rock Cycle — Heat and pressure. An existing rock changes minerals and texture without full melting: metamorphic rock.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 12,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-98-desktop-state-2.png",
+            "sha256": "c92007c68d0c8578e9251484f79b18e8d2d2259909e66b6bd8bd79301d565f18"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Rock melts",
+          "result": "Rock melts into magma; later cooling can start another path.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Rocks Change Through the Rock Cycle — Rock melts. Rock melts into magma; later cooling can start another path.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-98-desktop-state-3.png",
+            "sha256": "b03696424b1f32dbc9ba0b8311ddd99dddb85b02f3fc5d33ae1fb18174daef17"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/096-100/preview-98-motion-start.png",
+          "sha256": "f1cb7d2e7f2529536d4603c36b84414a329cac42c97c493357912ac56c059b45"
+        },
+        {
+          "file": "docs/visual-review/096-100/preview-98-motion-end.png",
+          "sha256": "69810bd8e3d444e06aab20dd03305a6f47269a8b103457686ca97759f208ba27"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 98,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Magma cools",
+          "result": "Magma cools and crystallizes into igneous rock.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Rocks Change Through the Rock Cycle — Magma cools. Magma cools and crystallizes into igneous rock.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Sediments become rock",
+          "result": "Sediment is deposited, compacted and cemented into sedimentary rock.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Rocks Change Through the Rock Cycle — Sediments become rock. Sediment is deposited, compacted and cemented into sedimentary rock.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Heat and pressure",
+          "result": "An existing rock changes minerals and texture without full melting: metamorphic rock.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Rocks Change Through the Rock Cycle — Heat and pressure. An existing rock changes minerals and texture without full melting: metamorphic rock.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Rock melts",
+          "result": "Rock melts into magma; later cooling can start another path.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Rocks Change Through the Rock Cycle — Rock melts. Rock melts into magma; later cooling can start another path.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 98,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Magma cools",
+          "result": "Magma cools and crystallizes into igneous rock.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Rocks Change Through the Rock Cycle — Magma cools. Magma cools and crystallizes into igneous rock.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 8,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Sediments become rock",
+          "result": "Sediment is deposited, compacted and cemented into sedimentary rock.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Rocks Change Through the Rock Cycle — Sediments become rock. Sediment is deposited, compacted and cemented into sedimentary rock.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Heat and pressure",
+          "result": "An existing rock changes minerals and texture without full melting: metamorphic rock.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Rocks Change Through the Rock Cycle — Heat and pressure. An existing rock changes minerals and texture without full melting: metamorphic rock.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 12,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Rock melts",
+          "result": "Rock melts into magma; later cooling can start another path.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Rocks Change Through the Rock Cycle — Rock melts. Rock melts into magma; later cooling can start another path.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 98,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Magma cools",
+          "result": "Magma cools and crystallizes into igneous rock.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Rocks Change Through the Rock Cycle — Magma cools. Magma cools and crystallizes into igneous rock.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-98-phone-state-0.png",
+            "sha256": "8bf3467d3549c26d965af05680fb8999072905eaaa82ead0c3a0d245cd71d988"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Sediments become rock",
+          "result": "Sediment is deposited, compacted and cemented into sedimentary rock.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Rocks Change Through the Rock Cycle — Sediments become rock. Sediment is deposited, compacted and cemented into sedimentary rock.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-98-phone-state-1.png",
+            "sha256": "5996f7d192f60b8cb21094be52ac9323914002484b31cdc841f367d499e5d2d0"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Heat and pressure",
+          "result": "An existing rock changes minerals and texture without full melting: metamorphic rock.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Rocks Change Through the Rock Cycle — Heat and pressure. An existing rock changes minerals and texture without full melting: metamorphic rock.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-98-phone-state-2.png",
+            "sha256": "fe42ae4c69d96bb2c8a68dacdea1a24b02a73f046f6afad302ee0ebd876aea4e"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Rock melts",
+          "result": "Rock melts into magma; later cooling can start another path.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Rocks Change Through the Rock Cycle — Rock melts. Rock melts into magma; later cooling can start another path.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-98-phone-state-3.png",
+            "sha256": "9defb1e9ab383ebc8b1a35d7cf57c93bf18fca7d4227af944af433bfd3e03719"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 99,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Balanced and aerated",
+          "result": "Suitable moisture and air support aerobic decomposers; some energy is released as heat.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Composting Recycles Organic Matter — Balanced and aerated. Suitable moisture and air support aerobic decomposers; some energy is released as heat.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 8,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-99-desktop-state-0.png",
+            "sha256": "1749f2bc242e6c3cd03f0c69b17fb9eba9a4c1de48539b609587189fa1fb5719"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Too dry",
+          "result": "Too dry: microbial activity is limited by inadequate moisture.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Composting Recycles Organic Matter — Too dry. Too dry: microbial activity is limited by inadequate moisture.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-99-desktop-state-1.png",
+            "sha256": "1e6a55868d5e6cf8f0e3f0091ff3ffad40227690c2ddcb0b067f42aacd2446e0"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Waterlogged",
+          "result": "Waterlogged: fewer air-filled pores limit oxygen; anaerobic processes and odors may increase.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Composting Recycles Organic Matter — Waterlogged. Waterlogged: fewer air-filled pores limit oxygen; anaerobic processes and odors may increase.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-99-desktop-state-2.png",
+            "sha256": "432886c38cd641fb76140eb6f15c393aa29e9f4b3b6cd3a3f4bdef7fd156ee61"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Mature compost",
+          "result": "Mature material: activity and heating decline as readily available food is depleted.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Composting Recycles Organic Matter — Mature compost. Mature material: activity and heating decline as readily available food is depleted.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-99-desktop-state-3.png",
+            "sha256": "3508212165ab78c8909637bcefc31631ffc0a3df992c3709e42ff8305ed239b2"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/096-100/preview-99-motion-start.png",
+          "sha256": "e4d0a2a6cb5fb6ac8acaa4282e6817e6a4311869af5c72ddc56a1130baeef6de"
+        },
+        {
+          "file": "docs/visual-review/096-100/preview-99-motion-end.png",
+          "sha256": "ca5d1654f54ef3638f290cb3ee98e1f6ebc2c2a9b40639fb39d40fd8ede55429"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 99,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Balanced and aerated",
+          "result": "Suitable moisture and air support aerobic decomposers; some energy is released as heat.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Composting Recycles Organic Matter — Balanced and aerated. Suitable moisture and air support aerobic decomposers; some energy is released as heat.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Too dry",
+          "result": "Too dry: microbial activity is limited by inadequate moisture.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Composting Recycles Organic Matter — Too dry. Too dry: microbial activity is limited by inadequate moisture.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Waterlogged",
+          "result": "Waterlogged: fewer air-filled pores limit oxygen; anaerobic processes and odors may increase.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Composting Recycles Organic Matter — Waterlogged. Waterlogged: fewer air-filled pores limit oxygen; anaerobic processes and odors may increase.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Mature compost",
+          "result": "Mature material: activity and heating decline as readily available food is depleted.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Composting Recycles Organic Matter — Mature compost. Mature material: activity and heating decline as readily available food is depleted.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 99,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Balanced and aerated",
+          "result": "Suitable moisture and air support aerobic decomposers; some energy is released as heat.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Composting Recycles Organic Matter — Balanced and aerated. Suitable moisture and air support aerobic decomposers; some energy is released as heat.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 8,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Too dry",
+          "result": "Too dry: microbial activity is limited by inadequate moisture.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Composting Recycles Organic Matter — Too dry. Too dry: microbial activity is limited by inadequate moisture.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Waterlogged",
+          "result": "Waterlogged: fewer air-filled pores limit oxygen; anaerobic processes and odors may increase.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Composting Recycles Organic Matter — Waterlogged. Waterlogged: fewer air-filled pores limit oxygen; anaerobic processes and odors may increase.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Mature compost",
+          "result": "Mature material: activity and heating decline as readily available food is depleted.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Composting Recycles Organic Matter — Mature compost. Mature material: activity and heating decline as readily available food is depleted.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 99,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Balanced and aerated",
+          "result": "Suitable moisture and air support aerobic decomposers; some energy is released as heat.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Composting Recycles Organic Matter — Balanced and aerated. Suitable moisture and air support aerobic decomposers; some energy is released as heat.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-99-phone-state-0.png",
+            "sha256": "b7b23b75a54dd3ff8d65b22d5ea6aae32af967b168c852d3d8ee47de5666b7f9"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Too dry",
+          "result": "Too dry: microbial activity is limited by inadequate moisture.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Composting Recycles Organic Matter — Too dry. Too dry: microbial activity is limited by inadequate moisture.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-99-phone-state-1.png",
+            "sha256": "21ea856cedf9f78352d2805639977643e43feda7d93cf9ac2496c32cd47ea242"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Waterlogged",
+          "result": "Waterlogged: fewer air-filled pores limit oxygen; anaerobic processes and odors may increase.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Composting Recycles Organic Matter — Waterlogged. Waterlogged: fewer air-filled pores limit oxygen; anaerobic processes and odors may increase.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-99-phone-state-2.png",
+            "sha256": "9aacdedc7a81068223d957467718ee9cb77b6c4b580b2ba9bd6dbbbf45d5d6d7"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Mature compost",
+          "result": "Mature material: activity and heating decline as readily available food is depleted.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Composting Recycles Organic Matter — Mature compost. Mature material: activity and heating decline as readily available food is depleted.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-99-phone-state-3.png",
+            "sha256": "880b436bfee30c7fcc52073bc2a3a70ee6cc61d07f2c07f9ceac01a2bcd281af"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 100,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Pollen on anther",
+          "result": "Pollen remains on anther: transfer has not yet occurred in this story.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Pollination Begins Seed Formation — Pollen on anther. Pollen remains on anther: transfer has not yet occurred in this story.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-100-desktop-state-0.png",
+            "sha256": "75a156e317e2fe1cbe436b8af5be979940dd2226168d2374eb287297d5515964"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Transfer to stigma",
+          "result": "Compatible pollen lands on the stigma: pollination has occurred, but fertilization has not.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Pollination Begins Seed Formation — Transfer to stigma. Compatible pollen lands on the stigma: pollination has occurred, but fertilization has not.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-100-desktop-state-1.png",
+            "sha256": "2c29f34af1111d1c0b7ceeb1e8825e7f531e37857f34c33f577f1c5ce79f7cbb"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Pollen tube grows",
+          "result": "Pollen tube grows through the style toward an ovule, carrying sperm cells.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Pollination Begins Seed Formation — Pollen tube grows. Pollen tube grows through the style toward an ovule, carrying sperm cells.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-100-desktop-state-2.png",
+            "sha256": "cd5b9addf86cbd4d3c9ec5ffefbd5e7da258455a665bb817ffa3cb0fc0f59630"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Fertilization",
+          "result": "Double fertilization begins embryo and endosperm formation; the ovule can develop into a seed.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Pollination Begins Seed Formation — Fertilization. Double fertilization begins embryo and endosperm formation; the ovule can develop into a seed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-100-desktop-state-3.png",
+            "sha256": "cb1ddcd8f4bf0bcdd4f41a6d472fe40b94512e3ff0f015390a10144845414667"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/096-100/preview-100-motion-start.png",
+          "sha256": "c901eb2c3336ce64e6a7b2d7b20821a44ab23019a41204c1234c67e8fefab89a"
+        },
+        {
+          "file": "docs/visual-review/096-100/preview-100-motion-end.png",
+          "sha256": "df4d3f7027fa376c3fe06ad2113984f82b55ef8827b5a0051452fa393215c772"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 100,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Pollen on anther",
+          "result": "Pollen remains on anther: transfer has not yet occurred in this story.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Pollination Begins Seed Formation — Pollen on anther. Pollen remains on anther: transfer has not yet occurred in this story.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Transfer to stigma",
+          "result": "Compatible pollen lands on the stigma: pollination has occurred, but fertilization has not.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Pollination Begins Seed Formation — Transfer to stigma. Compatible pollen lands on the stigma: pollination has occurred, but fertilization has not.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Pollen tube grows",
+          "result": "Pollen tube grows through the style toward an ovule, carrying sperm cells.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Pollination Begins Seed Formation — Pollen tube grows. Pollen tube grows through the style toward an ovule, carrying sperm cells.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Fertilization",
+          "result": "Double fertilization begins embryo and endosperm formation; the ovule can develop into a seed.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Pollination Begins Seed Formation — Fertilization. Double fertilization begins embryo and endosperm formation; the ovule can develop into a seed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 100,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Pollen on anther",
+          "result": "Pollen remains on anther: transfer has not yet occurred in this story.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Pollination Begins Seed Formation — Pollen on anther. Pollen remains on anther: transfer has not yet occurred in this story.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Transfer to stigma",
+          "result": "Compatible pollen lands on the stigma: pollination has occurred, but fertilization has not.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Pollination Begins Seed Formation — Transfer to stigma. Compatible pollen lands on the stigma: pollination has occurred, but fertilization has not.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Pollen tube grows",
+          "result": "Pollen tube grows through the style toward an ovule, carrying sperm cells.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Pollination Begins Seed Formation — Pollen tube grows. Pollen tube grows through the style toward an ovule, carrying sperm cells.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Fertilization",
+          "result": "Double fertilization begins embryo and endosperm formation; the ovule can develop into a seed.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Pollination Begins Seed Formation — Fertilization. Double fertilization begins embryo and endosperm formation; the ovule can develop into a seed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 4,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 100,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Pollen on anther",
+          "result": "Pollen remains on anther: transfer has not yet occurred in this story.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Pollination Begins Seed Formation — Pollen on anther. Pollen remains on anther: transfer has not yet occurred in this story.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-100-phone-state-0.png",
+            "sha256": "85ab1ae5957ba891a71957baf313bc5b0b5f6bfff33f499c4ad7b73dfbe91e0a"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Transfer to stigma",
+          "result": "Compatible pollen lands on the stigma: pollination has occurred, but fertilization has not.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Pollination Begins Seed Formation — Transfer to stigma. Compatible pollen lands on the stigma: pollination has occurred, but fertilization has not.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-100-phone-state-1.png",
+            "sha256": "9b63e8668b0fcca3e396a650c1c07d37139a0d62564f5f8ec02bdcd827f79fd6"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Pollen tube grows",
+          "result": "Pollen tube grows through the style toward an ovule, carrying sperm cells.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Pollination Begins Seed Formation — Pollen tube grows. Pollen tube grows through the style toward an ovule, carrying sperm cells.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-100-phone-state-2.png",
+            "sha256": "647f99976ca3a760af276783ade84b811e88c4562a2a955ab69b1d0fdd5c96dd"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Fertilization",
+          "result": "Double fertilization begins embryo and endosperm formation; the ovule can develop into a seed.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Pollination Begins Seed Formation — Fertilization. Double fertilization begins embryo and endosperm formation; the ovule can develop into a seed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/096-100/preview-100-phone-state-3.png",
+            "sha256": "06399db16c10b667f1075aecf44da74a45b9d48dfc7ca38e15cfae594174ab78"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "file": "docs/visual-review/096-100/preview-reference-desktop.png",
+      "sha256": "6716fbacbaefb1f6cf5a3595ad121a20b5e9fd8cd20e86ae9f32ff0f4b09350a"
+    },
+    {
+      "file": "docs/visual-review/096-100/preview-reference-phone.png",
+      "sha256": "a39482fea32ec8e87fae7073ce14a0821a497c3b10742fbeee032ae591a3065d"
+    }
+  ]
+}

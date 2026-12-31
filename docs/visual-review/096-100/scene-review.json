@@ -1,0 +1,47 @@
+{
+  "96": {
+    "note": "A soil and aquifer cutaway shows infiltration, saturated pores, head-driven flow, and a pumping well lowering the surrounding water table.",
+    "references": [
+      "https://www.usgs.gov/water-science-school/science/aquifers-and-groundwater"
+    ]
+  },
+  "97": {
+    "note": "Plate cross-sections show a spreading ridge, a descending slab, and a thickening collision root. A separate map view shows a transform fault offsetting a stream.",
+    "references": [
+      "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+    ]
+  },
+  "98": {
+    "note": "Side-by-side material views show cooling crystals, compacting sediment layers, changing mineral texture, and melting rock across four distinct pathways.",
+    "references": [
+      "https://www.usgs.gov/faqs/what-are-metamorphic-rocks"
+    ]
+  },
+  "99": {
+    "note": "A compost cutaway distinguishes airflow, moisture, and heat in an active pile, dry layers, water-filled pores, and the finer material left as activity declines.",
+    "references": [
+      "https://www.epa.gov/sustainable-management-food/approaches-composting"
+    ]
+  },
+  "100": {
+    "note": "The flower cutaway shows pollen reaching the stigma, a tube extending through the style, and two fusions initiating embryo and endosperm.",
+    "references": [
+      "https://assets.openstax.org/oscms-prodcms/media/documents/Instructors_Guide_to_Concepts_of_Biology_Chapters_12-21_9pZklM7.pdf#page=63"
+    ]
+  },
+  "regression": {
+    "prior_ids": [
+      91,
+      92,
+      93,
+      94,
+      95
+    ],
+    "identical_svg_comparisons": 40
+  },
+  "motion_review": {
+    "preview_and_live_frames_identical": 9,
+    "checked_frames": 10,
+    "visual_note": "The second compost frame differed by 746 of 355680 pixels. Its live artwork, airflow, heat, and leaf-fragment motion were inspected and passed. All 40 settled lesson states matched exactly."
+  }
+}

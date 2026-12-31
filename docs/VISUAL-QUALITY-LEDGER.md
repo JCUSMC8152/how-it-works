@@ -99,11 +99,11 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 093 | How a Solar Eclipse Casts a Shadow | Passed and published | The side cutaway shows a missed shadow and the regions responsible for partial, total, and annular observers. The solar-disk inset displays each coverage state. |
 | 094 | How the Moon and Sun Drive Tides | Passed and published | The equilibrium bulges deform under reinforcement or partial offset. A separate two-basin state illustrates delayed and unequal local responses. |
 | 095 | How River Meanders Move | Passed and published | A continuous meander carries water and sediment past the outside cut bank and inside point bar. The cutoff redirects flow and isolates the old bend. |
-| 096 | How Groundwater Moves Through an Aquifer | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 097 | How Tectonic Plates Meet | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 098 | How Rocks Change Through the Rock Cycle | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 099 | How Composting Recycles Organic Matter | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 100 | How Pollination Begins Seed Formation | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 096 | How Groundwater Moves Through an Aquifer | Passed and published | A soil and aquifer cutaway shows infiltration, saturated pores, head-driven flow, and a pumping well lowering the surrounding water table. |
+| 097 | How Tectonic Plates Meet | Passed and published | Plate cross-sections show a spreading ridge, a descending slab, and a thickening collision root. A separate map view shows a transform fault offsetting a stream. |
+| 098 | How Rocks Change Through the Rock Cycle | Passed and published | Side-by-side material views show cooling crystals, compacting sediment layers, changing mineral texture, and melting rock across four distinct pathways. |
+| 099 | How Composting Recycles Organic Matter | Passed and published | A compost cutaway distinguishes airflow, moisture, and heat in an active pile, dry layers, water-filled pores, and the finer material left as activity declines. |
+| 100 | How Pollination Begins Seed Formation | Passed and published | The flower cutaway shows pollen reaching the stigma, a tube extending through the style, and two fusions initiating embryo and endosperm. |
 | 101 | How Rack-and-Pinion Steering Turns Wheels | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 102 | How a Cam Opens a Valve | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 103 | How a Flywheel Stores Rotational Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
@@ -204,6 +204,17 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 198 | How Mycorrhizal Fungi Help Plants | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 199 | How a Tornado Can Form | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 200 | How a Carbon Cycle Moves Matter | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+
+## Batch 096–100 publication evidence
+
+Published and verified December 31, 2026. Exact new passes are 096, 097, 098, 099, and 100.
+
+- [PR #40](https://github.com/JCUSMC8152/how-it-works/pull/40). Source `995a0a332fa51f93037746767e2e4a974d0bc926`. Merge `0fedd0ace4a1f5780a3d49980f4b47241cc07c2e`.
+- [Preview](https://9668d787.cgh-how-it-works.pages.dev) deployment `9668d787-e3e5-4c12-8c89-667af063415f`. [Production](https://howitworks.crawfordgroupholdings.com) deployment `3872839b-ebed-4379-8037-acce542fd723`. All three changed production assets matched the reviewed build.
+- All [211 model tests](visual-review/096-100/model-tests.txt) passed. The [build](visual-review/096-100/build.txt) produced 200 lessons and 206 indexed pages.
+- [Preview](visual-review/096-100/preview-review.json) and [production](visual-review/096-100/live-review.json) each passed 20 Chromium cases, 80 state checks and 60 axe scans. Tested 1400 and 320 px with motion, and 1280 and 393 px with reduced motion.
+- Compared [desktop](visual-review/096-100/live-desktop-states.jpg), [reduced-motion phone](visual-review/096-100/live-phone-states.jpg), and [motion pairs](visual-review/096-100/live-motion-comparison.jpg) against the rendered What If [desktop](visual-review/096-100/live-reference-desktop.png) and [phone](visual-review/096-100/live-reference-phone.png) reference. Every live state matched the preview.
+- [Native keyboard evidence](visual-review/096-100/live-keyboard.json), [scientific references](visual-review/096-100/scene-review.json), and [per-ID evidence](visual-quality-ledger.json) are available in the repository.
 
 ## Batch 091–095 publication evidence
 

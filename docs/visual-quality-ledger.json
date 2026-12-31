@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-31T15:03:31.817022+00:00",
+  "updated": "2026-12-31T15:08:28.108114+00:00",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -2993,14 +2993,45 @@
       "id": 96,
       "slug": "groundwater-aquifer",
       "title": "How Groundwater Moves Through an Aquifer",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/096-100/live-96-desktop-state-0.png",
+          "docs/visual-review/096-100/live-96-desktop-state-1.png",
+          "docs/visual-review/096-100/live-96-desktop-state-2.png",
+          "docs/visual-review/096-100/live-96-desktop-state-3.png",
+          "docs/visual-review/096-100/live-96-phone-state-0.png",
+          "docs/visual-review/096-100/live-96-phone-state-1.png",
+          "docs/visual-review/096-100/live-96-phone-state-2.png",
+          "docs/visual-review/096-100/live-96-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/096-100/live-96-motion-start.png",
+          "docs/visual-review/096-100/live-96-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/096-100/preview-review.json",
+          "docs/visual-review/096-100/live-review.json",
+          "docs/visual-review/096-100/live-keyboard.json",
+          "docs/visual-review/096-100/live-asset-integrity.json",
+          "docs/visual-review/096-100/model-tests.txt",
+          "docs/visual-review/096-100/build.txt",
+          "docs/visual-review/096-100/scene-review.json"
+        ],
+        "tests": [
+          "2026-12-31: All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "2026-12-31: Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "2026-12-31: All 40 production desktop and reduced-motion phone states matched preview, and the rendered scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "2026-12-31: Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "A soil and aquifer cutaway shows infiltration, saturated pores, head-driven flow, and a pumping well lowering the surrounding water table."
+        ],
+        "scientific_references": [
+          "https://www.usgs.gov/water-science-school/science/aquifers-and-groundwater"
+        ],
+        "source_commit": "995a0a332fa51f93037746767e2e4a974d0bc926",
+        "merged_commit": "0fedd0ace4a1f5780a3d49980f4b47241cc07c2e",
+        "preview_deployment": "9668d787-e3e5-4c12-8c89-667af063415f",
+        "production_deployment": "3872839b-ebed-4379-8037-acce542fd723"
       },
       "open_findings": []
     },
@@ -3008,14 +3039,45 @@
       "id": 97,
       "slug": "plate-boundaries",
       "title": "How Tectonic Plates Meet",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/096-100/live-97-desktop-state-0.png",
+          "docs/visual-review/096-100/live-97-desktop-state-1.png",
+          "docs/visual-review/096-100/live-97-desktop-state-2.png",
+          "docs/visual-review/096-100/live-97-desktop-state-3.png",
+          "docs/visual-review/096-100/live-97-phone-state-0.png",
+          "docs/visual-review/096-100/live-97-phone-state-1.png",
+          "docs/visual-review/096-100/live-97-phone-state-2.png",
+          "docs/visual-review/096-100/live-97-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/096-100/live-97-motion-start.png",
+          "docs/visual-review/096-100/live-97-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/096-100/preview-review.json",
+          "docs/visual-review/096-100/live-review.json",
+          "docs/visual-review/096-100/live-keyboard.json",
+          "docs/visual-review/096-100/live-asset-integrity.json",
+          "docs/visual-review/096-100/model-tests.txt",
+          "docs/visual-review/096-100/build.txt",
+          "docs/visual-review/096-100/scene-review.json"
+        ],
+        "tests": [
+          "2026-12-31: All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "2026-12-31: Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "2026-12-31: All 40 production desktop and reduced-motion phone states matched preview, and the rendered scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "2026-12-31: Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "Plate cross-sections show a spreading ridge, a descending slab, and a thickening collision root. A separate map view shows a transform fault offsetting a stream."
+        ],
+        "scientific_references": [
+          "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+        ],
+        "source_commit": "995a0a332fa51f93037746767e2e4a974d0bc926",
+        "merged_commit": "0fedd0ace4a1f5780a3d49980f4b47241cc07c2e",
+        "preview_deployment": "9668d787-e3e5-4c12-8c89-667af063415f",
+        "production_deployment": "3872839b-ebed-4379-8037-acce542fd723"
       },
       "open_findings": []
     },
@@ -3023,14 +3085,45 @@
       "id": 98,
       "slug": "rock-cycle",
       "title": "How Rocks Change Through the Rock Cycle",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/096-100/live-98-desktop-state-0.png",
+          "docs/visual-review/096-100/live-98-desktop-state-1.png",
+          "docs/visual-review/096-100/live-98-desktop-state-2.png",
+          "docs/visual-review/096-100/live-98-desktop-state-3.png",
+          "docs/visual-review/096-100/live-98-phone-state-0.png",
+          "docs/visual-review/096-100/live-98-phone-state-1.png",
+          "docs/visual-review/096-100/live-98-phone-state-2.png",
+          "docs/visual-review/096-100/live-98-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/096-100/live-98-motion-start.png",
+          "docs/visual-review/096-100/live-98-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/096-100/preview-review.json",
+          "docs/visual-review/096-100/live-review.json",
+          "docs/visual-review/096-100/live-keyboard.json",
+          "docs/visual-review/096-100/live-asset-integrity.json",
+          "docs/visual-review/096-100/model-tests.txt",
+          "docs/visual-review/096-100/build.txt",
+          "docs/visual-review/096-100/scene-review.json"
+        ],
+        "tests": [
+          "2026-12-31: All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "2026-12-31: Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "2026-12-31: All 40 production desktop and reduced-motion phone states matched preview, and the rendered scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "2026-12-31: Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "Side-by-side material views show cooling crystals, compacting sediment layers, changing mineral texture, and melting rock across four distinct pathways."
+        ],
+        "scientific_references": [
+          "https://www.usgs.gov/faqs/what-are-metamorphic-rocks"
+        ],
+        "source_commit": "995a0a332fa51f93037746767e2e4a974d0bc926",
+        "merged_commit": "0fedd0ace4a1f5780a3d49980f4b47241cc07c2e",
+        "preview_deployment": "9668d787-e3e5-4c12-8c89-667af063415f",
+        "production_deployment": "3872839b-ebed-4379-8037-acce542fd723"
       },
       "open_findings": []
     },
@@ -3038,14 +3131,45 @@
       "id": 99,
       "slug": "composting",
       "title": "How Composting Recycles Organic Matter",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/096-100/live-99-desktop-state-0.png",
+          "docs/visual-review/096-100/live-99-desktop-state-1.png",
+          "docs/visual-review/096-100/live-99-desktop-state-2.png",
+          "docs/visual-review/096-100/live-99-desktop-state-3.png",
+          "docs/visual-review/096-100/live-99-phone-state-0.png",
+          "docs/visual-review/096-100/live-99-phone-state-1.png",
+          "docs/visual-review/096-100/live-99-phone-state-2.png",
+          "docs/visual-review/096-100/live-99-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/096-100/live-99-motion-start.png",
+          "docs/visual-review/096-100/live-99-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/096-100/preview-review.json",
+          "docs/visual-review/096-100/live-review.json",
+          "docs/visual-review/096-100/live-keyboard.json",
+          "docs/visual-review/096-100/live-asset-integrity.json",
+          "docs/visual-review/096-100/model-tests.txt",
+          "docs/visual-review/096-100/build.txt",
+          "docs/visual-review/096-100/scene-review.json"
+        ],
+        "tests": [
+          "2026-12-31: All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "2026-12-31: Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "2026-12-31: All 40 production desktop and reduced-motion phone states matched preview, and the rendered scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "2026-12-31: Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "A compost cutaway distinguishes airflow, moisture, and heat in an active pile, dry layers, water-filled pores, and the finer material left as activity declines."
+        ],
+        "scientific_references": [
+          "https://www.epa.gov/sustainable-management-food/approaches-composting"
+        ],
+        "source_commit": "995a0a332fa51f93037746767e2e4a974d0bc926",
+        "merged_commit": "0fedd0ace4a1f5780a3d49980f4b47241cc07c2e",
+        "preview_deployment": "9668d787-e3e5-4c12-8c89-667af063415f",
+        "production_deployment": "3872839b-ebed-4379-8037-acce542fd723"
       },
       "open_findings": []
     },
@@ -3053,14 +3177,45 @@
       "id": 100,
       "slug": "flower-pollination",
       "title": "How Pollination Begins Seed Formation",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/096-100/live-100-desktop-state-0.png",
+          "docs/visual-review/096-100/live-100-desktop-state-1.png",
+          "docs/visual-review/096-100/live-100-desktop-state-2.png",
+          "docs/visual-review/096-100/live-100-desktop-state-3.png",
+          "docs/visual-review/096-100/live-100-phone-state-0.png",
+          "docs/visual-review/096-100/live-100-phone-state-1.png",
+          "docs/visual-review/096-100/live-100-phone-state-2.png",
+          "docs/visual-review/096-100/live-100-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/096-100/live-100-motion-start.png",
+          "docs/visual-review/096-100/live-100-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/096-100/preview-review.json",
+          "docs/visual-review/096-100/live-review.json",
+          "docs/visual-review/096-100/live-keyboard.json",
+          "docs/visual-review/096-100/live-asset-integrity.json",
+          "docs/visual-review/096-100/model-tests.txt",
+          "docs/visual-review/096-100/build.txt",
+          "docs/visual-review/096-100/scene-review.json"
+        ],
+        "tests": [
+          "2026-12-31: All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "2026-12-31: Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "2026-12-31: All 40 production desktop and reduced-motion phone states matched preview, and the rendered scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "2026-12-31: Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "The flower cutaway shows pollen reaching the stigma, a tube extending through the style, and two fusions initiating embryo and endosperm."
+        ],
+        "scientific_references": [
+          "https://assets.openstax.org/oscms-prodcms/media/documents/Instructors_Guide_to_Concepts_of_Biology_Chapters_12-21_9pZklM7.pdf#page=63"
+        ],
+        "source_commit": "995a0a332fa51f93037746767e2e4a974d0bc926",
+        "merged_commit": "0fedd0ace4a1f5780a3d49980f4b47241cc07c2e",
+        "preview_deployment": "9668d787-e3e5-4c12-8c89-667af063415f",
+        "production_deployment": "3872839b-ebed-4379-8037-acce542fd723"
       },
       "open_findings": []
     },
