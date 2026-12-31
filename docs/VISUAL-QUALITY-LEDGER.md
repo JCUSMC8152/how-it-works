@@ -94,11 +94,11 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 088 | How Bile Helps Digest Fat | Passed and published | The liver, gallbladder and bile duct enter the intestinal cutaway. The stages distinguish droplet dispersion, lipase breakdown, and micelle delivery to the lining. |
 | 089 | How Hemoglobin Carries Oxygen | Passed and published | A red cell and its magnified hemoglobin sites show partial occupancy, oxygen loading in the lungs, bound transport, and release toward tissue. |
 | 090 | How Light Helps Set the Body Clock | Passed and published | The eye and brain show retinal timing input and the central clock. Pineal output differs between evening dimness and light late at night. |
-| 091 | How Earth’s Tilt Creates Seasons | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 092 | How the Moon’s Phases Change | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 093 | How a Solar Eclipse Casts a Shadow | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 094 | How the Moon and Sun Drive Tides | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 095 | How River Meanders Move | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 091 | How Earth’s Tilt Creates Seasons | Passed and published | Earth keeps a parallel axis around four orbital positions. Sunlight and daylight bars distinguish the two solstices and roughly equal equinox illumination. |
+| 092 | How the Moon’s Phases Change | Passed and published | A half-lit Moon moves through the orbital schematic. The observer sees the dark disk, opposite quarter faces, or the full sunlit disk. |
+| 093 | How a Solar Eclipse Casts a Shadow | Passed and published | The side cutaway shows a missed shadow and the regions responsible for partial, total, and annular observers. The solar-disk inset displays each coverage state. |
+| 094 | How the Moon and Sun Drive Tides | Passed and published | The equilibrium bulges deform under reinforcement or partial offset. A separate two-basin state illustrates delayed and unequal local responses. |
+| 095 | How River Meanders Move | Passed and published | A continuous meander carries water and sediment past the outside cut bank and inside point bar. The cutoff redirects flow and isolates the old bend. |
 | 096 | How Groundwater Moves Through an Aquifer | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 097 | How Tectonic Plates Meet | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 098 | How Rocks Change Through the Rock Cycle | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
@@ -204,6 +204,17 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 198 | How Mycorrhizal Fungi Help Plants | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 199 | How a Tornado Can Form | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 200 | How a Carbon Cycle Moves Matter | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+
+## Batch 091–095 publication evidence
+
+Published and verified December 31, 2026. Exact new passes are 091, 092, 093, 094, and 095.
+
+- [PR #39](https://github.com/JCUSMC8152/how-it-works/pull/39). Source `e7f70296fbf66facb15541d5c98dec8d8141c52a`. Merge `0d09c60d91e65b2b1df98a19395d9cebf628d306`.
+- [Preview](https://88d11b71.cgh-how-it-works.pages.dev) deployment `88d11b71-e0c8-4eae-adaa-5ff2aa702cc0`. [Production](https://howitworks.crawfordgroupholdings.com) deployment `dcef7ab1-3bf6-43a0-99c3-93ac9894a350`. All three changed production assets matched the reviewed build.
+- All [211 model tests](visual-review/091-095/model-tests.txt) passed. The [build](visual-review/091-095/build.txt) produced 200 lessons and 206 indexed pages.
+- [Preview](visual-review/091-095/preview-review.json) and [production](visual-review/091-095/live-review.json) each passed 20 Chromium cases, 80 state checks and 60 axe scans. Tested 1400 and 320 px with motion, and 1280 and 393 px with reduced motion.
+- Compared [desktop](visual-review/091-095/live-desktop-states.jpg), [reduced-motion phone](visual-review/091-095/live-phone-states.jpg), and [motion pairs](visual-review/091-095/live-motion-comparison.jpg) against the rendered What If [desktop](visual-review/091-095/live-reference-desktop.png) and [phone](visual-review/091-095/live-reference-phone.png) reference. Every live state matched the preview.
+- [Native keyboard evidence](visual-review/091-095/live-keyboard.json), [scientific references](visual-review/091-095/scene-review.json), and [per-ID evidence](visual-quality-ledger.json) are available in the repository.
 
 ## Batch 086–090 publication evidence
 

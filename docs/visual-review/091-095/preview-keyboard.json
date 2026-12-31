@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "url": "https://88d11b71.cgh-how-it-works.pages.dev/",
+  "browser": "143.0.7499.0",
+  "viewport": 393,
+  "reducedMotion": true,
+  "samples": [
+    {
+      "id": 2,
+      "option": "40 / 20"
+    },
+    {
+      "id": 90,
+      "option": "Daytime"
+    },
+    {
+      "id": 91,
+      "option": "September equinox"
+    },
+    {
+      "id": 92,
+      "option": "First quarter"
+    },
+    {
+      "id": 93,
+      "option": "Partial eclipse"
+    },
+    {
+      "id": 94,
+      "option": "Sun aligned"
+    },
+    {
+      "id": 95,
+      "option": "Outer-bank erosion"
+    },
+    {
+      "id": 96,
+      "option": "Water table"
+    },
+    {
+      "id": 101,
+      "option": "Turn left"
+    },
+    {
+      "id": 200,
+      "option": "Food webs move organic carbon"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "91": {
+    "note": "Earth keeps a parallel axis around four orbital positions. Sunlight and daylight bars distinguish the two solstices and roughly equal equinox illumination.",
+    "references": ["https://science.nasa.gov/helio-and-you-seasons-on-earth-mars-and-beyond/"]
+  },
+  "92": {
+    "note": "A half-lit Moon moves through the orbital schematic. The observer sees the dark disk, opposite quarter faces, or the full sunlit disk.",
+    "references": ["https://science.nasa.gov/moon/moon-phases/"]
+  },
+  "93": {
+    "note": "The side cutaway shows a missed shadow and the regions responsible for partial, total, and annular observers. The solar-disk inset displays each coverage state.",
+    "references": ["https://science.nasa.gov/eclipses/geometry/"]
+  },
+  "94": {
+    "note": "The equilibrium bulges deform under reinforcement or partial offset. A separate two-basin state illustrates delayed and unequal local responses.",
+    "references": ["https://oceanservice.noaa.gov/facts/springtide.html"]
+  },
+  "95": {
+    "note": "A continuous meander carries water and sediment past the outside cut bank and inside point bar. The cutoff redirects flow and isolates the old bend.",
+    "references": ["https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-congaree-national-park"]
+  }
+}

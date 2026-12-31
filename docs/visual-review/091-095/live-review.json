@@ -1,0 +1,1784 @@
+{
+  "base": "https://howitworks.crawfordgroupholdings.com/",
+  "source": "0d09c60d91e65b2b1df98a19395d9cebf628d306",
+  "browser": "143.0.7499.0",
+  "referenceURL": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
+  "passed": true,
+  "cases": [
+    {
+      "id": 91,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "June solstice",
+          "result": "June solstice: Northern Hemisphere tilted toward the Sun; Southern Hemisphere toward winter.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Earth’s Tilt Creates Seasons — June solstice. June solstice: Northern Hemisphere tilted toward the Sun; Southern Hemisphere toward winter.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 7,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-91-desktop-state-0.png",
+            "sha256": "6ba475b729a0a152eb9f8dbf79e0a0e84f225ee6e332f8dfae9a938e01e6bfde"
+          }
+        },
+        {
+          "index": 1,
+          "option": "September equinox",
+          "result": "September equinox: the terminator passes near both poles; roughly equal day and night.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Earth’s Tilt Creates Seasons — September equinox. September equinox: the terminator passes near both poles; roughly equal day and night.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 7,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-91-desktop-state-1.png",
+            "sha256": "bbeba0da333708253a390a4b263fb880a016fb8582dfc8d908874c749c93bcb9"
+          }
+        },
+        {
+          "index": 2,
+          "option": "December solstice",
+          "result": "December solstice: Southern Hemisphere tilted toward the Sun; Northern Hemisphere toward winter.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Earth’s Tilt Creates Seasons — December solstice. December solstice: Southern Hemisphere tilted toward the Sun; Northern Hemisphere toward winter.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 7,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-91-desktop-state-2.png",
+            "sha256": "511dadfce60a9589e9986bca97a289ad7d099db20e17f14cb020dda07edd745d"
+          }
+        },
+        {
+          "index": 3,
+          "option": "March equinox",
+          "result": "March equinox: roughly equal illumination of both hemispheres.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Earth’s Tilt Creates Seasons — March equinox. March equinox: roughly equal illumination of both hemispheres.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 7,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-91-desktop-state-3.png",
+            "sha256": "07654a6714e0fc21f3b2e2a1202306bdbbcfd650377a455c9e098b5f0a2bc29f"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/091-095/live-91-motion-start.png",
+          "sha256": "ba20cbc11f5075c28f79150e568a245f960c281a462532e4c58fc61538350540"
+        },
+        {
+          "file": "docs/visual-review/091-095/live-91-motion-end.png",
+          "sha256": "283718c8d4b640b7605e35e0d6f326d50024917826b18fd51f0b8eced42229e7"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 91,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "June solstice",
+          "result": "June solstice: Northern Hemisphere tilted toward the Sun; Southern Hemisphere toward winter.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Earth’s Tilt Creates Seasons — June solstice. June solstice: Northern Hemisphere tilted toward the Sun; Southern Hemisphere toward winter.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "September equinox",
+          "result": "September equinox: the terminator passes near both poles; roughly equal day and night.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Earth’s Tilt Creates Seasons — September equinox. September equinox: the terminator passes near both poles; roughly equal day and night.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "December solstice",
+          "result": "December solstice: Southern Hemisphere tilted toward the Sun; Northern Hemisphere toward winter.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Earth’s Tilt Creates Seasons — December solstice. December solstice: Southern Hemisphere tilted toward the Sun; Northern Hemisphere toward winter.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "March equinox",
+          "result": "March equinox: roughly equal illumination of both hemispheres.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Earth’s Tilt Creates Seasons — March equinox. March equinox: roughly equal illumination of both hemispheres.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 91,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "June solstice",
+          "result": "June solstice: Northern Hemisphere tilted toward the Sun; Southern Hemisphere toward winter.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Earth’s Tilt Creates Seasons — June solstice. June solstice: Northern Hemisphere tilted toward the Sun; Southern Hemisphere toward winter.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 7,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "September equinox",
+          "result": "September equinox: the terminator passes near both poles; roughly equal day and night.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Earth’s Tilt Creates Seasons — September equinox. September equinox: the terminator passes near both poles; roughly equal day and night.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 7,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "December solstice",
+          "result": "December solstice: Southern Hemisphere tilted toward the Sun; Northern Hemisphere toward winter.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Earth’s Tilt Creates Seasons — December solstice. December solstice: Southern Hemisphere tilted toward the Sun; Northern Hemisphere toward winter.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 7,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "March equinox",
+          "result": "March equinox: roughly equal illumination of both hemispheres.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Earth’s Tilt Creates Seasons — March equinox. March equinox: roughly equal illumination of both hemispheres.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 7,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 91,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "June solstice",
+          "result": "June solstice: Northern Hemisphere tilted toward the Sun; Southern Hemisphere toward winter.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Earth’s Tilt Creates Seasons — June solstice. June solstice: Northern Hemisphere tilted toward the Sun; Southern Hemisphere toward winter.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-91-phone-state-0.png",
+            "sha256": "e91f4357f1427755c6c0f5a218dc6ac19065f55c0d9dbdecf1c9e06536678e35"
+          }
+        },
+        {
+          "index": 1,
+          "option": "September equinox",
+          "result": "September equinox: the terminator passes near both poles; roughly equal day and night.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Earth’s Tilt Creates Seasons — September equinox. September equinox: the terminator passes near both poles; roughly equal day and night.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-91-phone-state-1.png",
+            "sha256": "79f1d5cccd4a159a9f0561287548ecd445290f7fdebd43c663a93c785a232901"
+          }
+        },
+        {
+          "index": 2,
+          "option": "December solstice",
+          "result": "December solstice: Southern Hemisphere tilted toward the Sun; Northern Hemisphere toward winter.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Earth’s Tilt Creates Seasons — December solstice. December solstice: Southern Hemisphere tilted toward the Sun; Northern Hemisphere toward winter.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-91-phone-state-2.png",
+            "sha256": "d3dd953064c730996e036f237111924d984b56d81a9a486c09da139b85eb22cd"
+          }
+        },
+        {
+          "index": 3,
+          "option": "March equinox",
+          "result": "March equinox: roughly equal illumination of both hemispheres.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Earth’s Tilt Creates Seasons — March equinox. March equinox: roughly equal illumination of both hemispheres.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-91-phone-state-3.png",
+            "sha256": "c65efb7f447a9916396445ab8b068bc893f8d4bd4da2fc2011ea1806f1e4472e"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 92,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "New Moon",
+          "result": "New Moon: the sunlit side mostly faces away from Earth; the Moon lies in the Sun’s direction.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Moon’s Phases Change — New Moon. New Moon: the sunlit side mostly faces away from Earth; the Moon lies in the Sun’s direction.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-92-desktop-state-0.png",
+            "sha256": "17657edf1cc48a3a16550e1b6f4979c80f706055fc2d31a595332a5104df69d5"
+          }
+        },
+        {
+          "index": 1,
+          "option": "First quarter",
+          "result": "First quarter: about half the visible disk is illuminated; one quarter of the phase cycle has passed.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Moon’s Phases Change — First quarter. First quarter: about half the visible disk is illuminated; one quarter of the phase cycle has passed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-92-desktop-state-1.png",
+            "sha256": "63275fa5f494289b048246b4081da55a79d97040eac678437d41c65fc9827e54"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Full Moon",
+          "result": "Full Moon: the sunlit side mostly faces Earth, with the Moon opposite the Sun in the sky.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Moon’s Phases Change — Full Moon. Full Moon: the sunlit side mostly faces Earth, with the Moon opposite the Sun in the sky.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-92-desktop-state-2.png",
+            "sha256": "ba1b751ecb4e3817f60aa1a723a3e0f32e98bf5bbbc09c18cb145f01e055eda9"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Third quarter",
+          "result": "Third quarter: half the disk is illuminated again, on the opposite side in this north-up view.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Moon’s Phases Change — Third quarter. Third quarter: half the disk is illuminated again, on the opposite side in this north-up view.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-92-desktop-state-3.png",
+            "sha256": "e10e38c774398be343d71a634c68e42e14289a91ef9cc61d3f4fc5db504fe1fb"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/091-095/live-92-motion-start.png",
+          "sha256": "9eceeb6ce7dc950b436fcb643fdc3640195cc2240d856bccf9f179b5d4fa4c5a"
+        },
+        {
+          "file": "docs/visual-review/091-095/live-92-motion-end.png",
+          "sha256": "6bc804c08fad4fac8deeeedb3a06048b84dc9b7093a8aa7966daf2c51f23a9d0"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 92,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "New Moon",
+          "result": "New Moon: the sunlit side mostly faces away from Earth; the Moon lies in the Sun’s direction.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Moon’s Phases Change — New Moon. New Moon: the sunlit side mostly faces away from Earth; the Moon lies in the Sun’s direction.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "First quarter",
+          "result": "First quarter: about half the visible disk is illuminated; one quarter of the phase cycle has passed.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Moon’s Phases Change — First quarter. First quarter: about half the visible disk is illuminated; one quarter of the phase cycle has passed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Full Moon",
+          "result": "Full Moon: the sunlit side mostly faces Earth, with the Moon opposite the Sun in the sky.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Moon’s Phases Change — Full Moon. Full Moon: the sunlit side mostly faces Earth, with the Moon opposite the Sun in the sky.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Third quarter",
+          "result": "Third quarter: half the disk is illuminated again, on the opposite side in this north-up view.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Moon’s Phases Change — Third quarter. Third quarter: half the disk is illuminated again, on the opposite side in this north-up view.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 92,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "New Moon",
+          "result": "New Moon: the sunlit side mostly faces away from Earth; the Moon lies in the Sun’s direction.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Moon’s Phases Change — New Moon. New Moon: the sunlit side mostly faces away from Earth; the Moon lies in the Sun’s direction.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "First quarter",
+          "result": "First quarter: about half the visible disk is illuminated; one quarter of the phase cycle has passed.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Moon’s Phases Change — First quarter. First quarter: about half the visible disk is illuminated; one quarter of the phase cycle has passed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Full Moon",
+          "result": "Full Moon: the sunlit side mostly faces Earth, with the Moon opposite the Sun in the sky.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Moon’s Phases Change — Full Moon. Full Moon: the sunlit side mostly faces Earth, with the Moon opposite the Sun in the sky.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Third quarter",
+          "result": "Third quarter: half the disk is illuminated again, on the opposite side in this north-up view.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Moon’s Phases Change — Third quarter. Third quarter: half the disk is illuminated again, on the opposite side in this north-up view.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 92,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "New Moon",
+          "result": "New Moon: the sunlit side mostly faces away from Earth; the Moon lies in the Sun’s direction.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Moon’s Phases Change — New Moon. New Moon: the sunlit side mostly faces away from Earth; the Moon lies in the Sun’s direction.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-92-phone-state-0.png",
+            "sha256": "6fac7a0e53d50ec69de0321f137bb9c8bc539dbef1914784234755acbf0e847d"
+          }
+        },
+        {
+          "index": 1,
+          "option": "First quarter",
+          "result": "First quarter: about half the visible disk is illuminated; one quarter of the phase cycle has passed.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Moon’s Phases Change — First quarter. First quarter: about half the visible disk is illuminated; one quarter of the phase cycle has passed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-92-phone-state-1.png",
+            "sha256": "4b8f5054ab1198e9e62bf77428e1444ee5c432bf9b0a68b5a0aaf69095c4195b"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Full Moon",
+          "result": "Full Moon: the sunlit side mostly faces Earth, with the Moon opposite the Sun in the sky.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Moon’s Phases Change — Full Moon. Full Moon: the sunlit side mostly faces Earth, with the Moon opposite the Sun in the sky.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-92-phone-state-2.png",
+            "sha256": "0c0ba1bc1da643daf521736370bbcbad7c69f3a1eeaf7adc2857bb01f3e6dd31"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Third quarter",
+          "result": "Third quarter: half the disk is illuminated again, on the opposite side in this north-up view.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Moon’s Phases Change — Third quarter. Third quarter: half the disk is illuminated again, on the opposite side in this north-up view.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-92-phone-state-3.png",
+            "sha256": "22b8439e76511d51c42b5d2108a7aa83a42ea4b9ce8d5c62d5e6e4e569a1b977"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 93,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "New Moon misses",
+          "result": "New Moon away from the orbital node: shadow misses Earth; no eclipse for the illustrated observer.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Solar Eclipse Casts a Shadow — New Moon misses. New Moon away from the orbital node: shadow misses Earth; no eclipse for the illustrated observer.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-93-desktop-state-0.png",
+            "sha256": "f7c02f2b61b5f0826fec6b8fa1161103e76888df65c6c2e5ea41513a8d651f60"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Partial eclipse",
+          "result": "Observer in penumbra: only part of the solar disk is obscured.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Solar Eclipse Casts a Shadow — Partial eclipse. Observer in penumbra: only part of the solar disk is obscured.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-93-desktop-state-1.png",
+            "sha256": "801ca92d389c84b957366c4b7266d89b4a7ecb417c0ca3ecdaa04abcaf312abc"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Total eclipse",
+          "result": "Observer in umbra: the Moon fully covers the solar disk in this schematic.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Solar Eclipse Casts a Shadow — Total eclipse. Observer in umbra: the Moon fully covers the solar disk in this schematic.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-93-desktop-state-2.png",
+            "sha256": "a968ca646ad095e79d35783353f03521eef8468ddcec7566319cca0970f5d0ae"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Annular eclipse",
+          "result": "Observer in antumbra: the apparent Moon is smaller than the Sun, leaving a ring.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Solar Eclipse Casts a Shadow — Annular eclipse. Observer in antumbra: the apparent Moon is smaller than the Sun, leaving a ring.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-93-desktop-state-3.png",
+            "sha256": "708389aeca247b210e9c399bf4d089f06923ae1d36d02f9a446c434668931ced"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/091-095/live-93-motion-start.png",
+          "sha256": "5a58768cbc38b614e7364d69b68d5b5c11e09046ae3b8a8ffbb874e1225ee163"
+        },
+        {
+          "file": "docs/visual-review/091-095/live-93-motion-end.png",
+          "sha256": "9280e781846d5d096ca19a24f6d901c6b5cd9e5a76b85136c42438daf9d36fc0"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 93,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "New Moon misses",
+          "result": "New Moon away from the orbital node: shadow misses Earth; no eclipse for the illustrated observer.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Solar Eclipse Casts a Shadow — New Moon misses. New Moon away from the orbital node: shadow misses Earth; no eclipse for the illustrated observer.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Partial eclipse",
+          "result": "Observer in penumbra: only part of the solar disk is obscured.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Solar Eclipse Casts a Shadow — Partial eclipse. Observer in penumbra: only part of the solar disk is obscured.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Total eclipse",
+          "result": "Observer in umbra: the Moon fully covers the solar disk in this schematic.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Solar Eclipse Casts a Shadow — Total eclipse. Observer in umbra: the Moon fully covers the solar disk in this schematic.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Annular eclipse",
+          "result": "Observer in antumbra: the apparent Moon is smaller than the Sun, leaving a ring.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Solar Eclipse Casts a Shadow — Annular eclipse. Observer in antumbra: the apparent Moon is smaller than the Sun, leaving a ring.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 93,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "New Moon misses",
+          "result": "New Moon away from the orbital node: shadow misses Earth; no eclipse for the illustrated observer.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Solar Eclipse Casts a Shadow — New Moon misses. New Moon away from the orbital node: shadow misses Earth; no eclipse for the illustrated observer.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Partial eclipse",
+          "result": "Observer in penumbra: only part of the solar disk is obscured.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Solar Eclipse Casts a Shadow — Partial eclipse. Observer in penumbra: only part of the solar disk is obscured.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Total eclipse",
+          "result": "Observer in umbra: the Moon fully covers the solar disk in this schematic.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Solar Eclipse Casts a Shadow — Total eclipse. Observer in umbra: the Moon fully covers the solar disk in this schematic.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Annular eclipse",
+          "result": "Observer in antumbra: the apparent Moon is smaller than the Sun, leaving a ring.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Solar Eclipse Casts a Shadow — Annular eclipse. Observer in antumbra: the apparent Moon is smaller than the Sun, leaving a ring.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 93,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "New Moon misses",
+          "result": "New Moon away from the orbital node: shadow misses Earth; no eclipse for the illustrated observer.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Solar Eclipse Casts a Shadow — New Moon misses. New Moon away from the orbital node: shadow misses Earth; no eclipse for the illustrated observer.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-93-phone-state-0.png",
+            "sha256": "cd9600746411c70dff92ad37cfc36efbafdca746d8be6f9284e4a372cbfc85ad"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Partial eclipse",
+          "result": "Observer in penumbra: only part of the solar disk is obscured.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Solar Eclipse Casts a Shadow — Partial eclipse. Observer in penumbra: only part of the solar disk is obscured.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-93-phone-state-1.png",
+            "sha256": "2fa7039ebc9726af5e5bfd8d30249eb449c7d2c89099a7257a32c956496253ba"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Total eclipse",
+          "result": "Observer in umbra: the Moon fully covers the solar disk in this schematic.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Solar Eclipse Casts a Shadow — Total eclipse. Observer in umbra: the Moon fully covers the solar disk in this schematic.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-93-phone-state-2.png",
+            "sha256": "50995bf6d7b7e66266d002539ea9fe435850860d99974f754a8808584318ffce"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Annular eclipse",
+          "result": "Observer in antumbra: the apparent Moon is smaller than the Sun, leaving a ring.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Solar Eclipse Casts a Shadow — Annular eclipse. Observer in antumbra: the apparent Moon is smaller than the Sun, leaving a ring.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-93-phone-state-3.png",
+            "sha256": "63c4f31936150a245a60766ce33a42a2432bbabacc201b2480f70651a0092f92"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 94,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Moon-only schematic",
+          "result": "Moon-only equilibrium schematic: two opposing high-water regions align with the Earth-Moon axis.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Moon and Sun Drive Tides — Moon-only schematic. Moon-only equilibrium schematic: two opposing high-water regions align with the Earth-Moon axis.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-94-desktop-state-0.png",
+            "sha256": "01f4680324094fe6dd6d3b932ba2e262422dccadff80cc717d60928e0703246d"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Sun aligned",
+          "result": "Sun and Moon aligned: spring-tide forcing gives a larger modeled range.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Moon and Sun Drive Tides — Sun aligned. Sun and Moon aligned: spring-tide forcing gives a larger modeled range.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-94-desktop-state-1.png",
+            "sha256": "09d58b33d823fbcd367b807a9f90e79b74fb12738acace1c96fb46257786c3cc"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Sun at right angle",
+          "result": "Sun and Moon at right angles: neap-tide forcing gives a smaller modeled range.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Moon and Sun Drive Tides — Sun at right angle. Sun and Moon at right angles: neap-tide forcing gives a smaller modeled range.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-94-desktop-state-2.png",
+            "sha256": "6b54d2b84e0dcf17ee30015af0841281a16b31d252657db2624f3c16a4d5a01a"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Coastal response",
+          "result": "A real coast can have delayed and unequal tides; this equilibrium picture is not a local forecast.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Moon and Sun Drive Tides — Coastal response. A real coast can have delayed and unequal tides; this equilibrium picture is not a local forecast.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-94-desktop-state-3.png",
+            "sha256": "dce4d31d7170a1be86e69b1e1518d3dc472c7d98fb7fbfca81d49d5c4fb73615"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/091-095/live-94-motion-start.png",
+          "sha256": "04bea20ac82f3dae6ea691524288908b5c53f0ad2dac51f261ffe865da99a797"
+        },
+        {
+          "file": "docs/visual-review/091-095/live-94-motion-end.png",
+          "sha256": "7cae81ca0f65ff257097f017c3080f05245ba0c76010a8c6579f7c609186c8ed"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 94,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Moon-only schematic",
+          "result": "Moon-only equilibrium schematic: two opposing high-water regions align with the Earth-Moon axis.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Moon and Sun Drive Tides — Moon-only schematic. Moon-only equilibrium schematic: two opposing high-water regions align with the Earth-Moon axis.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Sun aligned",
+          "result": "Sun and Moon aligned: spring-tide forcing gives a larger modeled range.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Moon and Sun Drive Tides — Sun aligned. Sun and Moon aligned: spring-tide forcing gives a larger modeled range.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Sun at right angle",
+          "result": "Sun and Moon at right angles: neap-tide forcing gives a smaller modeled range.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Moon and Sun Drive Tides — Sun at right angle. Sun and Moon at right angles: neap-tide forcing gives a smaller modeled range.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Coastal response",
+          "result": "A real coast can have delayed and unequal tides; this equilibrium picture is not a local forecast.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How the Moon and Sun Drive Tides — Coastal response. A real coast can have delayed and unequal tides; this equilibrium picture is not a local forecast.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 94,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Moon-only schematic",
+          "result": "Moon-only equilibrium schematic: two opposing high-water regions align with the Earth-Moon axis.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Moon and Sun Drive Tides — Moon-only schematic. Moon-only equilibrium schematic: two opposing high-water regions align with the Earth-Moon axis.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Sun aligned",
+          "result": "Sun and Moon aligned: spring-tide forcing gives a larger modeled range.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Moon and Sun Drive Tides — Sun aligned. Sun and Moon aligned: spring-tide forcing gives a larger modeled range.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Sun at right angle",
+          "result": "Sun and Moon at right angles: neap-tide forcing gives a smaller modeled range.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Moon and Sun Drive Tides — Sun at right angle. Sun and Moon at right angles: neap-tide forcing gives a smaller modeled range.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Coastal response",
+          "result": "A real coast can have delayed and unequal tides; this equilibrium picture is not a local forecast.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Moon and Sun Drive Tides — Coastal response. A real coast can have delayed and unequal tides; this equilibrium picture is not a local forecast.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 94,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Moon-only schematic",
+          "result": "Moon-only equilibrium schematic: two opposing high-water regions align with the Earth-Moon axis.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Moon and Sun Drive Tides — Moon-only schematic. Moon-only equilibrium schematic: two opposing high-water regions align with the Earth-Moon axis.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-94-phone-state-0.png",
+            "sha256": "39a7c2cca4446729b09c6bf90b1c372e34d74455cbb525fd169971efd2c77aad"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Sun aligned",
+          "result": "Sun and Moon aligned: spring-tide forcing gives a larger modeled range.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Moon and Sun Drive Tides — Sun aligned. Sun and Moon aligned: spring-tide forcing gives a larger modeled range.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-94-phone-state-1.png",
+            "sha256": "bbee185339ca4b94723fdea475aa8fcf05aaae5c64cd72f00c4f4b116b9ac778"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Sun at right angle",
+          "result": "Sun and Moon at right angles: neap-tide forcing gives a smaller modeled range.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Moon and Sun Drive Tides — Sun at right angle. Sun and Moon at right angles: neap-tide forcing gives a smaller modeled range.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-94-phone-state-2.png",
+            "sha256": "dfa8bf02dcab1bbd7bbce1b6d605c8dd7c060ac08eeb6040f56525bedde87c75"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Coastal response",
+          "result": "A real coast can have delayed and unequal tides; this equilibrium picture is not a local forecast.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How the Moon and Sun Drive Tides — Coastal response. A real coast can have delayed and unequal tides; this equilibrium picture is not a local forecast.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-94-phone-state-3.png",
+            "sha256": "df889f5f3dbf93f81ad467fa92e168fc640bcbb40489db710a459285320a125e"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 95,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Curved channel",
+          "result": "Curved channel: flow and sediment interact around a bend.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How River Meanders Move — Curved channel. Curved channel: flow and sediment interact around a bend.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-95-desktop-state-0.png",
+            "sha256": "b42f332a4d4426e8a58aaa748501f3b415a321a8c9480e38c831d22f39531781"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Outer-bank erosion",
+          "result": "Outer-bank erosion shifts the channel outward in this idealized bend.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How River Meanders Move — Outer-bank erosion. Outer-bank erosion shifts the channel outward in this idealized bend.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 8,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-95-desktop-state-1.png",
+            "sha256": "a6811a41ace442b8038dbbbb3a24936f97713b7b284d186065e5947cc63553ce"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Inner-bank deposition",
+          "result": "Inner-bank deposition builds a point bar as sediment is redistributed.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How River Meanders Move — Inner-bank deposition. Inner-bank deposition builds a point bar as sediment is redistributed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 8,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-95-desktop-state-2.png",
+            "sha256": "9bb640b27655a9b2e8d0b91442a242b942aab8564462b6bef9735adec154d958"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Cutoff",
+          "result": "A new shorter path cuts the neck, leaving a separated old bend that may form an oxbow lake.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How River Meanders Move — Cutoff. A new shorter path cuts the neck, leaving a separated old bend that may form an oxbow lake.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-95-desktop-state-3.png",
+            "sha256": "9e0f57b82e9ff0c27b3e65033b939a50d0ca33fa350da4e313f38973ac6fc6ad"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/091-095/live-95-motion-start.png",
+          "sha256": "00d25e62281a8c29192579a7c11ca98448213a1d5b06595185198d4e1f9aa3d5"
+        },
+        {
+          "file": "docs/visual-review/091-095/live-95-motion-end.png",
+          "sha256": "cab670d99a68e38bf4ee9d2e95324ac6a7993bae385a6428aa72c45970cee75d"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 95,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Curved channel",
+          "result": "Curved channel: flow and sediment interact around a bend.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How River Meanders Move — Curved channel. Curved channel: flow and sediment interact around a bend.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Outer-bank erosion",
+          "result": "Outer-bank erosion shifts the channel outward in this idealized bend.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How River Meanders Move — Outer-bank erosion. Outer-bank erosion shifts the channel outward in this idealized bend.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Inner-bank deposition",
+          "result": "Inner-bank deposition builds a point bar as sediment is redistributed.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How River Meanders Move — Inner-bank deposition. Inner-bank deposition builds a point bar as sediment is redistributed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Cutoff",
+          "result": "A new shorter path cuts the neck, leaving a separated old bend that may form an oxbow lake.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How River Meanders Move — Cutoff. A new shorter path cuts the neck, leaving a separated old bend that may form an oxbow lake.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 95,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Curved channel",
+          "result": "Curved channel: flow and sediment interact around a bend.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How River Meanders Move — Curved channel. Curved channel: flow and sediment interact around a bend.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Outer-bank erosion",
+          "result": "Outer-bank erosion shifts the channel outward in this idealized bend.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How River Meanders Move — Outer-bank erosion. Outer-bank erosion shifts the channel outward in this idealized bend.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 8,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Inner-bank deposition",
+          "result": "Inner-bank deposition builds a point bar as sediment is redistributed.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How River Meanders Move — Inner-bank deposition. Inner-bank deposition builds a point bar as sediment is redistributed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 8,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Cutoff",
+          "result": "A new shorter path cuts the neck, leaving a separated old bend that may form an oxbow lake.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How River Meanders Move — Cutoff. A new shorter path cuts the neck, leaving a separated old bend that may form an oxbow lake.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 95,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Curved channel",
+          "result": "Curved channel: flow and sediment interact around a bend.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How River Meanders Move — Curved channel. Curved channel: flow and sediment interact around a bend.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-95-phone-state-0.png",
+            "sha256": "393be761cc79dfd91956ab44532a0566c4d8e8c558b74077adadcdf8ea0f9abd"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Outer-bank erosion",
+          "result": "Outer-bank erosion shifts the channel outward in this idealized bend.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How River Meanders Move — Outer-bank erosion. Outer-bank erosion shifts the channel outward in this idealized bend.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-95-phone-state-1.png",
+            "sha256": "b8b0ebbef82f2fa7f0787672a7e707c2f060dc7651c65080119ec85bfe89dec1"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Inner-bank deposition",
+          "result": "Inner-bank deposition builds a point bar as sediment is redistributed.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How River Meanders Move — Inner-bank deposition. Inner-bank deposition builds a point bar as sediment is redistributed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-95-phone-state-2.png",
+            "sha256": "2bffa15cd737126d48833249b51c1fd6cc3b4a512274ad216191e19fc81104de"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Cutoff",
+          "result": "A new shorter path cuts the neck, leaving a separated old bend that may form an oxbow lake.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How River Meanders Move — Cutoff. A new shorter path cuts the neck, leaving a separated old bend that may form an oxbow lake.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/091-095/live-95-phone-state-3.png",
+            "sha256": "499d26c4d469e29b43734333dca188f854793ecba5854970efffe30f3039017f"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "file": "docs/visual-review/091-095/live-reference-desktop.png",
+      "sha256": "6716fbacbaefb1f6cf5a3595ad121a20b5e9fd8cd20e86ae9f32ff0f4b09350a"
+    },
+    {
+      "file": "docs/visual-review/091-095/live-reference-phone.png",
+      "sha256": "a39482fea32ec8e87fae7073ce14a0821a497c3b10742fbeee032ae591a3065d"
+    }
+  ]
+}

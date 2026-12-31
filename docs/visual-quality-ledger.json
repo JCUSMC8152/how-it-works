@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T14:39:18.021966+00:00",
+  "updated": "2026-12-31T15:03:31.817022+00:00",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -2763,14 +2763,45 @@
       "id": 91,
       "slug": "earth-seasons",
       "title": "How Earth’s Tilt Creates Seasons",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/091-095/live-91-desktop-state-0.png",
+          "docs/visual-review/091-095/live-91-desktop-state-1.png",
+          "docs/visual-review/091-095/live-91-desktop-state-2.png",
+          "docs/visual-review/091-095/live-91-desktop-state-3.png",
+          "docs/visual-review/091-095/live-91-phone-state-0.png",
+          "docs/visual-review/091-095/live-91-phone-state-1.png",
+          "docs/visual-review/091-095/live-91-phone-state-2.png",
+          "docs/visual-review/091-095/live-91-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/091-095/live-91-motion-start.png",
+          "docs/visual-review/091-095/live-91-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/091-095/preview-review.json",
+          "docs/visual-review/091-095/live-review.json",
+          "docs/visual-review/091-095/live-keyboard.json",
+          "docs/visual-review/091-095/live-asset-integrity.json",
+          "docs/visual-review/091-095/model-tests.txt",
+          "docs/visual-review/091-095/build.txt",
+          "docs/visual-review/091-095/scene-review.json"
+        ],
+        "tests": [
+          "2026-12-31: All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "2026-12-31: Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "2026-12-31: All 40 production desktop and reduced-motion phone states matched preview, and the rendered scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "2026-12-31: Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "Earth keeps a parallel axis around four orbital positions. Sunlight and daylight bars distinguish the two solstices and roughly equal equinox illumination."
+        ],
+        "scientific_references": [
+          "https://science.nasa.gov/helio-and-you-seasons-on-earth-mars-and-beyond/"
+        ],
+        "source_commit": "e7f70296fbf66facb15541d5c98dec8d8141c52a",
+        "merged_commit": "0d09c60d91e65b2b1df98a19395d9cebf628d306",
+        "preview_deployment": "88d11b71-e0c8-4eae-adaa-5ff2aa702cc0",
+        "production_deployment": "dcef7ab1-3bf6-43a0-99c3-93ac9894a350"
       },
       "open_findings": []
     },
@@ -2778,14 +2809,45 @@
       "id": 92,
       "slug": "moon-phases",
       "title": "How the Moon’s Phases Change",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/091-095/live-92-desktop-state-0.png",
+          "docs/visual-review/091-095/live-92-desktop-state-1.png",
+          "docs/visual-review/091-095/live-92-desktop-state-2.png",
+          "docs/visual-review/091-095/live-92-desktop-state-3.png",
+          "docs/visual-review/091-095/live-92-phone-state-0.png",
+          "docs/visual-review/091-095/live-92-phone-state-1.png",
+          "docs/visual-review/091-095/live-92-phone-state-2.png",
+          "docs/visual-review/091-095/live-92-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/091-095/live-92-motion-start.png",
+          "docs/visual-review/091-095/live-92-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/091-095/preview-review.json",
+          "docs/visual-review/091-095/live-review.json",
+          "docs/visual-review/091-095/live-keyboard.json",
+          "docs/visual-review/091-095/live-asset-integrity.json",
+          "docs/visual-review/091-095/model-tests.txt",
+          "docs/visual-review/091-095/build.txt",
+          "docs/visual-review/091-095/scene-review.json"
+        ],
+        "tests": [
+          "2026-12-31: All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "2026-12-31: Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "2026-12-31: All 40 production desktop and reduced-motion phone states matched preview, and the rendered scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "2026-12-31: Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "A half-lit Moon moves through the orbital schematic. The observer sees the dark disk, opposite quarter faces, or the full sunlit disk."
+        ],
+        "scientific_references": [
+          "https://science.nasa.gov/moon/moon-phases/"
+        ],
+        "source_commit": "e7f70296fbf66facb15541d5c98dec8d8141c52a",
+        "merged_commit": "0d09c60d91e65b2b1df98a19395d9cebf628d306",
+        "preview_deployment": "88d11b71-e0c8-4eae-adaa-5ff2aa702cc0",
+        "production_deployment": "dcef7ab1-3bf6-43a0-99c3-93ac9894a350"
       },
       "open_findings": []
     },
@@ -2793,14 +2855,45 @@
       "id": 93,
       "slug": "solar-eclipse-shadow",
       "title": "How a Solar Eclipse Casts a Shadow",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/091-095/live-93-desktop-state-0.png",
+          "docs/visual-review/091-095/live-93-desktop-state-1.png",
+          "docs/visual-review/091-095/live-93-desktop-state-2.png",
+          "docs/visual-review/091-095/live-93-desktop-state-3.png",
+          "docs/visual-review/091-095/live-93-phone-state-0.png",
+          "docs/visual-review/091-095/live-93-phone-state-1.png",
+          "docs/visual-review/091-095/live-93-phone-state-2.png",
+          "docs/visual-review/091-095/live-93-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/091-095/live-93-motion-start.png",
+          "docs/visual-review/091-095/live-93-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/091-095/preview-review.json",
+          "docs/visual-review/091-095/live-review.json",
+          "docs/visual-review/091-095/live-keyboard.json",
+          "docs/visual-review/091-095/live-asset-integrity.json",
+          "docs/visual-review/091-095/model-tests.txt",
+          "docs/visual-review/091-095/build.txt",
+          "docs/visual-review/091-095/scene-review.json"
+        ],
+        "tests": [
+          "2026-12-31: All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "2026-12-31: Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "2026-12-31: All 40 production desktop and reduced-motion phone states matched preview, and the rendered scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "2026-12-31: Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "The side cutaway shows a missed shadow and the regions responsible for partial, total, and annular observers. The solar-disk inset displays each coverage state."
+        ],
+        "scientific_references": [
+          "https://science.nasa.gov/eclipses/geometry/"
+        ],
+        "source_commit": "e7f70296fbf66facb15541d5c98dec8d8141c52a",
+        "merged_commit": "0d09c60d91e65b2b1df98a19395d9cebf628d306",
+        "preview_deployment": "88d11b71-e0c8-4eae-adaa-5ff2aa702cc0",
+        "production_deployment": "dcef7ab1-3bf6-43a0-99c3-93ac9894a350"
       },
       "open_findings": []
     },
@@ -2808,14 +2901,45 @@
       "id": 94,
       "slug": "tides",
       "title": "How the Moon and Sun Drive Tides",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/091-095/live-94-desktop-state-0.png",
+          "docs/visual-review/091-095/live-94-desktop-state-1.png",
+          "docs/visual-review/091-095/live-94-desktop-state-2.png",
+          "docs/visual-review/091-095/live-94-desktop-state-3.png",
+          "docs/visual-review/091-095/live-94-phone-state-0.png",
+          "docs/visual-review/091-095/live-94-phone-state-1.png",
+          "docs/visual-review/091-095/live-94-phone-state-2.png",
+          "docs/visual-review/091-095/live-94-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/091-095/live-94-motion-start.png",
+          "docs/visual-review/091-095/live-94-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/091-095/preview-review.json",
+          "docs/visual-review/091-095/live-review.json",
+          "docs/visual-review/091-095/live-keyboard.json",
+          "docs/visual-review/091-095/live-asset-integrity.json",
+          "docs/visual-review/091-095/model-tests.txt",
+          "docs/visual-review/091-095/build.txt",
+          "docs/visual-review/091-095/scene-review.json"
+        ],
+        "tests": [
+          "2026-12-31: All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "2026-12-31: Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "2026-12-31: All 40 production desktop and reduced-motion phone states matched preview, and the rendered scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "2026-12-31: Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "The equilibrium bulges deform under reinforcement or partial offset. A separate two-basin state illustrates delayed and unequal local responses."
+        ],
+        "scientific_references": [
+          "https://oceanservice.noaa.gov/facts/springtide.html"
+        ],
+        "source_commit": "e7f70296fbf66facb15541d5c98dec8d8141c52a",
+        "merged_commit": "0d09c60d91e65b2b1df98a19395d9cebf628d306",
+        "preview_deployment": "88d11b71-e0c8-4eae-adaa-5ff2aa702cc0",
+        "production_deployment": "dcef7ab1-3bf6-43a0-99c3-93ac9894a350"
       },
       "open_findings": []
     },
@@ -2823,14 +2947,45 @@
       "id": 95,
       "slug": "river-meanders",
       "title": "How River Meanders Move",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/091-095/live-95-desktop-state-0.png",
+          "docs/visual-review/091-095/live-95-desktop-state-1.png",
+          "docs/visual-review/091-095/live-95-desktop-state-2.png",
+          "docs/visual-review/091-095/live-95-desktop-state-3.png",
+          "docs/visual-review/091-095/live-95-phone-state-0.png",
+          "docs/visual-review/091-095/live-95-phone-state-1.png",
+          "docs/visual-review/091-095/live-95-phone-state-2.png",
+          "docs/visual-review/091-095/live-95-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/091-095/live-95-motion-start.png",
+          "docs/visual-review/091-095/live-95-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/091-095/preview-review.json",
+          "docs/visual-review/091-095/live-review.json",
+          "docs/visual-review/091-095/live-keyboard.json",
+          "docs/visual-review/091-095/live-asset-integrity.json",
+          "docs/visual-review/091-095/model-tests.txt",
+          "docs/visual-review/091-095/build.txt",
+          "docs/visual-review/091-095/scene-review.json"
+        ],
+        "tests": [
+          "2026-12-31: All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "2026-12-31: Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "2026-12-31: All 40 production desktop and reduced-motion phone states matched preview, and the rendered scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "2026-12-31: Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "A continuous meander carries water and sediment past the outside cut bank and inside point bar. The cutoff redirects flow and isolates the old bend."
+        ],
+        "scientific_references": [
+          "https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-congaree-national-park"
+        ],
+        "source_commit": "e7f70296fbf66facb15541d5c98dec8d8141c52a",
+        "merged_commit": "0d09c60d91e65b2b1df98a19395d9cebf628d306",
+        "preview_deployment": "88d11b71-e0c8-4eae-adaa-5ff2aa702cc0",
+        "production_deployment": "dcef7ab1-3bf6-43a0-99c3-93ac9894a350"
       },
       "open_findings": []
     },
