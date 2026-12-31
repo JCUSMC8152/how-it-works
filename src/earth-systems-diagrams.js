@@ -31,14 +31,22 @@ function seasons(n,mobile) {
   const dates=['JUN','SEP','DEC','MAR'];
   const focused=n===0?'North':n===2?'South':'Both';
   const orbiter=earth(14)+line('M-8 21l16-42',green,2)+label(8,-15,'N',9,ink);
+  const approach=[
+    'M47 82Q36 96 36 111','M93 168q15 4 35 4',
+    'M207 140q11-14 11-29','M163 54q-15-4-35-4'
+  ][n];
+  const arriving=`<g opacity="0">${orbiter}
+    <animateMotion path="${approach}" dur=".95s" fill="freeze"/>
+    ${anim('opacity','1;1;0',1.07,'keyTimes="0;.87;1" fill="freeze"')}
+  </g>`;
   const markers=points.map(([px,py],i)=>at(px,py,i===n
-    ? circle(0,0,18,'none',amber,2)+orbiter
+    ? circle(0,0,18,'none',amber,2)+`<g>${orbiter}${anim('opacity','0;0;1',1.07,'keyTimes="0;.87;1" fill="freeze"')}</g>`
     : circle(0,0,9,'#254956',steel)+line('M-4 12l8-24',green,1.4))).join('');
   const orbit=ell(127,111,91,61,'none','#69858d',1.6) + at(127,111,sun(19)) +
     point(`M${127+(x-127)*.30} ${111+(y-111)*.3}L${127+(x-127)*.74} ${111+(y-111)*.74}`,
       127+(x-127)*.74,111+(y-111)*.74,Math.atan2(y-111,x-127)*180/Math.PI,amber) +
     travel(ray(amber),`M${127+(x-127)*.29} ${111+(y-111)*.29}L${x} ${y}`,1.05,0,'auto') +
-    markers + dates.map((v,i)=>center(points[i][0],points[i][1]+(i===3?-23:29),v,9,i===n?amber:muted)).join('');
+    markers + arriving + dates.map((v,i)=>center(points[i][0],points[i][1]+(i===3?-23:29),v,9,i===n?amber:muted)).join('');
   const lengths=[[75,41],[59,59],[41,75],[59,59]][n];
   const comparison=box(240,35,103,155,'#203b47','#54747e',8) + center(291,53,'DAYLIGHT',11,ink) +
     lengths.map((w,i)=>{
@@ -102,11 +110,12 @@ function eclipse(n,mobile) {
       `<g clip-path="url(#solar-disk-crop)">${circle(14,-8,24,'#273746','#97aab6',1)}</g>`
     : n===2 ? circle(0,0,29,'#9b7354',amber,1)+circle(0,0,25,'#202c43',steel,1.4)
     : solarDisk+circle(0,0,18,'#202c43',steel,1.2);
+  const lunarSilhouette=at(117,my,circle(0,0,rad,'#49576a','#afbccc',1.8)+circle(-4,-4,4,'#677384')+circle(6,5,3,'#647284'));
+  const shadowMotion=move(shadowShape+lunarSilhouette,`0 ${misses?18:-24};0 0`,1.06);
   const art=field()+center(130,17,'ALIGNMENT · SIDE VIEW',11,ink)+
-    shadowShape + at(42,109,sun(20))+
+    shadowMotion + at(42,109,sun(20))+
     line(`M66 88l37 ${beamY-88-rad}m-37 42l37 ${beamY-130+rad}`,amber,1.5) +
     travel(ray(amber),`M68 95L101 ${my-rad*.4}`,1.3,0,'auto')+
-    at(117,my,circle(0,0,rad,'#49576a','#afbccc',1.8)+circle(-4,-4,4,'#677384')+circle(6,5,3,'#647284'))+
     at(ex,ey,earth(er))+circle(ex-(partial?15:25),targetY,4,partial?amber:green,ink,1.3)+
     center(42,158,'SUN',10,amber)+center(117,misses?82:158,'MOON',10,muted)+center(ex,158,'EARTH',10,cyan)+
     box(263,40,80,135,'#203b47','#54747e',7)+center(303,59,'OBSERVER',10,ink)+at(303,104,observer)+
