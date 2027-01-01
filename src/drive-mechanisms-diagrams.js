@@ -164,7 +164,143 @@ function wormGear(n,mobile){
     ['The worm thread and wheel turn on crossed axes.', 'The pitch and motion are schematic.']);
 }
 
-const scenes=[steering,camValve,flywheel,beltDrive,wormGear];
+const fluid=shape('M-8 -2.5h12l5 2.5-5 2.5H-8Z',cyan);
+const returning=shape('M-8 -2.5h12l5 2.5-5 2.5H-8Z',amber);
+
+function cylinderBody(piston,start,left,right) {
+  const leftWidth=piston-54, rightEdge=piston+14;
+  const rod=box(0,75,155,12,'#77959f','#a6b9be',3)+circle(153,81,8,'#4d6e7a',steel,2)+circle(153,81,3,'#162f3a')+
+    box(-7,57,15,48,'#93adb7','#294c58',3)+line('M-4 59v44m8-44v44','#bed2d6',1.1);
+  return box(43,49,218,64,'#526c75',steel,6)+box(51,55,199,52,'#253d48','#91aab0',4)+
+    `<rect x="54" y="58" width="${leftWidth}" height="46" fill="${left}">${start!==piston?change('width',`${start-54};${leftWidth}`,.92):''}</rect>
+      <rect x="${rightEdge}" y="58" width="${246-rightEdge}" height="46" fill="${right}">${start!==piston
+      ?change('x',`${start+14};${rightEdge}`,.92)+change('width',`${232-start};${246-rightEdge}`,.92):''}</rect>`+
+    box(241,55,12,52,'#607f88','#9fb0b6',3)+
+    translatePart(rod,piston,0,`${start} 0;${piston} 0`,.92)+
+    line('M49 112v7m185-7v7','#9eb5b9',3);
+}
+
+function hydraulic(n,mobile){
+  const moving=n===1||n===2;
+  const p=[150,191,110,150][n],start=moving?(n===1?110:191):p;
+  const capPipe='M100 169H54V130H78V112',rodPipe='M217 169h18v-39h-11v-18';
+  const valve=box(97,149,123,34,'#2b4653','#8ca6ae',6)+
+    (n===0?line('M111 158v15m96-15v15',steel,3) : n===3?line('M113 157l14 16m0-16-14 16',coral,2.8)
+      :pointer(n===1?'M137 168h43':'M180 168h-43',n===1?180:137,168,n===1?0:180,cyan));
+  const feed=n===1?capPipe:'M217 169h18v-39h-11v-18';
+  const drain=n===1?'M224 112v18h11v39h-18':'M78 112v18H54v39h46';
+  const art=field()+center(180,17,'DOUBLE-ACTING CYLINDER · HYDRAULIC CUTAWAY',10.5,ink)+
+    label(68,40,'CAP END',10,cyan)+label(231,40,'ROD END',10,amber,'end')+
+    cylinderBody(p,start,n===1?'#43788b':'#3b5964',n===2?'#43788b':'#4d5552')+
+    line(capPipe,n===1?cyan:steel,3)+line(rodPipe,n===2?cyan:n===3?coral:steel,3)+
+    label(158,196,'DIRECTIONAL VALVE',9,muted,'middle')+valve+
+    (moving?travel(fluid,feed,1.45,.05)+travel(returning,drain,1.55,.17)+
+      arrow(n===1?78:224,117,270,cyan)+arrow(n===1?235:54,151,90,amber)+
+      label(25,157,n===1?'FEED':'RETURN',9,n===1?cyan:amber)+label(331,157,n===2?'FEED':'RETURN',9,n===2?cyan:amber,'end')+
+      pointer(n===1?'M270 46h49':'M257 46h-41',n===1?319:216,46,n===1?0:180,green):'')+
+    (n===3?line('M227 135l16 12m0-12-16 12',coral,3)+label(268,145,'BLOCKED',9,coral):'')+
+    center(180,215,['The closed valve holds both chamber ports.','Cap-end pressure extends the rod.','Rod-end pressure retracts the rod.','Blocked return prevents sustained movement.'][n],11,green);
+  return frame(mobile,'Hydraulic cylinder',['Neutral','Extend','Retract','Blocked return'][n],art,
+    [['PUMP FEED',['Isolated','Cap end','Rod end','Path blocked'][n],cyan],
+     ['RETURN',['Isolated','Rod end','Cap end','Unavailable'][n],amber],
+     ['PISTON',['Held','Extends','Retracts','Stops moving'][n],green]],
+    ['Liquid enters one chamber as the other drains.', 'Blocked return can raise pressure in a real system.']);
+}
+
+function pneumatic(n,mobile){
+  const piston=[130,148,169,191][n],start=130;
+  const width=n*38,air=shape('M-11 -3q6-4 11 0t11 0v3q-5 4-11 0t-11 0Z',cyan);
+  const art=field()+center(180,17,'COMPRESSED AIR · PISTON CUTAWAY',11,ink)+
+    label(42,40,n?'PRESSURIZED SIDE':'BOTH SIDES VENTED',10,cyan)+label(325,42,'EXHAUST',10,amber,'end')+
+    cylinderBody(piston,start,n?'#446c82':'#3b535f','#3f5261')+
+    line('M74 113v20H35v18M223 113v20h74v18',steel,3)+
+    line('M29 151h13m-10 5h7m251-5h13m-10 5h7',steel,1.7)+
+    (n?travel(air,'M30 156V133h44v-20',1.14,.06)+travel(air,'M223 113v20h74v25',1.45,.22)+arrow(74,117,270,cyan)+arrow(297,148,90,amber)+
+      pointer('M263 104h58',321,104,0,green):'')+
+    box(73,159,177,31,'#223c48','#597b84',5)+box(79,179,164,6,'#14303d','none',2)+
+    (n?`<rect x="79" y="179" width="${width}" height="6" rx="2" fill="${green}">${change('width',`0;${width}`,.92)}</rect>`:'')+
+    center(162,172,'IDEAL FORCE · '+n*100+' N',10,green)+
+    center(180,214,'Force increases with pressure difference at fixed area.',11,ink);
+  return frame(mobile,'Pneumatic cylinder',['Vented','100 kPa difference','200 kPa difference','300 kPa difference'][n],art,
+    [['PRESSURE DIFFERENCE',n*100+' kPa',cyan],['EFFECTIVE AREA','0.001 m²',amber],['IDEAL FORCE',n*100+' N',green]],
+    ['Force equals pressure difference times effective area.', 'Actual travel depends on load and airflow.']);
+}
+
+function brake(n,mobile){
+  const gripping=n===1||n===2, hot=n>=2;
+  const rotor=circle(0,0,64,hot?'#714c4b':'#557683',hot?coral:steel,2.6)+circle(0,0,46,'#38515c','#78929b',2)+
+    Array.from({length:12},(_,i)=>rotate(i*30,circle(0,-55,3,'#1d3540','#8baab3',1))).join('')+
+    [0,72,144,216,288].map(a=>rotate(a,line('M0 -16v-24','#73939b',3))).join('')+circle(0,0,12,'#6b8791',steel,2);
+  const dur=[2.9,3.2,5.4,5.3][n];
+  const pad=box(-7,0,14,50,hot?'#ae6655':'#627e84',hot?coral:steel,3);
+  const heat=shape('M-8 4q7-7 1-13l5-6q7 7 2 17Z','#df9872',coral,.9);
+  const art=field()+center(180,17,'DISC BRAKE · FACE AND EDGE VIEWS',11,ink)+
+    at(90,107,rotatePart(rotor,0,'0;360',dur,true))+
+    shape('M117 48q43 12 44 42l-15 22-19-4 5-35-18-7Z','#735d64','#d09c99',2)+
+    label(42,183,'VENTED ROTOR',10,muted)+
+    box(187,33,154,149,'#203944','#52727e',8)+
+    center(263,52,'PAD-TO-ROTOR CONTACT',9,ink)+line('M209 69h107v20m-107-20v20','#937d86',8)+
+    box(255,76,17,82,hot?'#a26c59':'#678892',hot?coral:steel,4)+
+    translatePart(pad,gripping?248:230,94,gripping?'230 94;248 94':'248 94;230 94',.75)+
+    translatePart(pad,gripping?279:297,94,gripping?'297 94;279 94':'279 94;297 94',.75)+
+    (gripping?pointer('M207 121h26',233,121,0,amber)+pointer('M321 121h-28',293,121,180,amber):'')+
+    (n===2?line('M253 112v29m20-29v29',coral,2.6)+center(263,169,'SLIDING HEATS THE PARTS',8.5,coral):'')+
+    (n===3?line('M53 63q-6-8 0-16m37 12q-6-8 0-16m37 20q-6-8 0-16',coral,2)+
+      [0,.22,.44].map((t,i)=>travel(heat,`M${45+i*38} 66q-9-20 5-33`,1.18,t)).join('')+
+      center(263,169,'HEAT LEAVES THE ROTOR',8.5,coral):'')+
+    center(180,215,['Pads clear the spinning disc.','The caliper squeezes both rotor faces.','Friction opposes rotation and heats the parts.','Released pads clear the cooling disc.'][n],11,green);
+  return frame(mobile,'Disc brake and heat',['Released','Pads contact','Sliding friction','Cooling'][n],art,
+    [['PAD POSITION',['Clear','Contact','Contact','Clear'][n],amber],['ROTOR',['Turning','Squeezed','Braking','Releasing heat'][n],cyan],
+     ['ENERGY',['Little braking','Contact force','Frictional heat','Heat to air'][n],hot?coral:green]],
+    ['A caliper pushes both pads toward the rotor.', 'Braking heats the rotor and pads. They cool over time.']);
+}
+
+function springEnergy(n,mobile){
+  const x=168+n*38;
+  const coil=end=>{
+    const turns=11, span=(end-60)/turns;
+    let d='M39 105H60';
+    for(let i=0;i<turns;i++)d+=`q${(span*.25).toFixed(2)} -21 ${(span*.5).toFixed(2)} 0t${(span*.5).toFixed(2)} 0`;
+    return d+`H${end+8}`;
+  };
+  const hook=shape('M-3 97q-13-10-6 12 2 7 11 4l6-8','#263b48',cyan,3);
+  const loadBlock=box(4,79,54,51,'#546a70',steel,7)+box(18,88,27,31,'#455f68','#87a1a6',4);
+  const stored=['0','0.125','0.5','1.125'][n];
+  const art=field()+center(180,17,'TENSION SPRING · FIXED ANCHOR',11,ink)+
+    box(18,58,21,89,'#526d77',steel,4)+line('M20 67l16 13m-16-1 16 13m-16-1 16 13m-16-1 16 13m-16-1 16 13','#87a1a8',1.5)+
+    line(coil(x),cyan,3,change('d',coil(168)+';'+coil(x),.94))+
+    translatePart(hook+loadBlock,x,0,`168 0;${x} 0`,.94)+
+    line('M56 144H325',steel,1.4)+[168,206,244,282].map((px,i)=>line(`M${px} 138v11`,i===n?amber:steel,2)+center(px,165,(i*5)+' cm',10,i===n?amber:muted)).join('')+
+    (n?pointer(`M169 184h${x-170}`,x-1,184,0,amber):'')+
+    center(180,214,'Force grows with extension. Stored energy grows faster.',11,green);
+  return frame(mobile,'Elastic spring energy',n*5+' cm extension',art,
+    [['EXTENSION',n*5+' cm',cyan],['SPRING FORCE',n*5+' N',amber],['STORED ENERGY',stored+' J',green]],
+    ['Ideal spring constant k = 100 N/m.', 'Travel is exaggerated. Real springs have elastic limits.']);
+}
+
+function siphon(n,mobile){
+  const sourceLevel=n===2?121:n===3?143:103, receiveLevel=n===2?121:163;
+  const tube='M92 135V73Q92 55 110 55H249Q269 55 269 74V178';
+  const shown=n===3?'M92 129V86Q92 55 110 55H249Q269 55 269 74V178':tube;
+  const tank=(x,y)=>line(`M${x} ${y}v87h122v-87`,steel,5);
+  const water=(x,y,h)=>box(x,y,117,h,'#416d82','#74adc0',1)+line(`M${x} ${y}h117`,cyan,1.9);
+  const airGap=n===0?line('M137 55h74','#a6a89c',9):n===3?line('M92 110v23','#b5ad98',8):'';
+  const art=field()+center(180,17,'TWO VESSELS · SIPHON CUTAWAY',11,ink)+
+    water(22,sourceLevel,178-sourceLevel)+water(223,receiveLevel,199-receiveLevel)+tank(19,93)+tank(220,114)+
+    line(tube,'#698991',15)+line(shown,n===0?'#5e6670':'#46a5bb',8)+(n===0?line('M92 135v-28m177 71v-12','#46a5bb',7):'')+airGap+
+    label(21,68,'UPPER VESSEL',10,muted)+label(239,208,'RECEIVER',10,muted)+
+    (n===1?[0,.50,1].map(t=>travel(fluid,tube,2.1,t)).join('')+
+      label(183,77,'CONTINUOUS COLUMN',9,cyan,'middle'):n===2?line('M147 121h74',amber,2)+center(185,142,'EQUAL LEVELS',9,amber):
+      label(176,77,n===0?'HIGH SECTION CONTAINS AIR':'AIR BREAKS THE COLUMN',9,amber,'middle'))+
+    (n===3?circle(92,122,2.5,ink)+circle(92,128,2.0,ink):'')+
+    center(180,216,['Air separates the liquid in the two legs.','The lower receiving level drives the flow.','Equal levels remove the driving head.','An air break can stop the flow.'][n],11,green);
+  return frame(mobile,'Siphon flow',['Unprimed','Primed, outlet lower','Levels equal','Air enters'][n],art,
+    [['LIQUID COLUMN',['Broken','Continuous','Continuous','Interrupted'][n],cyan],['LEVELS',n===2?'Equal':'Receiver lower',amber],
+     ['FLOW',['Stopped','Toward receiver','No sustained flow','Can stop'][n],green]],
+    ['A siphon needs a continuous liquid column.', 'A height difference can drive flow after priming.']);
+}
+
+const scenes=[steering,camValve,flywheel,beltDrive,wormGear,hydraulic,pneumatic,brake,springEnergy,siphon];
 
 export function driveScene(id,state,mobile){
   return scenes[id-101](state,mobile);
