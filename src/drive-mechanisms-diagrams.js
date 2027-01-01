@@ -139,7 +139,7 @@ function beltDrive(n,mobile){
   return frame(mobile,'Open belt drive',['Equal pulleys','Double output diameter','Half output diameter','Belt slips'][n],art,
     [['INPUT SPEED','100 rpm',cyan],['OUTPUT SPEED',['100 rpm','50 rpm','200 rpm','Ratio changes'][n],amber],
      ['BELT CONTACT',n===3?'Slipping':'No slip assumed',n===3?coral:green]],
-    ['A larger driven pulley turns more slowly at the same belt speed.', 'Slip can convert some mechanical energy to heat.']);
+    ['At the same belt speed, a larger pulley turns more slowly.', 'Slip can convert some mechanical energy to heat.']);
 }
 
 function wormGear(n,mobile){
