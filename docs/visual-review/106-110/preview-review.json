@@ -1,0 +1,1784 @@
+{
+  "base": "https://5629baec.cgh-how-it-works.pages.dev/",
+  "source": "5bec1186ab1bf5954aa275e513668209a8641330",
+  "browser": "143.0.7499.0",
+  "referenceURL": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
+  "passed": true,
+  "cases": [
+    {
+      "id": 106,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Neutral",
+          "result": "Neutral valve blocks both work ports in this invented closed-center circuit; the piston is stationary in the snapshot.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Hydraulic Cylinder Extends and Retracts — Neutral. Neutral valve blocks both work ports in this invented closed-center circuit; the piston is stationary in the snapshot.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-106-desktop-state-0.png",
+            "sha256": "511bcfe76490e3eb29c6a2111ed05098528f129aa0a94c96a4202246332f035c"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Extend",
+          "result": "Pump feeds the cap end while rod-end fluid returns to tank; the rod extends.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Hydraulic Cylinder Extends and Retracts — Extend. Pump feeds the cap end while rod-end fluid returns to tank; the rod extends.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 8,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-106-desktop-state-1.png",
+            "sha256": "e7b17106250c4be954720e1df156d76dc2c69d6a3883a76a16f05325ce23b3e4"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Retract",
+          "result": "Pump feeds the rod end while cap-end fluid returns to tank; the rod retracts.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Hydraulic Cylinder Extends and Retracts — Retract. Pump feeds the rod end while cap-end fluid returns to tank; the rod retracts.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 8,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-106-desktop-state-2.png",
+            "sha256": "95b598684ede5b30f9224ea0295994532b9b703d79a062bdbb6e0c76a5e4623a"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Blocked return",
+          "result": "With the required return path blocked, sustained ideal piston movement stops; real pressure may rise.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Hydraulic Cylinder Extends and Retracts — Blocked return. With the required return path blocked, sustained ideal piston movement stops; real pressure may rise.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-106-desktop-state-3.png",
+            "sha256": "baf03c5a49bd159bad6d0b45b50f225eed4209fa95826024a6f2e17dae1b91c7"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/106-110/preview-106-motion-start.png",
+          "sha256": "e4f404813da886370a1db1f197718e3289c6a068777c012219a5e0de87a6102a"
+        },
+        {
+          "file": "docs/visual-review/106-110/preview-106-motion-end.png",
+          "sha256": "43932f66719aa666f67cf2035726134f1935c4143f3e27db94116c942a14eb55"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 106,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Neutral",
+          "result": "Neutral valve blocks both work ports in this invented closed-center circuit; the piston is stationary in the snapshot.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Hydraulic Cylinder Extends and Retracts — Neutral. Neutral valve blocks both work ports in this invented closed-center circuit; the piston is stationary in the snapshot.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Extend",
+          "result": "Pump feeds the cap end while rod-end fluid returns to tank; the rod extends.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Hydraulic Cylinder Extends and Retracts — Extend. Pump feeds the cap end while rod-end fluid returns to tank; the rod extends.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Retract",
+          "result": "Pump feeds the rod end while cap-end fluid returns to tank; the rod retracts.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Hydraulic Cylinder Extends and Retracts — Retract. Pump feeds the rod end while cap-end fluid returns to tank; the rod retracts.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Blocked return",
+          "result": "With the required return path blocked, sustained ideal piston movement stops; real pressure may rise.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Hydraulic Cylinder Extends and Retracts — Blocked return. With the required return path blocked, sustained ideal piston movement stops; real pressure may rise.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 106,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Neutral",
+          "result": "Neutral valve blocks both work ports in this invented closed-center circuit; the piston is stationary in the snapshot.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Hydraulic Cylinder Extends and Retracts — Neutral. Neutral valve blocks both work ports in this invented closed-center circuit; the piston is stationary in the snapshot.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Extend",
+          "result": "Pump feeds the cap end while rod-end fluid returns to tank; the rod extends.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Hydraulic Cylinder Extends and Retracts — Extend. Pump feeds the cap end while rod-end fluid returns to tank; the rod extends.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 8,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Retract",
+          "result": "Pump feeds the rod end while cap-end fluid returns to tank; the rod retracts.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Hydraulic Cylinder Extends and Retracts — Retract. Pump feeds the rod end while cap-end fluid returns to tank; the rod retracts.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 8,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Blocked return",
+          "result": "With the required return path blocked, sustained ideal piston movement stops; real pressure may rise.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Hydraulic Cylinder Extends and Retracts — Blocked return. With the required return path blocked, sustained ideal piston movement stops; real pressure may rise.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 106,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Neutral",
+          "result": "Neutral valve blocks both work ports in this invented closed-center circuit; the piston is stationary in the snapshot.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Hydraulic Cylinder Extends and Retracts — Neutral. Neutral valve blocks both work ports in this invented closed-center circuit; the piston is stationary in the snapshot.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-106-phone-state-0.png",
+            "sha256": "0597928e5fe6bf6d9fe7455fb91957eef19fe0551035fa7f47665e3bb035e714"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Extend",
+          "result": "Pump feeds the cap end while rod-end fluid returns to tank; the rod extends.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Hydraulic Cylinder Extends and Retracts — Extend. Pump feeds the cap end while rod-end fluid returns to tank; the rod extends.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-106-phone-state-1.png",
+            "sha256": "e39750ae2409536a7f441def2d58c6e08335c24ac39c1a124e265e6ee0a34e7a"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Retract",
+          "result": "Pump feeds the rod end while cap-end fluid returns to tank; the rod retracts.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Hydraulic Cylinder Extends and Retracts — Retract. Pump feeds the rod end while cap-end fluid returns to tank; the rod retracts.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-106-phone-state-2.png",
+            "sha256": "72505a0ed05bb4e048329dd9c0a467e3c4769adee228824e2e907b9b6a0ab94a"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Blocked return",
+          "result": "With the required return path blocked, sustained ideal piston movement stops; real pressure may rise.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Hydraulic Cylinder Extends and Retracts — Blocked return. With the required return path blocked, sustained ideal piston movement stops; real pressure may rise.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-106-phone-state-3.png",
+            "sha256": "4c8d9436055a637715727e27cb2410ed399f86821ac8b58011ccda1414cd8949"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 107,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Vented",
+          "result": "Both chambers vented: no ideal pressure-difference force on the piston.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Pneumatic Cylinder Uses Compressed Air — Vented. Both chambers vented: no ideal pressure-difference force on the piston.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-107-desktop-state-0.png",
+            "sha256": "927c745f55a9ef3c38cf6c974093e1c95fa7a55f3e4393ee73b550d3dbf1609d"
+          }
+        },
+        {
+          "index": 1,
+          "option": "100 kPa difference",
+          "result": "For invented effective area 0.001 m² and 100 kPa difference, ideal force is 100 N; the other chamber exhausts.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Pneumatic Cylinder Uses Compressed Air — 100 kPa difference. For invented effective area 0.001 m² and 100 kPa difference, ideal force is 100 N; the other chamber exhausts.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 9,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-107-desktop-state-1.png",
+            "sha256": "2e1bd849fa7685c54f420a14e4558473c8300dfc64ba0408f36652e013ba7458"
+          }
+        },
+        {
+          "index": 2,
+          "option": "200 kPa difference",
+          "result": "At 200 kPa difference on the same 0.001 m² area, ideal force is 200 N.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Pneumatic Cylinder Uses Compressed Air — 200 kPa difference. At 200 kPa difference on the same 0.001 m² area, ideal force is 200 N.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 9,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-107-desktop-state-2.png",
+            "sha256": "0a37418f98e6a71cf9e9d071351da959ca6e24d4011a93e9eda02bc8d857b00b"
+          }
+        },
+        {
+          "index": 3,
+          "option": "300 kPa difference",
+          "result": "At 300 kPa difference, ideal force is 300 N; compression means actual motion depends on load and airflow.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Pneumatic Cylinder Uses Compressed Air — 300 kPa difference. At 300 kPa difference, ideal force is 300 N; compression means actual motion depends on load and airflow.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 9,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-107-desktop-state-3.png",
+            "sha256": "c26945cb2d3f1334569ce77224faf98f0612345b1f1dde50dd98a8781f1d45e1"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/106-110/preview-107-motion-start.png",
+          "sha256": "d8994ad9471ae56126e2176acaac02203d0eef987d4cf4281d2e0561b8cfe0f5"
+        },
+        {
+          "file": "docs/visual-review/106-110/preview-107-motion-end.png",
+          "sha256": "2ae1671965dfa9bf9befc4e2203a688bf5a318bc31c05717bffaa7afc01caa73"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 107,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Vented",
+          "result": "Both chambers vented: no ideal pressure-difference force on the piston.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Pneumatic Cylinder Uses Compressed Air — Vented. Both chambers vented: no ideal pressure-difference force on the piston.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "100 kPa difference",
+          "result": "For invented effective area 0.001 m² and 100 kPa difference, ideal force is 100 N; the other chamber exhausts.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Pneumatic Cylinder Uses Compressed Air — 100 kPa difference. For invented effective area 0.001 m² and 100 kPa difference, ideal force is 100 N; the other chamber exhausts.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "200 kPa difference",
+          "result": "At 200 kPa difference on the same 0.001 m² area, ideal force is 200 N.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Pneumatic Cylinder Uses Compressed Air — 200 kPa difference. At 200 kPa difference on the same 0.001 m² area, ideal force is 200 N.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "300 kPa difference",
+          "result": "At 300 kPa difference, ideal force is 300 N; compression means actual motion depends on load and airflow.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Pneumatic Cylinder Uses Compressed Air — 300 kPa difference. At 300 kPa difference, ideal force is 300 N; compression means actual motion depends on load and airflow.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 107,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Vented",
+          "result": "Both chambers vented: no ideal pressure-difference force on the piston.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Pneumatic Cylinder Uses Compressed Air — Vented. Both chambers vented: no ideal pressure-difference force on the piston.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 1,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "100 kPa difference",
+          "result": "For invented effective area 0.001 m² and 100 kPa difference, ideal force is 100 N; the other chamber exhausts.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Pneumatic Cylinder Uses Compressed Air — 100 kPa difference. For invented effective area 0.001 m² and 100 kPa difference, ideal force is 100 N; the other chamber exhausts.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 9,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "200 kPa difference",
+          "result": "At 200 kPa difference on the same 0.001 m² area, ideal force is 200 N.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Pneumatic Cylinder Uses Compressed Air — 200 kPa difference. At 200 kPa difference on the same 0.001 m² area, ideal force is 200 N.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 9,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "300 kPa difference",
+          "result": "At 300 kPa difference, ideal force is 300 N; compression means actual motion depends on load and airflow.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Pneumatic Cylinder Uses Compressed Air — 300 kPa difference. At 300 kPa difference, ideal force is 300 N; compression means actual motion depends on load and airflow.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 9,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 107,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Vented",
+          "result": "Both chambers vented: no ideal pressure-difference force on the piston.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Pneumatic Cylinder Uses Compressed Air — Vented. Both chambers vented: no ideal pressure-difference force on the piston.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-107-phone-state-0.png",
+            "sha256": "b8393885ec293faa25d69e83f90034c5fde165525ab1faa9d27d098111f8b9d7"
+          }
+        },
+        {
+          "index": 1,
+          "option": "100 kPa difference",
+          "result": "For invented effective area 0.001 m² and 100 kPa difference, ideal force is 100 N; the other chamber exhausts.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Pneumatic Cylinder Uses Compressed Air — 100 kPa difference. For invented effective area 0.001 m² and 100 kPa difference, ideal force is 100 N; the other chamber exhausts.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-107-phone-state-1.png",
+            "sha256": "8cb5ba5044927f5438ff0b108ecddd8ee70d86d27650b5730e9bf082ecad3d83"
+          }
+        },
+        {
+          "index": 2,
+          "option": "200 kPa difference",
+          "result": "At 200 kPa difference on the same 0.001 m² area, ideal force is 200 N.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Pneumatic Cylinder Uses Compressed Air — 200 kPa difference. At 200 kPa difference on the same 0.001 m² area, ideal force is 200 N.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-107-phone-state-2.png",
+            "sha256": "fc9677ce1186cd9f78e49b7f1397d2ca4410968f7cda6709878e4da93e75067b"
+          }
+        },
+        {
+          "index": 3,
+          "option": "300 kPa difference",
+          "result": "At 300 kPa difference, ideal force is 300 N; compression means actual motion depends on load and airflow.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Pneumatic Cylinder Uses Compressed Air — 300 kPa difference. At 300 kPa difference, ideal force is 300 N; compression means actual motion depends on load and airflow.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-107-phone-state-3.png",
+            "sha256": "0492b3e079ffa822efc4707b43c1e6703917924612bda47b2dbf9370728e5146"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 108,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Released",
+          "result": "Released pads exert negligible ideal braking torque; the rotor can turn.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Disc Brake Turns Motion into Heat — Released. Released pads exert negligible ideal braking torque; the rotor can turn.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-108-desktop-state-0.png",
+            "sha256": "6fa1ae937565c4ff2dfd697c69df535fbaddbe1c120b7ecc4b646c9f1871a62d"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Pads contact",
+          "result": "Caliper pushes pads against the rotor faces, creating normal forces.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Disc Brake Turns Motion into Heat — Pads contact. Caliper pushes pads against the rotor faces, creating normal forces.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-108-desktop-state-1.png",
+            "sha256": "5f36cbb5d34a7f40cccecadeb1bc7add40294c4cd0c7d101386c4174b8faa773"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Sliding friction",
+          "result": "Sliding friction applies torque opposite rotation; mechanical energy transfers into internal energy of brake parts.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Disc Brake Turns Motion into Heat — Sliding friction. Sliding friction applies torque opposite rotation; mechanical energy transfers into internal energy of brake parts.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-108-desktop-state-2.png",
+            "sha256": "d2c54ac580c55263ffadf946c5b0796b72e5dbefe1a882613593cf54e956907b"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Cooling",
+          "result": "After release, the hot rotor transfers heat to surrounding air and nearby parts; cooling takes time.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Disc Brake Turns Motion into Heat — Cooling. After release, the hot rotor transfers heat to surrounding air and nearby parts; cooling takes time.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 9,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-108-desktop-state-3.png",
+            "sha256": "137544d68f4b4740024b6e25b4a32530735057eb749fc1c6f47e4839a61c9c16"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/106-110/preview-108-motion-start.png",
+          "sha256": "54ad6d3bdb503b74573b1904d6a253400705bcac687a29c456f61a32a6d78110"
+        },
+        {
+          "file": "docs/visual-review/106-110/preview-108-motion-end.png",
+          "sha256": "379b5f5320248bf3b11d0231cc4f1ef56159f3fc26d3fbedeb2530a091e47dfd"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 108,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Released",
+          "result": "Released pads exert negligible ideal braking torque; the rotor can turn.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Disc Brake Turns Motion into Heat — Released. Released pads exert negligible ideal braking torque; the rotor can turn.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Pads contact",
+          "result": "Caliper pushes pads against the rotor faces, creating normal forces.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Disc Brake Turns Motion into Heat — Pads contact. Caliper pushes pads against the rotor faces, creating normal forces.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Sliding friction",
+          "result": "Sliding friction applies torque opposite rotation; mechanical energy transfers into internal energy of brake parts.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Disc Brake Turns Motion into Heat — Sliding friction. Sliding friction applies torque opposite rotation; mechanical energy transfers into internal energy of brake parts.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Cooling",
+          "result": "After release, the hot rotor transfers heat to surrounding air and nearby parts; cooling takes time.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Disc Brake Turns Motion into Heat — Cooling. After release, the hot rotor transfers heat to surrounding air and nearby parts; cooling takes time.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 108,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Released",
+          "result": "Released pads exert negligible ideal braking torque; the rotor can turn.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Disc Brake Turns Motion into Heat — Released. Released pads exert negligible ideal braking torque; the rotor can turn.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Pads contact",
+          "result": "Caliper pushes pads against the rotor faces, creating normal forces.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Disc Brake Turns Motion into Heat — Pads contact. Caliper pushes pads against the rotor faces, creating normal forces.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Sliding friction",
+          "result": "Sliding friction applies torque opposite rotation; mechanical energy transfers into internal energy of brake parts.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Disc Brake Turns Motion into Heat — Sliding friction. Sliding friction applies torque opposite rotation; mechanical energy transfers into internal energy of brake parts.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Cooling",
+          "result": "After release, the hot rotor transfers heat to surrounding air and nearby parts; cooling takes time.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Disc Brake Turns Motion into Heat — Cooling. After release, the hot rotor transfers heat to surrounding air and nearby parts; cooling takes time.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 9,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 108,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Released",
+          "result": "Released pads exert negligible ideal braking torque; the rotor can turn.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Disc Brake Turns Motion into Heat — Released. Released pads exert negligible ideal braking torque; the rotor can turn.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-108-phone-state-0.png",
+            "sha256": "89cfd8eaaeb5db4cf295c91dcadbd1f717c1e0856389558f43c5793b5502c706"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Pads contact",
+          "result": "Caliper pushes pads against the rotor faces, creating normal forces.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Disc Brake Turns Motion into Heat — Pads contact. Caliper pushes pads against the rotor faces, creating normal forces.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-108-phone-state-1.png",
+            "sha256": "9fdd89ef2e8acc0c23dadd3704025938a2609626a5af79d07f6261c30d6f3706"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Sliding friction",
+          "result": "Sliding friction applies torque opposite rotation; mechanical energy transfers into internal energy of brake parts.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Disc Brake Turns Motion into Heat — Sliding friction. Sliding friction applies torque opposite rotation; mechanical energy transfers into internal energy of brake parts.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-108-phone-state-2.png",
+            "sha256": "5fdf5eef82267030b2c03e4aadc69a2a1db0c917cf3b99af87038268615dbac0"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Cooling",
+          "result": "After release, the hot rotor transfers heat to surrounding air and nearby parts; cooling takes time.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Disc Brake Turns Motion into Heat — Cooling. After release, the hot rotor transfers heat to surrounding air and nearby parts; cooling takes time.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-108-phone-state-3.png",
+            "sha256": "207b0d1f666e37da42ed9da0c3a6036a5e9e407f2bd37bfcfccf358791b9c1d0"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 109,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "0 cm",
+          "result": "Invented spring constant k = 100 N/m, extension 0 m: force 0 N and stored energy 0 J.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Spring Stores Elastic Energy — 0 cm. Invented spring constant k = 100 N/m, extension 0 m: force 0 N and stored energy 0 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-109-desktop-state-0.png",
+            "sha256": "74727c73e57b7d2f3f4b843eb649b7e006022e88f730fb0a0bcfd2decd4df495"
+          }
+        },
+        {
+          "index": 1,
+          "option": "5 cm",
+          "result": "At 0.05 m extension, F = kx = 5 N and E = ½kx² = 0.125 J.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Spring Stores Elastic Energy — 5 cm. At 0.05 m extension, F = kx = 5 N and E = ½kx² = 0.125 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-109-desktop-state-1.png",
+            "sha256": "0039048df33baa8791da8fa3876f211a02caad2c2d21264c82a8d061b1ff76cb"
+          }
+        },
+        {
+          "index": 2,
+          "option": "10 cm",
+          "result": "At 0.10 m extension, force is 10 N and stored energy is 0.5 J.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Spring Stores Elastic Energy — 10 cm. At 0.10 m extension, force is 10 N and stored energy is 0.5 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-109-desktop-state-2.png",
+            "sha256": "e4204f8572f3355327b64179e54c8f6133a7c89e91b2d4274898584edd9604e3"
+          }
+        },
+        {
+          "index": 3,
+          "option": "15 cm",
+          "result": "At 0.15 m extension, force is 15 N and stored energy is 1.125 J; real springs have finite elastic ranges.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Spring Stores Elastic Energy — 15 cm. At 0.15 m extension, force is 15 N and stored energy is 1.125 J; real springs have finite elastic ranges.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-109-desktop-state-3.png",
+            "sha256": "d750a2d5d5976c66cf2ebe8d8caa5c857c5e77e03598f65377c3661a71cffebc"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/106-110/preview-109-motion-start.png",
+          "sha256": "bd6c4a248113d617d464ab55247c598342cfadc13393a2858e51ebe48a92b53f"
+        },
+        {
+          "file": "docs/visual-review/106-110/preview-109-motion-end.png",
+          "sha256": "cea7b2e96e784720aaec6f7b99d47cf236a9045bdfceb398d188cf5b51dbaa89"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 109,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "0 cm",
+          "result": "Invented spring constant k = 100 N/m, extension 0 m: force 0 N and stored energy 0 J.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Spring Stores Elastic Energy — 0 cm. Invented spring constant k = 100 N/m, extension 0 m: force 0 N and stored energy 0 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "5 cm",
+          "result": "At 0.05 m extension, F = kx = 5 N and E = ½kx² = 0.125 J.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Spring Stores Elastic Energy — 5 cm. At 0.05 m extension, F = kx = 5 N and E = ½kx² = 0.125 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "10 cm",
+          "result": "At 0.10 m extension, force is 10 N and stored energy is 0.5 J.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Spring Stores Elastic Energy — 10 cm. At 0.10 m extension, force is 10 N and stored energy is 0.5 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "15 cm",
+          "result": "At 0.15 m extension, force is 15 N and stored energy is 1.125 J; real springs have finite elastic ranges.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Spring Stores Elastic Energy — 15 cm. At 0.15 m extension, force is 15 N and stored energy is 1.125 J; real springs have finite elastic ranges.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 109,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "0 cm",
+          "result": "Invented spring constant k = 100 N/m, extension 0 m: force 0 N and stored energy 0 J.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Spring Stores Elastic Energy — 0 cm. Invented spring constant k = 100 N/m, extension 0 m: force 0 N and stored energy 0 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "5 cm",
+          "result": "At 0.05 m extension, F = kx = 5 N and E = ½kx² = 0.125 J.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Spring Stores Elastic Energy — 5 cm. At 0.05 m extension, F = kx = 5 N and E = ½kx² = 0.125 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "10 cm",
+          "result": "At 0.10 m extension, force is 10 N and stored energy is 0.5 J.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Spring Stores Elastic Energy — 10 cm. At 0.10 m extension, force is 10 N and stored energy is 0.5 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "15 cm",
+          "result": "At 0.15 m extension, force is 15 N and stored energy is 1.125 J; real springs have finite elastic ranges.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Spring Stores Elastic Energy — 15 cm. At 0.15 m extension, force is 15 N and stored energy is 1.125 J; real springs have finite elastic ranges.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 109,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "0 cm",
+          "result": "Invented spring constant k = 100 N/m, extension 0 m: force 0 N and stored energy 0 J.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Spring Stores Elastic Energy — 0 cm. Invented spring constant k = 100 N/m, extension 0 m: force 0 N and stored energy 0 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-109-phone-state-0.png",
+            "sha256": "4a0a9a495860121deaa8816b0f14c6fc4d14fecd99bcb65b68965e79ea9839a9"
+          }
+        },
+        {
+          "index": 1,
+          "option": "5 cm",
+          "result": "At 0.05 m extension, F = kx = 5 N and E = ½kx² = 0.125 J.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Spring Stores Elastic Energy — 5 cm. At 0.05 m extension, F = kx = 5 N and E = ½kx² = 0.125 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-109-phone-state-1.png",
+            "sha256": "a4fd710641150e90b5bce8ca978079d2f0c80e9b6de15819318498e96afdf216"
+          }
+        },
+        {
+          "index": 2,
+          "option": "10 cm",
+          "result": "At 0.10 m extension, force is 10 N and stored energy is 0.5 J.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Spring Stores Elastic Energy — 10 cm. At 0.10 m extension, force is 10 N and stored energy is 0.5 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-109-phone-state-2.png",
+            "sha256": "c3fe7aa7cb879b9e11a5a1375f701dc94b659d3a5de5cc78caa036d0b834e099"
+          }
+        },
+        {
+          "index": 3,
+          "option": "15 cm",
+          "result": "At 0.15 m extension, force is 15 N and stored energy is 1.125 J; real springs have finite elastic ranges.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Spring Stores Elastic Energy — 15 cm. At 0.15 m extension, force is 15 N and stored energy is 1.125 J; real springs have finite elastic ranges.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-109-phone-state-3.png",
+            "sha256": "b41116c615fa321a15922641afdbacfeeb940c2e49a6295a0f9a44a8d74fc7e9"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 110,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Unprimed",
+          "result": "An air-filled high section breaks the liquid column; this schematic siphon does not start itself.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Siphon Transfers Liquid — Unprimed. An air-filled high section breaks the liquid column; this schematic siphon does not start itself.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-110-desktop-state-0.png",
+            "sha256": "2c6f98c7c4f05ac334c8d9dc6e9e794d14353a3655120abc53c716bd312df94e"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Primed outlet lower",
+          "result": "A primed continuous column and a lower receiving surface allow gravity-driven flow from the upper vessel.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Siphon Transfers Liquid — Primed outlet lower. A primed continuous column and a lower receiving surface allow gravity-driven flow from the upper vessel.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-110-desktop-state-1.png",
+            "sha256": "09dccb0452c107144f7c4d0f94d924d3999b8ed72b5207da0cadb875749c4b1c"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Levels equal",
+          "result": "When both free surfaces reach equal elevation, this ideal system has no sustained net head to drive flow.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Siphon Transfers Liquid — Levels equal. When both free surfaces reach equal elevation, this ideal system has no sustained net head to drive flow.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-110-desktop-state-2.png",
+            "sha256": "ac8e9a4602d11ac655215aecfde65bf1a6836a4a4a3822c60c7bb88217127e33"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Air enters",
+          "result": "Air entering at the inlet can break the column and stop this siphon; actual behavior depends on geometry.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Siphon Transfers Liquid — Air enters. Air entering at the inlet can break the column and stop this siphon; actual behavior depends on geometry.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-110-desktop-state-3.png",
+            "sha256": "04bf5209985c05754ef2fb0048d102461b54165481442f748159656ad498fdcc"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/106-110/preview-110-motion-start.png",
+          "sha256": "336f884df9fbf7536c911a1a42abe4d63840d128cb9b97e2598fe71e55e92cc6"
+        },
+        {
+          "file": "docs/visual-review/106-110/preview-110-motion-end.png",
+          "sha256": "92dff7ed28a24bd2415da58f5b1292cca4c433f012b33164b5616b19eee67658"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 110,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Unprimed",
+          "result": "An air-filled high section breaks the liquid column; this schematic siphon does not start itself.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Siphon Transfers Liquid — Unprimed. An air-filled high section breaks the liquid column; this schematic siphon does not start itself.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Primed outlet lower",
+          "result": "A primed continuous column and a lower receiving surface allow gravity-driven flow from the upper vessel.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Siphon Transfers Liquid — Primed outlet lower. A primed continuous column and a lower receiving surface allow gravity-driven flow from the upper vessel.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Levels equal",
+          "result": "When both free surfaces reach equal elevation, this ideal system has no sustained net head to drive flow.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Siphon Transfers Liquid — Levels equal. When both free surfaces reach equal elevation, this ideal system has no sustained net head to drive flow.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Air enters",
+          "result": "Air entering at the inlet can break the column and stop this siphon; actual behavior depends on geometry.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Siphon Transfers Liquid — Air enters. Air entering at the inlet can break the column and stop this siphon; actual behavior depends on geometry.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 110,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Unprimed",
+          "result": "An air-filled high section breaks the liquid column; this schematic siphon does not start itself.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Siphon Transfers Liquid — Unprimed. An air-filled high section breaks the liquid column; this schematic siphon does not start itself.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Primed outlet lower",
+          "result": "A primed continuous column and a lower receiving surface allow gravity-driven flow from the upper vessel.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Siphon Transfers Liquid — Primed outlet lower. A primed continuous column and a lower receiving surface allow gravity-driven flow from the upper vessel.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Levels equal",
+          "result": "When both free surfaces reach equal elevation, this ideal system has no sustained net head to drive flow.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Siphon Transfers Liquid — Levels equal. When both free surfaces reach equal elevation, this ideal system has no sustained net head to drive flow.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Air enters",
+          "result": "Air entering at the inlet can break the column and stop this siphon; actual behavior depends on geometry.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Siphon Transfers Liquid — Air enters. Air entering at the inlet can break the column and stop this siphon; actual behavior depends on geometry.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 110,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Unprimed",
+          "result": "An air-filled high section breaks the liquid column; this schematic siphon does not start itself.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Siphon Transfers Liquid — Unprimed. An air-filled high section breaks the liquid column; this schematic siphon does not start itself.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-110-phone-state-0.png",
+            "sha256": "40c8d294fe60b215ee7a4c641cfc1175648f08e922880d60b7941bea158c6be9"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Primed outlet lower",
+          "result": "A primed continuous column and a lower receiving surface allow gravity-driven flow from the upper vessel.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Siphon Transfers Liquid — Primed outlet lower. A primed continuous column and a lower receiving surface allow gravity-driven flow from the upper vessel.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-110-phone-state-1.png",
+            "sha256": "068bd2b8f404269f948899d7524d7fcb3c80ea15bb103c3a45992c25333bce6d"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Levels equal",
+          "result": "When both free surfaces reach equal elevation, this ideal system has no sustained net head to drive flow.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Siphon Transfers Liquid — Levels equal. When both free surfaces reach equal elevation, this ideal system has no sustained net head to drive flow.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-110-phone-state-2.png",
+            "sha256": "58feb71705e876e94a61ec13b91247018f38010bf6d2827a3185171dad2207e3"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Air enters",
+          "result": "Air entering at the inlet can break the column and stop this siphon; actual behavior depends on geometry.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Siphon Transfers Liquid — Air enters. Air entering at the inlet can break the column and stop this siphon; actual behavior depends on geometry.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/106-110/preview-110-phone-state-3.png",
+            "sha256": "df01ae918538c9c279c530cf33779d9698d7e0035f05070721582b650f776464"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "file": "docs/visual-review/106-110/preview-reference-desktop.png",
+      "sha256": "6716fbacbaefb1f6cf5a3595ad121a20b5e9fd8cd20e86ae9f32ff0f4b09350a"
+    },
+    {
+      "file": "docs/visual-review/106-110/preview-reference-phone.png",
+      "sha256": "a39482fea32ec8e87fae7073ce14a0821a497c3b10742fbeee032ae591a3065d"
+    }
+  ]
+}

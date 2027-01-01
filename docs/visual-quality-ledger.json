@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T15:02:03.678456+00:00",
+  "updated": "2027-01-01T15:06:20.405422+00:00",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -3453,14 +3453,45 @@
       "id": 106,
       "slug": "double-acting-cylinder",
       "title": "How a Hydraulic Cylinder Extends and Retracts",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/106-110/live-106-desktop-state-0.png",
+          "docs/visual-review/106-110/live-106-desktop-state-1.png",
+          "docs/visual-review/106-110/live-106-desktop-state-2.png",
+          "docs/visual-review/106-110/live-106-desktop-state-3.png",
+          "docs/visual-review/106-110/live-106-phone-state-0.png",
+          "docs/visual-review/106-110/live-106-phone-state-1.png",
+          "docs/visual-review/106-110/live-106-phone-state-2.png",
+          "docs/visual-review/106-110/live-106-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/106-110/live-106-motion-start.png",
+          "docs/visual-review/106-110/live-106-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/106-110/preview-review.json",
+          "docs/visual-review/106-110/live-review.json",
+          "docs/visual-review/106-110/live-keyboard.json",
+          "docs/visual-review/106-110/live-asset-integrity.json",
+          "docs/visual-review/106-110/model-tests.txt",
+          "docs/visual-review/106-110/build.txt",
+          "docs/visual-review/106-110/scene-review.json"
+        ],
+        "tests": [
+          "January 1, 2027. All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "January 1, 2027. Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "January 1, 2027. All 40 settled desktop and reduced-motion phone states matched preview. The live scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "January 1, 2027. Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "The double-acting cylinder shows cap-end and rod-end liquid paths, piston travel and the blocked-return stop."
+        ],
+        "scientific_references": [
+          "https://www.parker.com/content/dam/Parker-com/Literature/Engineered-Polymer-Systems/EPS-Tech-Tip-Sealing-Common-Fluid-Power-Devices.pdf#page=5"
+        ],
+        "source_commit": "5bec1186ab1bf5954aa275e513668209a8641330",
+        "merged_commit": "e0d44fa1ea0af26b054e6c3ee308b1e606c57496",
+        "preview_deployment": "5629baec-ebb8-4e5d-a15e-fa57a1bbc6ba",
+        "production_deployment": "138e21b0-45ea-459b-8160-a1055a1d0e16"
       },
       "open_findings": []
     },
@@ -3468,14 +3499,45 @@
       "id": 107,
       "slug": "pneumatic-cylinder",
       "title": "How a Pneumatic Cylinder Uses Compressed Air",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/106-110/live-107-desktop-state-0.png",
+          "docs/visual-review/106-110/live-107-desktop-state-1.png",
+          "docs/visual-review/106-110/live-107-desktop-state-2.png",
+          "docs/visual-review/106-110/live-107-desktop-state-3.png",
+          "docs/visual-review/106-110/live-107-phone-state-0.png",
+          "docs/visual-review/106-110/live-107-phone-state-1.png",
+          "docs/visual-review/106-110/live-107-phone-state-2.png",
+          "docs/visual-review/106-110/live-107-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/106-110/live-107-motion-start.png",
+          "docs/visual-review/106-110/live-107-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/106-110/preview-review.json",
+          "docs/visual-review/106-110/live-review.json",
+          "docs/visual-review/106-110/live-keyboard.json",
+          "docs/visual-review/106-110/live-asset-integrity.json",
+          "docs/visual-review/106-110/model-tests.txt",
+          "docs/visual-review/106-110/build.txt",
+          "docs/visual-review/106-110/scene-review.json"
+        ],
+        "tests": [
+          "January 1, 2027. All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "January 1, 2027. Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "January 1, 2027. All 40 settled desktop and reduced-motion phone states matched preview. The live scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "January 1, 2027. Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "The air and exhaust paths link pressure difference to the piston. The force bar changes at the same effective area."
+        ],
+        "scientific_references": [
+          "https://openstax.org/books/college-physics-2e/pages/11-5-pascals-principle"
+        ],
+        "source_commit": "5bec1186ab1bf5954aa275e513668209a8641330",
+        "merged_commit": "e0d44fa1ea0af26b054e6c3ee308b1e606c57496",
+        "preview_deployment": "5629baec-ebb8-4e5d-a15e-fa57a1bbc6ba",
+        "production_deployment": "138e21b0-45ea-459b-8160-a1055a1d0e16"
       },
       "open_findings": []
     },
@@ -3483,14 +3545,45 @@
       "id": 108,
       "slug": "disc-brake-friction",
       "title": "How a Disc Brake Turns Motion into Heat",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/106-110/live-108-desktop-state-0.png",
+          "docs/visual-review/106-110/live-108-desktop-state-1.png",
+          "docs/visual-review/106-110/live-108-desktop-state-2.png",
+          "docs/visual-review/106-110/live-108-desktop-state-3.png",
+          "docs/visual-review/106-110/live-108-phone-state-0.png",
+          "docs/visual-review/106-110/live-108-phone-state-1.png",
+          "docs/visual-review/106-110/live-108-phone-state-2.png",
+          "docs/visual-review/106-110/live-108-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/106-110/live-108-motion-start.png",
+          "docs/visual-review/106-110/live-108-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/106-110/preview-review.json",
+          "docs/visual-review/106-110/live-review.json",
+          "docs/visual-review/106-110/live-keyboard.json",
+          "docs/visual-review/106-110/live-asset-integrity.json",
+          "docs/visual-review/106-110/model-tests.txt",
+          "docs/visual-review/106-110/build.txt",
+          "docs/visual-review/106-110/scene-review.json"
+        ],
+        "tests": [
+          "January 1, 2027. All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "January 1, 2027. Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "January 1, 2027. All 40 settled desktop and reduced-motion phone states matched preview. The live scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "January 1, 2027. Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "The rotor and caliper cutaway show the pads squeezing both faces, heating during friction, and releasing as the hot rotor loses heat."
+        ],
+        "scientific_references": [
+          "https://openstax.org/books/college-physics/pages/7-5-nonconservative-forces"
+        ],
+        "source_commit": "5bec1186ab1bf5954aa275e513668209a8641330",
+        "merged_commit": "e0d44fa1ea0af26b054e6c3ee308b1e606c57496",
+        "preview_deployment": "5629baec-ebb8-4e5d-a15e-fa57a1bbc6ba",
+        "production_deployment": "138e21b0-45ea-459b-8160-a1055a1d0e16"
       },
       "open_findings": []
     },
@@ -3498,14 +3591,45 @@
       "id": 109,
       "slug": "spring-elastic-energy",
       "title": "How a Spring Stores Elastic Energy",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/106-110/live-109-desktop-state-0.png",
+          "docs/visual-review/106-110/live-109-desktop-state-1.png",
+          "docs/visual-review/106-110/live-109-desktop-state-2.png",
+          "docs/visual-review/106-110/live-109-desktop-state-3.png",
+          "docs/visual-review/106-110/live-109-phone-state-0.png",
+          "docs/visual-review/106-110/live-109-phone-state-1.png",
+          "docs/visual-review/106-110/live-109-phone-state-2.png",
+          "docs/visual-review/106-110/live-109-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/106-110/live-109-motion-start.png",
+          "docs/visual-review/106-110/live-109-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/106-110/preview-review.json",
+          "docs/visual-review/106-110/live-review.json",
+          "docs/visual-review/106-110/live-keyboard.json",
+          "docs/visual-review/106-110/live-asset-integrity.json",
+          "docs/visual-review/106-110/model-tests.txt",
+          "docs/visual-review/106-110/build.txt",
+          "docs/visual-review/106-110/scene-review.json"
+        ],
+        "tests": [
+          "January 1, 2027. All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "January 1, 2027. Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "January 1, 2027. All 40 settled desktop and reduced-motion phone states matched preview. The live scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "January 1, 2027. Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "The coil and loading block stretch together along a marked ruler. The force and energy readouts show their different extension relationships."
+        ],
+        "scientific_references": [
+          "https://openstax.org/books/university-physics-volume-1/pages/8-1-potential-energy-of-a-system"
+        ],
+        "source_commit": "5bec1186ab1bf5954aa275e513668209a8641330",
+        "merged_commit": "e0d44fa1ea0af26b054e6c3ee308b1e606c57496",
+        "preview_deployment": "5629baec-ebb8-4e5d-a15e-fa57a1bbc6ba",
+        "production_deployment": "138e21b0-45ea-459b-8160-a1055a1d0e16"
       },
       "open_findings": []
     },
@@ -3513,14 +3637,45 @@
       "id": 110,
       "slug": "siphon-liquid",
       "title": "How a Siphon Transfers Liquid",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/106-110/live-110-desktop-state-0.png",
+          "docs/visual-review/106-110/live-110-desktop-state-1.png",
+          "docs/visual-review/106-110/live-110-desktop-state-2.png",
+          "docs/visual-review/106-110/live-110-desktop-state-3.png",
+          "docs/visual-review/106-110/live-110-phone-state-0.png",
+          "docs/visual-review/106-110/live-110-phone-state-1.png",
+          "docs/visual-review/106-110/live-110-phone-state-2.png",
+          "docs/visual-review/106-110/live-110-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/106-110/live-110-motion-start.png",
+          "docs/visual-review/106-110/live-110-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/106-110/preview-review.json",
+          "docs/visual-review/106-110/live-review.json",
+          "docs/visual-review/106-110/live-keyboard.json",
+          "docs/visual-review/106-110/live-asset-integrity.json",
+          "docs/visual-review/106-110/model-tests.txt",
+          "docs/visual-review/106-110/build.txt",
+          "docs/visual-review/106-110/scene-review.json"
+        ],
+        "tests": [
+          "January 1, 2027. All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "January 1, 2027. Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "January 1, 2027. All 40 settled desktop and reduced-motion phone states matched preview. The live scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "January 1, 2027. Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "Two vessels show priming, a connected gravity-driven column, equal levels, and loss of flow when air breaks the column."
+        ],
+        "scientific_references": [
+          "https://kirkmcd.princeton.edu/examples/siphon.pdf#page=1"
+        ],
+        "source_commit": "5bec1186ab1bf5954aa275e513668209a8641330",
+        "merged_commit": "e0d44fa1ea0af26b054e6c3ee308b1e606c57496",
+        "preview_deployment": "5629baec-ebb8-4e5d-a15e-fa57a1bbc6ba",
+        "production_deployment": "138e21b0-45ea-459b-8160-a1055a1d0e16"
       },
       "open_findings": []
     },

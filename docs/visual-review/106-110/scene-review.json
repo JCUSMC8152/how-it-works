@@ -1,0 +1,44 @@
+{
+  "106": {
+    "note": "The double-acting cylinder shows cap-end and rod-end liquid paths, piston travel and the blocked-return stop.",
+    "references": [
+      "https://www.parker.com/content/dam/Parker-com/Literature/Engineered-Polymer-Systems/EPS-Tech-Tip-Sealing-Common-Fluid-Power-Devices.pdf#page=5"
+    ]
+  },
+  "107": {
+    "note": "The air and exhaust paths link pressure difference to the piston. The force bar changes at the same effective area.",
+    "references": [
+      "https://openstax.org/books/college-physics-2e/pages/11-5-pascals-principle"
+    ]
+  },
+  "108": {
+    "note": "The rotor and caliper cutaway show the pads squeezing both faces, heating during friction, and releasing as the hot rotor loses heat.",
+    "references": [
+      "https://openstax.org/books/college-physics/pages/7-5-nonconservative-forces"
+    ]
+  },
+  "109": {
+    "note": "The coil and loading block stretch together along a marked ruler. The force and energy readouts show their different extension relationships.",
+    "references": [
+      "https://openstax.org/books/university-physics-volume-1/pages/8-1-potential-energy-of-a-system"
+    ]
+  },
+  "110": {
+    "note": "Two vessels show priming, a connected gravity-driven column, equal levels, and loss of flow when air breaks the column.",
+    "references": [
+      "https://kirkmcd.princeton.edu/examples/siphon.pdf#page=1"
+    ]
+  },
+  "refinement": "Shortened two clipped detail lines. The reduced-motion views preserve feed and return direction and the hot rotor's cooling state.",
+  "regression": {
+    "prior_ids": [
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "identical_svg_comparisons": 40
+  },
+  "preview_reference": "The first hosted browser run hit HTTP 503 on the What If reference. A fresh request returned HTTP 200 and the browser suite was restarted."
+}

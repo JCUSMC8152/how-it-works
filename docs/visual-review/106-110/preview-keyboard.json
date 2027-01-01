@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "url": "https://5629baec.cgh-how-it-works.pages.dev/",
+  "browser": "143.0.7499.0",
+  "viewport": 393,
+  "reducedMotion": true,
+  "samples": [
+    {
+      "id": 2,
+      "option": "40 / 20"
+    },
+    {
+      "id": 105,
+      "option": "20 teeth"
+    },
+    {
+      "id": 106,
+      "option": "Extend"
+    },
+    {
+      "id": 107,
+      "option": "100 kPa difference"
+    },
+    {
+      "id": 108,
+      "option": "Pads contact"
+    },
+    {
+      "id": 109,
+      "option": "5 cm"
+    },
+    {
+      "id": 110,
+      "option": "Primed outlet lower"
+    },
+    {
+      "id": 111,
+      "option": "Anode reaction"
+    },
+    {
+      "id": 150,
+      "option": "Material loosens"
+    },
+    {
+      "id": 200,
+      "option": "Food webs move organic carbon"
+    }
+  ]
+}

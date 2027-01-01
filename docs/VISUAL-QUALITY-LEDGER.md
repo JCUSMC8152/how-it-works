@@ -109,11 +109,11 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 103 | How a Flywheel Stores Rotational Energy | Passed and published | The same flywheel spins at four rates. The stored-energy readout and bar show the square-law increase at fixed inertia. |
 | 104 | How a Belt Drive Transfers Rotation | Passed and published | An open belt drives both pulley rims in the same direction. The driven wheel size determines its ideal speed, and the slip state shows motion mismatch and heat. |
 | 105 | How a Worm Gear Reduces Speed | Passed and published | A rotating worm thread advances a meshed wheel. Each wheel shows its selected tooth count and corresponding ideal speed on the crossed output axis. |
-| 106 | How a Hydraulic Cylinder Extends and Retracts | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 107 | How a Pneumatic Cylinder Uses Compressed Air | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 108 | How a Disc Brake Turns Motion into Heat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 109 | How a Spring Stores Elastic Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 110 | How a Siphon Transfers Liquid | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 106 | How a Hydraulic Cylinder Extends and Retracts | Passed and published | The double-acting cylinder shows cap-end and rod-end liquid paths, piston travel and the blocked-return stop. |
+| 107 | How a Pneumatic Cylinder Uses Compressed Air | Passed and published | The air and exhaust paths link pressure difference to the piston. The force bar changes at the same effective area. |
+| 108 | How a Disc Brake Turns Motion into Heat | Passed and published | The rotor and caliper cutaway show the pads squeezing both faces, heating during friction, and releasing as the hot rotor loses heat. |
+| 109 | How a Spring Stores Elastic Energy | Passed and published | The coil and loading block stretch together along a marked ruler. The force and energy readouts show their different extension relationships. |
+| 110 | How a Siphon Transfers Liquid | Passed and published | Two vessels show priming, a connected gravity-driven column, equal levels, and loss of flow when air breaks the column. |
 | 111 | How a Fuel Cell Produces Electricity | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 112 | How Electrolysis Splits Water | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 113 | How Regenerative Braking Recovers Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
@@ -204,6 +204,17 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 198 | How Mycorrhizal Fungi Help Plants | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 199 | How a Tornado Can Form | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 200 | How a Carbon Cycle Moves Matter | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+
+## Batch 106–110 publication evidence
+
+Published and verified January 1, 2027. Exact new passes are 106, 107, 108, 109, and 110.
+
+- [PR #42](https://github.com/JCUSMC8152/how-it-works/pull/42). Source `5bec1186ab1bf5954aa275e513668209a8641330`. Merge `e0d44fa1ea0af26b054e6c3ee308b1e606c57496`.
+- [Preview](https://5629baec.cgh-how-it-works.pages.dev) deployment `5629baec-ebb8-4e5d-a15e-fa57a1bbc6ba`. [Production](https://howitworks.crawfordgroupholdings.com) deployment `138e21b0-45ea-459b-8160-a1055a1d0e16`. All three changed production modules matched the reviewed build.
+- All [211 model tests](visual-review/106-110/model-tests.txt) passed. The [build](visual-review/106-110/build.txt) produced 200 lessons and 206 indexed pages.
+- [Preview](visual-review/106-110/preview-review.json) and [production](visual-review/106-110/live-review.json) each passed 20 Chromium cases, 80 state checks and 60 axe scans. Tested 1400 and 320 px with motion, and 1280 and 393 px with reduced motion.
+- Compared [desktop](visual-review/106-110/live-desktop-states.jpg), [reduced-motion phone](visual-review/106-110/live-phone-states.jpg), and [motion pairs](visual-review/106-110/live-motion-comparison.jpg) against the rendered What If [desktop](visual-review/106-110/live-reference-desktop.png) and [phone](visual-review/106-110/live-reference-phone.png) reference. Every settled live state matched the preview.
+- [Native keyboard evidence](visual-review/106-110/live-keyboard.json), [scene review and source references](visual-review/106-110/scene-review.json), and [per-ID evidence](visual-quality-ledger.json) are available in the repository.
 
 ## Batch 101–105 publication evidence
 
