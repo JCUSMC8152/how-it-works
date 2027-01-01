@@ -14,18 +14,13 @@ const poly=(pts,f=pale)=>`<polygon points="${pts}" fill="${f}" stroke="${ink}" s
 // snapshot depicts the selected physical or logical condition without false flow.
 export function expansionDiagram(id,n,caption){
 if(!expansion[id]||!Number.isInteger(n)||n<0||n>3)throw Error('Invalid expansion diagram state');
-if(id<=105){
+if(id<=110){
  const mobile=typeof window!=='undefined'&&window.matchMedia('(max-width: 500px)').matches;
  const name=esc(expansion[id].title+' — '+expansion[id].options[n]);
  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${mobile?'400 520':'600 350'}" role="img" aria-label="${name}. ${esc(caption)}"><title>${name}</title><desc>${esc(caption)}</desc>${driveScene(id,n,mobile)}</svg>`;
 }
 let s='';
 switch(id){
-case 106:{let x=[260,360,220,260][n];s=r(90,100,390,120)+r(x,105,22,110,warm)+p(`M${x+22} 160H555`,ink,15)+p('M115 100V60H45V270H200M455 100V40H575V270H400',blue,5)+box(200,245,200,55,'Directional valve',true)+t(95,145,'Cap end')+t(385,145,'Rod end')+t(25,300,'Work port A')+t(450,300,'Work port B');if(n===1)s+=a(125,80,125,115,gold)+a(455,115,455,70);if(n===2)s+=a(455,65,455,115,gold)+a(125,115,125,65);if(n===3)s+=p('M550 245l30 25M580 245l-30 25',red,5);break;}
-case 107:{let x=190+n*45;s=r(90,100,380,120)+r(x,105,20,110,warm)+p(`M${x+20} 160H555`,ink,13)+dots(110,125,n*3,blue)+p('M110 100V60H40M450 100V60H560',blue,4)+t(25,40,'Air supply')+t(430,40,'Exhaust')+t(90,265,'Effective area: 0.001 m²')+t(90,300,`${n*100} kPa difference → ${n*100} N ideal`);break;}
-case 108:{s=c(280,170,100,n===3?'#e2b59d':'#cadde0')+c(280,170,25)+r(n?160:135,95,25,145,n===2?warm:pale)+r(n?375:400,95,25,145,n===2?warm:pale)+p('M140 90V55H420V90',ink,10)+t(200,35,'Caliper')+t(240,290,'Rotor')+t(65,265,'Pad')+t(415,265,'Pad');if(n===2)s+=a(320,120,300,80,red)+a(240,220,260,260,red)+t(380,320,'Heat in parts');if(n===3)s+=a(280,75,280,35,red)+a(380,170,500,170,red)+t(410,200,'Heat to air');break;}
-case 109:{let x=200+n*65;let d=`M100 160H130`;for(let j=0;j<8;j++)d+=`L${130+j*(x-130)/8} ${j%2?185:135}`;d+=`L${x} 160H${x+50}`;s=p('M80 90V230',ink,8)+p(d,blue,5)+r(x+50,125,65,70,warm)+a(x+120,160,x+170,160,gold)+t(35,55,'Ideal spring k = 100 N/m')+t(80,280,`Extension: ${[0,.05,.1,.15][n]} m`)+t(80,315,`F = ${n*5} N • E = ${[0,.125,.5,1.125][n]} J`);break;}
-case 110:{s=p('M55 100V265H230V100M370 100V320H550V100',ink,4)+r(60,170,165,90,'#b7dce7')+r(375,n===2?170:265,170,n===2?145:50,'#b7dce7')+p('M140 220V55H450V280',n===0?'#a3afb5':blue,12)+t(70,300,'Upper vessel')+t(380,345,'Receiving vessel')+t(230,35,'Continuous column');if(n===1)s+=a(160,60,405,60,gold)+a(450,100,450,230,gold);if(n===0||n===3)s+=r(n===0?250:130,n===0?48:178,45,15,'#fff')+t(260,105,'Air gap');if(n===2)s+=p('M35 170H560',gold,2)+t(280,195,'Equal surfaces');break;}
 case 111:{s=r(230,65,15,225,'#b2d6de')+r(350,65,15,225,'#b2d6de')+r(260,65,75,225,warm)+t(130,65,'Anode')+t(420,65,'Cathode')+t(265,320,'PEM')+box(235,5,130,30,'Load',n===2)+p('M237 65V20M357 65V20',ink,4)+t(30,140,'Hydrogen →')+t(410,140,'← Oxygen')+t(405,245,'Water + heat');if(n>0)s+=dots(190,165,4);if(n===2)s+=a(245,190,350,190,red)+t(260,175,'H⁺')+a(245,40,345,40,gold)+t(25,25,'Electrons');if(n===3)s+=a(365,220,500,220,blue);break;}
 case 112:{s=r(100,100,400,200,'#c6e3eb')+r(160,140,22,120)+r(420,140,22,120)+p('M170 140V50H430V140',ink,4)+box(230,25,140,50,'DC input',n>0)+t(105,330,'Cathode: H₂')+t(390,330,'Anode: O₂');if(n>0)s+=dots(130,120,n===1?8:12)+dots(445,120,n===2?6:3,red);if(n===3)s+=t(195,85,'2 H₂ : 1 O₂');break;}
 case 113:{s=c(95,170,50)+box(210,125,145,85,'Motor/generator',n===1)+box(435,125,130,85,'Battery',n===2)+p('M145 170H210',ink,9)+p('M355 170H435',blue,5)+t(50,255,'Wheel')+t(230,70,'Mechanical → electrical');if(n===1||n===2)s+=a(125,100,230,100,gold)+a(365,170,425,170);if(n===2)s+=t(180,280,'100 kJ → 70 kJ stored + 30 kJ other');if(n===3)s+=p('M455 95l35 25M490 95l-35 25',red,5)+t(250,310,'Recovery limited');break;}

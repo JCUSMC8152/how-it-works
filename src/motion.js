@@ -22,8 +22,8 @@ function illustratedMotion(id,n,route,label){
 }
 
 // Asset revision: 2026-12-21 reviewed batch 046-050.
-export function decorate(svg,id,n,stage,playing,reduced){if(id>105)return; // Later snapshots use explicit state geometry.
-if(id>=61&&id<=105){
+export function decorate(svg,id,n,stage,playing,reduced){if(id>110)return; // Later snapshots use explicit state geometry.
+if(id>=61&&id<=110){
  if(reduced){
   svg.querySelectorAll('animate,animateTransform,animateMotion').forEach(animation=>animation.remove());
   svg.pauseAnimations();
