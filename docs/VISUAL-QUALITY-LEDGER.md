@@ -104,11 +104,11 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 098 | How Rocks Change Through the Rock Cycle | Passed and published | Side-by-side material views show cooling crystals, compacting sediment layers, changing mineral texture, and melting rock across four distinct pathways. |
 | 099 | How Composting Recycles Organic Matter | Passed and published | A compost cutaway distinguishes airflow, moisture, and heat in an active pile, dry layers, water-filled pores, and the finer material left as activity declines. |
 | 100 | How Pollination Begins Seed Formation | Passed and published | The flower cutaway shows pollen reaching the stigma, a tube extending through the style, and two fusions initiating embryo and endosperm. |
-| 101 | How Rack-and-Pinion Steering Turns Wheels | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 102 | How a Cam Opens a Valve | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 103 | How a Flywheel Stores Rotational Energy | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 104 | How a Belt Drive Transfers Rotation | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
-| 105 | How a Worm Gear Reduces Speed | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+| 101 | How Rack-and-Pinion Steering Turns Wheels | Passed and published | The pinion turns, the toothed rack translates, and tie rods move the two wheel arms through left, right, and straight-ahead positions. |
+| 102 | How a Cam Opens a Valve | Passed and published | Cam radius at the contact sets follower and valve lift. The spring compresses with the rising flank and returns the valve on the falling flank. |
+| 103 | How a Flywheel Stores Rotational Energy | Passed and published | The same flywheel spins at four rates. The stored-energy readout and bar show the square-law increase at fixed inertia. |
+| 104 | How a Belt Drive Transfers Rotation | Passed and published | An open belt drives both pulley rims in the same direction. The driven wheel size determines its ideal speed, and the slip state shows motion mismatch and heat. |
+| 105 | How a Worm Gear Reduces Speed | Passed and published | A rotating worm thread advances a meshed wheel. Each wheel shows its selected tooth count and corresponding ideal speed on the crossed output axis. |
 | 106 | How a Hydraulic Cylinder Extends and Retracts | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 107 | How a Pneumatic Cylinder Uses Compressed Air | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 108 | How a Disc Brake Turns Motion into Heat | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
@@ -204,6 +204,17 @@ An experience passes after the rendered scene is compared with [What If engine o
 | 198 | How Mycorrhizal Fungi Help Plants | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 199 | How a Tornado Can Form | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
 | 200 | How a Carbon Cycle Moves Matter | Pending visual rework | Render, motion, responsive, accessibility and deployment evidence pending. |
+
+## Batch 101–105 publication evidence
+
+Published and verified January 1, 2027. Exact new passes are 101, 102, 103, 104, and 105.
+
+- [PR #41](https://github.com/JCUSMC8152/how-it-works/pull/41). Source `3521d2f257b7a77e4c6a739d2247653fb7616bbc`. Merge `e229ad6a834595b8a43b3811f23489f323645c4a`.
+- [Preview](https://6734174c.cgh-how-it-works.pages.dev) deployment `6734174c-9876-44e5-a14d-4b729490149a`. [Production](https://howitworks.crawfordgroupholdings.com) deployment `185cd778-1384-476b-bf64-a676bae027c9`. All three changed production modules matched the reviewed build.
+- All [211 model tests](visual-review/101-105/model-tests.txt) passed. The [build](visual-review/101-105/build.txt) produced 200 lessons and 206 indexed pages.
+- [Preview](visual-review/101-105/preview-review.json) and [production](visual-review/101-105/live-review.json) each passed 20 Chromium cases, 80 state checks and 60 axe scans. Tested 1400 and 320 px with motion, and 1280 and 393 px with reduced motion.
+- Compared [desktop](visual-review/101-105/live-desktop-states.jpg), [reduced-motion phone](visual-review/101-105/live-phone-states.jpg), and [motion pairs](visual-review/101-105/live-motion-comparison.jpg) against the rendered What If [desktop](visual-review/101-105/live-reference-desktop.png) and [phone](visual-review/101-105/live-reference-phone.png) reference. Every settled live state matched the preview.
+- [Native keyboard evidence](visual-review/101-105/live-keyboard.json), [scene review and source references](visual-review/101-105/scene-review.json), and [per-ID evidence](visual-quality-ledger.json) are available in the repository.
 
 ## Batch 096–100 publication evidence
 

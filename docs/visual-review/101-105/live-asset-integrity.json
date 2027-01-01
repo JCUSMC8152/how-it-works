@@ -1,0 +1,25 @@
+{
+  "deployment": "185cd778-1384-476b-bf64-a676bae027c9",
+  "commit": "e229ad6a834595b8a43b3811f23489f323645c4a",
+  "url": "https://howitworks.crawfordgroupholdings.com",
+  "assets": [
+    {
+      "path": "drive-mechanisms-diagrams.js",
+      "matches_build": true,
+      "expected": "6abee283fda82fa43b2de68ca5acdc32be752cd66eb2b0b0ed3d4dd059a76953",
+      "sha256": "6abee283fda82fa43b2de68ca5acdc32be752cd66eb2b0b0ed3d4dd059a76953"
+    },
+    {
+      "path": "expansion-diagrams.js",
+      "matches_build": true,
+      "expected": "9b2726962bb2504cc937b5dcc938bd2073a62abb01ab28ef95ede1483f88bb62",
+      "sha256": "9b2726962bb2504cc937b5dcc938bd2073a62abb01ab28ef95ede1483f88bb62"
+    },
+    {
+      "path": "motion.js",
+      "matches_build": true,
+      "expected": "cd44a0e0d069c3b4311b824fb2fb784759666bebf3d7bf44ff153babfa7ff8ff",
+      "sha256": "cd44a0e0d069c3b4311b824fb2fb784759666bebf3d7bf44ff153babfa7ff8ff"
+    }
+  ]
+}

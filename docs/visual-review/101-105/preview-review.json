@@ -1,0 +1,1784 @@
+{
+  "base": "https://6734174c.cgh-how-it-works.pages.dev/",
+  "source": "3521d2f257b7a77e4c6a739d2247653fb7616bbc",
+  "browser": "143.0.7499.0",
+  "referenceURL": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
+  "passed": true,
+  "cases": [
+    {
+      "id": 101,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Centered",
+          "result": "Centered pinion leaves the rack at its reference position; both wheels point ahead.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Rack-and-Pinion Steering Turns Wheels — Centered. Centered pinion leaves the rack at its reference position; both wheels point ahead.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-101-desktop-state-0.png",
+            "sha256": "a70c36bc051acb34389670acef73cbc7fa56b29852a45c5de118d6fa5aa7b642"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Turn left",
+          "result": "Turning the pinion shifts the rack left; the tie rods change both wheel angles in this schematic.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Rack-and-Pinion Steering Turns Wheels — Turn left. Turning the pinion shifts the rack left; the tie rods change both wheel angles in this schematic.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-101-desktop-state-1.png",
+            "sha256": "20cf7f56e2c11e3be8e8c1844f815ccd0943a0912553b16251d9dc2508e31873"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Turn right",
+          "result": "Reversing pinion rotation shifts the rack right and steers the wheels the other way.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Rack-and-Pinion Steering Turns Wheels — Turn right. Reversing pinion rotation shifts the rack right and steers the wheels the other way.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-101-desktop-state-2.png",
+            "sha256": "035c9b9fde62dda5ec258e91f9abb4332dd91c31eaad259a73f385a422319acc"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Return to center",
+          "result": "Returning the rack to its reference position restores the illustrated straight-ahead geometry.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Rack-and-Pinion Steering Turns Wheels — Return to center. Returning the rack to its reference position restores the illustrated straight-ahead geometry.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-101-desktop-state-3.png",
+            "sha256": "ecea4fe35eb5a6217613e2901dbc99a5ab8ed7cf3ab6957fb2aa6b1febd4789d"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/101-105/preview-101-motion-start.png",
+          "sha256": "9bd9e1221674ee2f0eaf2fa0266a02c196b387a932184085f9cfe72d26a557cd"
+        },
+        {
+          "file": "docs/visual-review/101-105/preview-101-motion-end.png",
+          "sha256": "7f635cda65234fa3c083114f91bceb62120278c443299a784f9db5a1eaea4779"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 101,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Centered",
+          "result": "Centered pinion leaves the rack at its reference position; both wheels point ahead.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Rack-and-Pinion Steering Turns Wheels — Centered. Centered pinion leaves the rack at its reference position; both wheels point ahead.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Turn left",
+          "result": "Turning the pinion shifts the rack left; the tie rods change both wheel angles in this schematic.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Rack-and-Pinion Steering Turns Wheels — Turn left. Turning the pinion shifts the rack left; the tie rods change both wheel angles in this schematic.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Turn right",
+          "result": "Reversing pinion rotation shifts the rack right and steers the wheels the other way.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Rack-and-Pinion Steering Turns Wheels — Turn right. Reversing pinion rotation shifts the rack right and steers the wheels the other way.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Return to center",
+          "result": "Returning the rack to its reference position restores the illustrated straight-ahead geometry.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How Rack-and-Pinion Steering Turns Wheels — Return to center. Returning the rack to its reference position restores the illustrated straight-ahead geometry.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 101,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Centered",
+          "result": "Centered pinion leaves the rack at its reference position; both wheels point ahead.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Rack-and-Pinion Steering Turns Wheels — Centered. Centered pinion leaves the rack at its reference position; both wheels point ahead.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Turn left",
+          "result": "Turning the pinion shifts the rack left; the tie rods change both wheel angles in this schematic.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Rack-and-Pinion Steering Turns Wheels — Turn left. Turning the pinion shifts the rack left; the tie rods change both wheel angles in this schematic.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Turn right",
+          "result": "Reversing pinion rotation shifts the rack right and steers the wheels the other way.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Rack-and-Pinion Steering Turns Wheels — Turn right. Reversing pinion rotation shifts the rack right and steers the wheels the other way.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Return to center",
+          "result": "Returning the rack to its reference position restores the illustrated straight-ahead geometry.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Rack-and-Pinion Steering Turns Wheels — Return to center. Returning the rack to its reference position restores the illustrated straight-ahead geometry.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 6,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 101,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Centered",
+          "result": "Centered pinion leaves the rack at its reference position; both wheels point ahead.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Rack-and-Pinion Steering Turns Wheels — Centered. Centered pinion leaves the rack at its reference position; both wheels point ahead.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-101-phone-state-0.png",
+            "sha256": "c1e99a2aae61c7b825defc6df4f5042fec0c6163da124a4ce9c63c2bf0e3c365"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Turn left",
+          "result": "Turning the pinion shifts the rack left; the tie rods change both wheel angles in this schematic.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Rack-and-Pinion Steering Turns Wheels — Turn left. Turning the pinion shifts the rack left; the tie rods change both wheel angles in this schematic.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-101-phone-state-1.png",
+            "sha256": "3389de21c84c603489783d465ce7a88a7ef08f449efaa4de9e383d15ac98bfa3"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Turn right",
+          "result": "Reversing pinion rotation shifts the rack right and steers the wheels the other way.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Rack-and-Pinion Steering Turns Wheels — Turn right. Reversing pinion rotation shifts the rack right and steers the wheels the other way.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-101-phone-state-2.png",
+            "sha256": "fe21de19ff3b2aa01173c128c9145363c7198c21f2b3678fdeb25f1b961d9af4"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Return to center",
+          "result": "Returning the rack to its reference position restores the illustrated straight-ahead geometry.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How Rack-and-Pinion Steering Turns Wheels — Return to center. Returning the rack to its reference position restores the illustrated straight-ahead geometry.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-101-phone-state-3.png",
+            "sha256": "767d88ae5d50fd70995791f8e49e3b4486261bbe7d2fabc3df10b9e53fd77374"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 102,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Base circle",
+          "result": "Base circle under follower: the illustrated valve spring holds the valve closed.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Cam Opens a Valve — Base circle. Base circle under follower: the illustrated valve spring holds the valve closed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-102-desktop-state-0.png",
+            "sha256": "16bbc37bddc73e051c4b8f80ab61312b8920bb45066aaf56c1efa067d98726f4"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Rising flank",
+          "result": "Rising flank pushes the follower upward, opening the valve against its spring.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Cam Opens a Valve — Rising flank. Rising flank pushes the follower upward, opening the valve against its spring.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-102-desktop-state-1.png",
+            "sha256": "394c8ac29dce0b797f97db2fa68cc298cf7fe1dcaf34e4bd813804569ffc558f"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Cam nose",
+          "result": "Cam nose gives the greatest illustrated valve lift; the follower remains in contact.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Cam Opens a Valve — Cam nose. Cam nose gives the greatest illustrated valve lift; the follower remains in contact.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-102-desktop-state-2.png",
+            "sha256": "509d1c7bdb7bfacc07791cd010a394ddcc2bf269aab743f4133935ddefb2010a"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Falling flank",
+          "result": "Falling flank lets the spring return the follower and close the valve.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Cam Opens a Valve — Falling flank. Falling flank lets the spring return the follower and close the valve.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-102-desktop-state-3.png",
+            "sha256": "6aa8b621e2834a38fb9b79f2cdcf58d04c5de50b8b4cd83297edab0d57774017"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/101-105/preview-102-motion-start.png",
+          "sha256": "f862455a7fc509b7ac12624a252b817e9f08ac80fa609b9bf8a538f9729fa824"
+        },
+        {
+          "file": "docs/visual-review/101-105/preview-102-motion-end.png",
+          "sha256": "1b376a128540cf1ab579431a5fd97bde3060309ba176a101cb3ca8018d65a839"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 102,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Base circle",
+          "result": "Base circle under follower: the illustrated valve spring holds the valve closed.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Cam Opens a Valve — Base circle. Base circle under follower: the illustrated valve spring holds the valve closed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Rising flank",
+          "result": "Rising flank pushes the follower upward, opening the valve against its spring.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Cam Opens a Valve — Rising flank. Rising flank pushes the follower upward, opening the valve against its spring.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Cam nose",
+          "result": "Cam nose gives the greatest illustrated valve lift; the follower remains in contact.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Cam Opens a Valve — Cam nose. Cam nose gives the greatest illustrated valve lift; the follower remains in contact.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Falling flank",
+          "result": "Falling flank lets the spring return the follower and close the valve.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Cam Opens a Valve — Falling flank. Falling flank lets the spring return the follower and close the valve.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 102,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Base circle",
+          "result": "Base circle under follower: the illustrated valve spring holds the valve closed.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Cam Opens a Valve — Base circle. Base circle under follower: the illustrated valve spring holds the valve closed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Rising flank",
+          "result": "Rising flank pushes the follower upward, opening the valve against its spring.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Cam Opens a Valve — Rising flank. Rising flank pushes the follower upward, opening the valve against its spring.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Cam nose",
+          "result": "Cam nose gives the greatest illustrated valve lift; the follower remains in contact.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Cam Opens a Valve — Cam nose. Cam nose gives the greatest illustrated valve lift; the follower remains in contact.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Falling flank",
+          "result": "Falling flank lets the spring return the follower and close the valve.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Cam Opens a Valve — Falling flank. Falling flank lets the spring return the follower and close the valve.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 3,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 102,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Base circle",
+          "result": "Base circle under follower: the illustrated valve spring holds the valve closed.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Cam Opens a Valve — Base circle. Base circle under follower: the illustrated valve spring holds the valve closed.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-102-phone-state-0.png",
+            "sha256": "e36dbc31f7478f1f41e381d2d92a5863b4ab4c621ee160321ea01067f2011ea1"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Rising flank",
+          "result": "Rising flank pushes the follower upward, opening the valve against its spring.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Cam Opens a Valve — Rising flank. Rising flank pushes the follower upward, opening the valve against its spring.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-102-phone-state-1.png",
+            "sha256": "4c4b66801528180d134fa3aa61d28d09a08839587b0cebc93237555b99b65808"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Cam nose",
+          "result": "Cam nose gives the greatest illustrated valve lift; the follower remains in contact.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Cam Opens a Valve — Cam nose. Cam nose gives the greatest illustrated valve lift; the follower remains in contact.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-102-phone-state-2.png",
+            "sha256": "126076c88d6d35abcd786fa8a139892c838b7a439968b439d4ab871806332bb3"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Falling flank",
+          "result": "Falling flank lets the spring return the follower and close the valve.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Cam Opens a Valve — Falling flank. Falling flank lets the spring return the follower and close the valve.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-102-phone-state-3.png",
+            "sha256": "ef2086faea349101aa7b2a1a633cc3f8d30730c4a5c56cd6d042de67b53819c9"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 103,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "0 rad/s",
+          "result": "For invented inertia I = 2 kg m² and speed 0 rad/s, E = ½Iω² = 0 J.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Flywheel Stores Rotational Energy — 0 rad/s. For invented inertia I = 2 kg m² and speed 0 rad/s, E = ½Iω² = 0 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-103-desktop-state-0.png",
+            "sha256": "8223bd596499095bedeffde0e3bf0bfb211cdbd20dda6ecb92dd231d4627de32"
+          }
+        },
+        {
+          "index": 1,
+          "option": "10 rad/s",
+          "result": "For the same I = 2 kg m² at 10 rad/s, stored rotational energy is 100 J.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Flywheel Stores Rotational Energy — 10 rad/s. For the same I = 2 kg m² at 10 rad/s, stored rotational energy is 100 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-103-desktop-state-1.png",
+            "sha256": "9c719f34f282b1b0ace9176e82c585a35e51d6f90fb2aba3837dbb2cd18a608b"
+          }
+        },
+        {
+          "index": 2,
+          "option": "20 rad/s",
+          "result": "At 20 rad/s, stored rotational energy is 400 J: doubling speed quadruples energy.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Flywheel Stores Rotational Energy — 20 rad/s. At 20 rad/s, stored rotational energy is 400 J: doubling speed quadruples energy.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-103-desktop-state-2.png",
+            "sha256": "b4072345debe0e4b51cf7b662686f90b6adb4de6f70ada2eadfb9b7c1801eff7"
+          }
+        },
+        {
+          "index": 3,
+          "option": "30 rad/s",
+          "result": "At 30 rad/s, stored rotational energy is 900 J; slowing the rotor could transfer some of that energy.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Flywheel Stores Rotational Energy — 30 rad/s. At 30 rad/s, stored rotational energy is 900 J; slowing the rotor could transfer some of that energy.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-103-desktop-state-3.png",
+            "sha256": "0e116d32ef835f67bd08b957c28528d1d8b3ed19ad0284ca69f35cad75f81ad6"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/101-105/preview-103-motion-start.png",
+          "sha256": "940641df6a2fa9b132ed61192c770f3a55b514b1a36246219e73c95a6da45007"
+        },
+        {
+          "file": "docs/visual-review/101-105/preview-103-motion-end.png",
+          "sha256": "8dec49a8c06cdaa874e9a0eb04eec6407987ae6c9626089674d5e31e11b71456"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 103,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "0 rad/s",
+          "result": "For invented inertia I = 2 kg m² and speed 0 rad/s, E = ½Iω² = 0 J.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Flywheel Stores Rotational Energy — 0 rad/s. For invented inertia I = 2 kg m² and speed 0 rad/s, E = ½Iω² = 0 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "10 rad/s",
+          "result": "For the same I = 2 kg m² at 10 rad/s, stored rotational energy is 100 J.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Flywheel Stores Rotational Energy — 10 rad/s. For the same I = 2 kg m² at 10 rad/s, stored rotational energy is 100 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "20 rad/s",
+          "result": "At 20 rad/s, stored rotational energy is 400 J: doubling speed quadruples energy.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Flywheel Stores Rotational Energy — 20 rad/s. At 20 rad/s, stored rotational energy is 400 J: doubling speed quadruples energy.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "30 rad/s",
+          "result": "At 30 rad/s, stored rotational energy is 900 J; slowing the rotor could transfer some of that energy.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Flywheel Stores Rotational Energy — 30 rad/s. At 30 rad/s, stored rotational energy is 900 J; slowing the rotor could transfer some of that energy.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 103,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "0 rad/s",
+          "result": "For invented inertia I = 2 kg m² and speed 0 rad/s, E = ½Iω² = 0 J.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Flywheel Stores Rotational Energy — 0 rad/s. For invented inertia I = 2 kg m² and speed 0 rad/s, E = ½Iω² = 0 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "10 rad/s",
+          "result": "For the same I = 2 kg m² at 10 rad/s, stored rotational energy is 100 J.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Flywheel Stores Rotational Energy — 10 rad/s. For the same I = 2 kg m² at 10 rad/s, stored rotational energy is 100 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "20 rad/s",
+          "result": "At 20 rad/s, stored rotational energy is 400 J: doubling speed quadruples energy.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Flywheel Stores Rotational Energy — 20 rad/s. At 20 rad/s, stored rotational energy is 400 J: doubling speed quadruples energy.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "30 rad/s",
+          "result": "At 30 rad/s, stored rotational energy is 900 J; slowing the rotor could transfer some of that energy.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Flywheel Stores Rotational Energy — 30 rad/s. At 30 rad/s, stored rotational energy is 900 J; slowing the rotor could transfer some of that energy.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 103,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "0 rad/s",
+          "result": "For invented inertia I = 2 kg m² and speed 0 rad/s, E = ½Iω² = 0 J.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Flywheel Stores Rotational Energy — 0 rad/s. For invented inertia I = 2 kg m² and speed 0 rad/s, E = ½Iω² = 0 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-103-phone-state-0.png",
+            "sha256": "6f7c0978a4baf1e67ac5fca78c02a9d51d247bd027c5a3e1b692b013c0c65d98"
+          }
+        },
+        {
+          "index": 1,
+          "option": "10 rad/s",
+          "result": "For the same I = 2 kg m² at 10 rad/s, stored rotational energy is 100 J.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Flywheel Stores Rotational Energy — 10 rad/s. For the same I = 2 kg m² at 10 rad/s, stored rotational energy is 100 J.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-103-phone-state-1.png",
+            "sha256": "3560b21fd5bd6d3c4d7a6c52f4df700c833aefe0fe79efcc0ea15c039fb52f96"
+          }
+        },
+        {
+          "index": 2,
+          "option": "20 rad/s",
+          "result": "At 20 rad/s, stored rotational energy is 400 J: doubling speed quadruples energy.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Flywheel Stores Rotational Energy — 20 rad/s. At 20 rad/s, stored rotational energy is 400 J: doubling speed quadruples energy.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-103-phone-state-2.png",
+            "sha256": "3753ab70e4f0ca111ff4aa227027f11c171d880d65b0e32b686d69f2230fc1e7"
+          }
+        },
+        {
+          "index": 3,
+          "option": "30 rad/s",
+          "result": "At 30 rad/s, stored rotational energy is 900 J; slowing the rotor could transfer some of that energy.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Flywheel Stores Rotational Energy — 30 rad/s. At 30 rad/s, stored rotational energy is 900 J; slowing the rotor could transfer some of that energy.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-103-phone-state-3.png",
+            "sha256": "fec51b557cbd15fbe2eb2c9557819d77c3195d6bc5fc0a1b59494317618e0907"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 104,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Equal pulleys",
+          "result": "With no slip, 100 rpm input and equal diameters give 100 rpm output in the same direction for an open belt.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Belt Drive Transfers Rotation — Equal pulleys. With no slip, 100 rpm input and equal diameters give 100 rpm output in the same direction for an open belt.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 10,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-104-desktop-state-0.png",
+            "sha256": "579ae75395c64ef8d7721f8ced94efa973dde6d6ba1a2aee639ff82f38c4b3b3"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Double output diameter",
+          "result": "A 200 mm output pulley driven by a 100 mm input at 100 rpm turns at 50 rpm ideally.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Belt Drive Transfers Rotation — Double output diameter. A 200 mm output pulley driven by a 100 mm input at 100 rpm turns at 50 rpm ideally.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 10,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-104-desktop-state-1.png",
+            "sha256": "82840767e04d4210d6bf8325ee15cb83d943612e9371d3542bc422ee56eff71d"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Half output diameter",
+          "result": "A 50 mm output pulley driven by a 100 mm input at 100 rpm turns at 200 rpm ideally.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Belt Drive Transfers Rotation — Half output diameter. A 50 mm output pulley driven by a 100 mm input at 100 rpm turns at 200 rpm ideally.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 10,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-104-desktop-state-2.png",
+            "sha256": "00d348e41a571e46b54e728440952ce185541b7b1d639e470b111e23687fb0dc"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Belt slips",
+          "result": "A slipping belt no longer enforces the ideal speed ratio; some input energy becomes heat.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Belt Drive Transfers Rotation — Belt slips. A slipping belt no longer enforces the ideal speed ratio; some input energy becomes heat.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 11,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-104-desktop-state-3.png",
+            "sha256": "3b35d6505ebb51a0dadab1a70a41349f45d879e7b59f90d9db70e435da8f0180"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/101-105/preview-104-motion-start.png",
+          "sha256": "95d00a7016be5dacfec97fb7f6bc809541922498b5b9e199f0a8cd71f50dbba5"
+        },
+        {
+          "file": "docs/visual-review/101-105/preview-104-motion-end.png",
+          "sha256": "623ba4d32491d1ef465f6e25ce633b85f06e676568e758366ed20a992578bbf8"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 104,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Equal pulleys",
+          "result": "With no slip, 100 rpm input and equal diameters give 100 rpm output in the same direction for an open belt.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Belt Drive Transfers Rotation — Equal pulleys. With no slip, 100 rpm input and equal diameters give 100 rpm output in the same direction for an open belt.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Double output diameter",
+          "result": "A 200 mm output pulley driven by a 100 mm input at 100 rpm turns at 50 rpm ideally.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Belt Drive Transfers Rotation — Double output diameter. A 200 mm output pulley driven by a 100 mm input at 100 rpm turns at 50 rpm ideally.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Half output diameter",
+          "result": "A 50 mm output pulley driven by a 100 mm input at 100 rpm turns at 200 rpm ideally.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Belt Drive Transfers Rotation — Half output diameter. A 50 mm output pulley driven by a 100 mm input at 100 rpm turns at 200 rpm ideally.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Belt slips",
+          "result": "A slipping belt no longer enforces the ideal speed ratio; some input energy becomes heat.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Belt Drive Transfers Rotation — Belt slips. A slipping belt no longer enforces the ideal speed ratio; some input energy becomes heat.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 104,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Equal pulleys",
+          "result": "With no slip, 100 rpm input and equal diameters give 100 rpm output in the same direction for an open belt.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Belt Drive Transfers Rotation — Equal pulleys. With no slip, 100 rpm input and equal diameters give 100 rpm output in the same direction for an open belt.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 10,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "Double output diameter",
+          "result": "A 200 mm output pulley driven by a 100 mm input at 100 rpm turns at 50 rpm ideally.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Belt Drive Transfers Rotation — Double output diameter. A 200 mm output pulley driven by a 100 mm input at 100 rpm turns at 50 rpm ideally.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 10,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "Half output diameter",
+          "result": "A 50 mm output pulley driven by a 100 mm input at 100 rpm turns at 200 rpm ideally.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Belt Drive Transfers Rotation — Half output diameter. A 50 mm output pulley driven by a 100 mm input at 100 rpm turns at 200 rpm ideally.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 10,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "Belt slips",
+          "result": "A slipping belt no longer enforces the ideal speed ratio; some input energy becomes heat.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Belt Drive Transfers Rotation — Belt slips. A slipping belt no longer enforces the ideal speed ratio; some input energy becomes heat.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 11,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 104,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "Equal pulleys",
+          "result": "With no slip, 100 rpm input and equal diameters give 100 rpm output in the same direction for an open belt.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Belt Drive Transfers Rotation — Equal pulleys. With no slip, 100 rpm input and equal diameters give 100 rpm output in the same direction for an open belt.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-104-phone-state-0.png",
+            "sha256": "7941b8d8760e02c5d1f7d95b26f1215d067ff6f10d4eaec66945e7fcd8dcde87"
+          }
+        },
+        {
+          "index": 1,
+          "option": "Double output diameter",
+          "result": "A 200 mm output pulley driven by a 100 mm input at 100 rpm turns at 50 rpm ideally.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Belt Drive Transfers Rotation — Double output diameter. A 200 mm output pulley driven by a 100 mm input at 100 rpm turns at 50 rpm ideally.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-104-phone-state-1.png",
+            "sha256": "71326c0251a425a373a0fdf0198b4c81b1b43f8c5d3223ca15f74b974bd5b5cf"
+          }
+        },
+        {
+          "index": 2,
+          "option": "Half output diameter",
+          "result": "A 50 mm output pulley driven by a 100 mm input at 100 rpm turns at 200 rpm ideally.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Belt Drive Transfers Rotation — Half output diameter. A 50 mm output pulley driven by a 100 mm input at 100 rpm turns at 200 rpm ideally.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-104-phone-state-2.png",
+            "sha256": "49657279c0f4cc522ccb4973a90eeb1c63b1d199cde8903104a141fd59895b5e"
+          }
+        },
+        {
+          "index": 3,
+          "option": "Belt slips",
+          "result": "A slipping belt no longer enforces the ideal speed ratio; some input energy becomes heat.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Belt Drive Transfers Rotation — Belt slips. A slipping belt no longer enforces the ideal speed ratio; some input energy becomes heat.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-104-phone-state-3.png",
+            "sha256": "35448045bc79dfc05ba690fadf4a1979d70cce3e1e29d90917bd2a8c90e1199f"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 105,
+      "mode": "desktop",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "10 teeth",
+          "result": "A single-start worm at 800 rpm driving 10 wheel teeth gives 80 rpm ideally.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Worm Gear Reduces Speed — 10 teeth. A single-start worm at 800 rpm driving 10 wheel teeth gives 80 rpm ideally.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-105-desktop-state-0.png",
+            "sha256": "012062624419d8dbd5f3cf7f0d3c7547202ccfdee4501b8e92e19ed432e190f8"
+          }
+        },
+        {
+          "index": 1,
+          "option": "20 teeth",
+          "result": "With 20 wheel teeth, the same 800 rpm worm gives 40 rpm output.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Worm Gear Reduces Speed — 20 teeth. With 20 wheel teeth, the same 800 rpm worm gives 40 rpm output.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-105-desktop-state-1.png",
+            "sha256": "ccdbfe0805e0d9f0bba265920076467f156a8123eb22eb4161f0deb447823462"
+          }
+        },
+        {
+          "index": 2,
+          "option": "40 teeth",
+          "result": "With 40 wheel teeth, the same worm gives 20 rpm output.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Worm Gear Reduces Speed — 40 teeth. With 40 wheel teeth, the same worm gives 20 rpm output.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-105-desktop-state-2.png",
+            "sha256": "c62f669977fb41802a826b2a691ace9ce098d6c2bb591a7ebf282e79241bb972"
+          }
+        },
+        {
+          "index": 3,
+          "option": "80 teeth",
+          "result": "With 80 wheel teeth, the same worm gives 10 rpm output; actual efficiency depends on geometry and friction.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Worm Gear Reduces Speed — 80 teeth. With 80 wheel teeth, the same worm gives 10 rpm output; actual efficiency depends on geometry and friction.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-105-desktop-state-3.png",
+            "sha256": "b7174aa245d71189dc84202f48018f6024a156f9225369613d4869eb0b61cdf1"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [
+        {
+          "file": "docs/visual-review/101-105/preview-105-motion-start.png",
+          "sha256": "9550eea41c83aba152af43840a762de5d7e95411be5049c2aa81ffb81041a138"
+        },
+        {
+          "file": "docs/visual-review/101-105/preview-105-motion-end.png",
+          "sha256": "c23096b7e69308c15eece867ecd78302745c67abdb31094939711fb690e76717"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "id": 105,
+      "mode": "desktop-reduced",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "10 teeth",
+          "result": "A single-start worm at 800 rpm driving 10 wheel teeth gives 80 rpm ideally.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Worm Gear Reduces Speed — 10 teeth. A single-start worm at 800 rpm driving 10 wheel teeth gives 80 rpm ideally.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "20 teeth",
+          "result": "With 20 wheel teeth, the same 800 rpm worm gives 40 rpm output.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Worm Gear Reduces Speed — 20 teeth. With 20 wheel teeth, the same 800 rpm worm gives 40 rpm output.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "40 teeth",
+          "result": "With 40 wheel teeth, the same worm gives 20 rpm output.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Worm Gear Reduces Speed — 40 teeth. With 40 wheel teeth, the same worm gives 20 rpm output.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "80 teeth",
+          "result": "With 80 wheel teeth, the same worm gives 10 rpm output; actual efficiency depends on geometry and friction.",
+          "viewBox": "0 0 600 350",
+          "accessibleName": "How a Worm Gear Reduces Speed — 80 teeth. With 80 wheel teeth, the same worm gives 10 rpm output; actual efficiency depends on geometry and friction.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 105,
+      "mode": "narrow",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "10 teeth",
+          "result": "A single-start worm at 800 rpm driving 10 wheel teeth gives 80 rpm ideally.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Worm Gear Reduces Speed — 10 teeth. A single-start worm at 800 rpm driving 10 wheel teeth gives 80 rpm ideally.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 1,
+          "option": "20 teeth",
+          "result": "With 20 wheel teeth, the same 800 rpm worm gives 40 rpm output.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Worm Gear Reduces Speed — 20 teeth. With 20 wheel teeth, the same 800 rpm worm gives 40 rpm output.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 2,
+          "option": "40 teeth",
+          "result": "With 40 wheel teeth, the same worm gives 20 rpm output.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Worm Gear Reduces Speed — 40 teeth. With 40 wheel teeth, the same worm gives 20 rpm output.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        },
+        {
+          "index": 3,
+          "option": "80 teeth",
+          "result": "With 80 wheel teeth, the same worm gives 10 rpm output; actual efficiency depends on geometry and friction.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Worm Gear Reduces Speed — 80 teeth. With 80 wheel teeth, the same worm gives 10 rpm output; actual efficiency depends on geometry and friction.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 2,
+          "capture": null
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": true,
+      "motionFrames": [],
+      "exceptions": []
+    },
+    {
+      "id": 105,
+      "mode": "phone",
+      "passed": true,
+      "states": [
+        {
+          "index": 0,
+          "option": "10 teeth",
+          "result": "A single-start worm at 800 rpm driving 10 wheel teeth gives 80 rpm ideally.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Worm Gear Reduces Speed — 10 teeth. A single-start worm at 800 rpm driving 10 wheel teeth gives 80 rpm ideally.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-105-phone-state-0.png",
+            "sha256": "7c41e47037335323b35133c82950e8ae5d03e342418e5004cab4199eb4c501d5"
+          }
+        },
+        {
+          "index": 1,
+          "option": "20 teeth",
+          "result": "With 20 wheel teeth, the same 800 rpm worm gives 40 rpm output.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Worm Gear Reduces Speed — 20 teeth. With 20 wheel teeth, the same 800 rpm worm gives 40 rpm output.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-105-phone-state-1.png",
+            "sha256": "b774af525f1853be96be7a8205f71f33bae66304bb6a693649edfa212949cb1a"
+          }
+        },
+        {
+          "index": 2,
+          "option": "40 teeth",
+          "result": "With 40 wheel teeth, the same worm gives 20 rpm output.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Worm Gear Reduces Speed — 40 teeth. With 40 wheel teeth, the same worm gives 20 rpm output.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-105-phone-state-2.png",
+            "sha256": "a67419c28580e22bd2a3b45dba1235a59dc85aef150d58d9b1b79ea7bc97e786"
+          }
+        },
+        {
+          "index": 3,
+          "option": "80 teeth",
+          "result": "With 80 wheel teeth, the same worm gives 10 rpm output; actual efficiency depends on geometry and friction.",
+          "viewBox": "0 0 400 520",
+          "accessibleName": "How a Worm Gear Reduces Speed — 80 teeth. With 80 wheel teeth, the same worm gives 10 rpm output; actual efficiency depends on geometry and friction.",
+          "horizontalOverflow": false,
+          "duplicateIds": [],
+          "clipped": [],
+          "switchTracksValid": true,
+          "animations": 0,
+          "capture": {
+            "file": "docs/visual-review/101-105/preview-105-phone-state-3.png",
+            "sha256": "71432cc0e7cb835566238f24bbb61264b1c604a2798d53c9c4a7aeedb919b429"
+          }
+        }
+      ],
+      "scans": [
+        {
+          "name": "show",
+          "violations": []
+        },
+        {
+          "name": "try",
+          "violations": []
+        },
+        {
+          "name": "more",
+          "violations": []
+        }
+      ],
+      "keyboard": true,
+      "enlarges": true,
+      "fitsAgain": true,
+      "playback": true,
+      "visibleMotion": false,
+      "motionFrames": [],
+      "exceptions": []
+    }
+  ],
+  "references": [
+    {
+      "file": "docs/visual-review/101-105/preview-reference-desktop.png",
+      "sha256": "6716fbacbaefb1f6cf5a3595ad121a20b5e9fd8cd20e86ae9f32ff0f4b09350a"
+    },
+    {
+      "file": "docs/visual-review/101-105/preview-reference-phone.png",
+      "sha256": "a39482fea32ec8e87fae7073ce14a0821a497c3b10742fbeee032ae591a3065d"
+    }
+  ]
+}

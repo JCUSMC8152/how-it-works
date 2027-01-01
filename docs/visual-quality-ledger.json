@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-31T15:08:28.108114+00:00",
+  "updated": "2027-01-01T15:02:03.678456+00:00",
   "reference": "https://whatif.crawfordgroupholdings.com/engine-overheats/",
   "gate": "Recognizable components, state-specific cause and effect, meaningful motion, hierarchy, responsive accessible controls, reduced-motion equivalent, actual render review, tests and commit/deployment evidence.",
   "lessons": [
@@ -3223,14 +3223,45 @@
       "id": 101,
       "slug": "rack-pinion-steering",
       "title": "How Rack-and-Pinion Steering Turns Wheels",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/101-105/live-101-desktop-state-0.png",
+          "docs/visual-review/101-105/live-101-desktop-state-1.png",
+          "docs/visual-review/101-105/live-101-desktop-state-2.png",
+          "docs/visual-review/101-105/live-101-desktop-state-3.png",
+          "docs/visual-review/101-105/live-101-phone-state-0.png",
+          "docs/visual-review/101-105/live-101-phone-state-1.png",
+          "docs/visual-review/101-105/live-101-phone-state-2.png",
+          "docs/visual-review/101-105/live-101-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/101-105/live-101-motion-start.png",
+          "docs/visual-review/101-105/live-101-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/101-105/preview-review.json",
+          "docs/visual-review/101-105/live-review.json",
+          "docs/visual-review/101-105/live-keyboard.json",
+          "docs/visual-review/101-105/live-asset-integrity.json",
+          "docs/visual-review/101-105/model-tests.txt",
+          "docs/visual-review/101-105/build.txt",
+          "docs/visual-review/101-105/scene-review.json"
+        ],
+        "tests": [
+          "January 1, 2027. All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "January 1, 2027. Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "January 1, 2027. All 40 settled desktop and reduced-motion phone states matched preview. The live scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "January 1, 2027. Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "The pinion turns, the toothed rack translates, and tie rods move the two wheel arms through left, right, and straight-ahead positions."
+        ],
+        "scientific_references": [
+          "https://us.haynes.com/blogs/tips-tutorials/how-does-car-s-steering-system-work"
+        ],
+        "source_commit": "3521d2f257b7a77e4c6a739d2247653fb7616bbc",
+        "merged_commit": "e229ad6a834595b8a43b3811f23489f323645c4a",
+        "preview_deployment": "6734174c-9876-44e5-a14d-4b729490149a",
+        "production_deployment": "185cd778-1384-476b-bf64-a676bae027c9"
       },
       "open_findings": []
     },
@@ -3238,14 +3269,45 @@
       "id": 102,
       "slug": "cam-follower-valve",
       "title": "How a Cam Opens a Valve",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/101-105/live-102-desktop-state-0.png",
+          "docs/visual-review/101-105/live-102-desktop-state-1.png",
+          "docs/visual-review/101-105/live-102-desktop-state-2.png",
+          "docs/visual-review/101-105/live-102-desktop-state-3.png",
+          "docs/visual-review/101-105/live-102-phone-state-0.png",
+          "docs/visual-review/101-105/live-102-phone-state-1.png",
+          "docs/visual-review/101-105/live-102-phone-state-2.png",
+          "docs/visual-review/101-105/live-102-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/101-105/live-102-motion-start.png",
+          "docs/visual-review/101-105/live-102-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/101-105/preview-review.json",
+          "docs/visual-review/101-105/live-review.json",
+          "docs/visual-review/101-105/live-keyboard.json",
+          "docs/visual-review/101-105/live-asset-integrity.json",
+          "docs/visual-review/101-105/model-tests.txt",
+          "docs/visual-review/101-105/build.txt",
+          "docs/visual-review/101-105/scene-review.json"
+        ],
+        "tests": [
+          "January 1, 2027. All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "January 1, 2027. Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "January 1, 2027. All 40 settled desktop and reduced-motion phone states matched preview. The live scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "January 1, 2027. Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "Cam radius at the contact sets follower and valve lift. The spring compresses with the rising flank and returns the valve on the falling flank."
+        ],
+        "scientific_references": [
+          "https://www.engineprofessional.com/articles/EPQ215_62-66.pdf#page=5"
+        ],
+        "source_commit": "3521d2f257b7a77e4c6a739d2247653fb7616bbc",
+        "merged_commit": "e229ad6a834595b8a43b3811f23489f323645c4a",
+        "preview_deployment": "6734174c-9876-44e5-a14d-4b729490149a",
+        "production_deployment": "185cd778-1384-476b-bf64-a676bae027c9"
       },
       "open_findings": []
     },
@@ -3253,14 +3315,45 @@
       "id": 103,
       "slug": "flywheel-energy",
       "title": "How a Flywheel Stores Rotational Energy",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/101-105/live-103-desktop-state-0.png",
+          "docs/visual-review/101-105/live-103-desktop-state-1.png",
+          "docs/visual-review/101-105/live-103-desktop-state-2.png",
+          "docs/visual-review/101-105/live-103-desktop-state-3.png",
+          "docs/visual-review/101-105/live-103-phone-state-0.png",
+          "docs/visual-review/101-105/live-103-phone-state-1.png",
+          "docs/visual-review/101-105/live-103-phone-state-2.png",
+          "docs/visual-review/101-105/live-103-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/101-105/live-103-motion-start.png",
+          "docs/visual-review/101-105/live-103-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/101-105/preview-review.json",
+          "docs/visual-review/101-105/live-review.json",
+          "docs/visual-review/101-105/live-keyboard.json",
+          "docs/visual-review/101-105/live-asset-integrity.json",
+          "docs/visual-review/101-105/model-tests.txt",
+          "docs/visual-review/101-105/build.txt",
+          "docs/visual-review/101-105/scene-review.json"
+        ],
+        "tests": [
+          "January 1, 2027. All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "January 1, 2027. Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "January 1, 2027. All 40 settled desktop and reduced-motion phone states matched preview. The live scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "January 1, 2027. Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "The same flywheel spins at four rates. The stored-energy readout and bar show the square-law increase at fixed inertia."
+        ],
+        "scientific_references": [
+          "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy"
+        ],
+        "source_commit": "3521d2f257b7a77e4c6a739d2247653fb7616bbc",
+        "merged_commit": "e229ad6a834595b8a43b3811f23489f323645c4a",
+        "preview_deployment": "6734174c-9876-44e5-a14d-4b729490149a",
+        "production_deployment": "185cd778-1384-476b-bf64-a676bae027c9"
       },
       "open_findings": []
     },
@@ -3268,14 +3361,45 @@
       "id": 104,
       "slug": "belt-drive",
       "title": "How a Belt Drive Transfers Rotation",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/101-105/live-104-desktop-state-0.png",
+          "docs/visual-review/101-105/live-104-desktop-state-1.png",
+          "docs/visual-review/101-105/live-104-desktop-state-2.png",
+          "docs/visual-review/101-105/live-104-desktop-state-3.png",
+          "docs/visual-review/101-105/live-104-phone-state-0.png",
+          "docs/visual-review/101-105/live-104-phone-state-1.png",
+          "docs/visual-review/101-105/live-104-phone-state-2.png",
+          "docs/visual-review/101-105/live-104-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/101-105/live-104-motion-start.png",
+          "docs/visual-review/101-105/live-104-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/101-105/preview-review.json",
+          "docs/visual-review/101-105/live-review.json",
+          "docs/visual-review/101-105/live-keyboard.json",
+          "docs/visual-review/101-105/live-asset-integrity.json",
+          "docs/visual-review/101-105/model-tests.txt",
+          "docs/visual-review/101-105/build.txt",
+          "docs/visual-review/101-105/scene-review.json"
+        ],
+        "tests": [
+          "January 1, 2027. All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "January 1, 2027. Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "January 1, 2027. All 40 settled desktop and reduced-motion phone states matched preview. The live scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "January 1, 2027. Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "An open belt drives both pulley rims in the same direction. The driven wheel size determines its ideal speed, and the slip state shows motion mismatch and heat."
+        ],
+        "scientific_references": [
+          "https://econtent.adhq.com/dam/Original/539/IDW_DOCUMENT_1511873496549.pdf#page=43"
+        ],
+        "source_commit": "3521d2f257b7a77e4c6a739d2247653fb7616bbc",
+        "merged_commit": "e229ad6a834595b8a43b3811f23489f323645c4a",
+        "preview_deployment": "6734174c-9876-44e5-a14d-4b729490149a",
+        "production_deployment": "185cd778-1384-476b-bf64-a676bae027c9"
       },
       "open_findings": []
     },
@@ -3283,14 +3407,45 @@
       "id": 105,
       "slug": "worm-gear",
       "title": "How a Worm Gear Reduces Speed",
-      "status": "pending_visual_rework",
+      "status": "passed_published",
       "evidence": {
-        "screenshots": [],
-        "tests": [],
-        "source_commit": null,
-        "merged_commit": null,
-        "preview_deployment": null,
-        "production_deployment": null
+        "screenshots": [
+          "docs/visual-review/101-105/live-105-desktop-state-0.png",
+          "docs/visual-review/101-105/live-105-desktop-state-1.png",
+          "docs/visual-review/101-105/live-105-desktop-state-2.png",
+          "docs/visual-review/101-105/live-105-desktop-state-3.png",
+          "docs/visual-review/101-105/live-105-phone-state-0.png",
+          "docs/visual-review/101-105/live-105-phone-state-1.png",
+          "docs/visual-review/101-105/live-105-phone-state-2.png",
+          "docs/visual-review/101-105/live-105-phone-state-3.png"
+        ],
+        "motion_frames": [
+          "docs/visual-review/101-105/live-105-motion-start.png",
+          "docs/visual-review/101-105/live-105-motion-end.png"
+        ],
+        "reports": [
+          "docs/visual-review/101-105/preview-review.json",
+          "docs/visual-review/101-105/live-review.json",
+          "docs/visual-review/101-105/live-keyboard.json",
+          "docs/visual-review/101-105/live-asset-integrity.json",
+          "docs/visual-review/101-105/model-tests.txt",
+          "docs/visual-review/101-105/build.txt",
+          "docs/visual-review/101-105/scene-review.json"
+        ],
+        "tests": [
+          "January 1, 2027. All 211 model tests passed and the build produced 200 lessons and 206 indexed pages.",
+          "January 1, 2027. Preview and production each passed 20 Chromium cases, 80 state checks and 60 accessibility scans.",
+          "January 1, 2027. All 40 settled desktop and reduced-motion phone states matched preview. The live scenes and motion samples were inspected against the What If engine-overheating reference.",
+          "January 1, 2027. Native keyboard selection, guided advance, playback, enlargement and fit checks passed.",
+          "A rotating worm thread advances a meshed wheel. Each wheel shows its selected tooth count and corresponding ideal speed on the crossed output axis."
+        ],
+        "scientific_references": [
+          "https://khkgears.net/pdf/worm-tech.pdf#page=2"
+        ],
+        "source_commit": "3521d2f257b7a77e4c6a739d2247653fb7616bbc",
+        "merged_commit": "e229ad6a834595b8a43b3811f23489f323645c4a",
+        "preview_deployment": "6734174c-9876-44e5-a14d-4b729490149a",
+        "production_deployment": "185cd778-1384-476b-bf64-a676bae027c9"
       },
       "open_findings": []
     },

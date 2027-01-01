@@ -1,0 +1,8 @@
+{
+  "101": {"note": "The pinion turns, the toothed rack translates, and tie rods move the two wheel arms through left, right, and straight-ahead positions.", "references": ["https://us.haynes.com/blogs/tips-tutorials/how-does-car-s-steering-system-work"]},
+  "102": {"note": "Cam radius at the contact sets follower and valve lift. The spring compresses with the rising flank and returns the valve on the falling flank.", "references": ["https://www.engineprofessional.com/articles/EPQ215_62-66.pdf#page=5"]},
+  "103": {"note": "The same flywheel spins at four rates. The stored-energy readout and bar show the square-law increase at fixed inertia.", "references": ["https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy"]},
+  "104": {"note": "An open belt drives both pulley rims in the same direction. The driven wheel size determines its ideal speed, and the slip state shows motion mismatch and heat.", "references": ["https://econtent.adhq.com/dam/Original/539/IDW_DOCUMENT_1511873496549.pdf#page=43"]},
+  "105": {"note": "A rotating worm thread advances a meshed wheel. Each wheel shows its selected tooth count and corresponding ideal speed on the crossed output axis.", "references": ["https://khkgears.net/pdf/worm-tech.pdf#page=2"]},
+  "refinement": "The narrow-width check caught a clipped belt-drive detail line. The revised copy fits without changing the lesson model."
+}

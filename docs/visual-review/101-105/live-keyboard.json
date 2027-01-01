@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "url": "https://howitworks.crawfordgroupholdings.com/",
+  "browser": "143.0.7499.0",
+  "viewport": 393,
+  "reducedMotion": true,
+  "samples": [
+    {
+      "id": 2,
+      "option": "40 / 20"
+    },
+    {
+      "id": 100,
+      "option": "Transfer to stigma"
+    },
+    {
+      "id": 101,
+      "option": "Turn left"
+    },
+    {
+      "id": 102,
+      "option": "Rising flank"
+    },
+    {
+      "id": 103,
+      "option": "10 rad/s"
+    },
+    {
+      "id": 104,
+      "option": "Double output diameter"
+    },
+    {
+      "id": 105,
+      "option": "20 teeth"
+    },
+    {
+      "id": 106,
+      "option": "Extend"
+    },
+    {
+      "id": 150,
+      "option": "Material loosens"
+    },
+    {
+      "id": 200,
+      "option": "Food webs move organic carbon"
+    }
+  ]
+}
