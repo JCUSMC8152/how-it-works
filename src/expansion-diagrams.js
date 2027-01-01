@@ -1,3 +1,4 @@
+import {driveScene} from './drive-mechanisms-diagrams.js';
 import {expansion} from './expansion-data.js';
 const ink='#173b48',blue='#126e8b',gold='#b45b13',red='#b63c47',pale='#e4f1f3',warm='#ffdc9f';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -13,13 +14,13 @@ const poly=(pts,f=pale)=>`<polygon points="${pts}" fill="${f}" stroke="${ink}" s
 // snapshot depicts the selected physical or logical condition without false flow.
 export function expansionDiagram(id,n,caption){
 if(!expansion[id]||!Number.isInteger(n)||n<0||n>3)throw Error('Invalid expansion diagram state');
+if(id<=105){
+ const mobile=typeof window!=='undefined'&&window.matchMedia('(max-width: 500px)').matches;
+ const name=esc(expansion[id].title+' — '+expansion[id].options[n]);
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${mobile?'400 520':'600 350'}" role="img" aria-label="${name}. ${esc(caption)}"><title>${name}</title><desc>${esc(caption)}</desc>${driveScene(id,n,mobile)}</svg>`;
+}
 let s='';
 switch(id){
-case 101:{let dx=[0,-35,35,0][n],ang=[0,-22,22,0][n];s=c(300,95,35)+p('M300 60V35',gold,6)+r(145+dx,135,310,25)+Array.from({length:15},(_,j)=>p(`M${150+dx+j*20} 135v-10`,ink,3)).join('')+p(`M${145+dx} 148L85 220M${455+dx} 148L515 220`,blue,5)+[85,515].map(x=>`<g transform="rotate(${ang} ${x} 230)">${r(x-15,190,30,80,'#aac6d0')}</g>`).join('')+t(335,85,'Pinion')+t(245,190,'Toothed rack')+t(220,260,'Tie rods → wheel arms');break;}
-case 102:{let q=n*Math.PI/2,cx=290+25*Math.sin(q),cy=230+25*Math.cos(q),contact=cy-Math.sqrt(65**2-(cx-290)**2),lift=190-contact;s=c(cx,cy,65,'#d3e5e9')+c(290,230,12,gold)+p(`M290 ${contact}V${100-lift}`,ink,12)+r(255,90-lift,70,15,warm)+p(`M250 ${110-lift}l-12 10l24 12l-24 12l24 12l-12 12`,gold,3)+t(380,240,'Cam profile')+t(335,110-lift,'Follower')+t(35,40,'Spring return')+t(40,315,`Relative lift: ${Math.round(lift)} schematic units`);break;}
-case 103:{s=c(240,175,105,'#cadde0')+c(240,175,70,'#fff')+c(240,175,12,gold)+p(`M240 175L${240+80*Math.cos(n*Math.PI/3)} ${175+80*Math.sin(n*Math.PI/3)}`,ink,9)+t(390,85,'I = 2 kg m²')+t(390,125,`${n*10} rad/s`)+t(390,170,`${n*n*100} J`)+r(390,200,Math.max(2,n*n*16),25,warm)+t(120,315,'Same rotor • invented values');break;}
-case 104:{let rr=[60,100,30,60][n];s=c(150,175,60)+c(440,175,rr)+p(`M150 115L440 ${175-rr}M150 235L440 ${175+rr}`,n===3?red:blue,8)+c(150,175,8,gold)+c(440,175,8,gold)+t(60,60,'Input: 100 rpm')+t(365,60,n===3?'Slip: ratio lost':`Output: ${[100,50,200][n]} rpm`)+a(100,270,185,270)+a(400,300,485,300)+t(205,320,'Open belt: same rotation direction');break;}
-case 105:{let teeth=[10,20,40,80][n];s=r(70,70,280,55)+Array.from({length:10},(_,j)=>p(`M${80+j*25} 70l20 55`,gold,4)).join('')+c(300,225,85)+Array.from({length:teeth},(_,j)=>{let q=j/teeth*Math.PI*2;return p(`M${300+79*Math.cos(q)} ${225+79*Math.sin(q)}L${300+90*Math.cos(q)} ${225+90*Math.sin(q)}`,ink,2)}).join('')+t(375,85,'Single-start worm')+t(400,200,`${teeth} teeth`)+t(400,245,`${800/teeth} rpm`)+t(40,335,'Input 800 rpm • ideal speed ratio');break;}
 case 106:{let x=[260,360,220,260][n];s=r(90,100,390,120)+r(x,105,22,110,warm)+p(`M${x+22} 160H555`,ink,15)+p('M115 100V60H45V270H200M455 100V40H575V270H400',blue,5)+box(200,245,200,55,'Directional valve',true)+t(95,145,'Cap end')+t(385,145,'Rod end')+t(25,300,'Work port A')+t(450,300,'Work port B');if(n===1)s+=a(125,80,125,115,gold)+a(455,115,455,70);if(n===2)s+=a(455,65,455,115,gold)+a(125,115,125,65);if(n===3)s+=p('M550 245l30 25M580 245l-30 25',red,5);break;}
 case 107:{let x=190+n*45;s=r(90,100,380,120)+r(x,105,20,110,warm)+p(`M${x+20} 160H555`,ink,13)+dots(110,125,n*3,blue)+p('M110 100V60H40M450 100V60H560',blue,4)+t(25,40,'Air supply')+t(430,40,'Exhaust')+t(90,265,'Effective area: 0.001 m²')+t(90,300,`${n*100} kPa difference → ${n*100} N ideal`);break;}
 case 108:{s=c(280,170,100,n===3?'#e2b59d':'#cadde0')+c(280,170,25)+r(n?160:135,95,25,145,n===2?warm:pale)+r(n?375:400,95,25,145,n===2?warm:pale)+p('M140 90V55H420V90',ink,10)+t(200,35,'Caliper')+t(240,290,'Rotor')+t(65,265,'Pad')+t(415,265,'Pad');if(n===2)s+=a(320,120,300,80,red)+a(240,220,260,260,red)+t(380,320,'Heat in parts');if(n===3)s+=a(280,75,280,35,red)+a(380,170,500,170,red)+t(410,200,'Heat to air');break;}
